@@ -81,26 +81,26 @@ function lines() {
 $('#lines').innerHTML = lines();
 
 // ---------- 3단 상세 표 + 드로어 ----------
-const filings = (items || []).filter(i => i.kind === 'filing');
+const filings = (items || []).filter(i => i.kind === 'filing').sort((a, b) => b.published - a.published);
 const tbody = $('#watch tbody');
 tbody.innerHTML = cfg.watchlist.map(w => {
   const q = quotes.get(w.symbol), s = q?.series || [];
   const m1 = s.length > 1 ? (s.at(-1)[1] / s[0][1] - 1) * 100 : null;
   const f = filings.find(x => x.ticker === w.symbol);
   const cur = q ? (q.currency === 'KRW' ? fmt(q.price, 0) + '원' : '$' + fmt(q.price)) : '—';
-  return `<tr data-sym="${esc(w.symbol)}" tabindex="0" aria-expanded="false"><td>${esc(w.label)}</td><td class="num">${cur}</td><td class="num ${q ? sign(q.changePct) : ''}">${q ? pct(q.changePct) : '—'}</td><td class="num ${m1 == null ? '' : sign(m1)}">${m1 == null ? '—' : pct(m1)}</td><td>${f ? esc(f.title.replace(w.label + ' ', '')) : '<span class="meta">없음</span>'}</td></tr>`;
+  return `<tr data-sym="${esc(w.symbol)}" tabindex="0" aria-expanded="false"><td>${esc(w.label)}</td><td class="num">${cur}</td><td class="num ${q ? sign(q.changePct) : ''}">${q ? pct(q.changePct) : '—'}</td><td class="num ${m1 == null ? '' : sign(m1)}">${m1 == null ? '—' : pct(m1)}</td><td>${f ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title.replace(w.label + ' ', ''))}</a> <span class="meta">${new Date(f.published).toLocaleDateString('ko-KR', { month: 'numeric', day: 'numeric' })}</span>` : '<span class="meta">없음</span>'}</td></tr>`;
 }).join('');
 function toggle(tr) {
   const open = tr.nextElementSibling?.classList.contains('drawer');
   tbody.querySelectorAll('.drawer').forEach(d => { d.previousElementSibling.setAttribute('aria-expanded', 'false'); d.remove(); });
   if (open) return;
   const w = cfg.watchlist.find(x => x.symbol === tr.dataset.sym);
-  const rel = (items || []).filter(i => i.ticker === w.symbol || i.title.includes(w.label)).slice(0, 6);
+  const rel = (items || []).filter(i => i.ticker === w.symbol || i.title.includes(w.label)).sort((a, b) => (b.published || 0) - (a.published || 0)).slice(0, 6);
   const row = document.createElement('tr'); row.className = 'drawer';
   row.innerHTML = `<td colspan="5">${rel.length ? `<ul>${rel.map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="meta">${esc(i.source || '')} · ${kst(i.published || i.firstSeen)}</span></li>`).join('')}</ul>` : '<span class="meta">최근 72시간 관련 공시·기사 없음</span>'}</td>`;
   tr.after(row); tr.setAttribute('aria-expanded', 'true');
 }
-tbody.addEventListener('click', e => { const tr = e.target.closest('tr[data-sym]'); if (tr) toggle(tr); });
+tbody.addEventListener('click', e => { if (e.target.closest('a')) return; const tr = e.target.closest('tr[data-sym]'); if (tr) toggle(tr); });
 tbody.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('tr[data-sym]')) { e.preventDefault(); toggle(e.target); } });
 
 // ---------- 최근 시그널 ----------

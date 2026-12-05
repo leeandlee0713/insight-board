@@ -53,6 +53,7 @@ async function market() {
   return res.flatMap(r => r.status === 'fulfilled' ? [r.value] : []);
 }
 
+const FORM = { '8-K': '수시공시', '10-Q': '분기보고서', '10-K': '연차보고서', '6-K': '해외 수시공시' };
 async function secFilings() {
   const tickers = CFG.watchlist.filter(w => w.sec);
   if (!tickers.length) return [];
@@ -63,7 +64,7 @@ async function secFilings() {
     const f = s.filings.recent;
     return f.form.slice(0, 40).map((form, i) => ({ form, date: f.filingDate[i], acc: f.accessionNumber[i], doc: f.primaryDocument[i], desc: f.primaryDocDescription?.[i] || '' }))
       .filter(x => ['8-K', '10-Q', '10-K', '6-K'].includes(x.form)).slice(0, 5)
-      .map(x => ({ domain: '기업·주가', kind: 'filing', ticker: w.symbol, label: w.label, title: `${w.label} ${x.form}${x.desc ? ' · ' + x.desc : ''}`, url: `https://www.sec.gov/Archives/edgar/data/${+cik[w.sec]}/${x.acc.replace(/-/g, '')}/${x.doc}`, source: 'SEC EDGAR', published: Date.parse(x.date) }));
+      .map(x => ({ domain: '기업·주가', kind: 'filing', ticker: w.symbol, label: w.label, title: `${w.label} ${FORM[x.form]} (${x.form})${x.desc && x.desc !== x.form ? ' · ' + x.desc : ''}`, url: `https://www.sec.gov/Archives/edgar/data/${+cik[w.sec]}/${x.acc.replace(/-/g, '')}/${x.doc}`, source: 'SEC EDGAR', published: Date.parse(x.date) }));
   }));
   res.forEach((r, i) => { if (r.status === 'rejected') status.errors['sec:' + tickers[i].sec] = String(r.reason?.message); });
   return res.flatMap(r => r.status === 'fulfilled' ? r.value : []);
@@ -90,12 +91,13 @@ const byHash = new Map(items.map(i => [i.id, i]));
 let fresh = 0;
 for (const it of [...newsItems, ...sec, ...dart]) {
   const id = sha(it.url);
-  if (seen.hashes[id]) continue;
+  // 이미 본 공시라도 보관 목록에서 빠져 있으면 되살린다(신규로 세지 않음)
+  if (seen.hashes[id]) { if (it.kind === 'filing' && !byHash.has(id)) byHash.set(id, { id, ...it, firstSeen: seen.hashes[id] }); continue; }
   seen.hashes[id] = NOW; fresh++;
   byHash.set(id, { id, ...it, firstSeen: NOW });
 }
-// 제목이 거의 같은 기사 묶기(다른 매체 같은 이슈)
-const keep = [...byHash.values()].filter(i => NOW - (i.published || i.firstSeen) < 72 * 3600e3).sort((a, b) => (b.published || 0) - (a.published || 0));
+// 뉴스는 72시간, 공시는 14일 보관(공시는 날짜 단위라 72시간이면 대부분 빠진다)
+const keep = [...byHash.values()].filter(i => NOW - (i.published || i.firstSeen) < (i.kind === 'filing' ? 14 * 24 : 72) * 3600e3).sort((a, b) => (b.published || 0) - (a.published || 0));
 for (const [k, t] of Object.entries(seen.hashes)) if (NOW - t > 14 * 86400e3) delete seen.hashes[k];
 seen.cursor = NOW;
 status.ok.fresh = fresh;
