@@ -40,6 +40,8 @@
 .chart text { font-family: var(--font-body); font-size: 12px; fill: var(--ink-2); }
 .chart .lbl { fill: var(--ink); }
 .chart .val { font-variant-numeric: tabular-nums lining-nums; }
+.chart text.up { fill: var(--up); }
+.chart text.down { fill: var(--down); }
 
 /* 3단: 상세 표 */
 .detail { margin-top: 48px; }

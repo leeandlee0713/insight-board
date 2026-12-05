@@ -31,28 +31,30 @@ $('#kpis').innerHTML = cfg.indices.map(i => {
 // ---------- 2단 인사이트 ----------
 const ins = briefing?.top_insights || [];
 $('#ins-meta').textContent = briefing ? `${ins.length}개 · ${briefing.mode === 'gemini' ? 'AI 교차 분석' : '규칙 기반 묶음'} · 기사 ${briefing.item_count}건 검토` : '';
+// 근거 기사를 영역별로 번갈아 보여 준다(교차 근거가 첫 화면에 보이도록).
+const mix = src => { const by = {}; src.forEach(s => (by[s.domain] ||= []).push(s)); const qs = Object.values(by), out = []; for (let i = 0; out.length < src.length; i++) qs.forEach(q => q[i] && out.push(q[i])); return out; };
 const label = new Map(cfg.watchlist.map(w => [w.symbol, w.label]));
 $('#insights').innerHTML = ins.length ? ins.map(x => `<li class="ins">
   <div class="ins-doms">${x.domains.map(d => `<b>${esc(d)}</b>`).join(' × ')}</div>
   <h3>${esc(x.title)}</h3>
   <p>${esc(x.summary)}</p>
   <div class="ins-foot"><span>관점 <span class="sent">${SENT[x.sentiment] || '중립'}</span></span>${x.affected_tickers.length ? `<span>관련 종목 ${x.affected_tickers.map(t => esc(label.get(t) || t)).join(', ')}</span>` : ''}</div>
-  <ul class="ins-src">${x.sources.slice(0, 4).map(s => `<li>${esc(s.domain)} · <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="meta">${esc(s.source || '')}</span></li>`).join('')}</ul>
+  <ul class="ins-src">${mix(x.sources).slice(0, 4).map(s => `<li>${esc(s.domain)} · <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="meta">${esc(s.source || '')}</span></li>`).join('')}</ul>
 </li>`).join('') : `<li class="empty">아직 교차 인사이트가 없습니다. 다음 수집(30분 주기) 후 표시됩니다.</li>`;
 
 // ---------- 차트 1: 관심 종목 등락률 (수평 막대, 0 기준) ----------
 function bars() {
   const rows = cfg.watchlist.map(w => ({ label: w.label, v: quotes.get(w.symbol)?.changePct })).filter(r => r.v != null).sort((a, b) => b.v - a.v);
   if (!rows.length) return '<p class="empty">시세 없음</p>';
-  const W = 440, rowH = 26, L = 96, R = 56, H = rows.length * rowH + 8;
-  const ext = Math.max(1, ...rows.map(r => Math.abs(r.v)));
-  const x0 = L + (W - L - R) / 2, sx = v => (v / ext) * ((W - L - R) / 2);
+  // 축은 항상 0을 포함한다. 라벨은 왼쪽, 값은 오른쪽 고정 열(우측 정렬)에 직접 표기.
+  const W = 440, rowH = 26, L = 104, R = 64, H = rows.length * rowH + 8;
+  const lo = Math.min(0, ...rows.map(r => r.v)), hi = Math.max(0, ...rows.map(r => r.v));
+  const sx = v => L + (v - lo) / (hi - lo || 1) * (W - L - R), x0 = sx(0);
   const g = rows.map((r, i) => {
-    const y = 4 + i * rowH, x = r.v >= 0 ? x0 : x0 + sx(r.v), w = Math.abs(sx(r.v));
-    const color = r.v >= 0 ? 'var(--up)' : 'var(--down)';
+    const y = 4 + i * rowH, a = sx(Math.min(0, r.v)), b = sx(Math.max(0, r.v));
     return `<text x="${L - 10}" y="${y + 16}" text-anchor="end" class="lbl">${esc(r.label)}</text>
-      <rect x="${x.toFixed(1)}" y="${y + 5}" width="${Math.max(w, 1).toFixed(1)}" height="14" fill="${color}"/>
-      <text x="${r.v >= 0 ? x0 + sx(r.v) + 6 : x0 + sx(r.v) - 6}" y="${y + 16}" text-anchor="${r.v >= 0 ? 'start' : 'end'}" class="val">${arrow(r.v)}${fmt(Math.abs(r.v))}</text>`;
+      <rect x="${a.toFixed(1)}" y="${y + 5}" width="${Math.max(b - a, 1).toFixed(1)}" height="14" fill="${r.v >= 0 ? 'var(--up)' : 'var(--down)'}"/>
+      <text x="${W}" y="${y + 16}" text-anchor="end" class="val ${sign(r.v)}" fill="currentColor">${arrow(r.v)} ${fmt(Math.abs(r.v))}</text>`;
   }).join('');
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="관심 종목 전일 대비 등락률"><line x1="${x0}" x2="${x0}" y1="0" y2="${H}" stroke="var(--ink)" stroke-width="1"/>${g}</svg>`;
 }
