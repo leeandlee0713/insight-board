@@ -1,6 +1,6 @@
 {
- "briefing_id": "brf-202612060721",
- "generated_at": "2026-12-05T22:21:16.705Z",
+ "briefing_id": "brf-202612060819",
+ "generated_at": "2026-12-05T23:19:15.472Z",
  "mode": "gemini",
  "market_snapshot": [
   {
@@ -102,12 +102,12 @@
  ],
  "top_insights": [
   {
-   "title": "대미 관세 압박과 반도체 투자 딜레마",
+   "title": "미국 관세 위협과 반도체 투자 번복",
    "domains": [
     "정치·정책",
     "기업·주가"
    ],
-   "summary": "트럼프 전 대통령이 미국 내 미투자 기업에 최대 300% 관세를 경고하며 한국을 거론한 가운데 SK하이닉스의 미국 낸드 공장 철회설이 제기되었습니다. 사측은 확정된 바 없다는 입장을 냈으나 통상 규제 압박과 대미 투자 집행 리스크가 맞물려 생산 기지 전략의 불확실성이 커지고 있습니다.",
+   "summary": "트럼프가 미국 내 공장 미건설 시 최대 300% 관세를 경고한 가운데, SK하이닉스의 미국 낸드 공장 철회설이 외신을 통해 제기되었습니다. 회사는 미확정 입장을 밝혔으나 통상 리스크와 대미 투자 부담이 겹치며 SK하이닉스 주가는 6.28% 하락했습니다.",
    "affected_tickers": [
     "000660.KS"
    ],
@@ -124,16 +124,22 @@
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jSzNjUm02QUJFVzNweTBJR2c5ZWpkMm1la3ZlZU9JUzNCalkxR3A2V3I0VzlITXBiSmVwQ2JkY1FVdDlqbEZfRW5rRVpHbG8tWjZYYw?oc=5",
      "source": "JTBC",
      "domain": "기업·주가"
+    },
+    {
+     "title": "로이터 \"SK하이닉스, '60조원 규모' 美 뉴욕 공장 계획 철회\"",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yYkFPVC1nb0pOb1pCWWRBR3kzVl9kQzdtbWVEV2E0Y29oU1BRckhfSnhPYWRIeVN2bW9POUYyQmd5TzJRaEpWN0xkS2JtXzZic1I4ZFQwYnREZmlEYkxJV2h3?oc=5",
+     "source": "이코노미스트",
+     "domain": "기업·주가"
     }
    ]
   },
   {
-   "title": "미 긴축 우려 속 AI 기술주 동반 하락",
+   "title": "엔비디아 리스크와 반도체 동반 급락",
    "domains": [
     "거시",
     "기업·주가"
    ],
-   "summary": "미국 연준의 추가 금리 인상 가능성이 거론되는 상황에서 엔비디아의 분기보고서 지연 등 내부 통제 결함 공시가 기술주 투자심리를 냉각시켰습니다. 금리 부담과 반도체 신뢰 이슈가 겹치면서 엔비디아가 7.81% 하락하고 코스피가 5.01% 급락하는 등 국내 대형 반도체주까지 매도세가 이어졌습니다.",
+   "summary": "연준의 금리 추가 인상 전망 등 긴축 기조가 이어지는 가운데 엔비디아의 내부통제 결함 공시와 실적 이슈가 맞물렸습니다. 이에 엔비디아가 7.81% 급락하며 삼성전자와 SK하이닉스 주가도 각각 6.07%, 6.28% 하락해 코스피 약세를 이끌었습니다.",
    "affected_tickers": [
     "NVDA",
     "005930.KS",
@@ -148,6 +154,12 @@
      "domain": "거시"
     },
     {
+     "title": "젠슨 황 불륜 파문 속 '내부통제 구멍'…엔비디아, 20년 만에 분기보고서 지각",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JbXVILThHYm5IVVBNZ05aTXhWbzVyNUFZRU9IV09KaTlyMXZ0NTVpNDdYN2d3Z21UREJFRmk0TXBVOWJOUlNhTXV5cWNjZWpMV2kyT0dfUlhTcnpaMUt5U9IBeEFVX3lxTFA1Q1ZObEZyckREeV9hVlhlbmJqOUFPcXlBcy1XZGdOSGRUTTZtcDVUSGFkTUQxWDVudnZOazU3S1pEQzFLc1MwRkF3Y0JCb3QwRjlNUmJVSm5IRmg1T3NKY2M4ZHJBTm1hOVRhLU5BQkNJcTBkcncxMQ?oc=5",
+     "source": "뉴시스",
+     "domain": "기업·주가"
+    },
+    {
      "title": "코스피 5% 급락…엔비디아 '내부통제 결함' 공시에 반도체 신뢰 흔들",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFMkNEdjNtUTRFZGVvRC16WUNpTnN0ZGpHampKVGV4VmtCTEZaY0pOYU9zbWt4emxfM1VaZ3owVWdkd2VkWWVuaHZlLVozc00wWnZMUW1POVVfWm9JSkxkaGFBSVdMaGNFYWFJ?oc=5",
      "source": "ISSUE ON (이슈온)",
@@ -156,54 +168,28 @@
    ]
   },
   {
-   "title": "미 자동차 관세 경고와 현대차 신공장 전략",
+   "title": "트럼프 관세 압박 속 현대차 미국 선전",
    "domains": [
-    "정치·정책",
-    "기업·주가"
+    "기업·주가",
+    "정치·정책"
    ],
-   "summary": "트럼프 전 대통령이 한국 자동차 업종을 언급하며 대미 미투자 시 관세 부과를 압박하는 사이 현대차는 2조 6000억 원 규모의 30년 만의 국내 신공장 투자를 진행하고 있습니다. 미국의 통상 장벽 재점화 위험과 국내 생산 거점 집중 전략 간의 마찰이 향후 수출 채산성에 부담 요인으로 얽히고 있습니다.",
+   "summary": "트럼프의 관세 300% 부과 압박 대상에 자동차 업종이 언급되었으나, 현대차 싼타페 하이브리드는 미국 시장에서 연간 최다 판매 기록을 경신했습니다. 통상 정책 불확실성 속에서도 제품 경쟁력을 유지 중이나 현대차 주가는 전반적인 시장 약세에 3.75% 내렸습니다.",
    "affected_tickers": [
     "005380.KS"
    ],
    "sentiment": "mixed",
    "sources": [
     {
+     "title": "현대차 싼타페 HEV, 美 판매 신기록…연간 7만대 돌파 눈앞",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dHVUMFVtTjdRUmhya2tDS2RzYmg5cGpEbl82Ml84LVpxS1F3clZxeG1Edmwyay1LSmZGd05ENzllTW1VWGdRMVAzWndmdWYwdzNFQVpEZzRsdw?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가"
+    },
+    {
      "title": "트럼프 “美 공장 안 지으면 최대 300% 관세”…한국 車 산업도 거론",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhNmpMOTRUV2M0Ylp1N0hUVktOSW5rNjJaOHFZazkxV2dNUTVHcGk3NzctSjAtNGgzanpfN3JZQlNkQ2E5aE91QkVMZHlMd3ktUVRaeEdvRVBfa1RNVUdYYk9qbFc?oc=5",
      "source": "디지털데일리",
      "domain": "정치·정책"
-    },
-    {
-     "title": "정의선號 현대차 2.6조 베팅…30년만의 국내 新공장으로 정면 돌파 [K전기차의 대반격②]",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNlU1cXp0UHYyVHZlSUg1VUZqNGRaWVpqbktEOE5ka3RjcHlFcEgyLUtmcUkxYlIwREpOYzRCcThReG53U1g4aVFQS201X2ZWdmwxLVZva1NXbWN0UlNTSNIBeEFVX3lxTFBiNFFJNWgwbXhWN3A0MmNuanpLa3lUVnNLNlF0czgzNGZOQkFDTU1Cc0ROZ09ua0MyMFlGc2lGRmRqdHJKWU1pTWU5QmtrVnZnVHhUdENlbWRIR3czZlhrd1gyamhDQjRIUnNTelBFTHNWMjh0VDhzMA?oc=5",
-     "source": "뉴시스",
-     "domain": "기업·주가"
-    }
-   ]
-  },
-  {
-   "title": "정부 AI 정책과 삼성 냉각 인프라 인수",
-   "domains": [
-    "정치·정책",
-    "기업·주가"
-   ],
-   "summary": "정부가 데이터 배당을 연계한 모두의 AI 출시를 예고하며 국내 AI 생태계 조성을 추진하는 가운데 삼성전자는 AI 데이터센터 발열 제어를 위한 미국 냉각업체 인수를 추진 중입니다. 국가적 AI 인프라 지원 정책과 기업의 차세대 데이터센터 장비 투자가 맞물려 기술 대응력이 구체화되고 있습니다.",
-   "affected_tickers": [
-    "005930.KS"
-   ],
-   "sentiment": "positive",
-   "sources": [
-    {
-     "title": "정부 '모두의 AI' 출시 초읽기, '데이터 배당'으로 챗GPT 선점한 국내 AI 시장에 안착할까",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nMDI4d2ZxbEc1OTU2b2Qzbzc2UWhmT050emtra2l0a0p5QXVCNXlsTV9faTlwWktqZzZ4andlYjlGNGlwN2dncmZOYmFhN3hfbGdMVHhCVldDMERrRE1GOGNLdDVWSzFUeVBTMXZOcmY2X0E?oc=5",
-     "source": "비즈니스포스트",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "\"삼성전자, 美냉각업체 모덱서스 20조 인수 임박\"…역대 최대 M&A",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zYTd5b2JqRmhDOUVDcktHN3lJaUtPT2VrR2tFMzNpQ3NwbVJTVTdORkdCeVc4TWo5aG5tWGtxcDlhZ3R3LTREdGNXdU1aMTBPMDItXzNB?oc=5",
-     "source": "지디넷코리아",
-     "domain": "기업·주가"
     }
    ]
   }
