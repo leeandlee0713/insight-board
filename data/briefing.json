@@ -1,6 +1,6 @@
 {
- "briefing_id": "brf-202612060320",
- "generated_at": "2026-12-05T18:20:54.790Z",
+ "briefing_id": "brf-202612060431",
+ "generated_at": "2026-12-05T19:31:47.875Z",
  "mode": "gemini",
  "market_snapshot": [
   {
@@ -102,12 +102,12 @@
  ],
  "top_insights": [
   {
-   "title": "트럼프 관세 압박과 SK하이닉스 美 공장 재검토",
+   "title": "관세 위협 속 SK하이닉스 美 투자 혼선",
    "domains": [
     "정치·정책",
     "기업·주가"
    ],
-   "summary": "트럼프가 한국을 거론하며 미국 내 공장 미건설 시 최대 300% 관세를 부과하겠다고 공세를 폈습니다. 동시에 SK하이닉스의 미국 낸드 공장 철회설 및 계획 무산 보도가 전해지며 대미 설비투자 불확실성이 증폭되었습니다. 통상 리스크와 생산 거점 전략 차질이 맞물리며 주가는 6.28% 급락했습니다.",
+   "summary": "트럼프가 한국을 겨냥해 미국 내 공장 미건설 시 최대 300% 관세를 매기겠다고 공언했습니다. 반면 SK하이닉스는 60조 원 규모 뉴욕 공장 계획 철회설이 불거지며 확정된 바 없다는 입장을 밝혔습니다. 통상 불확실성과 투자 집행 여부가 맞물려 불거졌습니다.",
    "affected_tickers": [
     "000660.KS"
    ],
@@ -120,30 +120,49 @@
      "domain": "정치·정책"
     },
     {
-     "title": "[인사이트 뉴스] 트럼프 \"美에 공장 안 지으면 300% 관세\"…SK하이닉스 美공장 계획은 무산",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wZnZiZVU1cnRpRWRBM1d5VzJiUkJ5NnBoWG1VNDFESkt5YldvR3JsM0xnOXd0MEF4eUZQVHZpZ01JWEg4STRnVmhHdlNnb0tkZGtQUW1xZnU1Ml9EbENET0RsbXhCT2dJS2c?oc=5",
-     "source": "https://www.moneystorm.kr/",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "로이터 \"SK하이닉스, '60조원 규모' 美 뉴욕 공장 계획 철회\"",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yYkFPVC1nb0pOb1pCWWRBR3kzVl9kQzdtbWVEV2E0Y29oU1BRckhfSnhPYWRIeVN2bW9POUYyQmd5TzJRaEpWN0xkS2JtXzZic1I4ZFQwYnREZmlEYkxJV2h3?oc=5",
-     "source": "이코노미스트",
+     "title": "\"60조 미국 낸드 공장 철회\"?…SK하이닉스 \"확정된 바 없어\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jSzNjUm02QUJFVzNweTBJR2c5ZWpkMm1la3ZlZU9JUzNCalkxR3A2V3I0VzlITXBiSmVwQ2JkY1FVdDlqbEZfRW5rRVpHbG8tWjZYYw?oc=5",
+     "source": "JTBC",
      "domain": "기업·주가"
     }
    ]
   },
   {
-   "title": "美 긴축 장기화 전망과 엔비디아 리스크의 국내 증시 타격",
+   "title": "엔비디아 내부통제 결함과 美 고용 충격",
    "domains": [
     "거시",
     "기업·주가"
    ],
-   "summary": "미 연준의 추가 금리 인상 관측 속에 엔비디아가 내부통제 결함 공시 지연으로 7.81% 급락하는 사태가 발생했습니다. 글로벌 유동성 축소 우려와 인공지능 대장주 악재가 동시에 국내 증시로 전이되었습니다. 이에 따라 코스피가 5.01% 폭락하고 삼성전자와 SK하이닉스도 6%대 급락세를 나타냈습니다.",
+   "summary": "엔비디아가 재무통제 결함과 분기보고서 제출 지연으로 주가가 하락세를 기록했습니다. 여기에 미국 11월 비농업 일자리가 6000명 깜짝 감소하는 등 고용 지표 쇼크가 겹쳤습니다. 기업 내부 리스크와 노동시장 둔화가 동시에 기술주 투자심리를 냉각시켰습니다.",
+   "affected_tickers": [
+    "NVDA"
+   ],
+   "sentiment": "negative",
+   "sources": [
+    {
+     "title": "美 11월 고용 6000명 감소…시장 예상 크게 밑돌아",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxU0oxalk5aVBIcDBFVjhlZTR4T2dvcmRkVFJXTEtaYmtfZGEwNkRzV2lIdi1mZ0lCTE9hSldsWU5leEczUjl3M19ucnYzdWhuWTdtSjVVV2gtY2l0TDdUNXBfbHp3U0FHaWo4?oc=5",
+     "source": "애드뉴스인천",
+     "domain": "거시"
+    },
+    {
+     "title": "엔비디아, 결국 ＇마감시한＇ 넘겼다…＂재무통제 중대결함＂",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUaEdGV3hrNGNqQTVrOWtDQlNFYlVuRVo1dFFDM25Xek1qWC1GM0tuY1cwQk1CQjlYc2hwR1ctcTBETFpwRlB4M3FfdG1YNjRWS2ZMMkZEell6MkZGdW45N05kSjlXWnVxMUZEZXlnRmJDYlBhMlJ3?oc=5",
+     "source": "한국경제TV",
+     "domain": "기업·주가"
+    }
+   ]
+  },
+  {
+   "title": "연준 추가 긴축 경로와 대형 반도체 급락",
+   "domains": [
+    "거시",
+    "기업·주가"
+   ],
+   "summary": "미국 연준이 내년 3월까지 3차례 금리를 인상할 수 있다는 긴축 관측이 제기되었습니다. 고금리 부담 장기화 우려 속에 삼성전자는 6.07%, SK하이닉스는 6.28% 하락 마감했습니다. 긴축적 유동성 환경이 유입 대금이 쏠렸던 국내 반도체 대형주 주가를 압박했습니다.",
    "affected_tickers": [
     "005930.KS",
-    "000660.KS",
-    "NVDA"
+    "000660.KS"
    ],
    "sentiment": "negative",
    "sources": [
@@ -154,80 +173,10 @@
      "domain": "거시"
     },
     {
-     "title": "코스피 5% 급락…엔비디아 '내부통제 결함' 공시에 반도체 신뢰 흔들",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFMkNEdjNtUTRFZGVvRC16WUNpTnN0ZGpHampKVGV4VmtCTEZaY0pOYU9zbWt4emxfM1VaZ3owVWdkd2VkWWVuaHZlLVozc00wWnZMUW1POVVfWm9JSkxkaGFBSVdMaGNFYWFJ?oc=5",
-     "source": "ISSUE ON (이슈온)",
+     "title": "삼성전자·SK하이닉스에만 82조원 넘게 쏠렸다…개미들이 주목해야 할 ‘1월의 변수’",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FeWVURC1iNWFYQXpWNDRyMFRTSXFRdm8wQWl4eDk2Zlg4YmFsYzl2QU5hUFJsdGx4WnVZcTV0MkpWejVMZDNkYlkwYU02cVFXLXVpakxqRnlTTlRXVmh0QjlsbmZ0d1FjcUdNNw?oc=5",
+     "source": "데일리25",
      "domain": "기업·주가"
-    },
-    {
-     "title": "엔비디아, 젠슨황 논란에 분기보고서 제출 미뤘다…주가 7.8% 급락 [투자360]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zeWRXTEJmekhVNWlvWXY1THRUS2tMdllLUFEyNWhGcGREUkxMQURvcmlTZUs5ZXhlM082Z1ZaSXBXZEpmX2N1ajJ2UG1KUkc5eW9OSGV3?oc=5",
-     "source": "헤럴드경제",
-     "domain": "기업·주가"
-    }
-   ]
-  },
-  {
-   "title": "첨단 세제지원 속 삼성전자의 AI 냉각 기술 M&A",
-   "domains": [
-    "기업·주가",
-    "정치·정책"
-   ],
-   "summary": "국회에서 첨단산업 생산세액공제법이 통과되며 반도체 등 핵심 산업에 대한 정책 지원 기반이 마련되었습니다. 삼성전자는 이에 발맞춰 10조원 이상의 미국 데이터센터 냉각 솔루션 업체 인수를 추진하며 차세대 AI 인프라 대응에 나섰습니다. 정책 수혜와 대형 M&A 추진이라는 긍정적 요인이 복합 작용하고 있습니다.",
-   "affected_tickers": [
-    "005930.KS"
-   ],
-   "sentiment": "positive",
-   "sources": [
-    {
-     "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
-     "source": "머니투데이",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FX2pRa0tzSENoXzgyOEsxRXVNT0JpZ0JBUHlMLXFDLVFQZU9CV1dLUXF3dHB1aXZfdXNuU0QxTUppbXBhOTNpWThlRlhhQ1VEVEpSMlduNzVoUWNPSlk5eXZqREhBSFN4ZDU4?oc=5",
-     "source": "주간조선",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "[의정 브리프] 첨단산업 생산세액공제법 통과·AI 부정행위 방지 예산 반영",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nTGdTcFdLdTE0QXE4VGpIc3E5d2NUd0lSZmR4XzhxRWRtcDJvZ1NOb0IzTFNKQU5oaUZnd0R3Z1NJdDBnUlFSOXJJODVOdw?oc=5",
-     "source": "전자신문",
-     "domain": "정치·정책"
-    }
-   ]
-  },
-  {
-   "title": "美 고용 둔화와 금리 혼선 속 엔비디아 거버넌스 충격",
-   "domains": [
-    "기업·주가",
-    "거시"
-   ],
-   "summary": "미국 11월 일자리가 6000명 감소하며 경기 위축 신호가 나타났으나 연준의 금리 결정을 둘러싼 혼선은 이어지고 있습니다. 매크로 불확실성에 더해 젠슨 황 이슈와 분기보고서 제출 지연이라는 자체 거버넌스 악재까지 겹쳤습니다. 이로 인해 나스닥이 2.37% 밀리고 엔비디아 주가는 7.81% 하락했습니다.",
-   "affected_tickers": [
-    "NVDA"
-   ],
-   "sentiment": "negative",
-   "sources": [
-    {
-     "title": "젠슨 황 불륜 파문 속 '내부통제 구멍'…엔비디아, 20년 만에 분기보고서 지각",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JbXVILThHYm5IVVBNZ05aTXhWbzVyNUFZRU9IV09KaTlyMXZ0NTVpNDdYN2d3Z21UREJFRmk0TXBVOWJOUlNhTXV5cWNjZWpMV2kyT0dfUlhTcnpaMUt5U9IBeEFVX3lxTFA1Q1ZObEZyckREeV9hVlhlbmJqOUFPcXlBcy1XZGdOSGRUTTZtcDVUSGFkTUQxWDVudnZOazU3S1pEQzFLc1MwRkF3Y0JCb3QwRjlNUmJVSm5IRmg1T3NKY2M4ZHJBTm1hOVRhLU5BQkNJcTBkcncxMQ?oc=5",
-     "source": "뉴시스",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "엔비디아, 젠슨황 논란에 분기보고서 제출 미뤘다…주가 7.8% 급락 [투자360]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zeWRXTEJmekhVNWlvWXY1THRUS2tMdllLUFEyNWhGcGREUkxMQURvcmlTZUs5ZXhlM082Z1ZaSXBXZEpmX2N1ajJ2UG1KUkc5eW9OSGV3?oc=5",
-     "source": "헤럴드경제",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "美 11월 고용 6000명 감소…시장 예상 크게 밑돌아",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxU0oxalk5aVBIcDBFVjhlZTR4T2dvcmRkVFJXTEtaYmtfZGEwNkRzV2lIdi1mZ0lCTE9hSldsWU5leEczUjl3M19ucnYzdWhuWTdtSjVVV2gtY2l0TDdUNXBfbHp3U0FHaWo4?oc=5",
-     "source": "애드뉴스인천",
-     "domain": "거시"
     }
    ]
   }
