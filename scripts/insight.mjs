@@ -43,8 +43,9 @@ function ruleBased(items, watch) {
   for (const c of cand) {
     if (out.length >= 5 || used.has(c.w)) continue;
     const ids = c.ids.slice(0, 6); used.add(c.w);
+    const doms = [...new Set(ids.map(i => items[i].domain))]; if (doms.length < 2) continue;
     const tickers = watch.filter(w => ids.some(i => items[i].title.includes(w.label) || items[i].ticker === w.symbol)).map(w => w.symbol);
-    out.push({ title: `'${c.w}' 이슈, ${[...c.doms].join(' × ')} 동시 보도`, domains: [...c.doms], summary: `최근 36시간 '${c.w}'를 다룬 ${c.ids.length}건이 ${[...c.doms].join(', ')} 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).`, affected_tickers: tickers, sentiment: 'neutral', sources: ids });
+    out.push({ title: `'${c.w}' 이슈, ${doms.join(' × ')} 동시 보도`, domains: doms, summary: `최근 36시간 '${c.w}'를 다룬 ${c.ids.length}건이 ${doms.join(', ')} 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).`, affected_tickers: tickers, sentiment: 'neutral', sources: ids });
   }
   return out;
 }
