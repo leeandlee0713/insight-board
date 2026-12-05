@@ -1,6 +1,6 @@
 {
- "briefing_id": "brf-202612060220",
- "generated_at": "2026-12-05T17:20:55.043Z",
+ "briefing_id": "brf-202612060224",
+ "generated_at": "2026-12-05T17:24:56.974Z",
  "mode": "rule",
  "market_snapshot": [
   {
@@ -102,12 +102,62 @@
  ],
  "top_insights": [
   {
-   "title": "'코스피' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
+   "title": "'미국' 이슈, 정치·정책 × 기업·주가 동시 보도",
+   "domains": [
+    "정치·정책",
+    "기업·주가"
+   ],
+   "summary": "최근 36시간 '미국'를 다룬 8건이 정치·정책, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [
+    "000660.KS"
+   ],
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "title": "2026년 베트남-미국 무역 포럼: 균형 있고 지속 가능한 무역을 향한 협력 증진",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1cxREs0YUVEZkZzNm00cXhiaEJyemhOcm92YzBBQTNJT05wYWVCRDNXWXFpajNBU2p1LWwwczB0dS01dkJUM0MtZ211cndlOFM2OVRTbExWbTlQSVF4cWpJRE8tUHNGVW13VUZGREtNTEtvT2ZEeU5NTWU2d1lMcklFVmVLOU40ME40Y21RQm90c01BZkh5MU16bmhmV1JSMGFEX3lVdXlpRmwxNW01aXI4UFVOdEFGZ2N3LU9KemM0QVk?oc=5",
+     "source": "Vietnam.vn",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "\"60조 미국 낸드 공장 철회\"?…SK하이닉스 \"확정된 바 없어\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jSzNjUm02QUJFVzNweTBJR2c5ZWpkMm1la3ZlZU9JUzNCalkxR3A2V3I0VzlITXBiSmVwQ2JkY1FVdDlqbEZfRW5rRVpHbG8tWjZYYw?oc=5",
+     "source": "JTBC",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "\"한국이 관세로 미국 착취\"…트럼프 또 '거짓' 핑계 300% 관세 협박",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tbktxbFFMWHFQaFRnanp0ZFFrUWJtQmd4Vy11ZVdtNW1BLXUxR1Y3SzlxSF94Sm5uWGpieGNObmZjbzg0NEZDalFZZy10ZXQ3d1ViWU9DbEJqZzJxeDVaR3VxWQ?oc=5",
+     "source": "포쓰저널",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
+     "source": "JTBC",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWktocFZsS0VuSzRCZ2V4QzhPbzF6dnZoYlVMR2NrUUFldHZ4R29zaEwtUDN4bFhIMXFiYjdNVWFQUjFhdzQ1WldRbFlNWHB5MnFLSWhLUlhNWDEwWnFEYjAtRFFyZ2NvS2IwWUVwVnk1RUc4?oc=5",
+     "source": "연합뉴스 한민족센터",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxZEZLZlN5aDZySXNIMHdUQkhWUDVWVjhQWkN0Wk56clZ0VzZ2cERPaG9lcUxONktnNk1jS2pDcS13WTJpZDNFcW5CazZURTZMMXhoTVZ2V0E5cXPSAWBBVV95cUxQSFFXUnpYSXNmSGV4Smppc0owdGZza0w1Znlka2R6d2tBUUQ1V3poM1kzeDR3U3hyTFFWaVVBbWlQaWF4YTBWZi01UHIyRDZxY0Z0LXdMNWxLUnZNamF0enk?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가"
+    }
+   ]
+  },
+  {
+   "title": "'코스피' 이슈, 기업·주가 × 거시 동시 보도",
    "domains": [
     "기업·주가",
     "거시"
    ],
-   "summary": "최근 36시간 '코스피'를 다룬 8건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "summary": "최근 36시간 '코스피'를 다룬 8건이 기업·주가, 거시 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
    "affected_tickers": [
     "NVDA"
    ],
@@ -148,56 +198,6 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWTlqTDh4MzN0Vjh3cGVvWmZENTJ5TGRtZnRPcUJOLWlpVThYTEVSR0tNUTVSUC1NZ0x1Y3Jzbl9vNUtmc0hxQVZjUHk4MUlqR21aRDdpYndPa3hpOGdneUdlQ2dPYTJOci1oaXNINA?oc=5",
      "source": "기호일보",
      "domain": "거시"
-    }
-   ]
-  },
-  {
-   "title": "'미국' 이슈, 정치·정책 × 기업·주가 × 거시 동시 보도",
-   "domains": [
-    "정치·정책",
-    "기업·주가"
-   ],
-   "summary": "최근 36시간 '미국'를 다룬 7건이 정치·정책, 기업·주가, 거시 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
-   "affected_tickers": [
-    "000660.KS"
-   ],
-   "sentiment": "neutral",
-   "sources": [
-    {
-     "title": "2026년 베트남-미국 무역 포럼: 균형 있고 지속 가능한 무역을 향한 협력 증진",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1cxREs0YUVEZkZzNm00cXhiaEJyemhOcm92YzBBQTNJT05wYWVCRDNXWXFpajNBU2p1LWwwczB0dS01dkJUM0MtZ211cndlOFM2OVRTbExWbTlQSVF4cWpJRE8tUHNGVW13VUZGREtNTEtvT2ZEeU5NTWU2d1lMcklFVmVLOU40ME40Y21RQm90c01BZkh5MU16bmhmV1JSMGFEX3lVdXlpRmwxNW01aXI4UFVOdEFGZ2N3LU9KemM0QVk?oc=5",
-     "source": "Vietnam.vn",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "\"60조 미국 낸드 공장 철회\"?…SK하이닉스 \"확정된 바 없어\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jSzNjUm02QUJFVzNweTBJR2c5ZWpkMm1la3ZlZU9JUzNCalkxR3A2V3I0VzlITXBiSmVwQ2JkY1FVdDlqbEZfRW5rRVpHbG8tWjZYYw?oc=5",
-     "source": "JTBC",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "\"한국이 관세로 미국 착취\"…트럼프 또 '거짓' 핑계 300% 관세 협박",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tbktxbFFMWHFQaFRnanp0ZFFrUWJtQmd4Vy11ZVdtNW1BLXUxR1Y3SzlxSF94Sm5uWGpieGNObmZjbzg0NEZDalFZZy10ZXQ3d1ViWU9DbEJqZzJxeDVaR3VxWQ?oc=5",
-     "source": "포쓰저널",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
-     "source": "JTBC",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWktocFZsS0VuSzRCZ2V4QzhPbzF6dnZoYlVMR2NrUUFldHZ4R29zaEwtUDN4bFhIMXFiYjdNVWFQUjFhdzQ1WldRbFlNWHB5MnFLSWhLUlhNWDEwWnFEYjAtRFFyZ2NvS2IwWUVwVnk1RUc4?oc=5",
-     "source": "연합뉴스 한민족센터",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcmtHdkRWQ1pack5JWUxZaTNzQnFkZWphVGJ4UkEwQmc1ZWY0TGVyZVZwejQxRmhBVmZ4UWprZ2FYTS1rWklKSU9mNDZBbGdpWEs3QnNiOXAzQQ?oc=5",
-     "source": "한국경제",
-     "domain": "정치·정책"
     }
    ]
   },
@@ -249,32 +249,63 @@
    ]
   },
   {
-   "title": "'연말' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
+   "title": "'글로벌' 이슈, 정치·정책 × 거시 × 기업·주가 동시 보도",
+   "domains": [
+    "정치·정책",
+    "거시",
+    "기업·주가"
+   ],
+   "summary": "최근 36시간 '글로벌'를 다룬 3건이 정치·정책, 거시, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [],
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "title": "글로벌 관세장벽 확산의 경제적 영향과 시사점 | 기타 | 보고서 | 발간물",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZlE2bHBpaEhMOGJiVFVVRlhjRjRqZ3ZlUkZBZlZOa3pyTG4yNFBxQXpVT0VSSUgwOWRKRVR1TkVvb19oVVJPQjZrRDdRb0duSldqRUJTVXB3cDduSEc0NHhWZmlsUW1XMmVNTWN3NjRrdjRqd0dUd0swdlhJTlBya21VSDVNUlJqS2syeWJqZE9UUkdVTTItbDZTRUN0aUpSTGlKNkJOZllscmxhTG9RVlNTN0Rpd3lyc1FjRFVCeXF0Q2NHb2VSa2U4VWJtd1ItQ2NjTndGTkQ0R1NZaUtySVJNX1k?oc=5",
+     "source": "대외경제정책연구원",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
+     "source": "https://www.theconnectmoney.com/",
+     "domain": "거시"
+    },
+    {
+     "title": "캐나다연금투자위원회, 번지 글로벌 지분 13.7% 보유 정정 공시",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PSGh0MUt4UHVIbElBYmJFeDlaYW9ZZ3dTSVpTV200LVlwT3ZjM1Z5aURSU3JzQ3dWVUZoZDVFVzkyT05VQXhfVUQtblJibldUU1FkNHN2dTQxbHJBbk1sNnJCXzRMZm85VmZkQ0xmUW1MZw?oc=5",
+     "source": "데이터투자",
+     "domain": "기업·주가"
+    }
+   ]
+  },
+  {
+   "title": "'원대' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
    "domains": [
     "기업·주가",
     "거시",
     "정치·정책"
    ],
-   "summary": "최근 36시간 '연말'를 다룬 3건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "summary": "최근 36시간 '원대'를 다룬 3건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
    "affected_tickers": [],
    "sentiment": "neutral",
    "sources": [
     {
-     "title": "[심층분석] 차세대 HBM4 양산 경쟁·범용 메모리 가격 향방…연말 국내 반도체 실적 가를 두 축",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sN3hRbUpZa1dsVzktSnctV0VHSTNyTDRoU0xUUEpZYV94YXFxNUVGalJIbEc0RUQ4NWtYazk1VV9Pd01MNlpYNUxRaUtqOTUwMlEyMXhOS1M1YWx1VXR1eDZJc2E4Nk9BckZnX0R3UUjSAXRBVV95cUxONzdla29GVmtEWTFQWHB1bS1FMWdvS3RoT0pvcmZnYW9VaERscjlkSlNWSkllV09GdzhDSU9RWGVldzVValdXN2kwUjJkeE1nWHdQOEFrSERWTjc0Y0xrZ3dwY1FTV2FzejBxX2d5TUhVc1dzMQ?oc=5",
-     "source": "더페어",
+     "title": "12월 1주차 삼성에스디에스 주가, 23만 원대 마감하며 가파른 상승세",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YaWFCQzkzc1FJMnFSX1lmNVBPeHVUMU9Fc09Fbk96VjBNUllrLXdrTVFGcmlMOWVCTENKSElRNXNjckVucTIyeHExelJ2bVBRMnc0R0RfMkxFQjd1VW8zY1RhOHk2eGJUZmpfNDhHUkxxQQ?oc=5",
+     "source": "중앙이코노미뉴스",
      "domain": "기업·주가"
     },
     {
-     "title": "\"네고에 맞서는 외국인 주식 매도…연말 달러-원 하단은 1,300원\"",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tLWxuUVJtcGpNUXB0WTNJRFp5M2NsakJHMEUxTEhVYVVreTZ0MzA3bi13aENXUEd5V1pWd3QtR090YVN0OGk0Y2t0YlJyY25INk9QQUFqdjJTNDhIOENUZFFQMmQ5V1I2TGk0c3BMRlXSAXRBVV95cUxPekI4YzE4U0RCSWRJRDlya2FHVTB5ZUgySk9ONHo5SDlpVy1KQnhXVWtyYkprRUx4djJlRE1NbHd1LUFUQm5JSVFuU0ljSTVJRTdPTzNxbVRoVF9Pd2txTzA0RUJaVXZGUzhXY3hzUVp1SWRBLQ?oc=5",
-     "source": "연합인포맥스",
+     "title": "10만 엔 환전 82만 원대 시대 열렸다...원·엔 환율 장중 816원대 추락",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CRURkV2FqSE55LTVMUE5acE1NVXBoQWg4anZtbkNFN2djWTZuei1hRkE3ZXZMWWtPU3YzM2ZRNjhsYnE5dGRvc1RmM3B1X0FXRGZxUTZSSUg1Ul9KV2kyR3lOLU9SWkc1YlV2LWV3?oc=5",
+     "source": "국제뉴스",
      "domain": "거시"
     },
     {
-     "title": "[정책 교차로] \"상반기에 당겨 쓴다\"더니…공공조달 계약 '연말 폭주' 여전",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3bEtHOWVDdWJQZUdraU9lWVRvU2hBUVk3R3pvb3FNQkdFSzdwSFVPMzRFTWNScXNNU0NHT0kwWjZKeXhvbWhuM2VDX3E0WkVpNXdiTGFEYjQ0RnRrUkhQUG5Fd1pYc3dWN2M4LWFR?oc=5",
-     "source": "조달경제신문",
+     "title": "기준금리 연 3.25% 인상에 ‘신용대사면’ 카드 꺼낸 정부…100조 원대 채무조정 검토",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VTGFjVzJvT1RqTUpWOXFNdTZrR2duZ2UwbHIwWVZrN0lWZGtUN3ZGVzY2MjdTMFZES05FdGN5MkZWbk9QQVhiem9XMVpuX29Wc1E3LW90Z05pWnFmTEhBbVhIOGVtb1JDaWdj0gFvQVVfeXFMUEdQS0dPcnZsWnpxTm50WTJYZzJvNmhyZnZibzFhYUdWT0UwNjRfYnNDQWpuSzBhbExySmc3V1phNjdFdmRWXzhidFpCaEE3MDNTdmRGcEsyRzhFc0QzdVhEUWd1Q3R5QmUzaGkwQTFJ?oc=5",
+     "source": "더퍼블릭",
      "domain": "정치·정책"
     }
    ]
