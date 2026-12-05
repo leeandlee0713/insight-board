@@ -96,8 +96,8 @@ for (const it of [...newsItems, ...sec, ...dart]) {
   seen.hashes[id] = NOW; fresh++;
   byHash.set(id, { id, ...it, firstSeen: NOW });
 }
-// 뉴스는 72시간, 공시는 14일 보관(공시는 날짜 단위라 72시간이면 대부분 빠진다)
-const keep = [...byHash.values()].filter(i => NOW - (i.published || i.firstSeen) < (i.kind === 'filing' ? 14 * 24 : 72) * 3600e3).sort((a, b) => (b.published || 0) - (a.published || 0));
+// 뉴스는 72시간, 공시는 45일 보관(공시는 날짜 단위라 72시간이면 대부분 빠진다)
+const keep = [...byHash.values()].filter(i => NOW - (i.published || i.firstSeen) < (i.kind === 'filing' ? 45 * 24 : 72) * 3600e3).sort((a, b) => (b.published || 0) - (a.published || 0));
 for (const [k, t] of Object.entries(seen.hashes)) if (NOW - t > 14 * 86400e3) delete seen.hashes[k];
 seen.cursor = NOW;
 status.ok.fresh = fresh;
