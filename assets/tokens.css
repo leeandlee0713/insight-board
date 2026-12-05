@@ -1,0 +1,57 @@
+/* Anti-Slop 디자인 토큰 (목표 4) + 데이터 UI 규칙 (목표 5)
+   중립 90% · 잉크 8% · 단일 액센트 2% · 1px 헤어라인. 그라데이션·블러·강한 그림자 없음. */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://cdn.jsdelivr.net/gh/sun-typeface/SUITE@2.0.5/fonts/variable/woff2/SUITE-Variable.css");
+
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --ink: #141413;
+  --ink-2: #52524e;
+  --ink-3: #8a8a85;
+  --line: rgba(20, 20, 19, 0.10);
+  --line-strong: rgba(20, 20, 19, 0.22);
+  --accent: #0072B2;          /* 단일 브랜드 액센트 */
+  --muted-series: #cbd5e1;    /* Gray-first 보조 계열 */
+  --up: #D55E00;              /* 상승(한국 관례: 붉은 계열) — ▲ 병행 */
+  --down: #0072B2;            /* 하락(푸른 계열) — ▼ 병행 */
+  /* Okabe-Ito */
+  --oi-1: #0072B2; --oi-2: #E69F00; --oi-3: #56B4E9; --oi-4: #D55E00; --oi-5: #009E73;
+  --font-body: "Pretendard Variable", Pretendard, "SUIT Variable", system-ui, sans-serif;
+  --font-head: "SUITE Variable", "Noto Serif KR", "Pretendard Variable", serif;
+  --radius: 6px;
+  --space: 8px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.65;
+  letter-spacing: -0.01em; word-break: keep-all; overflow-wrap: anywhere;
+}
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.22; letter-spacing: -0.025em; text-wrap: balance; color: var(--ink); margin: 0; }
+h1 { font-size: clamp(26px, 3.2vw, 36px); font-weight: 700; }
+h2 { font-size: 20px; font-weight: 700; }
+h3 { font-size: 17px; font-weight: 650; }
+p { margin: 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* 숫자 타이포그래피: 모든 수치 */
+.num, td.num, th.num, .kpi-value, .kpi-delta {
+  font-variant-numeric: tabular-nums lining-nums;
+  text-align: right; white-space: nowrap;
+}
+.up { color: var(--up); }
+.down { color: var(--down); }
+.flat { color: var(--ink-2); }
+
+/* 표: 얇은 가로선만, 텍스트 좌측·숫자 우측 */
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom-color: var(--line-strong); }
+tbody tr:hover { background: rgba(20, 20, 19, 0.025); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

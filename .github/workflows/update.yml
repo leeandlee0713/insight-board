@@ -1,0 +1,44 @@
+name: 시장·정책 브리핑 갱신
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # 30분마다 (UTC)
+  workflow_dispatch:
+    inputs:
+      force_insight:
+        description: "새 기사가 없어도 인사이트 다시 만들기"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 디자인 점검
+        run: node scripts/slop-audit.mjs
+      - name: 수집·중복 제거·교차 인사이트
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          FORCE_INSIGHT: ${{ inputs.force_insight && '1' || '' }}
+        run: node scripts/collect.mjs
+      - name: 요약
+        run: |
+          node -e "const s=require('./data/status.json');const b=require('./data/briefing.json');console.log('## 수집 결과\n- 기사·공시 '+s.ok.news+'건, 신규 '+s.ok.fresh+'건, 시세 '+s.ok.market+'개\n- 인사이트 '+s.ok.insight+'\n- 오류 '+Object.keys(s.errors||{}).length+'건\n\n'+(b.top_insights||[]).map(x=>'### '+x.title+'\n'+x.domains.join(' × ')+'\n\n'+x.summary).join('\n\n'))" >> "$GITHUB_STEP_SUMMARY"
+      - name: 커밋
+        run: |
+          git config user.name "insight-bot"
+          git config user.email "insight-bot@users.noreply.github.com"
+          git add data state
+          git diff --cached --quiet && echo "변경 없음" && exit 0
+          git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

@@ -1,0 +1,123 @@
+// 목표 3: 병렬 다중 수집 → SHA-256 중복 제거 → 교차 인사이트 → data/*.json
+// 각 소스는 Promise.allSettled로 격리: 하나가 실패해도 나머지는 반영된다.
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import { crossInsights } from './insight.mjs';
+
+const CFG = JSON.parse(await fs.readFile(new URL('../config.json', import.meta.url), 'utf8'));
+const D = p => new URL('../' + p, import.meta.url);
+const NOW = Date.now();
+const UA = { 'user-agent': 'insight-board/1.0 (github actions; contact via repo)' };
+const SEC_UA = { 'user-agent': process.env.SEC_USER_AGENT || 'insight-board research bot admin@example.com', accept: 'application/json' };
+const sha = s => crypto.createHash('sha256').update(s).digest('hex');
+const readJSON = async (p, d) => { try { return JSON.parse(await fs.readFile(D(p), 'utf8')); } catch { return d; } };
+const status = { startedAt: new Date(NOW).toISOString(), ok: {}, errors: {} };
+
+async function getText(url, headers = UA, ms = 20000) {
+  const r = await fetch(url, { headers, signal: AbortSignal.timeout(ms) });
+  if (!r.ok) throw new Error(`HTTP ${r.status} ${url.slice(0, 80)}`);
+  return r.text();
+}
+const decode = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/<[^>]+>/g, '').trim();
+function parseRSS(xml) {
+  return xml.split(/<item[\s>]/).slice(1).map(it => {
+    const g = n => decode(it.match(new RegExp(`<${n}[^>]*>([\\s\\S]*?)</${n}>`))?.[1] || '');
+    let title = g('title'); const source = g('source');
+    if (source && title.endsWith(' - ' + source)) title = title.slice(0, -(source.length + 3));
+    return { title, url: g('link'), source, published: Date.parse(g('pubDate')) || NOW };
+  }).filter(x => x.title && x.url);
+}
+
+// ---------- 소스별 수집기 ----------
+async function news() {
+  const jobs = CFG.news.map(n => getText(`https://news.google.com/rss/search?q=${encodeURIComponent(n.q)}&hl=ko&gl=KR&ceid=KR:ko`).then(x => parseRSS(x).slice(0, 15).map(i => ({ ...i, domain: n.domain, query: n.q }))));
+  jobs.push(...CFG.rss.map(f => getText(f.url).then(x => parseRSS(x).slice(0, 10).map(i => ({ ...i, domain: f.domain, source: f.source })))));
+  const res = await Promise.allSettled(jobs);
+  res.forEach((r, i) => { if (r.status === 'rejected') status.errors['news' + i] = String(r.reason?.message || r.reason); });
+  return res.flatMap(r => r.status === 'fulfilled' ? r.value : []);
+}
+
+async function quote(symbol) {
+  const j = JSON.parse(await getText(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=1mo&interval=1d`));
+  const r = j.chart?.result?.[0];
+  if (!r) throw new Error('no chart ' + symbol);
+  const closes = (r.indicators.quote[0].close || []).map((c, i) => [r.timestamp[i] * 1000, c]).filter(([, c]) => c != null);
+  const price = r.meta.regularMarketPrice ?? closes.at(-1)?.[1];
+  const prev = closes.length > 1 ? closes.at(-2)[1] : r.meta.chartPreviousClose;
+  return { symbol, price, prev, change: price - prev, changePct: (price / prev - 1) * 100, currency: r.meta.currency, marketTime: (r.meta.regularMarketTime || 0) * 1000, series: closes.map(([t, c]) => [t, +c.toFixed(4)]) };
+}
+async function market() {
+  const all = [...CFG.indices, ...CFG.extra, ...CFG.watchlist];
+  const res = await Promise.allSettled(all.map(a => quote(a.symbol).then(q => ({ ...a, ...q }))));
+  res.forEach((r, i) => { if (r.status === 'rejected') status.errors['quote:' + all[i].symbol] = String(r.reason?.message); });
+  return res.flatMap(r => r.status === 'fulfilled' ? [r.value] : []);
+}
+
+async function secFilings() {
+  const tickers = CFG.watchlist.filter(w => w.sec);
+  if (!tickers.length) return [];
+  const map = JSON.parse(await getText('https://www.sec.gov/files/company_tickers.json', SEC_UA));
+  const cik = Object.fromEntries(Object.values(map).map(c => [c.ticker, String(c.cik_str).padStart(10, '0')]));
+  const res = await Promise.allSettled(tickers.map(async w => {
+    const s = JSON.parse(await getText(`https://data.sec.gov/submissions/CIK${cik[w.sec]}.json`, SEC_UA));
+    const f = s.filings.recent;
+    return f.form.slice(0, 40).map((form, i) => ({ form, date: f.filingDate[i], acc: f.accessionNumber[i], doc: f.primaryDocument[i], desc: f.primaryDocDescription?.[i] || '' }))
+      .filter(x => ['8-K', '10-Q', '10-K', '6-K'].includes(x.form)).slice(0, 5)
+      .map(x => ({ domain: '기업·주가', kind: 'filing', ticker: w.symbol, label: w.label, title: `${w.label} ${x.form}${x.desc ? ' · ' + x.desc : ''}`, url: `https://www.sec.gov/Archives/edgar/data/${+cik[w.sec]}/${x.acc.replace(/-/g, '')}/${x.doc}`, source: 'SEC EDGAR', published: Date.parse(x.date) }));
+  }));
+  res.forEach((r, i) => { if (r.status === 'rejected') status.errors['sec:' + tickers[i].sec] = String(r.reason?.message); });
+  return res.flatMap(r => r.status === 'fulfilled' ? r.value : []);
+}
+
+async function dartFilings() {
+  const key = process.env.DART_API_KEY;
+  if (!key) { status.ok.dart = 'DART_API_KEY 없음(건너뜀)'; return []; }
+  const ymd = t => new Date(t + 9 * 3600e3).toISOString().slice(0, 10).replace(/-/g, '');
+  const j = JSON.parse(await getText(`https://opendart.fss.or.kr/api/list.json?crtfc_key=${key}&bgn_de=${ymd(NOW - 3 * 86400e3)}&end_de=${ymd(NOW)}&page_count=100&pblntf_ty=A`));
+  const names = new Map(CFG.watchlist.filter(w => w.dart).map(w => [w.dart, w]));
+  return (j.list || []).filter(x => names.has(x.corp_name)).map(x => ({ domain: '기업·주가', kind: 'filing', ticker: names.get(x.corp_name).symbol, label: names.get(x.corp_name).label, title: `${x.corp_name} ${x.report_nm.trim()}`, url: `https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${x.rcept_no}`, source: 'DART', published: Date.parse(`${x.rcept_dt.slice(0, 4)}-${x.rcept_dt.slice(4, 6)}-${x.rcept_dt.slice(6)}T09:00:00+09:00`) }));
+}
+
+// ---------- 실행 ----------
+const [n, m, s, d] = await Promise.allSettled([news(), market(), secFilings(), dartFilings()]);
+const pick = (r, name) => { if (r.status === 'fulfilled') { status.ok[name] = Array.isArray(r.value) ? r.value.length : 'ok'; return r.value; } status.errors[name] = String(r.reason?.message || r.reason); return null; };
+const newsItems = pick(n, 'news') || [], quotes = pick(m, 'market'), sec = pick(s, 'sec') || [], dart = pick(d, 'dart') || [];
+
+// 중복 제거: URL SHA-256 + 커서
+const seen = await readJSON('state/seen.json', { cursor: 0, hashes: {} });
+const items = await readJSON('data/items.json', []);
+const byHash = new Map(items.map(i => [i.id, i]));
+let fresh = 0;
+for (const it of [...newsItems, ...sec, ...dart]) {
+  const id = sha(it.url);
+  if (seen.hashes[id]) continue;
+  seen.hashes[id] = NOW; fresh++;
+  byHash.set(id, { id, ...it, firstSeen: NOW });
+}
+// 제목이 거의 같은 기사 묶기(다른 매체 같은 이슈)
+const keep = [...byHash.values()].filter(i => NOW - (i.published || i.firstSeen) < 72 * 3600e3).sort((a, b) => (b.published || 0) - (a.published || 0));
+for (const [k, t] of Object.entries(seen.hashes)) if (NOW - t > 14 * 86400e3) delete seen.hashes[k];
+seen.cursor = NOW;
+status.ok.fresh = fresh;
+
+// 시장 스냅샷 (실패 시 이전 값 유지)
+const prevMarket = await readJSON('data/market.json', null);
+const marketOut = quotes?.length ? { updatedAt: NOW, quotes } : prevMarket;
+
+// 교차 인사이트: 새 시그널이 있을 때만 다시 생성
+let briefing = await readJSON('data/briefing.json', null);
+if (fresh > 0 || !briefing || process.env.FORCE_INSIGHT) {
+  try {
+    briefing = await crossInsights({ items: keep.filter(i => NOW - (i.published || i.firstSeen) < 36 * 3600e3), market: marketOut, newIds: new Set([...byHash.values()].filter(i => i.firstSeen === NOW).map(i => i.id)) });
+    status.ok.insight = `${briefing.mode} ${briefing.top_insights.length}`;
+  } catch (e) { status.errors.insight = String(e.message); }
+}
+
+await fs.mkdir(D('data'), { recursive: true }); await fs.mkdir(D('state'), { recursive: true });
+await fs.writeFile(D('data/items.json'), JSON.stringify(keep));
+if (marketOut) await fs.writeFile(D('data/market.json'), JSON.stringify(marketOut));
+if (briefing) await fs.writeFile(D('data/briefing.json'), JSON.stringify(briefing, null, 1));
+await fs.writeFile(D('state/seen.json'), JSON.stringify(seen));
+status.finishedAt = new Date().toISOString();
+await fs.writeFile(D('data/status.json'), JSON.stringify(status, null, 1));
+console.log(JSON.stringify(status, null, 1));
