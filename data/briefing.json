@@ -1,7 +1,7 @@
 {
- "briefing_id": "brf-202612060224",
- "generated_at": "2026-12-05T17:24:56.974Z",
- "mode": "rule",
+ "briefing_id": "brf-202612060238",
+ "generated_at": "2026-12-05T17:38:30.896Z",
+ "mode": "gemini",
  "market_snapshot": [
   {
    "symbol": "^KS11",
@@ -102,21 +102,21 @@
  ],
  "top_insights": [
   {
-   "title": "'미국' 이슈, 정치·정책 × 기업·주가 동시 보도",
+   "title": "트럼프 관세 위협과 SK하이닉스 美 공장 재검토 혼선",
    "domains": [
     "정치·정책",
     "기업·주가"
    ],
-   "summary": "최근 36시간 '미국'를 다룬 8건이 정치·정책, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "summary": "트럼프가 미국 내 공장을 짓지 않는 기업에 최대 300% 관세를 부과하겠다고 압박하는 가운데 SK하이닉스의 미국 공장 계획 철회설이 제기됐다. 사측은 확정된 바 없다는 입장이지만 불확실성이 증폭되며 주가는 6.28% 급락했다. 보호무역 압박과 투자 재검토 경로가 기업 밸류에이션 부담으로 이어지는 양상이다.",
    "affected_tickers": [
     "000660.KS"
    ],
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "sources": [
     {
-     "title": "2026년 베트남-미국 무역 포럼: 균형 있고 지속 가능한 무역을 향한 협력 증진",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1cxREs0YUVEZkZzNm00cXhiaEJyemhOcm92YzBBQTNJT05wYWVCRDNXWXFpajNBU2p1LWwwczB0dS01dkJUM0MtZ211cndlOFM2OVRTbExWbTlQSVF4cWpJRE8tUHNGVW13VUZGREtNTEtvT2ZEeU5NTWU2d1lMcklFVmVLOU40ME40Y21RQm90c01BZkh5MU16bmhmV1JSMGFEX3lVdXlpRmwxNW01aXI4UFVOdEFGZ2N3LU9KemM0QVk?oc=5",
-     "source": "Vietnam.vn",
+     "title": "트럼프 \"한국도 우리를 괴롭혀\"…美에 공장 안 지으면 최대 300% 관세",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2S2xNSjZUTzMtRzJFWnBNejNmUmFTck01QkZRZHRyV3k0NFBUQzVjSDdSSzhHaU1mSzZiX3EtQ1VEQnh2LTdIZG1hMlRUYjVMMjNhV1ppQ1JNWE9HSFAzLVd3?oc=5",
+     "source": "매일신문",
      "domain": "정치·정책"
     },
     {
@@ -126,59 +126,63 @@
      "domain": "기업·주가"
     },
     {
-     "title": "\"한국이 관세로 미국 착취\"…트럼프 또 '거짓' 핑계 300% 관세 협박",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tbktxbFFMWHFQaFRnanp0ZFFrUWJtQmd4Vy11ZVdtNW1BLXUxR1Y3SzlxSF94Sm5uWGpieGNObmZjbzg0NEZDalFZZy10ZXQ3d1ViWU9DbEJqZzJxeDVaR3VxWQ?oc=5",
-     "source": "포쓰저널",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
-     "source": "JTBC",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWktocFZsS0VuSzRCZ2V4QzhPbzF6dnZoYlVMR2NrUUFldHZ4R29zaEwtUDN4bFhIMXFiYjdNVWFQUjFhdzQ1WldRbFlNWHB5MnFLSWhLUlhNWDEwWnFEYjAtRFFyZ2NvS2IwWUVwVnk1RUc4?oc=5",
-     "source": "연합뉴스 한민족센터",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxZEZLZlN5aDZySXNIMHdUQkhWUDVWVjhQWkN0Wk56clZ0VzZ2cERPaG9lcUxONktnNk1jS2pDcS13WTJpZDNFcW5CazZURTZMMXhoTVZ2V0E5cXPSAWBBVV95cUxQSFFXUnpYSXNmSGV4Smppc0owdGZza0w1Znlka2R6d2tBUUQ1V3poM1kzeDR3U3hyTFFWaVVBbWlQaWF4YTBWZi01UHIyRDZxY0Z0LXdMNWxLUnZNamF0enk?oc=5",
-     "source": "연합뉴스",
+     "title": "로이터 \"SK하이닉스, '60조원 규모' 美 뉴욕 공장 계획 철회\"",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yYkFPVC1nb0pOb1pCWWRBR3kzVl9kQzdtbWVEV2E0Y29oU1BRckhfSnhPYWRIeVN2bW9POUYyQmd5TzJRaEpWN0xkS2JtXzZic1I4ZFQwYnREZmlEYkxJV2h3?oc=5",
+     "source": "이코노미스트",
      "domain": "기업·주가"
     }
    ]
   },
   {
-   "title": "'코스피' 이슈, 기업·주가 × 거시 동시 보도",
+   "title": "연준 추가 긴축 우려 속 엔비디아 리스크가 촉발한 투심 위축",
+   "domains": [
+    "거시",
+    "기업·주가"
+   ],
+   "summary": "미국 연준의 추가 금리 인상 전망이 지속되는 거시 환경에서 엔비디아가 내부통제 결함 공시 지연 악재로 7.81% 급락했다. 통화 긴축 경계감에 핵심 AI 반도체 종목의 신뢰도 저하가 겹치며 나스닥이 2.37% 밀렸다. 거시적 유동성 압박과 개별 기업 거버넌스 문제가 기술주 투심을 복합적으로 냉각시키는 경로를 보인다.",
+   "affected_tickers": [
+    "NVDA"
+   ],
+   "sentiment": "negative",
+   "sources": [
+    {
+     "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGb0ZMX2xyNzRMZk1XcEVwSUdKNFdsVDhIbFFhMXRteWtDNVh5MUJtcURCcDdCY25xVEUtRkk3TnpnVi1adGpPV0hBUlNhaDZJaFhXaXpBdExlLXpjY0x1YdIBYEFVX3lxTFBGb0ZMX2xyNzRMZk1XcEVwSUdKNFdsVDhIbFFhMXRteWtDNVh5MUJtcURCcDdCY25xVEUtRkk3TnpnVi1adGpPV0hBUlNhaDZJaFhXaXpBdExlLXpjY0x1YQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시"
+    },
+    {
+     "title": "엔비디아, CEO 리스크에 공시 지연 우려까지…주가 7% 급락",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aX0V3LWMybW44MVBkUU4wRFhwcEwwRi1HR1hubWlvd193TmFtT2JTZ0RMSGtoY0FNUjZVMW5kdFRIQ3FuZzdhOU5XUkEyZVJ4bzRPbmhoQ1kxVVZMTGhOT2FqdVYwMk5iQzdSbTdDdTLSAXRBVV95cUxNN0ZROUV2ak9FSE9yTUZLUHhtXzhEUjYtNERkeTllTU40aUtZNDFoS0RreUNrT3dVLTNqQjJkZE9URy1GWEN3NVZuNkUzSzhzOXEwZm1uaEk3dF9jbFlPVXc2UXl5Y1lqVmZadXNlWUIzNHVzaA?oc=5",
+     "source": "산경투데이",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "엔비디아, 젠슨황 논란에 분기보고서 제출 미뤘다…주가 7.8% 급락 [투자360]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zeWRXTEJmekhVNWlvWXY1THRUS2tMdllLUFEyNWhGcGREUkxMQURvcmlTZUs5ZXhlM082Z1ZaSXBXZEpmX2N1ajJ2UG1KUkc5eW9OSGV3?oc=5",
+     "source": "헤럴드경제",
+     "domain": "기업·주가"
+    }
+   ]
+  },
+  {
+   "title": "AI 반도체 신뢰 흔들림과 코스피 대형 반도체 급락 충격",
    "domains": [
     "기업·주가",
     "거시"
    ],
-   "summary": "최근 36시간 '코스피'를 다룬 8건이 기업·주가, 거시 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "summary": "글로벌 고용 둔화와 금리 인상 전망 등 혼조된 거시 지표 속에 엔비디아 발 충격이 확산되며 코스피가 5.01% 급락 마감했다. 이에 따라 국내 대표 반도체주인 삼성전자가 6.07%, SK하이닉스가 6.28% 동반 하락세를 나타냈다. 대외 매크로 불확실성과 글로벌 AI 밸류체인 균열 우려가 국내 대형 IT 주가로 전이되는 경로다.",
    "affected_tickers": [
+    "005930.KS",
+    "000660.KS",
     "NVDA"
    ],
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "sources": [
     {
-     "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
-     "source": "머니투데이",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "[서학개미 레이더] 코스피 5% 급락 여진…비트코인 4만 4,000달러대로",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lRlljb1ZTbnB0aC0tdFBoRWhxdnpmRkJMQmZDMmNaeDNVdnNhVWp1V3F1NkxmOUFPS3Zhcy0zc1RqVHhtTWxYU1Vn?oc=5",
-     "source": "코인리더스",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "\"아침에 팔 걸\"…5600 뚫었던 코스피, 오픈AI·젠슨황 쇼크에 5% 급락",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZlp4Y0JDQUluSkZPSUFyUmE4eW92TW9YaFE1Uk9pOGhqU2liaHBoQWNwTFdBeDZPMGJraW9TUExaTVBaNG1MTlE0TF9qVFpJdzVEMzFqMXdOQ2IxcmcxcnFmX1o3RXEt0gFuQVVfeXFMUHUzYlFlMEliN1Jxcnptc3diTFZkTUZDYlowN182V0VzUFBsRkZPSzNOMXMzOHJndmsxLTlJeWZWT19BbTg5cnNyTzZpZVlwMldHM1FlRU9MRDB0NTh2MTljS2ZCa2RaREtxMFRxbUE?oc=5",
-     "source": "머니투데이",
+     "title": "7거래일 만에 급락 마감한 코스피",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Y08zYTljS19wODV3WmdHSDdvdW4yRTJYdWZsM3JfYkQzYkVVVUNqZzU5Ujh4U1lCb0ZMcm5zcUFlN2RQSGRVRndFNnNYRGtqMG9qOWxyVUozRHg1X3FZRk45RTl2S1drcVlVSjZnQdIBc0FVX3lxTE4xcFh6TF9ITUdGSE9fcFRPU3BrSUhBTkFKa2Z0LWtsUldVbU15dkU2S3k5S1FZT3hkSHR4ZkN0ZjlTUG5VdVVTa3llUUhFQlE3OTRfTUN1REFsTC01eW5Xc1NOTzBCbDVvb0k2cWs1aVV5djQ?oc=5",
+     "source": "데일리한국",
      "domain": "기업·주가"
     },
     {
@@ -188,125 +192,10 @@
      "domain": "기업·주가"
     },
     {
-     "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQkhnalNyUkV0OWZGdlpDanFxc2VLMkQ0bjFTeDI1Vy1aUzFGblVGcFZCd0drRGlfb1FUQmQwXzBvb09tT2lYNEdjTV9HQnBSRC1feWtDbGRSUjg?oc=5",
-     "source": "에너지경제신문",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은 18.89% 폭락",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWTlqTDh4MzN0Vjh3cGVvWmZENTJ5TGRtZnRPcUJOLWlpVThYTEVSR0tNUTVSUC1NZ0x1Y3Jzbl9vNUtmc0hxQVZjUHk4MUlqR21aRDdpYndPa3hpOGdneUdlQ2dPYTJOci1oaXNINA?oc=5",
-     "source": "기호일보",
+     "title": "[분석] 美 고용 쇼크 속 '금리 인상' 전망…K-반도체, 긴축 경로 촉각",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PcGFVbWgxbW4zc3R6VEMxYTA2RERoNVNpUmQxc0hNVThNREJadThncEJ2ZHQ5VVlZX3dQcmcwMk9RTXpKQkExMG95UmlrQTVOaTdfN0FRa011c2tPV21aekVvWHNpbENnNzZ2ekhDV1otY1Ju?oc=5",
+     "source": "파이낸셜포스트",
      "domain": "거시"
-    }
-   ]
-  },
-  {
-   "title": "'AI' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
-   "domains": [
-    "기업·주가",
-    "거시",
-    "정치·정책"
-   ],
-   "summary": "최근 36시간 'AI'를 다룬 5건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
-   "affected_tickers": [
-    "005930.KS",
-    "000660.KS",
-    "NVDA"
-   ],
-   "sentiment": "neutral",
-   "sources": [
-    {
-     "title": "브로드컴 실적, AI 반도체 분수령",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03RUkwVFdxaEd5cEE2RjMyRmFlYWRaU2o3Z0l6SEtGcGJwQm5NenJvMElKT1BnRndWamZBWHNfZ2t6LVFiNmJ5R21jZGR0UjNTS2piZDJjODhtT1h3bURaMjNwUV9UYlQtUUdpTnBrNFnSAXRBVV95cUxOTlN5NkRaSG5UYWJoWU16V2ZHMm1jQmhYa0R2bGdXU1RCNjFDWEp4SjNyVG1Ya2hJUldRd25wdzUxUEZ5QV8yUy1ZWkRLV3VrOHIzaVdkVnRlQWwxOGZFQTh5S0dURWFSc3RtSWJ1djRsLWRTYw?oc=5",
-     "source": "더페어",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "엔비디아·SK하이닉스 저평가 진단…영국 AI 전문 투자자, 2027년 실적 성장 기대",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fNlRWMFVQcTVhaUJpdk01Q25XODg3ZlR4bDRURTl0YVNnbTFPZzNQSEY3T0dSSEVXbUtHNDBkd3drNWd0YUd4OGw3clNzVnVWUnBSWGtSZW1XdURZaVMxb0JfUFNVQQ?oc=5",
-     "source": "제민일보",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bmF1OTBTVy1GRXBZMlJtcmh5NDlYaEl6RU02aGVVQ2hoWFMxcXBjeGZkVVl2aVZpdlpwWTBaQ29fRnFidkh6WnpnN3lmY0cwMTlRMzhEcEhNMHZHR2JUUDIxbEwtMlNDLUE?oc=5",
-     "source": "AI타임스",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "FOMC·AI 실적·동시만기 겹친 10일…증시 반등 시험대",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fX2lDR3M0WUVBSjBNMlNFMlBoVEFPZUZoTGpVU3FSZ1o4OGJjeXh5bnlzQ1hsU0tOVEgyUHZKUzB3Tm5xQllfdG0waTJHUXFN?oc=5",
-     "source": "블루밍비트",
-     "domain": "거시"
-    },
-    {
-     "title": "[의정 브리프] 첨단산업 생산세액공제법 통과·AI 부정행위 방지 예산 반영",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nTGdTcFdLdTE0QXE4VGpIc3E5d2NUd0lSZmR4XzhxRWRtcDJvZ1NOb0IzTFNKQU5oaUZnd0R3Z1NJdDBnUlFSOXJJODVOdw?oc=5",
-     "source": "전자신문",
-     "domain": "정치·정책"
-    }
-   ]
-  },
-  {
-   "title": "'글로벌' 이슈, 정치·정책 × 거시 × 기업·주가 동시 보도",
-   "domains": [
-    "정치·정책",
-    "거시",
-    "기업·주가"
-   ],
-   "summary": "최근 36시간 '글로벌'를 다룬 3건이 정치·정책, 거시, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
-   "affected_tickers": [],
-   "sentiment": "neutral",
-   "sources": [
-    {
-     "title": "글로벌 관세장벽 확산의 경제적 영향과 시사점 | 기타 | 보고서 | 발간물",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZlE2bHBpaEhMOGJiVFVVRlhjRjRqZ3ZlUkZBZlZOa3pyTG4yNFBxQXpVT0VSSUgwOWRKRVR1TkVvb19oVVJPQjZrRDdRb0duSldqRUJTVXB3cDduSEc0NHhWZmlsUW1XMmVNTWN3NjRrdjRqd0dUd0swdlhJTlBya21VSDVNUlJqS2syeWJqZE9UUkdVTTItbDZTRUN0aUpSTGlKNkJOZllscmxhTG9RVlNTN0Rpd3lyc1FjRFVCeXF0Q2NHb2VSa2U4VWJtd1ItQ2NjTndGTkQ0R1NZaUtySVJNX1k?oc=5",
-     "source": "대외경제정책연구원",
-     "domain": "정치·정책"
-    },
-    {
-     "title": "[12월2주 글로벌 증시 캘린더] FOMC·美 CPI·브로드컴 실적…금리와 AI의 시험대",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWV5Z0RfOURJWjJDalBBNTVTNmF1QXdqU1Zna3RzV3pyTmtxLThNeWFkNzdNWmxNS1dtSDBvZ0JNN1I5N2wzczNFVnRJWEdfMjBxdFp3NndFOXlJbENISw?oc=5",
-     "source": "https://www.theconnectmoney.com/",
-     "domain": "거시"
-    },
-    {
-     "title": "캐나다연금투자위원회, 번지 글로벌 지분 13.7% 보유 정정 공시",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PSGh0MUt4UHVIbElBYmJFeDlaYW9ZZ3dTSVpTV200LVlwT3ZjM1Z5aURSU3JzQ3dWVUZoZDVFVzkyT05VQXhfVUQtblJibldUU1FkNHN2dTQxbHJBbk1sNnJCXzRMZm85VmZkQ0xmUW1MZw?oc=5",
-     "source": "데이터투자",
-     "domain": "기업·주가"
-    }
-   ]
-  },
-  {
-   "title": "'원대' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
-   "domains": [
-    "기업·주가",
-    "거시",
-    "정치·정책"
-   ],
-   "summary": "최근 36시간 '원대'를 다룬 3건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
-   "affected_tickers": [],
-   "sentiment": "neutral",
-   "sources": [
-    {
-     "title": "12월 1주차 삼성에스디에스 주가, 23만 원대 마감하며 가파른 상승세",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YaWFCQzkzc1FJMnFSX1lmNVBPeHVUMU9Fc09Fbk96VjBNUllrLXdrTVFGcmlMOWVCTENKSElRNXNjckVucTIyeHExelJ2bVBRMnc0R0RfMkxFQjd1VW8zY1RhOHk2eGJUZmpfNDhHUkxxQQ?oc=5",
-     "source": "중앙이코노미뉴스",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "10만 엔 환전 82만 원대 시대 열렸다...원·엔 환율 장중 816원대 추락",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CRURkV2FqSE55LTVMUE5acE1NVXBoQWg4anZtbkNFN2djWTZuei1hRkE3ZXZMWWtPU3YzM2ZRNjhsYnE5dGRvc1RmM3B1X0FXRGZxUTZSSUg1Ul9KV2kyR3lOLU9SWkc1YlV2LWV3?oc=5",
-     "source": "국제뉴스",
-     "domain": "거시"
-    },
-    {
-     "title": "기준금리 연 3.25% 인상에 ‘신용대사면’ 카드 꺼낸 정부…100조 원대 채무조정 검토",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VTGFjVzJvT1RqTUpWOXFNdTZrR2duZ2UwbHIwWVZrN0lWZGtUN3ZGVzY2MjdTMFZES05FdGN5MkZWbk9QQVhiem9XMVpuX29Wc1E3LW90Z05pWnFmTEhBbVhIOGVtb1JDaWdj0gFvQVVfeXFMUEdQS0dPcnZsWnpxTm50WTJYZzJvNmhyZnZibzFhYUdWT0UwNjRfYnNDQWpuSzBhbExySmc3V1phNjdFdmRWXzhidFpCaEE3MDNTdmRGcEsyRzhFc0QzdVhEUWd1Q3R5QmUzaGkwQTFJ?oc=5",
-     "source": "더퍼블릭",
-     "domain": "정치·정책"
     }
    ]
   }
