@@ -1,0 +1,284 @@
+{
+ "briefing_id": "brf-202612060220",
+ "generated_at": "2026-12-05T17:20:55.043Z",
+ "mode": "rule",
+ "market_snapshot": [
+  {
+   "symbol": "^KS11",
+   "label": "코스피",
+   "price": 5241.55,
+   "changePct": -5.01
+  },
+  {
+   "symbol": "^GSPC",
+   "label": "S&P 500",
+   "price": 7297.07,
+   "changePct": -1.47
+  },
+  {
+   "symbol": "KRW=X",
+   "label": "원/달러",
+   "price": 1322.7,
+   "changePct": 0.48
+  },
+  {
+   "symbol": "^TNX",
+   "label": "미 국채 10년",
+   "price": 5.02,
+   "changePct": -1.06
+  },
+  {
+   "symbol": "CL=F",
+   "label": "WTI 유가",
+   "price": 83.15,
+   "changePct": -1.43
+  },
+  {
+   "symbol": "^KQ11",
+   "label": "코스닥",
+   "price": 711.39,
+   "changePct": -5.92
+  },
+  {
+   "symbol": "^IXIC",
+   "label": "나스닥",
+   "price": 24186.78,
+   "changePct": -2.37
+  },
+  {
+   "symbol": "GC=F",
+   "label": "금",
+   "price": 3783.3,
+   "changePct": 0.33
+  },
+  {
+   "symbol": "005930.KS",
+   "label": "삼성전자",
+   "price": 188800,
+   "changePct": -6.07
+  },
+  {
+   "symbol": "000660.KS",
+   "label": "SK하이닉스",
+   "price": 1253000,
+   "changePct": -6.28
+  },
+  {
+   "symbol": "005380.KS",
+   "label": "현대차",
+   "price": 269500,
+   "changePct": -3.75
+  },
+  {
+   "symbol": "035420.KS",
+   "label": "NAVER",
+   "price": 162200,
+   "changePct": -4.36
+  },
+  {
+   "symbol": "NVDA",
+   "label": "엔비디아",
+   "price": 138.81,
+   "changePct": -7.81
+  },
+  {
+   "symbol": "AAPL",
+   "label": "애플",
+   "price": 345.87,
+   "changePct": -0.28
+  },
+  {
+   "symbol": "MSFT",
+   "label": "마이크로소프트",
+   "price": 450,
+   "changePct": -3.66
+  },
+  {
+   "symbol": "TSLA",
+   "label": "테슬라",
+   "price": 410.65,
+   "changePct": -3.32
+  }
+ ],
+ "top_insights": [
+  {
+   "title": "'코스피' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
+   "domains": [
+    "기업·주가",
+    "거시"
+   ],
+   "summary": "최근 36시간 '코스피'를 다룬 8건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [
+    "NVDA"
+   ],
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMVB3WWRBQW9iQmd4S1h0YnF2eGc0SDA2YkRqYUlJMGdxbVJEdFppQkQ0dGdHV0JVUTBJeTVZb0Judm5qWTVxYnM1NEVVWG0wRjNLMHctcU9qQkJVTjluaV9oN1BkTFAz0gFuQVVfeXFMTlRSeDl5TEdUZjFsRWtPQXRWWmN6OVdPUmltQ2tBR0h2YnpCdWpYaGZwOEtyNXYtOE11U0I5bzNLcF9GeWQxZ1FWbW1pem5SdnV1SUZuMkpvR0hISDhaQXlpMnR5dGw0RDJGVmpDc2c?oc=5",
+     "source": "머니투데이",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "[서학개미 레이더] 코스피 5% 급락 여진…비트코인 4만 4,000달러대로",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lRlljb1ZTbnB0aC0tdFBoRWhxdnpmRkJMQmZDMmNaeDNVdnNhVWp1V3F1NkxmOUFPS3Zhcy0zc1RqVHhtTWxYU1Vn?oc=5",
+     "source": "코인리더스",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "\"아침에 팔 걸\"…5600 뚫었던 코스피, 오픈AI·젠슨황 쇼크에 5% 급락",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZlp4Y0JDQUluSkZPSUFyUmE4eW92TW9YaFE1Uk9pOGhqU2liaHBoQWNwTFdBeDZPMGJraW9TUExaTVBaNG1MTlE0TF9qVFpJdzVEMzFqMXdOQ2IxcmcxcnFmX1o3RXEt0gFuQVVfeXFMUHUzYlFlMEliN1Jxcnptc3diTFZkTUZDYlowN182V0VzUFBsRkZPSzNOMXMzOHJndmsxLTlJeWZWT19BbTg5cnNyTzZpZVlwMldHM1FlRU9MRDB0NTh2MTljS2ZCa2RaREtxMFRxbUE?oc=5",
+     "source": "머니투데이",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "코스피 5% 급락…엔비디아 '내부통제 결함' 공시에 반도체 신뢰 흔들",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFMkNEdjNtUTRFZGVvRC16WUNpTnN0ZGpHampKVGV4VmtCTEZaY0pOYU9zbWt4emxfM1VaZ3owVWdkd2VkWWVuaHZlLVozc00wWnZMUW1POVVfWm9JSkxkaGFBSVdMaGNFYWFJ?oc=5",
+     "source": "ISSUE ON (이슈온)",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQkhnalNyUkV0OWZGdlpDanFxc2VLMkQ0bjFTeDI1Vy1aUzFGblVGcFZCd0drRGlfb1FUQmQwXzBvb09tT2lYNEdjTV9HQnBSRC1feWtDbGRSUjg?oc=5",
+     "source": "에너지경제신문",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은 18.89% 폭락",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWTlqTDh4MzN0Vjh3cGVvWmZENTJ5TGRtZnRPcUJOLWlpVThYTEVSR0tNUTVSUC1NZ0x1Y3Jzbl9vNUtmc0hxQVZjUHk4MUlqR21aRDdpYndPa3hpOGdneUdlQ2dPYTJOci1oaXNINA?oc=5",
+     "source": "기호일보",
+     "domain": "거시"
+    }
+   ]
+  },
+  {
+   "title": "'미국' 이슈, 정치·정책 × 기업·주가 × 거시 동시 보도",
+   "domains": [
+    "정치·정책",
+    "기업·주가"
+   ],
+   "summary": "최근 36시간 '미국'를 다룬 7건이 정치·정책, 기업·주가, 거시 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [
+    "000660.KS"
+   ],
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "title": "2026년 베트남-미국 무역 포럼: 균형 있고 지속 가능한 무역을 향한 협력 증진",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1cxREs0YUVEZkZzNm00cXhiaEJyemhOcm92YzBBQTNJT05wYWVCRDNXWXFpajNBU2p1LWwwczB0dS01dkJUM0MtZ211cndlOFM2OVRTbExWbTlQSVF4cWpJRE8tUHNGVW13VUZGREtNTEtvT2ZEeU5NTWU2d1lMcklFVmVLOU40ME40Y21RQm90c01BZkh5MU16bmhmV1JSMGFEX3lVdXlpRmwxNW01aXI4UFVOdEFGZ2N3LU9KemM0QVk?oc=5",
+     "source": "Vietnam.vn",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "\"60조 미국 낸드 공장 철회\"?…SK하이닉스 \"확정된 바 없어\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jSzNjUm02QUJFVzNweTBJR2c5ZWpkMm1la3ZlZU9JUzNCalkxR3A2V3I0VzlITXBiSmVwQ2JkY1FVdDlqbEZfRW5rRVpHbG8tWjZYYw?oc=5",
+     "source": "JTBC",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "\"한국이 관세로 미국 착취\"…트럼프 또 '거짓' 핑계 300% 관세 협박",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tbktxbFFMWHFQaFRnanp0ZFFrUWJtQmd4Vy11ZVdtNW1BLXUxR1Y3SzlxSF94Sm5uWGpieGNObmZjbzg0NEZDalFZZy10ZXQ3d1ViWU9DbEJqZzJxeDVaR3VxWQ?oc=5",
+     "source": "포쓰저널",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
+     "source": "JTBC",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWktocFZsS0VuSzRCZ2V4QzhPbzF6dnZoYlVMR2NrUUFldHZ4R29zaEwtUDN4bFhIMXFiYjdNVWFQUjFhdzQ1WldRbFlNWHB5MnFLSWhLUlhNWDEwWnFEYjAtRFFyZ2NvS2IwWUVwVnk1RUc4?oc=5",
+     "source": "연합뉴스 한민족센터",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcmtHdkRWQ1pack5JWUxZaTNzQnFkZWphVGJ4UkEwQmc1ZWY0TGVyZVZwejQxRmhBVmZ4UWprZ2FYTS1rWklKSU9mNDZBbGdpWEs3QnNiOXAzQQ?oc=5",
+     "source": "한국경제",
+     "domain": "정치·정책"
+    }
+   ]
+  },
+  {
+   "title": "'AI' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
+   "domains": [
+    "기업·주가",
+    "거시",
+    "정치·정책"
+   ],
+   "summary": "최근 36시간 'AI'를 다룬 5건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [
+    "005930.KS",
+    "000660.KS",
+    "NVDA"
+   ],
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "title": "브로드컴 실적, AI 반도체 분수령",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03RUkwVFdxaEd5cEE2RjMyRmFlYWRaU2o3Z0l6SEtGcGJwQm5NenJvMElKT1BnRndWamZBWHNfZ2t6LVFiNmJ5R21jZGR0UjNTS2piZDJjODhtT1h3bURaMjNwUV9UYlQtUUdpTnBrNFnSAXRBVV95cUxOTlN5NkRaSG5UYWJoWU16V2ZHMm1jQmhYa0R2bGdXU1RCNjFDWEp4SjNyVG1Ya2hJUldRd25wdzUxUEZ5QV8yUy1ZWkRLV3VrOHIzaVdkVnRlQWwxOGZFQTh5S0dURWFSc3RtSWJ1djRsLWRTYw?oc=5",
+     "source": "더페어",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "엔비디아·SK하이닉스 저평가 진단…영국 AI 전문 투자자, 2027년 실적 성장 기대",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fNlRWMFVQcTVhaUJpdk01Q25XODg3ZlR4bDRURTl0YVNnbTFPZzNQSEY3T0dSSEVXbUtHNDBkd3drNWd0YUd4OGw3clNzVnVWUnBSWGtSZW1XdURZaVMxb0JfUFNVQQ?oc=5",
+     "source": "제민일보",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bmF1OTBTVy1GRXBZMlJtcmh5NDlYaEl6RU02aGVVQ2hoWFMxcXBjeGZkVVl2aVZpdlpwWTBaQ29fRnFidkh6WnpnN3lmY0cwMTlRMzhEcEhNMHZHR2JUUDIxbEwtMlNDLUE?oc=5",
+     "source": "AI타임스",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "FOMC·AI 실적·동시만기 겹친 10일…증시 반등 시험대",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fX2lDR3M0WUVBSjBNMlNFMlBoVEFPZUZoTGpVU3FSZ1o4OGJjeXh5bnlzQ1hsU0tOVEgyUHZKUzB3Tm5xQllfdG0waTJHUXFN?oc=5",
+     "source": "블루밍비트",
+     "domain": "거시"
+    },
+    {
+     "title": "[의정 브리프] 첨단산업 생산세액공제법 통과·AI 부정행위 방지 예산 반영",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nTGdTcFdLdTE0QXE4VGpIc3E5d2NUd0lSZmR4XzhxRWRtcDJvZ1NOb0IzTFNKQU5oaUZnd0R3Z1NJdDBnUlFSOXJJODVOdw?oc=5",
+     "source": "전자신문",
+     "domain": "정치·정책"
+    }
+   ]
+  },
+  {
+   "title": "'연말' 이슈, 기업·주가 × 거시 × 정치·정책 동시 보도",
+   "domains": [
+    "기업·주가",
+    "거시",
+    "정치·정책"
+   ],
+   "summary": "최근 36시간 '연말'를 다룬 3건이 기업·주가, 거시, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [],
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "title": "[심층분석] 차세대 HBM4 양산 경쟁·범용 메모리 가격 향방…연말 국내 반도체 실적 가를 두 축",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sN3hRbUpZa1dsVzktSnctV0VHSTNyTDRoU0xUUEpZYV94YXFxNUVGalJIbEc0RUQ4NWtYazk1VV9Pd01MNlpYNUxRaUtqOTUwMlEyMXhOS1M1YWx1VXR1eDZJc2E4Nk9BckZnX0R3UUjSAXRBVV95cUxONzdla29GVmtEWTFQWHB1bS1FMWdvS3RoT0pvcmZnYW9VaERscjlkSlNWSkllV09GdzhDSU9RWGVldzVValdXN2kwUjJkeE1nWHdQOEFrSERWTjc0Y0xrZ3dwY1FTV2FzejBxX2d5TUhVc1dzMQ?oc=5",
+     "source": "더페어",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "\"네고에 맞서는 외국인 주식 매도…연말 달러-원 하단은 1,300원\"",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tLWxuUVJtcGpNUXB0WTNJRFp5M2NsakJHMEUxTEhVYVVreTZ0MzA3bi13aENXUEd5V1pWd3QtR090YVN0OGk0Y2t0YlJyY25INk9QQUFqdjJTNDhIOENUZFFQMmQ5V1I2TGk0c3BMRlXSAXRBVV95cUxPekI4YzE4U0RCSWRJRDlya2FHVTB5ZUgySk9ONHo5SDlpVy1KQnhXVWtyYkprRUx4djJlRE1NbHd1LUFUQm5JSVFuU0ljSTVJRTdPTzNxbVRoVF9Pd2txTzA0RUJaVXZGUzhXY3hzUVp1SWRBLQ?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시"
+    },
+    {
+     "title": "[정책 교차로] \"상반기에 당겨 쓴다\"더니…공공조달 계약 '연말 폭주' 여전",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3bEtHOWVDdWJQZUdraU9lWVRvU2hBUVk3R3pvb3FNQkdFSzdwSFVPMzRFTWNScXNNU0NHT0kwWjZKeXhvbWhuM2VDX3E0WkVpNXdiTGFEYjQ0RnRrUkhQUG5Fd1pYc3dWN2M4LWFR?oc=5",
+     "source": "조달경제신문",
+     "domain": "정치·정책"
+    }
+   ]
+  }
+ ],
+ "item_count": 120
+}
