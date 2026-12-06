@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="거시경제, 정책, 기업의 연결을 읽는 시장·정책 교차 브리핑. 종합 분석과 반도체 산업 지식 지도."
+      content="오늘 대화할 화두 10개와 트레이더·비서관·교수의 눈으로 본 시장·정책·산업 브리핑. 모든 숫자와 용어를 눌러 쉽게 설명을 볼 수 있습니다."
     />
-    <meta name="theme-color" content="#fafaf9" />
+    <meta name="theme-color" content="#f8f6f1" />
     <title>시장·정책 교차 브리핑 | Insight Board</title>
     <link rel="stylesheet" href="assets/tokens.css" />
     <link rel="stylesheet" href="assets/site.css" />
@@ -16,149 +16,38 @@
   <body>
     <a class="skip-link" href="#main">본문으로 이동</a>
     <header class="masthead wrap">
-      <div>
-        <p class="eyebrow">
-          Insight Board <span class="brand-line"></span> Market & Policy
-        </p>
-        <h1>시장·정책 교차 브리핑</h1>
-        <p class="masthead-note">오늘의 대화 준비, 시장 점검, 산업 공부.</p>
-      </div>
-      <div class="edition">
-        <span id="edition-date">데이터 확인 중</span
-        ><span id="updated-at" class="muted">30분 주기 수집 · 지연 시세</span>
+      <div class="masthead-row">
+        <div>
+          <p class="wordmark">INSIGHT BOARD · MARKET × POLICY</p>
+          <h1>시장·정책 교차 브리핑</h1>
+        </div>
+        <p class="edition" id="edition">자료를 불러오는 중입니다.</p>
       </div>
     </header>
-    <nav class="primary-nav" aria-label="주요 화면">
-      <div class="wrap tabs" role="tablist" aria-label="브리핑 분야">
-        <button
-          id="tab-overview"
-          type="button"
-          role="tab"
-          aria-controls="panel-overview"
-          aria-selected="true"
-          data-view="overview"
-        >
-          종합<span>Overview</span>
-        </button>
-        <button
-          id="tab-current"
-          type="button"
-          role="tab"
-          aria-controls="panel-current"
-          aria-selected="false"
-          tabindex="-1"
-          data-view="current"
-        >
-          시사<span>Policy</span>
-        </button>
-        <button
-          id="tab-stocks"
-          type="button"
-          role="tab"
-          aria-controls="panel-stocks"
-          aria-selected="false"
-          tabindex="-1"
-          data-view="stocks"
-        >
-          시장·주식<span>Markets</span>
-        </button>
-        <button
-          id="tab-wiki"
-          type="button"
-          role="tab"
-          aria-controls="panel-wiki"
-          aria-selected="false"
-          tabindex="-1"
-          data-view="wiki"
-        >
-          인사이트 <small>(위키)</small><span>Knowledge</span>
-        </button>
+    <nav class="nav" aria-label="화면 선택">
+      <div class="wrap tabs">
+        <a href="#/today" data-view="today">오늘 <small>대화 준비</small></a>
+        <a href="#/trader" data-view="trader">트레이더 <small>시장</small></a>
+        <a href="#/aide" data-view="aide">비서관 <small>정책</small></a>
+        <a href="#/professor" data-view="professor">교수 <small>산업</small></a>
+        <a href="#/glossary" data-view="glossary">사전 <small>용어</small></a>
       </div>
     </nav>
     <main id="main" class="wrap" tabindex="-1">
-      <div id="data-notice" class="data-notice" hidden></div>
-      <p id="app-status" class="sr-only" role="status" aria-live="polite">
-        데이터를 불러오고 있습니다.
-      </p>
-      <section
-        id="panel-overview"
-        class="view-panel"
-        role="tabpanel"
-        aria-labelledby="tab-overview"
-        tabindex="0"
-      >
-        <div class="empty loading">시장 데이터와 분석을 불러오고 있습니다.</div>
-      </section>
-      <section
-        id="panel-current"
-        class="view-panel"
-        role="tabpanel"
-        aria-labelledby="tab-current"
-        tabindex="0"
-        hidden
-      ></section>
-      <section
-        id="panel-stocks"
-        class="view-panel"
-        role="tabpanel"
-        aria-labelledby="tab-stocks"
-        tabindex="0"
-        hidden
-      ></section>
-      <section
-        id="panel-wiki"
-        class="view-panel"
-        role="tabpanel"
-        aria-labelledby="tab-wiki"
-        tabindex="0"
-        hidden
-      ></section>
-      <noscript
-        ><p class="empty">
-          이 브리핑은 JavaScript가 필요합니다. 원본 데이터는
-          <a href="data/briefing.json">briefing.json</a>에서 확인할 수 있습니다.
-        </p></noscript
-      >
+      <p id="status" class="sr-only" role="status" aria-live="polite">자료를 불러오고 있습니다.</p>
+      <section id="view-today" class="view" aria-label="오늘 대화 준비"></section>
+      <section id="view-trader" class="view" aria-label="트레이더 화면" hidden></section>
+      <section id="view-aide" class="view" aria-label="비서관 주간 브리핑" hidden></section>
+      <section id="view-professor" class="view" aria-label="교수 트렌드 노트" hidden></section>
+      <section id="view-glossary" class="view" aria-label="용어 사전" hidden></section>
+      <noscript><p class="empty">이 브리핑은 JavaScript가 필요합니다. 원본 자료는 <a href="data/desk.json">desk.json</a>에서 볼 수 있습니다.</p></noscript>
     </main>
     <footer class="wrap footer">
-      <span>Insight Board · 원문과 맥락을 함께</span>
-      <p>시세는 지연될 수 있으며, 분석은 투자 판단을 위한 참고 자료입니다.</p>
-      <a
-        href="https://github.com/leeandlee0713/insight-board"
-        target="_blank"
-        rel="noopener noreferrer"
-        >데이터·프로젝트 안내 ↗</a
-      >
+      <span>밑줄 점선이 있는 말은 모두 눌러서 쉬운 설명을 볼 수 있습니다.</span>
+      <span>시세는 지연될 수 있고, 분석은 판단을 돕는 참고 자료입니다. · <a href="https://github.com/leeandlee0713/insight-board" target="_blank" rel="noopener noreferrer">프로젝트 안내</a></span>
     </footer>
-    <dialog
-      id="company-popover"
-      class="company-popover"
-      aria-labelledby="company-title"
-    >
-      <button
-        type="button"
-        class="close-button"
-        data-close-dialog
-        aria-label="기업 정보 닫기"
-      >
-        닫기 ×
-      </button>
-      <div id="company-content"></div>
-    </dialog>
-    <dialog
-      id="explanation-dialog"
-      class="company-popover explanation-dialog"
-      aria-labelledby="explanation-title"
-    >
-      <button
-        type="button"
-        class="close-button"
-        data-close-explanation
-        aria-label="설명 닫기"
-      >
-        닫기 ×
-      </button>
-      <div id="explanation-content"></div>
+    <dialog id="drawer" class="drawer" aria-labelledby="drawer-title">
+      <div class="drawer-in" id="drawer-in"></div>
     </dialog>
   </body>
 </html>

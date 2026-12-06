@@ -45,8 +45,9 @@ test("ten grounded conversation topics preserve facts, dates, source URLs and ex
       (t) => t.think_about.length >= 2 && t.action && t.change_mind,
     ),
   );
-  assert.ok(d.topics[0].facts.some((f) => f.source_id === "rates"));
-  assert.ok(!d.topics[0].sources.some((s) => s.id === "old"));
+  const fed = d.topics.find((t) => t.id === "fed-hike");
+  assert.ok(fed.facts.some((f) => f.source_id === "rates"));
+  assert.ok(!d.topics.some((t) => t.sources.some((s) => s.id === "old")));
 });
 test("yield differences are basis points; returns need enough trading bars, never invented history", () => {
   assert.ok(
@@ -67,15 +68,18 @@ test("yield differences are basis points; returns need enough trading bars, neve
 });
 test("AI cannot invent references or unsupported figures and stale analysis is rejected", () => {
   const base = deriveDesk(context),
-    t = base.topics[0];
+    t = base.topics.find((x) => x.sources.some((s) => s.id === "rates"));
   const valid = {
-    ...t,
+    id: t.id,
     source_ids: ["rates"],
-    plain: "금리 소식은 대출 비용과 기업 투자에 영향을 줄 수 있습니다.",
+    today_note: "연준 금리 결정을 앞두고 물가를 점검한다는 보도가 나왔다.",
   };
   const good = applyTopicAnalysis(base, { topics: [valid] });
   assert.equal(good.accepted_topics, 1);
-  assert.deepEqual(good.topics[0].facts, t.facts);
+  const kept = good.topics.find((x) => x.id === t.id);
+  assert.deepEqual(kept.facts, t.facts);
+  assert.equal(kept.plain, t.plain, "편집자 본문은 덮어쓰지 않는다");
+  assert.equal(kept.today_note, valid.today_note);
   assert.equal(
     applyTopicAnalysis(base, {
       topics: [{ ...valid, source_ids: ["made-up"] }],
@@ -84,11 +88,14 @@ test("AI cannot invent references or unsupported figures and stale analysis is r
   );
   assert.equal(
     applyTopicAnalysis(base, {
-      topics: [{ ...valid, action: "확정 수익 99%를 기대합니다." }],
+      topics: [{ ...valid, today_note: "확정 수익 99%를 기대한다." }],
     }).accepted_topics,
     0,
   );
-  assert.equal(normalizeDesk(good, context).topics[0].analysis_kind, "gemini");
+  assert.equal(
+    normalizeDesk(good, context).topics.find((x) => x.id === t.id).analysis_kind,
+    "gemini",
+  );
   assert.equal(
     normalizeDesk(good, {
       ...context,
@@ -143,10 +150,13 @@ test("Gemini desk batches validate outputs; no-key never sends a request; HTTP f
                 parts: [
                   {
                     text: JSON.stringify({
-                      topics: input.topics.map((t) => ({
-                        ...t,
-                        source_ids: [t.sources[0].id],
-                      })),
+                      topics: input.topics
+                        .filter((t) => t.sources.length)
+                        .map((t) => ({
+                          id: t.id,
+                          today_note: "새 근거가 들어왔다.",
+                          source_ids: [t.sources[0].id],
+                        })),
                     }),
                   },
                 ],
@@ -158,7 +168,10 @@ test("Gemini desk batches validate outputs; no-key never sends a request; HTTP f
     },
   });
   assert.equal(requests, 5);
-  assert.equal(generated.accepted_topics, 10);
+  assert.equal(
+    generated.accepted_topics,
+    generated.topics.filter((t) => t.sources.some((s) => s.kind !== "background")).length,
+  );
   const failed = await generateDesk(context, {
     apiKey: "test",
     fetchImpl: async () => new Response("", { status: 400 }),

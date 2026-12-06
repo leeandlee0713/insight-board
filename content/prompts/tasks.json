@@ -1,0 +1,95 @@
+{
+  "topics_a": {
+    "inputs": ["facts"],
+    "instruction": "아래 5개 화두를 써라. 오늘 정치인·교수·경제인·트레이더 누구와 대화해도 바로 꺼낼 수 있어야 한다. 각 화두마다 다음 필드를 채운다. plain: 초등학생도 알아듣는 2문장 설명. why_today: 왜 오늘 이 이야기가 나오는지 FACTS의 날짜·숫자로 2문장. think_about: 대화 전에 스스로 생각할 질문 3개(각 1문장). judgment: '~라면 ~' 조건을 붙인 내 판단 2문장, 반대 가능성도 한 번 언급. action: 오늘 할 일 1문장(자료 확인·질문·일정 확인처럼 구체적으로). conversation_question: 상대에게 던질 구체적 질문 1문장. change_mind: 어떤 소식이 나오면 판단을 바꿀지 1문장. counterparts: politician, professor, economist, trader 각각에게 꺼낼 첫마디 1문장(상대의 관심사에 맞게 다르게). term: 이 화두의 핵심 용어 1개. fact_ids: 실제로 쓴 FACTS id 배열.",
+    "topics": [
+      {"id": "ai-payback", "title": "AI에 쏟은 돈, 언제 돌아올까", "angle": "오픈AI 매출 정체 보도와 코스피 5% 급락. AI 투자의 회수 가능성.", "fact_ids": ["F3", "F2", "F1", "F24"]},
+      {"id": "nvidia-shock", "title": "엔비디아 CEO 사임이 남긴 질문", "angle": "1등 기업의 리더 공백, 공시 지연 보도, 칩 수출통제가 정치 문제가 된 구조.", "fact_ids": ["F4", "F5", "F25", "F18"]},
+      {"id": "fed-hike", "title": "미국은 왜 금리를 더 올리려 할까", "angle": "물가가 다시 빨라지고 연준이 12월 인상을 준비. 한국 시간 10일 새벽 결정과 같은 날 밤 CPI.", "fact_ids": ["F6", "F7", "F8"]},
+      {"id": "bok-household", "title": "한국은행 금리 인상, 우리 집 이자는", "angle": "성장은 좋은데 금리를 올린 이유. 가계대출 금리 5% 돌파와 소비 위축의 긴장.", "fact_ids": ["F9", "F10", "F11"]},
+      {"id": "chip-half", "title": "수출의 절반이 반도체라는 것", "angle": "사상 최대 수출의 빛과 쏠림 위험. 주가는 고점 대비 크게 빠진 역설.", "fact_ids": ["F12", "F13", "F24"]}
+    ],
+    "output_shape": {"topics": [{"id": "", "plain": "", "why_today": "", "think_about": ["", "", ""], "judgment": "", "action": "", "conversation_question": "", "change_mind": "", "counterparts": {"politician": "", "professor": "", "economist": "", "trader": ""}, "term": "", "fact_ids": [""]}]}
+  },
+  "topics_b": {
+    "inputs": ["facts"],
+    "instruction": "topics_a와 같은 규칙과 필드로 아래 5개 화두를 써라.",
+    "topics": [
+      {"id": "hormuz-oil", "title": "호르무즈 해협과 기름값", "angle": "전쟁은 멈췄다 섰다 하는데 유가는 10월 고점에서 내려온 이유. 공급과 지정학의 줄다리기.", "fact_ids": ["F14", "F15"]},
+      {"id": "tariff-law", "title": "관세는 법정에서 졌는데 왜 아직 있을까", "angle": "대법원 위법 판결 뒤 122조, 301조로 갈아탄 구조. 한국의 15% 합의와 대미 투자 약속.", "fact_ids": ["F16", "F17"]},
+      {"id": "us-congress", "title": "미국 의회가 바뀌면 무엇이 달라질까", "angle": "민주당이 상·하원을 모두 가져간 뒤의 견제. 관세·수출통제·조사에 미칠 영향.", "fact_ids": ["F18", "F4", "F16"]},
+      {"id": "korea-budget", "title": "825조 예산과 바뀌는 세금", "angle": "법정시한을 지킨 여야 합의와 종부세·가상자산 과세 변화, 계엄 2주년 정치 공방.", "fact_ids": ["F19", "F20", "F21"]},
+      {"id": "risk-signals", "title": "겁먹은 돈은 어디로 갈까", "angle": "변동성 지수 급등, 비트코인 급락, 원화 강세. 위험 신호를 읽는 법.", "fact_ids": ["F22", "F23", "F11", "F24"]}
+    ],
+    "output_shape": "topics_a와 같음"
+  },
+  "trader": {
+    "inputs": ["facts"],
+    "instruction": "AI를 써서 시장 전체 흐름을 읽는 월스트리트 트레이더의 화면에 들어갈 글을 써라. 이 트레이더는 개별 종목 히트맵보다 지수, 금리, 달러, 유가, 변동성을 먼저 본다. 필드: intro(트레이더가 왜 이 순서로 화면을 보는지 3문장). watch(아래 symbols 순서 그대로 각 지표마다 role: 이 지표가 하는 일 1문장, how_to_read: 오르면/내리면 무슨 뜻인지 1문장). today_read(오늘 시장을 위에서 아래로 읽는 문장 5개, 각 문장은 FACTS 근거를 fact_ids로). ai_checklist(AI 투자 흐름을 점검하는 항목 5개: item, why, good_sign, bad_sign — 오픈AI 매출, 엔비디아 공시와 리더십, 메모리 수출, 빅테크 설비투자, 전력·데이터센터). events(아래 일정마다 plain: 왜 시장이 이 일정을 기다리는지 1문장, watch: 무엇을 보면 되는지 1문장). habits(감정 대신 지키는 점검 습관 3문장, 매수·매도 지시는 금지).",
+    "symbols": ["^GSPC", "^IXIC", "^DJI", "^KS11", "^KQ11", "^IRX", "^FVX", "^TNX", "^TYX", "DX-Y.NYB", "KRW=X", "CL=F", "GC=F", "HG=F", "^VIX"],
+    "events": [
+      {"id": "fomc-2026-12", "title": "미국 FOMC 금리 결정 (한국 12월 10일 04:00)"},
+      {"id": "us-cpi-2026-11", "title": "미국 11월 소비자물가 (한국 12월 10일 22:30)"},
+      {"id": "us-ppi-2026-11", "title": "미국 11월 생산자물가 (12월 15일)"}
+    ],
+    "output_shape": {"intro": "", "watch": [{"symbol": "", "role": "", "how_to_read": ""}], "today_read": [{"text": "", "fact_ids": [""]}], "ai_checklist": [{"item": "", "why": "", "good_sign": "", "bad_sign": ""}], "events": [{"id": "", "plain": "", "watch": ""}], "habits": ["", "", ""]}
+  },
+  "aide": {
+    "inputs": ["facts"],
+    "instruction": "국회의원에게 매주 국내외 정치·정책 동향을 보고하는 엘리트 비서관의 주간 브리핑을 써라. 필드: headline(이번 주 핵심 3문장, 각 문장 fact_ids). domestic(국내 정책 트래커: 아래 domestic 항목마다 plain 1문장, winners 1문장, losers 1문장, next_check 1문장). international(국제 정책 트래커: 아래 international 항목마다 같은 필드). geo(지정학 온도계: 아래 geo 항목마다 why 2문장, industries 2~4개 산업 이름 배열, watch 1문장). speakers(발언 해석 보드: 아래 speakers 항목마다 said: 무엇을 말했거나 했는지 FACTS 근거로 1문장, between_lines: 행간 읽기 — 실제 의도와 파급력을 대화체로 2문장, 단 단정하지 말 것). questions(의원님께 올릴 확인 질문 5개). memo(의원 보고 메모를 쓸 때 지키는 원칙 3문장).",
+    "domestic": [
+      {"id": "budget-2027", "title": "2027년도 예산 825조 원", "stage": "통과", "fact_ids": ["F19"]},
+      {"id": "jongbu", "title": "실거주 1주택 종부세 공제 14억 원", "stage": "통과", "fact_ids": ["F20"]},
+      {"id": "crypto-tax", "title": "가상자산 소득 과세 2년 유예", "stage": "통과", "fact_ids": ["F20"]},
+      {"id": "ev-credit", "title": "국내생산세액공제에 전기차 포함", "stage": "통과", "fact_ids": ["F20"]},
+      {"id": "bok-rate", "title": "기준금리 3.25%로 인상", "stage": "시행", "fact_ids": ["F9"]},
+      {"id": "chief-justice", "title": "대법원장 탄핵 추진 공방", "stage": "발언", "fact_ids": ["F21"]}
+    ],
+    "international": [
+      {"id": "us-301", "title": "미국 301조 관세 (한국 상한 대체로 12.5%)", "stage": "시행", "fact_ids": ["F16"]},
+      {"id": "us-232", "title": "철강·자동차 232조 품목관세", "stage": "시행", "fact_ids": ["F16"]},
+      {"id": "fed-dec", "title": "연준 12월 금리 결정", "stage": "발언", "fact_ids": ["F6"]},
+      {"id": "us-congress", "title": "민주당 다수 미 의회 출범 (2027년 1월 3일)", "stage": "통과", "fact_ids": ["F18"]},
+      {"id": "chip-export", "title": "엔비디아 H200 중국 판매 타협과 의회 조사", "stage": "시행", "fact_ids": ["F25", "F4"]}
+    ],
+    "geo": [
+      {"id": "hormuz", "name": "중동 · 호르무즈 해협", "level": "위기", "fact_ids": ["F14", "F15"]},
+      {"id": "ukraine", "name": "러시아 · 우크라이나", "level": "경계", "fact_ids": ["F26"]},
+      {"id": "us-china-tech", "name": "미중 기술 경쟁 (칩 수출통제)", "level": "경계", "fact_ids": ["F25", "F4"]},
+      {"id": "taiwan", "name": "대만해협", "level": "주의", "fact_ids": ["F27"]}
+    ],
+    "speakers": [
+      {"id": "trump", "name": "도널드 트럼프", "role": "미국 대통령", "fact_ids": ["F2", "F16"]},
+      {"id": "warsh", "name": "케빈 워시", "role": "미 연준 의장", "fact_ids": ["F6", "F7"]},
+      {"id": "shin", "name": "신현송", "role": "한국은행 총재", "fact_ids": ["F9", "F10"]},
+      {"id": "kim", "name": "김정관", "role": "산업통상부 장관", "fact_ids": ["F13", "F12"]},
+      {"id": "ghalibaf", "name": "모하마드 바게르 갈리바프", "role": "이란 국회의장·수석 협상가", "fact_ids": ["F14"]}
+    ],
+    "output_shape": {"headline": [{"text": "", "fact_ids": [""]}], "domestic": [{"id": "", "plain": "", "winners": "", "losers": "", "next_check": ""}], "international": [{"id": "", "plain": "", "winners": "", "losers": "", "next_check": ""}], "geo": [{"id": "", "why": "", "industries": [""], "watch": ""}], "speakers": [{"id": "", "said": "", "between_lines": "", "fact_ids": [""]}], "questions": [""], "memo": ["", "", ""]}
+  },
+  "professor": {
+    "inputs": ["facts", "companies"],
+    "instruction": "시대에 뒤처지지 않으려고 AI, 반도체, 기후테크, 금융업의 흐름과 주요 기업을 공부하는 경영학 교수의 강의 노트를 써라. fields: 아래 4개 분야마다 plain(초등학생 설명 3문장), now(지금 일어나는 일 2~3개, 각 text와 fact_ids. FACTS에 근거가 없으면 now를 1개만 쓴다), lecture(강의에서 짚을 요점 3문장), debate(학생과 토론할 질문 2개), chain(공급망 단계 4~5개, 각 stage 이름, plain 1문장, bottleneck true/false, why: 병목이면 왜 막히면 전체가 멈추는지 1문장 / 아니면 빈 문자열). companies: COMPANIES 목록의 모든 기업에 대해 name(그대로), character(만화 캐릭터 프로필처럼 핵심 정체성을 찌르는 한 문장, 과장 광고 금지), real_country(실제 자본·안보·매출이 묶인 나라를 짧게, 명목 국가와 같으면 같은 이름), kryptonite(무너질 수 있는 치명적 약점 1문장, risks를 바탕으로). korea(대한민국 산업 포트폴리오: summary 2문장, achilles 2문장 — 원유 등 수입 의존 자원, 새 숫자 금지). relations(대한민국과 미국·일본·중국·북한 관계: 각 type 동맹|모호|견제 중 하나, treaties 핵심 조약·협약 이름 배열, cases 대표 협력·분쟁 사례 1문장, why 실제 이유 2문장 대화체). rivals(국가·산업 경쟁 2개: 한국 vs 중국 제조업 추격, 한국 vs 대만 반도체 — 각 title, data(무엇을 비교해 봐야 하는지 1문장, 새 숫자 금지), talk(대화체 해설 2문장)).",
+    "fields": [
+      {"id": "ai", "label": "AI", "fact_ids": ["F3", "F2", "F4"]},
+      {"id": "semiconductors", "label": "반도체", "fact_ids": ["F12", "F24", "F25"]},
+      {"id": "climate-tech", "label": "기후테크 · 에너지", "fact_ids": ["F13", "F15", "F14"]},
+      {"id": "finance", "label": "금융업", "fact_ids": ["F9", "F10", "F22", "F28"]}
+    ],
+    "output_shape": {"fields": [{"id": "", "plain": "", "now": [{"text": "", "fact_ids": [""]}], "lecture": "", "debate": ["", ""], "chain": [{"stage": "", "plain": "", "bottleneck": false, "why": ""}]}], "companies": [{"name": "", "character": "", "real_country": "", "kryptonite": ""}], "korea": {"summary": "", "achilles": ""}, "relations": [{"partner": "", "type": "", "treaties": [""], "cases": "", "why": ""}], "rivals": [{"title": "", "data": "", "talk": ""}]}
+  },
+  "explain": {
+    "inputs": [],
+    "instruction": "웹사이트의 모든 요소를 누르면 나오는 설명 창의 글을 써라. 아래 keys마다 title(짧은 이름), plain(초등학생 설명 2문장), why(왜 중요한지 1문장), how(화면에서 어떻게 읽는지 1문장). FACTS의 숫자는 쓰지 않는다. 일반적인 개념 설명만 한다.",
+    "keys": [
+      ["view-today", "오늘 화면"], ["view-trader", "트레이더 화면"], ["view-aide", "비서관 화면"], ["view-professor", "교수 화면"], ["view-glossary", "용어 사전"],
+      ["regime", "오늘의 장세 한 문장"], ["topics", "오늘 꺼낼 화두 10개"], ["counterpart", "대화 상대 고르기"], ["why_today", "왜 오늘인가"], ["think_about", "대화 전에 생각할 것"], ["judgment", "내 판단"], ["action", "오늘 할 일"], ["conversation_question", "이렇게 물어보기"], ["change_mind", "생각을 바꿀 신호"], ["evidence", "근거 자료"],
+      ["kpi", "핵심 숫자 5개"], ["change", "전일 대비 등락"], ["drawdown", "52주 고점 대비"], ["market_time", "기준 시각"],
+      ["cross_asset", "자산별 모니터"], ["group-equities", "주식 지수"], ["group-rates", "금리"], ["group-fx", "환율과 달러"], ["group-commodities", "원자재"], ["group-risk", "변동성"],
+      ["curve", "금리 곡선"], ["spread", "장단기 금리차"], ["catalysts", "다가오는 일정"], ["scenarios", "가격 시나리오"], ["ai_checklist", "AI 투자 점검표"], ["basket", "AI·반도체 바구니"], ["habits", "점검 습관"], ["today_read", "오늘 시장 읽기"],
+      ["headline", "이번 주 핵심 3줄"], ["tracker", "정책 트래커"], ["stage", "정책 단계 (발언→발의→통과→시행)"], ["winners_losers", "누가 웃고 누가 우나"], ["geo", "지정학 온도계"], ["geo-level", "긴장 단계 (평온·주의·경계·위기)"], ["speakers", "발언 해석 보드"], ["clusters", "이슈 묶음"], ["questions", "의원께 올릴 질문"], ["memo", "보고 메모 원칙"],
+      ["field", "분야 강의 노트"], ["chain", "공급망 지도"], ["bottleneck", "병목 구간"], ["players", "주요 플레이어 도감"], ["character", "한 줄 캐릭터"], ["nominal_real", "명목 국적과 실질 국적"], ["kryptonite", "치명적 약점"], ["portfolio", "국가 산업 포트폴리오"], ["achilles", "아킬레스건"], ["relations", "동맹 · 모호 · 견제"], ["rivals", "핀포인트 라이벌"], ["debate", "토론 질문"]
+    ],
+    "output_shape": {"items": [{"key": "", "title": "", "plain": "", "why": "", "how": ""}]}
+  }
+}
