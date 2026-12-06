@@ -6,7 +6,6 @@ const files = [
   "assets/tokens.css",
   "assets/site.css",
   "assets/app.js",
-  "assets/role-ui.mjs",
 ];
 const src = Object.fromEntries(
   await Promise.all(
@@ -31,7 +30,7 @@ bad(/box-shadow:\s*(?!none)[^;]*\d{2,}px/i.test(css), "강한 그림자");
 bad(/text-transform:\s*uppercase/i.test(css), "대문자 강제");
 bad(
   /[\u{1F300}-\u{1FAFF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}]/u.test(
-    src["index.html"] + src["assets/app.js"] + src["assets/role-ui.mjs"],
+    src["index.html"] + src["assets/app.js"],
   ),
   "장식 이모지 사용(위키 데이터의 국기 표시는 허용)",
 );

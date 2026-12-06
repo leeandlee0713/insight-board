@@ -190,13 +190,8 @@ export function deriveDesk({
     market_scenarios: marketScenarios(m, now),
   };
 }
-const fields = [
-  "plain",
-  "judgment",
-  "action",
-  "conversation_question",
-  "change_mind",
-];
+// 편집자가 쓴 화두 본문(plain·judgment 등)은 그대로 두고,
+// 수집 봇의 Gemini는 '오늘 새로 들어온 근거'를 1~2문장(today_note)으로만 덧붙인다.
 export function applyTopicAnalysis(base, response, model = "Gemini") {
   const updates = new Map(array(response?.topics).map((t) => [t?.id, t]));
   let accepted = 0;
@@ -207,35 +202,22 @@ export function applyTopicAnalysis(base, response, model = "Gemini") {
     const refs = [...new Set(array(x.source_ids))].filter((id) =>
       allowed.has(id),
     );
-    const cleaned = Object.fromEntries(
-      fields.map((k) => [k, cleanAnalysisText(x[k], 900)]),
-    );
-    const think = array(x.think_about)
-      .map((v) => cleanAnalysisText(v, 300))
-      .filter(Boolean)
-      .slice(0, 3);
+    const note = cleanAnalysisText(x.today_note, 320);
     if (
+      !note ||
       !refs.length ||
-      refs.length !== new Set(array(x.source_ids)).size ||
-      fields.some((k) => !cleaned[k]) ||
-      think.length < 2
+      refs.length !== new Set(array(x.source_ids)).size
     )
       return t;
-    // Facts, dates and prices remain source-rendered, never taken from generated prose.
-    const evidence =
-      refs.map((id) => allowed.get(id).title).join(" ") +
-      " " +
-      fields.map((k) => t[k]).join(" ");
+    // 날짜·가격·수치는 근거 제목에 있는 것만 허용한다.
+    const evidence = refs.map((id) => allowed.get(id).title).join(" ");
     const numbers =
-      [...Object.values(cleaned), ...think]
-        .join(" ")
-        .match(/\d+(?:\.\d+)?\s*(?:%|원|달러|명|조|억|배|년|월|일)/g) || [];
+      note.match(/\d+(?:\.\d+)?\s*(?:%|원|달러|명|조|억|배|년|월|일|bp)/g) || [];
     if (numbers.some((n) => !evidence.includes(n))) return t;
     accepted++;
     return {
       ...t,
-      ...cleaned,
-      think_about: think,
+      today_note: note,
       analysis_kind: "gemini",
       model,
       analysis_source_ids: refs,

@@ -1,9 +1,10 @@
+// Insight Board v3 — 오늘 / 트레이더 / 비서관 / 교수 / 사전
+// 자료: data/*.json (수집 봇이 30분마다 market·items·briefing·desk 갱신, 나머지는 편집 자료)
+// 원칙: 모든 요소는 .x 버튼 → 설명 창. 숫자는 단위·기준 시각과 함께, ▲▼ + 색.
 import { filterNewsItems } from "./content-quality.mjs";
-import { normalizeDesk, classifyScope } from "./briefing-room.mjs";
-import { createRoleUI } from "./role-ui.mjs";
+import { normalizeDesk, marketScenarios, periodChange } from "./briefing-room.mjs";
 import {
   array,
-  text,
   number,
   safeURL,
   timestamp,
@@ -11,707 +12,575 @@ import {
   normalizeMarket,
   normalizeConfig,
   normalizeBriefing,
+  normalizeEvents,
   clusterSignals,
-  relatedItems,
+  deriveStatements,
 } from "./data-model.mjs";
 
-const $ = (s) => document.querySelector(s);
-const esc = (value) =>
-  String(value ?? "").replace(
-    /[&<>"']/g,
-    (c) =>
-      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
-        c
-      ],
-  );
-const fmt = (v, digits = 2) =>
-  number(v) === null
-    ? "—"
-    : v.toLocaleString("ko-KR", {
-        maximumFractionDigits: digits,
-        minimumFractionDigits: digits,
-      });
-const change = (v) =>
-  number(v) === null ? "—" : `${v > 0 ? "▲ +" : v < 0 ? "▼ " : ""}${fmt(v)}%`;
-const direction = (v) =>
-  number(v) === null || v === 0 ? "flat" : v > 0 ? "up" : "down";
-const datetime = (v) =>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (v) =>
+  String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const KST = (v, opt = {}) =>
   timestamp(v)
-    ? new Intl.DateTimeFormat("ko-KR", {
-        timeZone: "Asia/Seoul",
-        month: "2-digit",
-        day: "2-digit",
-        hour: "2-digit",
-        minute: "2-digit",
-        hour12: false,
-      }).format(timestamp(v)) + " KST"
+    ? new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false, ...opt }).format(timestamp(v))
     : "시각 미확인";
-const empty = (message, detail = "") =>
-  `<div class="empty"><p>${esc(message)}</p>${detail ? `<small>${esc(detail)}</small>` : ""}</div>`;
-const link = (url, label, cls = "") =>
-  safeURL(url)
-    ? `<a class="${esc(cls)}" href="${esc(safeURL(url))}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>`
-    : `<span>${esc(label)}</span>`;
-const provenance = (kind) =>
-  kind === "gemini" ? `<span class="badge analysis-gemini">AI 분석</span>` : "";
-const sentiment = (v) =>
-  `<span class="badge sentiment-${esc(v)}">${{ positive: "긍정", negative: "부정", mixed: "혼재", neutral: "중립" }[v] || "판단 보류"}</span>`;
-const sources = (input) => {
-  const rows = array(input).filter((r) => r && typeof r === "object");
-  return rows.length
-    ? `<details class="sources"><summary>근거 ${rows.length}건</summary><ul>${rows.map((r) => `<li>${link(r.url, r.title || r.label || r.source || "원문")} ${r.source ? `<small>${esc(r.source)}</small>` : ""}</li>`).join("")}</ul></details>`
-    : "";
-};
-const heading = (n, title, note = "", extra = "") =>
-  `<div class="section-heading"><div><span class="section-number">${esc(n)}</span><h2>${esc(title)}</h2>${note ? `<p>${esc(note)}</p>` : ""}</div>${extra}</div>`;
-const quoteNote = (q) =>
-  q
-    ? `${q.stale ? "최근 수집 실패 · 보관 시세" : "최근 수집 시세"} · ${datetime(q.marketTime)}`
-    : "시세 미수집";
-const missing = [];
+const link = (url, label) =>
+  safeURL(url) ? `<a href="${esc(safeURL(url))}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>` : esc(label);
+/** 설명 창을 여는 버튼. key는 explain.json의 key, sym:심볼, term:용어id, co:기업id, fact:Fid */
+const X = (key, label, cls = "") => `<button type="button" class="x ${cls}" data-x="${esc(key)}" aria-haspopup="dialog">${esc(label)}</button>`;
+const dir = (v) => (number(v) === null || v === 0 ? "flat" : v > 0 ? "up" : "down");
+const arrow = (v) => (number(v) === null ? "" : v > 0 ? "▲ " : v < 0 ? "▼ " : "");
+const heads = (cols) => `<thead><tr>${cols.map(([t, c = ""]) => `<th scope="col" class="${c}">${t}</th>`).join("")}</tr></thead>`;
+
+const state = { data: null };
+
+/* ── 자료 불러오기 ─────────────────────────── */
 async function load(path, fallback) {
   try {
     const r = await fetch(path, { cache: "no-cache" });
     if (!r.ok) throw Error(r.status);
     return await r.json();
   } catch {
-    missing.push(path);
     return fallback;
   }
 }
-const [
-  rawConfig,
-  rawMarket,
-  rawItems,
-  rawBriefing,
-  rawWiki,
-  events,
-  editorial,
-  rawDesk,
-  learning,
-] = await Promise.all([
-  load("config.json", {}),
-  load("data/market.json", {}),
-  load("data/items.json", []),
-  load("data/briefing.json", {}),
-  load("data/wiki.json", {}),
-  load("data/events.json", []),
-  load("data/editorial.json", { topics: [] }),
-  load("data/desk.json", {}),
-  load("data/learning.json", { glossary: [] }),
-]);
-const config = normalizeConfig(rawConfig),
-  market = normalizeMarket(rawMarket),
-  items = normalizeItems(filterNewsItems(rawItems));
-const briefing = normalizeBriefing(rawBriefing, {
-  config,
-  market,
-  items,
-  events,
-});
-const desk = normalizeDesk(rawDesk, {
-  config,
-  market,
-  items,
-  events,
-  editorial,
-});
-let room, explanationOpener;
-const categories = array(rawWiki?.categories).filter(
-  (c) => c && c.enabled === true && text(c.id) && text(c.label),
-);
-const quotes = new Map(market.quotes.map((q) => [q.symbol, q]));
-const stockInsight = (symbol) =>
-  briefing.stock_insights.find((s) => s.symbol === symbol);
-const filingSummary = (id) =>
-  briefing.filing_summaries.find((f) => f.item_id === id);
-const filingsFor = (symbol) =>
-  items.filter((i) => i.kind === "filing" && i.ticker === symbol);
-const tabs = ["overview", "current", "stocks", "wiki"];
-let route, lastView, lastSymbol, dialogOpener;
-function readRoute() {
-  const [view, query] = location.hash.slice(1).split("?");
-  return {
-    view: tabs.includes(view) ? view : "overview",
-    params: new URLSearchParams(query),
+async function boot() {
+  const [market, items, briefing, wiki, events, editorial, desk, learning, roles, explain, config] = await Promise.all([
+    load("data/market.json", {}),
+    load("data/items.json", []),
+    load("data/briefing.json", {}),
+    load("data/wiki.json", { categories: [] }),
+    load("data/events.json", { events: [] }),
+    load("data/editorial.json", { topics: [] }),
+    load("data/desk.json", {}),
+    load("data/learning.json", { glossary: [] }),
+    load("data/roles.json", {}),
+    load("data/explain.json", { items: [] }),
+    load("config.json", {}),
+  ]);
+  const cfg = normalizeConfig(config);
+  const m = normalizeMarket(market);
+  const news = normalizeItems(filterNewsItems(items));
+  const quotes = new Map(m.quotes.map((q) => [q.symbol, q]));
+  const defs = new Map([...array(cfg.indices), ...array(cfg.extra), ...array(cfg.watchlist)].map((d) => [d.symbol, d]));
+  state.data = {
+    m,
+    quotes,
+    defs,
+    cfg,
+    news,
+    briefing: normalizeBriefing(briefing, { items, market, config }),
+    desk: normalizeDesk(desk, { items, market, config, events, editorial }),
+    events: normalizeEvents(events),
+    wiki,
+    learning,
+    roles,
+    facts: new Map(array(roles.facts).map((f) => [f.id, f])),
+    explain: new Map(array(explain.items).map((e) => [e.key, e])),
+    glossary: array(learning.glossary),
   };
-}
-function go(view, params = {}) {
-  const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v));
-  const hash = `#${view}${qs.size ? "?" + qs : ""}`;
-  if (location.hash === hash) render();
-  else location.hash = hash;
-}
-function setParam(key, value) {
-  go(route.view, { ...Object.fromEntries(route.params), [key]: value });
-}
-function spark(q, large = false) {
-  const values = array(q?.series)
-    .map((p) => p[1])
-    .filter((v) => number(v) !== null);
-  if (values.length < 2) return "";
-  const w = large ? 460 : 100,
-    h = large ? 100 : 24,
-    min = Math.min(...values),
-    max = Math.max(...values),
-    span = max - min || 1;
-  const path = values
-    .map(
-      (v, i) =>
-        `${i ? "L" : "M"}${((i / (values.length - 1)) * (w - 4) + 2).toFixed(2)},${(h - 3 - ((v - min) / span) * (h - 6)).toFixed(2)}`,
-    )
-    .join(" ");
-  return `<svg class="spark ${large ? "spark-large" : ""} ${direction(values.at(-1) - values[0])}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(q?.label || q?.symbol)} 최근 1개월 가격 추이"><path d="${path}" fill="none" stroke="currentColor" stroke-width="${large ? 2 : 1.5}" vector-effect="non-scaling-stroke"/></svg>`;
-}
-function renderOverview() {
-  const r = briefing.market_regime;
-  const cross = briefing.cross_insights;
-  return `${r.label ? `<section class="regime-card"><div class="regime-top"><span class="eyebrow">오늘의 시장 국면</span>${room.help("risk", "국면 설명")}${provenance(r.analysis_kind)}</div><h2 class="regime-title">${esc(r.label)}</h2>${r.summary ? `<p class="regime-description">${room.rich(r.summary)}</p>` : ""}${sources(r.sources)}</section>` : ""}
-  <section class="market-overview" aria-label="핵심 시장 지표"><div class="kpi-grid">${config.indices
-    .map((w) => {
-      const q = quotes.get(w.symbol);
-      return `<article class="kpi" data-kpi="${esc(w.symbol)}"><button type="button" class="kpi-help" data-explain="quote:${esc(w.symbol)}" aria-label="${esc(w.label)} 쉽게 보기"></button><h3>${esc(w.label)}</h3><div class="kpi-value">${fmt(q?.price)} <small>${esc(w.unit)}</small></div><div class="kpi-delta ${direction(q?.changePct)}">${
-        w.unit === "%"
-          ? (() => {
-              const v =
-                number(q?.prev) === null || number(q?.price) === null
-                  ? null
-                  : (q.price - q.prev) * 100;
-              return v === null
-                ? "—"
-                : `${v > 0 ? "▲ +" : v < 0 ? "▼ " : ""}${fmt(v)}bp`;
-            })()
-          : change(q?.changePct)
-      }</div>${spark(q)}<small class="quote-time">${esc(quoteNote(q))}</small></article>`;
-    })
-    .join("")}</div></section>
-  ${room.topics()}
-  ${briefing.synthesis_conclusion.length ? `<section class="synthesis"><h2 class="synthesis-label">종합 결론 ${provenance(briefing.synthesis_kind)}</h2><ol>${briefing.synthesis_conclusion.map((x) => `<li><p>${esc(x.text)}</p>${sources(x.sources)}</li>`).join("")}</ol></section>` : ""}
-  <div class="domain-grid">${briefing.domain_summaries
-    .filter((d) => d.summary)
-    .map(
-      (d) =>
-        `<button type="button" class="domain-card" data-domain-link="${esc(d.domain)}"><span class="domain-top"><span>${{ 거시: "거시경제", "정치·정책": "정치·시사", "기업·주가": "주식·기업" }[d.domain]}</span>${sentiment(d.sentiment)}</span><strong>${esc(d.summary)}</strong><span class="card-bottom">${provenance(d.analysis_kind)}<span>자세히 보기 →</span></span></button>`,
-    )
-    .join("")}</div>
-  <div class="overview-columns">${
-    cross.length
-      ? `<section>${heading("01", "교차 인사이트")}<div class="cross-list">${cross
-          .map(
-            (c) =>
-              `<article class="cross-card"><div class="card-meta"><span>${esc(c.domains.join(" × "))}</span>${provenance(c.analysis_kind)}</div><h3>${esc(c.title)}</h3>${
-                c.trigger && c.channel && c.impact
-                  ? `<ol class="causal-chain">${[
-                      ["촉발", c.trigger],
-                      ["전이 경로", c.channel],
-                      ["시장 영향", c.impact],
-                    ]
-                      .map(
-                        ([label, v]) =>
-                          `<li><span class="step-label">${label}</span><p>${esc(v)}</p></li>`,
-                      )
-                      .join("")}</ol>`
-                  : c.summary
-                    ? `<p>${esc(c.summary)}</p>`
-                    : ""
-              }${sources(c.sources)}${
-                c.affected_tickers.length
-                  ? `<div class="ticker-links">${c.affected_tickers
-                      .filter((s) =>
-                        config.watchlist.some((w) => w.symbol === s),
-                      )
-                      .map(
-                        (s) =>
-                          `<button type="button" class="chip" data-symbol="${esc(s)}">${esc(s)} →</button>`,
-                      )
-                      .join("")}</div>`
-                  : ""
-              }</article>`,
-          )
-          .join("")}</div></section>`
-      : ""
-  }
-  <aside>${heading("02", "다가오는 일정")}<ol class="timeline">${briefing.upcoming_events.map((e) => `<li><time datetime="${esc(e.date)}">${esc(e.date_precision === "time" ? datetime(e.date) : e.date + (e.end_date ? " ~ " + e.end_date.slice(5) : "") + " · " + ({ "America/New_York": "미 동부 현지일", "Asia/Seoul": "한국 현지일", UTC: "UTC 기준일" }[e.time_zone] || e.time_zone))}</time><h3>${esc(e.title)}</h3>${e.note ? `<p>${esc(e.note)}</p>` : ""}${link(e.url, e.source || "공식 일정")}</li>`).join("")}</ol><div class="calendar-links">${link("https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "연준 일정")} ${link("https://www.bls.gov/schedule/", "미국 경제지표 일정")}</div></aside></div>`;
-}
-const feedLimits = new Map();
-const feedClusters = (domains) =>
-  clusterSignals(
-    items.filter((i) => Date.now() - (i.published || 0) <= 7 * 86400e3),
-  ).filter(
-    (c) =>
-      (c.domains || [c.domain]).some((d) => domains.includes(d)) &&
-      (route.view !== "current" ||
-        !route.params.get("scope") ||
-        route.params.get("scope") === "all" ||
-        ["both", route.params.get("scope")].includes(
-          classifyScope(c.representative.title),
-        )),
-  );
-const newsCard = (c) =>
-  `<article class="news-item"><div class="card-meta"><span class="badge">${esc(c.domain)}</span><span>${esc(c.representative.source)} · ${datetime(c.representative.published)}</span></div><h3>${link(c.representative.url, c.representative.title)}</h3>${c.related.length ? `<details class="related-news"><summary>+${c.related.length}건 관련 기사</summary><ul>${c.related.map((r) => `<li>${link(r.url, r.title)}<small>${esc(r.source)} · ${datetime(r.published)}</small></li>`).join("")}</ul></details>` : ""}</article>`;
-function newsFeed(domains) {
-  const key = domains.join("|"),
-    clusters = feedClusters(domains),
-    limit = feedLimits.get(key) || 20;
-  return `<div class="feed-container" data-feed="${esc(key)}"><p class="feed-count">${clusters.length}개 이슈 · ${clusters.reduce((s, c) => s + c.item_ids.length, 0)}건의 기사</p><div class="news-feed">${clusters.slice(0, limit).map(newsCard).join("") || empty("이 조건에 해당하는 기사가 없습니다.")}</div>${clusters.length > limit ? `<button type="button" class="load-more" data-more-news="${esc(key)}">더보기 (+${Math.min(20, clusters.length - limit)}건)</button>` : ""}</div>`;
-}
-function showMoreNews(button) {
-  const key = button.dataset.moreNews,
-    clusters = feedClusters(key.split("|")),
-    start = feedLimits.get(key) || 20,
-    end = start + 20;
-  const feed = button.closest(".feed-container").querySelector(".news-feed");
-  feed.insertAdjacentHTML(
-    "beforeend",
-    clusters.slice(start, end).map(newsCard).join(""),
-  );
-  feedLimits.set(key, end);
-  if (end < clusters.length)
-    button.textContent = `더보기 (+${Math.min(20, clusters.length - end)}건)`;
-  else {
-    feed.children[start]?.querySelector("a")?.focus({ preventScroll: true });
-    button.remove();
-  }
-  $("#app-status").textContent =
-    `이슈 ${Math.min(end, clusters.length)}개를 표시합니다.`;
-}
-function renderCurrent() {
-  const domain = ["macro", "policy"].includes(route.params.get("domain"))
-    ? route.params.get("domain")
-    : "all";
-  const actor = route.params.get("actor") || "",
-    statements = briefing.statements.filter((s) => !actor || s.actor === actor);
-  const stages = {
-    statement: "발언",
-    proposed: "발의",
-    passed: "통과",
-    implemented: "시행",
-  };
-  return `${room.currentDesk()}
-  ${briefing.policy_issues.length ? `<section>${heading("01", "핵심 정책·이슈 트래커")}<div class="policy-tags">${briefing.policy_issues.map((p, i) => `<button type="button" class="chip" data-policy="policy-${i}">${esc(p.label)}${stages[p.stage] ? ` <span>${stages[p.stage]}</span>` : ""}</button>`).join("")}</div><div class="policy-grid">${briefing.policy_issues.map((p, i) => `<article id="policy-${i}" class="policy-card" tabindex="-1"><div class="card-meta">${stages[p.stage] ? `<span class="badge">${stages[p.stage]}</span>` : ""}${provenance(p.analysis_kind)}</div><h3>${esc(p.label)}</h3><p>${room.rich(p.summary)}</p>${p.beneficiaries.length || p.adversely_affected.length ? `<dl class="industry-effects">${p.beneficiaries.length ? `<div><dt>수혜 가능</dt><dd>${esc(p.beneficiaries.join(" · "))}</dd></div>` : ""}${p.adversely_affected.length ? `<div><dt>부담 가능</dt><dd>${esc(p.adversely_affected.join(" · "))}</dd></div>` : ""}</dl>` : ""}${sources(p.sources)}</article>`).join("")}</div></section>` : ""}
-  ${briefing.statements.length ? `<section>${heading("02", "주요 인물·기관 발언", "", `<label class="select-label">발언 주체 <select id="actor-filter" data-filter="actor"><option value="">전체</option>${[...new Set(briefing.statements.map((s) => s.actor))].map((a) => `<option value="${esc(a)}" ${actor === a ? "selected" : ""}>${esc(a)}</option>`).join("")}</select></label>`)}<div class="statement-grid">${statements.map((s) => `<article class="statement-card"><div class="card-meta"><strong>${esc(s.actor)}</strong>${provenance(s.analysis_kind)}</div><h3>${esc(s.statement)}</h3>${s.interpretation ? `<p class="interpretation"><span>시장 해석</span>${room.rich(s.interpretation)}</p>` : ""}${sources(s.sources)}</article>`).join("")}</div></section>` : ""}
-  <section>${heading("03", "시사·거시 시그널")}<div class="segmented" aria-label="기사 영역">${[
-    ["all", "전체"],
-    ["macro", "거시"],
-    ["policy", "정치·정책"],
-  ]
-    .map(
-      ([id, label]) =>
-        `<button type="button" id="filter-${id}" data-news-domain="${id}" aria-pressed="${domain === id}">${label}</button>`,
-    )
-    .join(
-      "",
-    )}</div>${newsFeed(domain === "macro" ? ["거시"] : domain === "policy" ? ["정치·정책"] : ["거시", "정치·정책"])}</section>`;
-}
-const price = (q, value = q?.price) =>
-  number(value) === null
-    ? "—"
-    : q?.currency === "KRW"
-      ? fmt(value, 0) + "원"
-      : fmt(value) + (q?.currency ? " " + esc(q.currency) : "");
-function stockDetail(symbol) {
-  const w = config.watchlist.find((w) => w.symbol === symbol);
-  if (!w) return "";
-  const q = quotes.get(symbol),
-    driver = stockInsight(symbol),
-    filings = filingsFor(symbol);
-  const news = relatedItems(items, w)
-    .filter((i) => i.kind !== "filing")
-    .slice(0, 4);
-  const badge = {
-    positive: "호재",
-    negative: "악재",
-    mixed: "혼재",
-    neutral: "중립",
-    unknown: "판단 보류",
-  };
-  return `<section id="stock-detail" class="stock-detail" tabindex="-1" aria-label="${esc(w.label)} 상세"><div class="detail-heading"><div><p class="eyebrow">${esc(symbol)} · 기업 상세</p><h3>${esc(w.label)}</h3></div><button type="button" class="text-button" data-close-stock>닫기 ×</button></div><div class="detail-columns"><div><div class="detail-price">${price(q)} <span class="${direction(q?.changePct)}">${change(q?.changePct)}</span></div><p class="muted small">${esc(quoteNote(q))}</p>${spark(q, true)}${number(q?.fiftyTwoWeekHigh) !== null ? `<p class="small">52주 고가 ${price(q, q.fiftyTwoWeekHigh)} · 고점 대비 ${fmt(q.drawdownPct)}%</p>` : ""}${driver?.summary && driver.driver_tag ? `<h4>가격 움직임의 단서 ${provenance(driver.analysis_kind)}</h4><p>${room.rich(driver.summary)}</p>${sources(driver.sources)}` : ""}${news.length ? `<h4>관련 뉴스</h4><ul class="compact-list">${news.map((n) => `<li>${link(n.url, n.title)}</li>`).join("")}</ul>` : ""}</div><div><h4 class="first-heading">공시 한 줄 브리핑 <span class="muted">${filings.length}건</span></h4><div class="filing-list">${
-    filings
-      .map((f) => {
-        const a = filingSummary(f.id);
-        return `<article><div class="card-meta"><span>${esc(f.source)} · ${datetime(f.published)}</span>${a?.analysis_kind === "gemini" && a?.sentiment !== "unknown" ? `<span class="badge sentiment-${esc(a.sentiment)}">${badge[a.sentiment]}</span>` : ""}</div><p>${esc(a?.summary || f.title)}</p><div class="filing-footer">${provenance(a?.analysis_kind)}${link(f.url, "공시 원문")}</div></article>`;
-      })
-      .join("") || empty("표시할 최근 공시가 없습니다.")
-  }</div></div></div></section>`;
-}
-function renderStocks() {
-  const selected = route.params.get("symbol");
-  const showDrawdown = config.watchlist.some(
-    (w) => number(quotes.get(w.symbol)?.drawdownPct) !== null,
-  );
-  return `${room.marketDesk()}<details class="watchlist-drawer" ${selected ? "open" : ""}><summary>관심 종목 · 개별 기업 들여다보기 <span>${config.watchlist.length}개 기업</span></summary>
-  <section>${heading("01", "관심 종목 히트맵", "최근 거래 기준 · 채도는 등락폭", `<span class="heat-legend"><span class="down">▼ 하락</span> · 보합 · <span class="up">▲ 상승</span></span>`)}<div class="heatmap">${
-    config.watchlist
-      .map((w) => {
-        const q = quotes.get(w.symbol),
-          v = q?.changePct,
-          valid = number(v) !== null,
-          alpha = valid ? 0.07 + (Math.min(Math.abs(v), 10) / 10) * 0.65 : 0;
-        return `<button type="button" class="heat-tile ${direction(v)}" style="--heat:${valid && v !== 0 ? `rgba(${v > 0 ? "213,94,0" : "0,114,178"},${alpha.toFixed(3)})` : "var(--bg)"}" data-symbol="${esc(w.symbol)}" aria-pressed="${selected === w.symbol}" aria-label="${esc(w.label)} ${change(v)} 상세 보기"><span>${esc(w.symbol)}</span><strong>${esc(w.label)}</strong><b>${change(v)}</b>${q?.stale ? "<small>보관 시세</small>" : ""}</button>`;
-      })
-      .join("") || empty("등록된 관심 종목이 없습니다.")
-  }</div></section>
-  <section>${heading("02", "관심 종목", "기업명을 누르면 원인 단서·공시·차트를 펼칩니다.")}<div class="stock-table-wrap"><table class="stock-table"><caption class="sr-only">종목별 시세, 변동 원인 단서, 52주 고점 대비 낙폭과 공시</caption><thead><tr><th scope="col">기업 / 티커</th><th scope="col" class="num">최근 가격 / 1개월</th><th scope="col" class="num">전일 대비</th><th scope="col">원인 단서</th>${showDrawdown ? `<th scope="col" class="num">52주 고점 대비</th>` : ""}<th scope="col">공시</th></tr></thead><tbody>${config.watchlist
-    .map((w) => {
-      const q = quotes.get(w.symbol),
-        d = stockInsight(w.symbol);
-      return `<tr data-row-symbol="${esc(w.symbol)}" class="${selected === w.symbol ? "selected" : ""}"><td class="company-cell" data-label="기업"><button type="button" class="company-link" data-symbol="${esc(w.symbol)}" aria-expanded="${selected === w.symbol}" ${selected ? 'aria-controls="stock-detail"' : ""}><strong>${esc(w.label)}</strong><small>${esc(w.symbol)}</small></button></td><td class="num" data-label="최근 가격 / 1개월">${price(q)}${spark(q)}</td><td class="num ${direction(q?.changePct)}" data-label="전일 대비">${change(q?.changePct)}</td><td data-label="원인 단서">${d?.driver_tag ? `<span class="badge">${esc(d.driver_tag)}</span>` : "—"}</td>${showDrawdown ? `<td class="num" data-label="52주 고점 대비">${q?.drawdownPct === null || !q ? "—" : fmt(q.drawdownPct) + "%"}</td>` : ""}<td data-label="공시">${filingsFor(w.symbol).length}건 ${q?.stale ? '<small class="stale-label">보관 시세</small>' : ""}</td></tr>`;
-    })
-    .join(
-      "",
-    )}</tbody></table></div>${showDrawdown ? `<p class="table-note">52주 고점 대비 = (최근 가격 ÷ 52주 고가 − 1) × 100</p>` : ""}${stockDetail(selected)}</section>
-  </details><section>${heading("03", "기업·주가 시그널", "기업·주가 기사만 모아 동일 이슈를 묶었습니다.")}${newsFeed(["기업·주가"])}</section>`;
-}
-const companyButton = (c, detailed = false) => {
-  const q = config.watchlist.some((w) => w.symbol === c.ticker)
-    ? quotes.get(c.ticker)
-    : null;
-  return `<button type="button" class="company-node ${detailed ? "company-node-wide" : ""}" data-company="${esc(c.id)}" aria-haspopup="dialog"><span><strong>${esc(c.name)}</strong><small>${esc(c.ticker)}</small></span>${detailed ? `<p>${esc(c.position)}</p>` : ""}${number(q?.changePct) !== null ? `<span class="company-change ${direction(q.changePct)}" title="${esc(quoteNote(q))}">${change(q.changePct)}</span>` : `<span aria-hidden="true">↗</span>`}</button>`;
-};
-function renderWiki() {
-  const category =
-    categories.find((c) => c.id === route.params.get("category")) ||
-    categories[0];
-  const section = ["companies", "terms", "study"].includes(
-    route.params.get("section"),
-  )
-    ? route.params.get("section")
-    : "supply-chain";
-  if (!category) return empty("지식 데이터를 불러오지 못했습니다.");
-  const stages = array(category.stages),
-    companies = array(category.companies);
-  return `<div class="wiki-categories segmented" role="tablist" aria-label="지식 분야">${categories.map((c) => `<button id="wiki-category-${esc(c.id)}" role="tab" type="button" aria-selected="${c === category}" tabindex="${c === category ? 0 : -1}" aria-controls="wiki-content" data-wiki-category="${esc(c.id)}">${esc(c.label)}</button>`).join("")}</div><div id="wiki-content" role="tabpanel" aria-labelledby="wiki-category-${esc(category.id)}"><p class="learning-intro">${esc(category.description)}</p><div class="wiki-sections" role="tablist" aria-label="지식 섹션">${[
-    ["supply-chain", "공급망 구조"],
-    ["companies", "주요 기업"],
-    ["terms", "용어·지표"],
-    ["study", "학습 확인"],
-  ]
-    .map(
-      ([id, label]) =>
-        `<button id="wiki-section-${id}" type="button" role="tab" aria-controls="wiki-section-content" aria-selected="${id === section}" tabindex="${id === section ? 0 : -1}" data-wiki-section="${id}">${label}</button>`,
-    )
-    .join(
-      "",
-    )}</div><div id="wiki-section-content" role="tabpanel" aria-labelledby="wiki-section-${section}">${
-    section === "supply-chain"
-      ? `<ol class="supply-chain conventional-flow">${stages
-          .map(
-            (st, i) =>
-              `<li class="supply-stage"><div class="stage-head"><span class="stage-number">0${i + 1}</span><h3>${esc(st.name)}</h3><p>${esc(st.subtitle)}</p>${room.help("stage:" + category.id + ":" + st.id, "이 단계 알아보기")}</div><div class="company-nodes">${companies
-                .filter((c) => c.stage === st.id)
-                .map((c) => companyButton(c))
-                .join(
-                  "",
-                )}</div><div class="stage-output">${esc(st.output)}</div></li>`,
-          )
-          .join(
-            "",
-          )}</ol><p class="flow-note">${esc(category.flow_note)}</p><div class="study-prompt"><span>흐름을 이해했다면 내 말로 설명해 보세요.</span><button type="button" class="text-button" data-wiki-section="study">학습 확인 →</button></div>`
-      : section === "companies"
-        ? `<div class="company-directory">${stages
-            .map(
-              (st) =>
-                `<section><h3>${esc(st.name)}</h3><div>${companies
-                  .filter((c) => c.stage === st.id)
-                  .map((c) => companyButton(c, true))
-                  .join("")}</div></section>`,
-            )
-            .join("")}</div>`
-        : section === "study"
-          ? room.study(category)
-          : `<dl class="term-grid">${array(category.terms)
-              .map(
-                (t, i) =>
-                  `<div><dt><button type="button" class="inline-term" data-explain="${esc(category.id)}-${i}">${esc(t.term)}</button></dt><dd>${esc(t.definition)}<p><span>읽는 포인트</span>${esc(t.watch)}</p></dd></div>`,
-              )
-              .join("")}</dl>`
-  }</div><div class="wiki-source-note"><p>자료 검토 ${esc(rawWiki.reviewed_at)} · 주요 역할을 기준으로 분류 · 장단점은 사업 구조에 대한 해석</p>${sources(category.sources)}</div></div>`;
-}
-function showCompany(id, opener) {
-  const companies = categories.flatMap((c) => array(c.companies));
-  const c = companies.find((c) => c?.id === id);
-  if (!c) return;
-  const q = config.watchlist.some((w) => w.symbol === c.ticker)
-    ? quotes.get(c.ticker)
-    : null;
-  const cap =
-    c.market_cap && typeof c.market_cap === "object" ? c.market_cap : {};
-  dialogOpener = opener;
-  $("#company-content").innerHTML =
-    `<p class="eyebrow">${esc(c.flag)} ${esc(c.country)} · ${esc(c.ticker)}</p><h2 id="company-title">${esc(c.name)}</h2><p class="company-position">${esc(c.position)}</p><p>${esc(c.business)}</p>${q ? `<div class="live-quote"><span>관심 종목 연동</span><strong class="${direction(q.changePct)}">${change(q.changePct)}</strong><small>${esc(quoteNote(q))}</small></div>` : ""}${cap.label ? `<dl class="cap-info"><dt>시가총액 · 참고 규모</dt><dd>${esc(cap.label)}<small>${esc(cap.as_of)} 기준</small></dd></dl><p class="small muted">${esc(cap.note)}</p>` : ""}<div class="company-pros-cons"><section><h3>핵심 경쟁력</h3><ul>${array(
-      c.strengths,
-    )
-      .slice(0, 2)
-      .map((s) => `<li>${esc(s)}</li>`)
-      .join("")}</ul></section><section><h3>리스크 요인</h3><ul>${array(c.risks)
-      .slice(0, 2)
-      .map((s) => `<li>${esc(s)}</li>`)
-      .join("")}</ul></section></div><div class="company-sources">${array(
-      c.sources,
-    )
-      .filter(Boolean)
-      .map((s) => link(s.url, s.label))
-      .join(" ")} ${cap.url ? link(cap.url, "시가총액 출처") : ""}</div>`;
-  $("#company-popover").showModal();
-}
-function closeCompany() {
-  $("#company-popover").close();
-  if (dialogOpener?.isConnected) dialogOpener.focus();
-}
-function render() {
-  const focusId = document.activeElement?.id;
-  route = readRoute();
-  if ($("#explanation-dialog").open) closeExplanation();
-  if ($("#company-popover").open) closeCompany();
-  for (const view of tabs) {
-    const active = view === route.view;
-    const btn = $(`#tab-${view}`);
-    btn.setAttribute("aria-selected", String(active));
-    btn.tabIndex = active ? 0 : -1;
-    $(`#panel-${view}`).hidden = !active;
-  }
-  const renderers = {
-    overview: renderOverview,
-    current: renderCurrent,
-    stocks: renderStocks,
-    wiki: renderWiki,
-  };
-  $(`#panel-${route.view}`).innerHTML = renderers[route.view]();
-  if (focusId && document.getElementById(focusId))
-    document.getElementById(focusId).focus({ preventScroll: true });
-  if (lastView && lastView !== route.view)
-    window.scrollTo({ top: 0, behavior: "instant" });
-  document.title = `${{ overview: "종합", current: "시사", stocks: "주식", wiki: "인사이트 위키" }[route.view]} | 시장·정책 교차 브리핑`;
-  $("#app-status").textContent =
-    `${{ overview: "종합", current: "시사", stocks: "주식", wiki: "인사이트 위키" }[route.view]} 화면이 표시되었습니다.`;
-  const selected = route.params.get("symbol");
-  if (
-    route.view === "stocks" &&
-    selected &&
-    (selected !== lastSymbol || lastView !== "stocks")
-  ) {
-    const detail = $("#stock-detail");
-    if (detail) {
-      detail.focus({ preventScroll: true });
-      detail.scrollIntoView({ block: "start", behavior: "instant" });
+  renderEdition();
+  ["today", "trader", "aide", "professor", "glossary"].forEach((v) => {
+    try {
+      $(`#view-${v}`).innerHTML = RENDER[v]();
+    } catch (e) {
+      console.error(v, e);
+      $(`#view-${v}`).innerHTML = `<p class="empty">이 화면을 그리는 중 문제가 생겼습니다. 새로고침해 주세요.</p>`;
     }
-  }
-  if (
-    route.view === "stocks" &&
-    !selected &&
-    lastSymbol &&
-    lastView === "stocks"
-  )
-    [...document.querySelectorAll(".company-link")]
-      .find((b) => b.dataset.symbol === lastSymbol)
-      ?.focus();
-  lastSymbol = selected;
-  lastView = route.view;
+  });
+  route();
+  $("#status").textContent = "자료를 모두 불러왔습니다.";
 }
+
+/* ── 숫자 표시 ─────────────────────────── */
+function unitOf(sym) {
+  const d = state.data.defs.get(sym);
+  const q = state.data.quotes.get(sym);
+  return d?.unit || (q?.currency === "KRW" ? "원" : q?.currency === "USD" ? "$" : "");
+}
+function price(sym) {
+  const q = state.data.quotes.get(sym);
+  if (!q || q.price === null) return "—";
+  const u = unitOf(sym);
+  const digits = u === "%" ? 3 : u === "원" && q.price > 5000 ? 0 : 2;
+  return q.price.toLocaleString("ko-KR", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+}
+function changeOf(sym) {
+  const q = state.data.quotes.get(sym);
+  if (!q) return { v: null, html: "—" };
+  if (unitOf(sym) === "%") {
+    const bp = periodChange(q, "day", "%");
+    return bp === null ? { v: null, html: "—" } : { v: bp, html: `${arrow(bp)}${bp > 0 ? "+" : ""}${bp.toFixed(1)}bp` };
+  }
+  const v = q.changePct;
+  return v === null ? { v: null, html: "—" } : { v, html: `${arrow(v)}${v > 0 ? "+" : ""}${v.toFixed(2)}%` };
+}
+const chg = (sym) => {
+  const c = changeOf(sym);
+  return `<span class="num ${dir(c.v)}">${c.html}</span>`;
+};
+const label = (sym) => state.data.defs.get(sym)?.label || state.data.quotes.get(sym)?.label || sym;
+const dd = (sym) => {
+  const v = state.data.quotes.get(sym)?.drawdownPct;
+  return number(v) === null ? "—" : `${v.toFixed(1)}%`;
+};
+
+/* ── 문장 속 용어 자동 연결 ─────────────── */
+function rich(value) {
+  const terms = state.data.glossary.filter((g) => g.term && g.term.length > 1 && !g.term.includes(" · ")).sort((a, b) => b.term.length - a.term.length);
+  const raw = String(value || "");
+  if (!terms.length) return esc(raw);
+  const re = new RegExp(terms.map((g) => g.term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "g");
+  const used = new Set();
+  let out = "", at = 0;
+  for (const mm of raw.matchAll(re)) {
+    const t = terms.find((g) => g.term === mm[0]);
+    out += esc(raw.slice(at, mm.index));
+    out += used.has(t.id) ? esc(mm[0]) : X(`term:${t.id}`, mm[0]);
+    used.add(t.id);
+    at = mm.index + mm[0].length;
+  }
+  return out + esc(raw.slice(at));
+}
+function factLinks(ids) {
+  const fs = array(ids).map((id) => state.data.facts.get(id)).filter(Boolean);
+  if (!fs.length) return "";
+  return `<p class="src">근거 ${fs.map((f) => link(f.url, f.source || f.id)).join(" · ")}</p>`;
+}
+
+/* ── 머리말 ─────────────────────────── */
+function renderEdition() {
+  const { m, roles } = state.data;
+  const now = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "short" }).format(new Date());
+  $("#edition").innerHTML = `<b>${esc(now)}</b><br>시세 수집 ${esc(KST(m.updatedAt))} · 편집 기준 ${esc(roles.reviewed_at || "—")}`;
+}
+
+/* ── 오늘 ─────────────────────────── */
+const WHO = [
+  ["politician", "정치인"],
+  ["professor", "교수"],
+  ["economist", "경제인"],
+  ["trader", "트레이더"],
+];
+function renderToday() {
+  const { briefing, desk, cfg, roles } = state.data;
+  const regime = briefing.market_regime || {};
+  const today = roles.today || {};
+  const kpis = array(cfg.indices).slice(0, 5);
+  const latest = Math.max(...kpis.map((k) => state.data.quotes.get(k.symbol)?.marketTime || 0));
+  return `
+  <div class="today-top">
+    <div class="regime">
+      <p class="kicker">${X("regime", "오늘의 장세 한 문장")}</p>
+      <h2>${esc(today.headline || regime.label || "시장 자료를 확인하고 있습니다")}</h2>
+      <p>${rich(today.summary || regime.summary || "")}</p>
+    </div>
+    <div>
+      <p class="kicker">${X("kpi", "핵심 숫자 5개")} · ${X("change", "전일 대비")}</p>
+      <ul class="kpis">${kpis
+        .map((k) => `<li>${X(`sym:${k.symbol}`, k.label)}<span class="num">${price(k.symbol)}<small class="muted"> ${esc(k.unit === "pt" ? "" : k.unit)}</small></span><span class="chg">${chg(k.symbol)}</span></li>`)
+        .join("")}</ul>
+      <p class="kpis-note">${X("market_time", "기준 시각")} 최근 거래 ${esc(KST(latest))} · 거래소마다 시간이 다릅니다</p>
+    </div>
+  </div>
+  <div class="today-grid">
+    <section aria-labelledby="topics-h">
+      <div class="section-head"><h2 id="topics-h">${X("topics", "오늘 꺼낼 화두 10개")}</h2><p>제목을 누르면 펼쳐집니다</p></div>
+      <ol class="topics">${desk.topics.map((t, i) => topicHTML(t, i)).join("")}</ol>
+    </section>
+    <aside class="rail" aria-label="대화 도구">
+      <div>
+        <h3>${X("counterpart", "누구와 이야기하나요")}</h3>
+        <div class="seg counterparts" role="group" aria-label="대화 상대">${WHO.map(([id, l]) => `<button type="button" data-who="${id}" aria-pressed="false">${l}</button>`).join("")}</div>
+        <p class="src" style="margin-top:8px">고르면 각 화두에 그 사람에게 꺼낼 첫마디가 표시됩니다.</p>
+      </div>
+      <div>
+        <h3>${X("catalysts", "다가오는 일정")}</h3>${calendarHTML()}
+      </div>
+      <div>
+        <h3>${X("headline", "이번 주 정치·정책 3줄")}</h3>
+        <ol class="small" style="padding-left:1.1em;margin:0">${array(roles.aide?.headline).map((h) => `<li style="padding:3px 0">${rich(h.text)}</li>`).join("")}</ol>
+      </div>
+    </aside>
+  </div>`;
+}
+function topicHTML(t, i) {
+  const counter = t.counterparts || {};
+  const facts = array(t.facts);
+  return `<li><details class="topic" data-topic="${esc(t.id)}">
+    <summary><span class="idx">${String(i + 1).padStart(2, "0")}</span><span><h3>${esc(t.title)}</h3><p class="teaser">${esc(String(t.plain || "").split(/(?<=다\.)\s/)[0])}</p></span><span class="plus" aria-hidden="true">+</span></summary>
+    <div class="topic-body">
+      <div>
+        <h4>${X("why_today", "왜 오늘인가")}</h4><p>${rich(t.why_today || "")}</p>
+        ${t.today_note ? `<div class="note-today"><h4>${X("today_note", "오늘 새로 들어온 소식")}</h4><p>${rich(t.today_note)}</p></div>` : ""}
+        <h4>쉽게 말하면 ${t.term ? `· ${X(t.term_plain ? `topicterm:${t.id}` : `termname:${t.term}`, t.term)}` : ""}</h4><p>${rich(t.plain)}</p>
+        <h4>${X("think_about", "대화 전에 생각할 것")}</h4><ul>${array(t.think_about).map((v) => `<li>${rich(v)}</li>`).join("")}</ul>
+        ${facts.length ? `<h4>${X("evidence", "오늘 들어온 근거")}</h4><ul class="facts">${facts
+          .map((f) => {
+            const s = array(t.sources).find((x) => x.id === f.source_id);
+            return `<li><small>${esc(f.type)}${s?.published ? " · " + esc(KST(s.published)) : ""}</small>${link(s?.url, f.text)}</li>`;
+          })
+          .join("")}</ul>` : ""}
+        ${factLinks(t.fact_ids)}
+      </div>
+      <div>
+        <h4>${X("judgment", "내 판단")}</h4><p>${rich(t.judgment)}</p>
+        <h4>${X("action", "오늘 할 일")}</h4><p>${rich(t.action)}</p>
+        <div class="ask"><h4>${X("conversation_question", "이렇게 물어보기")}</h4><p class="say">${esc(t.conversation_question)}</p></div>
+        ${Object.keys(counter).length ? `<h4>${X("counterpart", "상대별 첫마디")}</h4><ul class="openers">${WHO.filter(([id]) => counter[id]).map(([id, l]) => `<li data-who-line="${id}"><b>${l}</b><span>${esc(counter[id])}</span></li>`).join("")}</ul>` : ""}
+        <h4>${X("change_mind", "생각을 바꿀 신호")}</h4><p>${rich(t.change_mind)}</p>
+      </div>
+    </div>
+  </details></li>`;
+}
+function calendarHTML() {
+  const { events, roles } = state.data;
+  const notes = new Map(array(roles.trader?.events).map((e) => [e.id, e]));
+  if (!events.length) return `<p class="empty">확인된 예정 일정이 없습니다.</p>`;
+  const now = Date.now();
+  return `<ul class="cal">${events
+    .slice(0, 5)
+    .map((e) => {
+      const days = Math.ceil((timestamp(e.date) - now) / 864e5);
+      const n = notes.get(e.id);
+      return `<li><span class="dday">${days <= 0 ? "D-day" : "D-" + days}</span><div><p>${link(e.url, e.title)}</p><small>${esc(e.display_date || (/T\d/.test(e.date) ? KST(e.date) + " (한국 시간)" : e.date + (e.time_zone === "America/New_York" ? " (미 동부)" : "")))}</small>${n ? `<p class="muted" style="margin-top:4px">${esc(n.plain)}</p>` : ""}</div></li>`;
+    })
+    .join("")}</ul>`;
+}
+
+/* ── 트레이더 ─────────────────────────── */
+const GROUPS = [
+  ["group-equities", "주식", ["^GSPC", "^IXIC", "^DJI", "^KS11", "^KQ11"]],
+  ["group-rates", "금리", ["^IRX", "^FVX", "^TNX", "^TYX"]],
+  ["group-fx", "환율 · 달러", ["DX-Y.NYB", "KRW=X"]],
+  ["group-commodities", "원자재", ["CL=F", "GC=F", "HG=F"]],
+  ["group-risk", "변동성", ["^VIX"]],
+];
+function renderTrader() {
+  const { roles, quotes } = state.data;
+  const tr = roles.trader || {};
+  const vix = quotes.get("^VIX")?.price;
+  const level = vix === undefined || vix === null ? 0 : vix < 15 ? 1 : vix < 20 ? 2 : vix < 30 ? 3 : 4;
+  return `
+  <div class="desk-top">
+    <section>
+      <p class="kicker">${X("view-trader", "트레이더 화면")} · 지수 → 금리 → 달러 → 원자재 → 변동성 순서로 읽습니다</p>
+      <p class="lede" style="margin:8px 0 20px">${rich(tr.intro || "")}</p>
+      <div class="section-head"><h2>${X("today_read", "오늘 시장 읽기")}</h2></div>
+      <ol class="read-list">${array(tr.today_read).map((r) => `<li><div>${rich(r.text)}${factLinks(r.fact_ids)}</div></li>`).join("")}</ol>
+    </section>
+    <aside>
+      <div class="vix">
+        <p class="kicker">${X("sym:^VIX", "VIX 공포 지수")}</p>
+        <p class="big">${price("^VIX")}</p>
+        <p>${chg("^VIX")}</p>
+        <div class="meter" aria-hidden="true">${[1, 2, 3, 4].map((n) => `<span class="${n <= level ? "on" : ""}"></span>`).join("")}</div>
+        <div class="meter-labels"><span>평온</span><span>보통</span><span>불안</span><span>공포</span></div>
+        <p class="src" style="margin-top:8px">15 미만 평온 · 20 이상 불안 · 30 이상 공포로 흔히 나눕니다.</p>
+      </div>
+      <div style="margin-top:32px"><h3 class="small" style="font-weight:600;margin-bottom:8px">${X("catalysts", "다가오는 일정")}</h3>${calendarHTML()}</div>
+    </aside>
+  </div>
+
+  <section class="section" aria-labelledby="cross-h">
+    <div class="section-head"><h2 id="cross-h">${X("cross_asset", "자산별 모니터")}</h2><p>행을 누르면 그 지표를 읽는 법이 나옵니다</p></div>
+    <div class="table-wrap"><table class="stack-sm">${heads([["지표"], ["현재", "r"], ["전일 대비", "r"], [X("drawdown", "52주 고점 대비"), "r"], ["최근 거래", "r"]])}<tbody>${GROUPS.map(
+      ([key, name, syms]) =>
+        `<tr class="group"><td colspan="5">${X(key, name)}</td></tr>` +
+        syms
+          .filter((s) => quotes.has(s))
+          .map((s) => `<tr><td>${X(`sym:${s}`, label(s))} <small class="muted">${esc(unitOf(s) === "pt" ? "" : unitOf(s))}</small></td><td class="r num">${price(s)}</td><td class="r">${chg(s)}</td><td class="r num">${dd(s)}</td><td class="r num small muted">${esc(KST(quotes.get(s).marketTime))}</td></tr>`)
+          .join(""),
+    ).join("")}</tbody></table></div>
+  </section>
+
+  <section class="section" aria-labelledby="curve-h">
+    <div class="section-head"><h2 id="curve-h">${X("curve", "미국 금리 곡선")}</h2><p>만기가 길수록 금리가 높은 것이 보통입니다</p></div>
+    ${curveHTML()}
+  </section>
+
+  <section class="section cols-2">
+    <div>
+      <div class="section-head"><h2>${X("ai_checklist", "AI 투자 점검표")}</h2></div>
+      ${array(tr.ai_checklist).map((c) => `<div class="check"><div><b>${esc(c.item)}</b><span class="muted">${rich(c.why)}</span></div><div><span class="tag up">좋은 신호</span>${rich(c.good_sign)}</div><div><span class="tag down">나쁜 신호</span>${rich(c.bad_sign)}</div></div>`).join("")}
+    </div>
+    <div>
+      <div class="section-head"><h2>${X("scenarios", "가격 시나리오")}</h2><p>지금 시세가 어느 그림에 맞는지</p></div>
+      ${marketScenarios(state.data.m.quotes.length ? { quotes: state.data.m.quotes } : {})
+        .map((s) => `<div class="scn"><span class="state">${s.observed ? `<span class="pill mark">지금 해당</span>` : s.complete ? `<span class="pill">해당 없음</span>` : `<span class="pill">자료 부족</span>`}</span><div><b>${esc(s.title)}</b><p class="small">${rich(s.plain)}</p><p class="small muted">${rich(s.action)}</p></div></div>`)
+        .join("")}
+      <div class="section-head" style="margin-top:32px"><h2>${X("habits", "점검 습관")}</h2></div>
+      <ul class="rule-list">${array(tr.habits).map((h) => `<li class="small">${rich(h)}</li>`).join("")}</ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="basket-h">
+    <div class="section-head"><h2 id="basket-h">${X("basket", "AI·반도체 바구니")}</h2><p>개별 종목은 지수 다음에 확인합니다</p></div>
+    <div class="table-wrap"><table class="stack-sm">${heads([["종목"], ["현재", "r"], ["전일 대비", "r"], [X("drawdown", "52주 고점 대비"), "r"]])}<tbody>${array(state.data.cfg.watchlist)
+      .filter((w) => quotes.has(w.symbol))
+      .map((w) => `<tr><td>${esc(w.label)} <small class="muted mono">${esc(w.symbol)}</small></td><td class="r num">${price(w.symbol)}</td><td class="r">${chg(w.symbol)}</td><td class="r num">${dd(w.symbol)}</td></tr>`)
+      .join("")}</tbody></table></div>
+  </section>`;
+}
+function curveHTML() {
+  const pts = [
+    ["^IRX", "3개월", 0.25],
+    ["^FVX", "5년", 5],
+    ["^TNX", "10년", 10],
+    ["^TYX", "30년", 30],
+  ]
+    .map(([s, l, yrs]) => ({ s, l, yrs, v: state.data.quotes.get(s)?.price }))
+    .filter((p) => number(p.v) !== null);
+  if (pts.length < 2) return `<p class="empty">금리 자료가 부족합니다.</p>`;
+  const W = 560, H = 200, P = 36;
+  const xs = (y) => P + (Math.log(y + 1) / Math.log(31)) * (W - P * 2);
+  const lo = Math.min(...pts.map((p) => p.v)) - 0.3, hi = Math.max(...pts.map((p) => p.v)) + 0.3;
+  const ys = (v) => H - P - ((v - lo) / (hi - lo)) * (H - P * 2);
+  const d = pts.map((p, i) => `${i ? "L" : "M"}${xs(p.yrs).toFixed(1)},${ys(p.v).toFixed(1)}`).join(" ");
+  const tnx = state.data.quotes.get("^TNX")?.price, irx = state.data.quotes.get("^IRX")?.price;
+  const spread = number(tnx) !== null && number(irx) !== null ? (tnx - irx) * 100 : null;
+  return `<div class="curve-box"><div class="curve"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="미국 국채 만기별 금리">
+    <line class="axis" x1="${P}" y1="${H - P}" x2="${W - P}" y2="${H - P}"/>
+    ${[lo + 0.3, (lo + hi) / 2, hi - 0.3].map((v) => `<line class="grid" x1="${P}" x2="${W - P}" y1="${ys(v)}" y2="${ys(v)}"/><text x="0" y="${ys(v) + 4}">${v.toFixed(2)}</text>`).join("")}
+    <path class="path" d="${d}"/>
+    ${pts.map((p) => `<circle class="dot" cx="${xs(p.yrs)}" cy="${ys(p.v)}" r="4"/><text x="${xs(p.yrs) - 14}" y="${H - P + 18}">${p.l}</text><text x="${xs(p.yrs) - 16}" y="${ys(p.v) - 10}">${p.v.toFixed(2)}%</text>`).join("")}
+  </svg></div>
+  <div class="spread"><p class="kicker">${X("spread", "10년 − 3개월 금리차")}</p><p class="big ${spread === null ? "" : spread < 0 ? "down" : ""}">${spread === null ? "—" : `${spread > 0 ? "+" : ""}${spread.toFixed(0)}bp`}</p><p class="small muted">${spread === null ? "" : spread < 0 ? "짧은 금리가 더 높은 '역전' 상태입니다. 경기 둔화 신호로 자주 읽힙니다." : "긴 금리가 더 높은 정상 모양입니다. 간격이 넓어지면 장기 물가·재정 걱정이 커졌다는 뜻일 수 있습니다."}</p></div></div>`;
+}
+
+/* ── 비서관 ─────────────────────────── */
+const STAGES = ["발언", "발의", "통과", "시행"];
+const LEVELS = ["평온", "주의", "경계", "위기"];
+function stageBar(stage) {
+  const at = STAGES.indexOf(stage);
+  return `<ol class="stages" aria-label="정책 단계 ${esc(stage)}">${STAGES.map((s, i) => `<li class="${i < at ? "done" : i === at ? "done now" : ""}">${s}</li>`).join("")}</ol>`;
+}
+function renderAide() {
+  const { roles, news } = state.data;
+  const a = roles.aide || {};
+  const track = (rows) =>
+    array(rows)
+      .map(
+        (r) => `<div class="track"><div><h3>${esc(r.title)}</h3><p>${rich(r.plain)}</p><dl><dt>${X("winners_losers", "웃는 쪽")}</dt><dd>${rich(r.winners)}</dd><dt>${X("winners_losers", "우는 쪽")}</dt><dd>${rich(r.losers)}</dd><dt>다음 확인</dt><dd>${rich(r.next_check)}</dd></dl>${factLinks(r.fact_ids)}</div><div>${X("stage", "진행 단계")}${stageBar(r.stage)}</div></div>`,
+      )
+      .join("");
+  const statements = deriveStatements(news).slice(0, 6);
+  const clusters = clusterSignals(news.filter((i) => i.domain === "정치·정책" || i.domain === "거시")).slice(0, 10);
+  return `<article class="brief">
+    <header class="brief-head">
+      <p class="doc">${X("view-aide", "의원실 주간 보고")} · ${esc(a.week || "")} · 작성 기준 ${esc(roles.reviewed_at || "")}</p>
+      <h2>국내외 정치·정책 주간 브리핑</h2>
+      <p class="kicker">${X("headline", "이번 주 핵심 3줄")}</p>
+      <ol class="headline">${array(a.headline).map((h) => `<li>${rich(h.text)}</li>`).join("")}</ol>
+    </header>
+
+    <section class="section"><div class="section-head"><h2>${X("tracker", "국내 정책 트래커")}</h2><p>${X("stage", "발언 → 발의 → 통과 → 시행")}</p></div>${track(a.domestic)}</section>
+    <section class="section"><div class="section-head"><h2>${X("tracker", "국제 정책 트래커")}</h2><p>미국 결정이 한국 산업에 닿는 길</p></div>${track(a.international)}</section>
+
+    <section class="section"><div class="section-head"><h2>${X("geo", "지정학 온도계")}</h2><p>${X("geo-level", "평온 · 주의 · 경계 · 위기")}</p></div>
+      ${array(a.geo)
+        .map((g) => {
+          const lv = LEVELS.indexOf(g.level) + 1;
+          return `<div class="geo-row"><div><h3>${esc(g.name)}</h3><div class="meter" aria-hidden="true">${[1, 2, 3, 4].map((n) => `<span class="${n <= lv ? "on" : ""}"></span>`).join("")}</div><p class="level">${esc(g.level)}</p></div><div><p>${rich(g.why)}</p><p class="small" style="margin-top:6px">${array(g.industries).map((i) => `<span class="pill">${esc(i)}</span>`).join(" ")}</p><p class="small muted" style="margin-top:6px">지켜볼 것 · ${rich(g.watch)}</p>${factLinks(g.fact_ids)}</div></div>`;
+        })
+        .join("")}
+    </section>
+
+    <section class="section"><div class="section-head"><h2>${X("speakers", "발언 해석 보드")}</h2><p>말과 행동, 그 사이를 읽습니다</p></div>
+      ${array(a.speakers).map((s) => `<div class="speaker"><div><h3>${esc(s.name)}</h3><p class="small muted">${esc(s.role)}</p></div><div><p class="said">${rich(s.said)}</p><p class="between">${rich(s.between_lines)}</p>${factLinks(s.fact_ids)}</div></div>`).join("")}
+      ${statements.length ? `<h3 class="small" style="margin:24px 0 4px;font-weight:600">최근 발언 보도 (자동 수집)</h3><ul class="rule-list">${statements.map((s) => `<li class="small"><span class="pill">${esc(s.actor)}</span> ${link(s.sources[0]?.url, s.statement)}</li>`).join("")}</ul>` : ""}
+    </section>
+
+    <section class="section"><div class="section-head"><h2>${X("clusters", "이슈 묶음")}</h2><p>같은 사건 기사를 하나로 묶었습니다 · 자동 수집</p></div>
+      ${clusters.length ? clusters.map((c) => `<details class="cluster"><summary><span>${link(c.representative.url, c.title)}<br><small class="muted">${esc(c.representative.source || "")} · ${esc(KST(c.representative.published))}</small></span><span class="pill">${c.related.length ? "+" + c.related.length + "건" : "단독"}</span></summary>${c.related.length ? `<ul>${c.related.map((r) => `<li>${link(r.url, r.title)} <small class="muted">${esc(r.source || "")}</small></li>`).join("")}</ul>` : ""}</details>`).join("") : `<p class="empty">최근 7일 안의 정책 기사가 없습니다.</p>`}
+    </section>
+
+    <section class="section cols-2">
+      <div><div class="section-head"><h2>${X("questions", "의원께 올릴 질문")}</h2></div><ol style="padding-left:1.2em;margin:0">${array(a.questions).map((q) => `<li style="padding:6px 0;border-bottom:1px solid var(--line)">${rich(q)}</li>`).join("")}</ol></div>
+      <div><div class="section-head"><h2>${X("memo", "보고 메모 원칙")}</h2></div><ul class="rule-list">${array(a.memo).map((q) => `<li class="small">${rich(q)}</li>`).join("")}</ul></div>
+    </section>
+  </article>`;
+}
+
+/* ── 교수 ─────────────────────────── */
+const FIELD_LABEL = { ai: "AI", semiconductors: "반도체", "climate-tech": "기후테크 · 에너지", finance: "금융업" };
+const WIKI_OF = { ai: "ai-infrastructure", semiconductors: "semiconductors", "climate-tech": "climate-tech", finance: "finance" };
+function renderProfessor() {
+  const p = state.data.roles.professor || {};
+  const fields = array(p.fields);
+  return `
+  <p class="kicker">${X("view-professor", "교수 화면")} · 강의 전에 10분 읽는 트렌드 노트</p>
+  <div class="seg field-tabs" role="group" aria-label="분야" style="margin-top:12px">${fields.map((f, i) => `<button type="button" data-field="${esc(f.id)}" aria-pressed="${i === 0}">${esc(FIELD_LABEL[f.id] || f.label || f.id)}</button>`).join("")}</div>
+  ${fields.map((f, i) => fieldHTML(f, i)).join("")}
+  <section class="section" aria-labelledby="korea-h">
+    <div class="section-head"><h2 id="korea-h">${X("portfolio", "대한민국은 무엇으로 먹고사나")}</h2><p>2026년 11월 수출 기준</p></div>
+    <div class="cols-2">
+      <div>
+        <div class="stack" role="img" aria-label="11월 수출 중 반도체 51.8퍼센트"><span style="width:51.8%">반도체 51.8%</span><span style="width:48.2%">그 밖의 모든 품목 48.2%</span></div>
+        <p class="src">${link("https://inews24.com/view/2032347", "산업통상부 11월 수출입 동향 보도")}</p>
+        <p style="margin-top:12px">${rich(p.korea?.summary || "")}</p>
+      </div>
+      <div><h3 class="small" style="font-weight:600;margin-bottom:6px">${X("achilles", "아킬레스건")}</h3><p>${rich(p.korea?.achilles || "")}</p></div>
+    </div>
+  </section>
+  <section class="section"><div class="section-head"><h2>${X("relations", "동맹 · 모호 · 견제")}</h2><p>대한민국 기준</p></div>
+    <div class="cols-3" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">${array(p.relations)
+      .map((r) => `<div class="rel ${r.type === "동맹" ? "ally" : r.type === "견제" ? "rival" : "ambig"}"><p class="kicker">${esc(r.type)}</p><h3>대한민국 ↔ ${esc(r.partner)}</h3><p class="small">${array(r.treaties).map((t) => `<span class="pill">${esc(t)}</span>`).join(" ")}</p><p>${rich(r.cases)}</p><p class="muted">${rich(r.why)}</p></div>`)
+      .join("")}</div>
+  </section>
+  <section class="section"><div class="section-head"><h2>${X("rivals", "핀포인트 라이벌")}</h2></div>
+    <div class="cols-2">${array(p.rivals).map((r) => `<div><h3 class="small" style="font-weight:600">${esc(r.title)}</h3><p class="small muted" style="margin:6px 0">무엇을 비교할까 · ${rich(r.data)}</p><p class="lede" style="font-size:var(--fs-md)">${rich(r.talk)}</p></div>`).join("")}</div>
+  </section>`;
+}
+function fieldHTML(f, i) {
+  const cat = array(state.data.wiki.categories).find((c) => c.id === WIKI_OF[f.id]) || { stages: [], companies: [] };
+  const extra = new Map(array(state.data.roles.professor?.companies).map((c) => [c.name, c]));
+  const bottlenecks = new Map(array(state.data.roles.professor?.bottlenecks?.[f.id]).map((b) => [b.stage, b.why]));
+  return `<section class="field" data-field-panel="${esc(f.id)}" ${i ? "hidden" : ""}>
+    <div class="note">
+      <div>
+        <h3>${X("field", "쉽게 말하면")}</h3><p class="lede">${rich(f.plain)}</p>
+        <h3>지금 무슨 일이</h3><ul class="rule-list">${array(f.now).map((n) => `<li>${rich(n.text)}${factLinks(n.fact_ids)}</li>`).join("")}</ul>
+      </div>
+      <div>
+        <h3>강의에서 짚을 것</h3><p>${rich(f.lecture)}</p>
+        <h3>${X("debate", "토론 질문")}</h3><ol style="padding-left:1.2em;margin:0">${array(f.debate).map((d) => `<li style="padding:4px 0">${rich(d)}</li>`).join("")}</ol>
+      </div>
+    </div>
+    <div class="section"><div class="section-head"><h2>${X("chain", "공급망 지도")}</h2><p>${X("bottleneck", "노란 줄은 병목 구간")} · 기업 이름을 누르면 도감이 열립니다</p></div>
+      <div class="chain-scroll"><div class="chain">${array(cat.stages)
+        .map((s) => {
+          const why = bottlenecks.get(s.id);
+          return `<div class="stage ${why ? "bottleneck" : ""}"><h3>${esc(s.name)}</h3><p class="sub">${esc(s.subtitle || "")}</p><p>${esc(s.description || "")}</p>${why ? `<p class="small"><span class="mark">병목</span> ${esc(why)}</p>` : ""}<div class="chips">${array(cat.companies)
+            .filter((c) => c.stage === s.id)
+            .map((c) => `<button type="button" class="chip" data-x="co:${esc(cat.id)}:${esc(c.id)}">${esc(c.name)}</button>`)
+            .join("")}</div></div>`;
+        })
+        .join("")}</div></div>
+      <p class="src">${esc(cat.flow_note || "")}</p>
+    </div>
+    <div class="section"><div class="section-head"><h2>${X("players", "주요 플레이어 도감")}</h2><p>${X("nominal_real", "명목 / 실질 국적")} · ${X("kryptonite", "치명적 약점")}</p></div>
+      <div class="players">${array(cat.companies)
+        .map((c) => {
+          const e = extra.get(c.name) || {};
+          return `<div class="player"><div><h3>${esc(c.name)}</h3><p class="who">${esc(c.ticker || "")} · ${esc(c.position || c.business || "")}</p></div><p class="char">${rich(e.character || c.business || "")}</p><dl><dt>국적</dt><dd>${esc(c.country || "")}${e.real_country && e.real_country !== c.country ? ` → 실질 ${esc(e.real_country)}` : ""}</dd><dt>강점</dt><dd>${esc(array(c.strengths).join(" · "))}</dd><dt>약점</dt><dd>${rich(e.kryptonite || array(c.risks)[0] || "")}</dd></dl></div>`;
+        })
+        .join("")}</div>
+    </div>
+  </section>`;
+}
+
+/* ── 사전 ─────────────────────────── */
+function renderGlossary() {
+  const g = state.data.glossary;
+  return `<div class="section-head"><h2>${X("view-glossary", "용어 사전")}</h2><p>${g.length}개 · 화면 곳곳의 점선 밑줄 말과 연결됩니다</p></div>
+  <label class="sr-only" for="q">용어 찾기</label><input id="q" class="search" type="search" placeholder="예: 금리, HBM, 병목" autocomplete="off">
+  <div class="terms" id="terms">${g.map((t) => `<div class="term" data-term="${esc(t.term + " " + t.definition)}"><h3>${X(`term:${t.id}`, t.term)}</h3><p>${esc(t.definition)}</p></div>`).join("")}</div>`;
+}
+
+const RENDER = { today: renderToday, trader: renderTrader, aide: renderAide, professor: renderProfessor, glossary: renderGlossary };
+
+/* ── 설명 창 ─────────────────────────── */
+let opener = null;
+function openExplain(key, from) {
+  const { explain, glossary, roles, quotes, wiki } = state.data;
+  let title = "", plain = "", why = "", how = "", live = "", extra = "";
+  const [kind, ...rest] = key.split(":");
+  const id = rest.join(":");
+  if (kind === "sym") {
+    const w = array(roles.trader?.watch).find((x) => x.symbol === id) || {};
+    const base = explain.get("kpi") || {};
+    title = label(id);
+    plain = w.role || base.plain || "";
+    how = w.how_to_read || base.how || "";
+    why = base.why || "";
+    const q = quotes.get(id);
+    if (q) live = `<div class="live"><span><span class="num">${price(id)}</span> <small class="muted">${esc(unitOf(id) === "pt" ? "포인트" : unitOf(id))}</small></span><span>${chg(id)}<br><small class="muted">52주 고점 대비 ${dd(id)} · ${esc(KST(q.marketTime))}</small></span></div>`;
+  } else if (kind === "topicterm") {
+    const t = array(state.data.desk?.topics).find((x) => x.id === id) || {};
+    title = t.term || id;
+    plain = t.term_plain || "";
+    why = `오늘 화두 '${t.title || ""}'를 이해하는 데 필요한 말이다.`;
+  } else if (kind === "term" || kind === "termname") {
+    const t = glossary.find((g) => (kind === "term" ? g.id === id : g.term === id || g.term.includes(id)));
+    title = t?.term || id;
+    plain = t?.definition || "이 용어의 설명을 준비하고 있습니다.";
+    why = t?.watch || "";
+    how = t?.example ? `예: ${t.example}` : "";
+    extra = t?.sources?.length ? `<p class="src">${t.sources.map((s) => link(s.url, s.label || "출처")).join(" · ")}</p>` : "";
+  } else if (kind === "co") {
+    const [catId, coId] = id.split(":");
+    const cat = array(wiki.categories).find((c) => c.id === catId);
+    const c = array(cat?.companies).find((x) => x.id === coId) || {};
+    const e = array(roles.professor?.companies).find((x) => x.name === c.name) || {};
+    title = `${c.name || coId}`;
+    plain = e.character || c.business || "";
+    why = `강점: ${array(c.strengths).join(", ")}`;
+    how = `약점: ${e.kryptonite || array(c.risks).join(", ")}`;
+    extra = `<p class="small">${esc(c.country || "")}${e.real_country && e.real_country !== c.country ? ` · 실질 이해관계국 ${esc(e.real_country)}` : ""} · ${esc(c.ticker || "")}</p>${c.market_cap ? `<p class="small muted">참고 규모 ${esc(c.market_cap.label)} (${esc(c.market_cap.as_of)})</p>` : ""}<p class="src">${array(c.sources).map((s) => link(s.url, s.label)).join(" · ")}</p>`;
+  } else {
+    const e = explain.get(key) || {};
+    title = e.title || key;
+    plain = e.plain || "";
+    why = e.why || "";
+    how = e.how || "";
+  }
+  $("#drawer-in").innerHTML = `<div class="drawer-top"><h2 id="drawer-title">${esc(title)}</h2><button type="button" class="close" data-close>닫기</button></div>
+    ${live}
+    ${plain ? `<div><h3>쉽게 말하면</h3><p class="plain">${esc(plain)}</p></div>` : ""}
+    ${why ? `<div><h3>왜 중요할까</h3><p>${esc(why)}</p></div>` : ""}
+    ${how ? `<div><h3>화면에서 읽는 법</h3><p>${esc(how)}</p></div>` : ""}
+    ${extra}`;
+  opener = from || document.activeElement;
+  const d = $("#drawer");
+  if (!d.open) d.showModal();
+  $("[data-close]", d).focus();
+}
+function closeExplain() {
+  const d = $("#drawer");
+  if (d.open) d.close();
+}
+
+/* ── 라우팅과 이벤트 ─────────────────────── */
+function route() {
+  const view = (location.hash.match(/^#\/(\w+)/) || [])[1] || "today";
+  const v = RENDER[view] ? view : "today";
+  document.querySelectorAll(".view").forEach((s) => (s.hidden = s.id !== `view-${v}`));
+  document.querySelectorAll(".tabs a").forEach((a) => (a.dataset.view === v ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+  document.title = `${{ today: "오늘", trader: "트레이더", aide: "비서관", professor: "교수", glossary: "사전" }[v]} | 시장·정책 교차 브리핑`;
+}
+window.addEventListener("hashchange", () => {
+  route();
+  window.scrollTo({ top: 0 });
+});
 document.addEventListener("click", (e) => {
-  const b = e.target.closest("button");
-  if (b?.dataset.explain) {
-    showExplanation(b.dataset.explain, b);
+  const x = e.target.closest("[data-x]");
+  if (x) {
+    e.preventDefault();
+    return openExplain(x.dataset.x, x);
+  }
+  if (e.target.closest("[data-close]")) return closeExplain();
+  const who = e.target.closest("[data-who]");
+  if (who) {
+    const on = who.getAttribute("aria-pressed") !== "true";
+    document.querySelectorAll("[data-who]").forEach((b) => b.setAttribute("aria-pressed", String(on && b === who)));
+    document.querySelectorAll("[data-who-line]").forEach((li) => li.classList.toggle("on", on && li.dataset.whoLine === who.dataset.who));
+    if (on) document.querySelectorAll(".topic").forEach((d, i) => i === 0 && (d.open = true));
     return;
   }
-  if (b?.hasAttribute("data-close-explanation")) {
-    closeExplanation();
-    return;
-  }
-  if (b?.dataset.routeKey) {
-    setParam(b.dataset.routeKey, b.dataset.routeValue);
-    return;
-  }
-  if (b?.hasAttribute("data-copy-brief") || b?.dataset.copyTopic) {
-    const rows = b.dataset.copyTopic
-      ? desk.topics.filter((t) => t.id === b.dataset.copyTopic)
-      : desk.topics;
-    copyMemo(rows.map(room.memo).join("\n\n────────\n\n"), b);
-    return;
-  }
-  if (b?.dataset.moreNews) {
-    showMoreNews(b);
-    return;
-  }
-  if (b?.dataset.view) {
-    go(b.dataset.view);
-    return;
-  }
-  if (b?.dataset.domainLink) {
-    go(
-      b.dataset.domainLink === "기업·주가" ? "stocks" : "current",
-      b.dataset.domainLink === "거시"
-        ? { domain: "macro" }
-        : b.dataset.domainLink === "정치·정책"
-          ? { domain: "policy" }
-          : {},
-    );
-    return;
-  }
-  if (b?.dataset.symbol) {
-    go("stocks", { symbol: b.dataset.symbol });
-    return;
-  }
-  if (b?.hasAttribute("data-close-stock")) {
-    setParam("symbol", "");
-    return;
-  }
-  if (b?.dataset.newsDomain) {
-    setParam("domain", b.dataset.newsDomain);
-    return;
-  }
-  if (b?.dataset.wikiCategory) {
-    go("wiki", { category: b.dataset.wikiCategory });
-    return;
-  }
-  if (b?.dataset.wikiSection) {
-    setParam("section", b.dataset.wikiSection);
-    return;
-  }
-  if (b?.dataset.company) {
-    showCompany(b.dataset.company, b);
-    return;
-  }
-  if (b?.hasAttribute("data-close-dialog")) {
-    closeCompany();
-    return;
-  }
-  if (b?.dataset.policy) {
-    document.getElementById(b.dataset.policy)?.focus();
-    return;
-  }
-  const row = e.target.closest("[data-row-symbol]");
-  if (row && !e.target.closest("a,button"))
-    go("stocks", { symbol: row.dataset.rowSymbol });
-});
-document.addEventListener("change", (e) => {
-  if (e.target.dataset.learned) {
-    let done = [];
-    try {
-      done = JSON.parse(localStorage.getItem("insight-learned") || "[]");
-      if (!Array.isArray(done)) done = [];
-    } catch {}
-    done = done.filter((id) => id !== e.target.dataset.learned);
-    if (e.target.checked) done.push(e.target.dataset.learned);
-    try {
-      localStorage.setItem("insight-learned", JSON.stringify(done));
-    } catch {}
-    const boxes = [...document.querySelectorAll("[data-learned]")];
-    $("#learning-progress").textContent =
-      `${boxes.filter((b) => b.checked).length} / ${boxes.length} 완료`;
-  }
-  if (e.target.dataset.filter)
-    setParam(e.target.dataset.filter, e.target.value);
-});
-document.addEventListener("keydown", (e) => {
-  const button = e.target.closest('[role="tab"]');
-  if (!button || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key))
-    return;
-  const list = [
-      ...button.closest('[role="tablist"]').querySelectorAll('[role="tab"]'),
-    ],
-    i = list.indexOf(button);
-  const next =
-    e.key === "Home"
-      ? 0
-      : e.key === "End"
-        ? list.length - 1
-        : (i + (e.key === "ArrowRight" ? 1 : -1) + list.length) % list.length;
-  e.preventDefault();
-  list[next].focus();
-  list[next].click();
-});
-$("#company-popover").addEventListener("click", (e) => {
-  if (e.target === $("#company-popover")) {
-    const r = e.target.getBoundingClientRect();
-    if (
-      e.clientX < r.left ||
-      e.clientX > r.right ||
-      e.clientY < r.top ||
-      e.clientY > r.bottom
-    )
-      closeCompany();
+  const field = e.target.closest("[data-field]");
+  if (field) {
+    document.querySelectorAll("[data-field]").forEach((b) => b.setAttribute("aria-pressed", String(b === field)));
+    document.querySelectorAll("[data-field-panel]").forEach((p) => (p.hidden = p.dataset.fieldPanel !== field.dataset.field));
   }
 });
-$("#company-popover").addEventListener("cancel", (e) => {
-  e.preventDefault();
-  closeCompany();
+$("#drawer").addEventListener("close", () => opener?.focus?.());
+$("#drawer").addEventListener("click", (e) => {
+  if (e.target.id === "drawer") closeExplain();
 });
-window.addEventListener("hashchange", render);
-$("#edition-date").textContent = new Intl.DateTimeFormat("ko-KR", {
-  timeZone: "Asia/Seoul",
-  year: "numeric",
-  month: "long",
-  day: "numeric",
-  weekday: "short",
-}).format(new Date());
-$("#updated-at").textContent =
-  `시세 수집 ${datetime(market.updatedAt)} · 분석 ${datetime(briefing.generated_at)}`;
-if (
-  missing.includes("data/market.json") &&
-  missing.includes("data/items.json")
-) {
-  $("#data-notice").hidden = false;
-  $("#data-notice").textContent =
-    "자료를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
-}
-room = createRoleUI({
-  desk,
-  learning,
-  config,
-  quotes,
-  briefing,
-  items,
-  categories,
-  esc,
-  link,
-  sources,
-  datetime,
-  fmt,
-  change,
-  direction,
-  route: () => route,
-  companyButton,
-  spark,
+document.addEventListener("input", (e) => {
+  if (e.target.id !== "q") return;
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll("#terms .term").forEach((t) => (t.hidden = q && !t.dataset.term.toLowerCase().includes(q)));
 });
-function showExplanation(id, opener) {
-  const entry = room.explain(id);
-  if (!entry) return;
-  explanationOpener = opener;
-  $("#explanation-content").innerHTML =
-    `<p class="eyebrow">쉽게 이해하기</p><h2 id="explanation-title">${esc(entry.term)}</h2>${entry.value ? `<p class="explanation-value">${esc(entry.value)}</p>` : ""}<p>${esc(entry.definition)}</p>${entry.example ? `<h3>예를 들면</h3><p>${esc(entry.example)}</p>` : ""}${entry.watch ? `<h3>함께 볼 것</h3><p>${esc(entry.watch)}</p>` : ""}${sources(entry.sources)}`;
-  $("#explanation-dialog").showModal();
-}
-function closeExplanation() {
-  $("#explanation-dialog").close();
-  if (explanationOpener?.isConnected) explanationOpener.focus();
-}
-$("#explanation-dialog").addEventListener("cancel", (e) => {
-  e.preventDefault();
-  closeExplanation();
-});
-$("#explanation-dialog").addEventListener("click", (e) => {
-  if (e.target === $("#explanation-dialog")) {
-    const r = e.target.getBoundingClientRect();
-    if (
-      e.clientX < r.left ||
-      e.clientX > r.right ||
-      e.clientY < r.top ||
-      e.clientY > r.bottom
-    )
-      closeExplanation();
-  }
-});
-async function copyMemo(value, button) {
-  try {
-    await navigator.clipboard.writeText(value);
-    button.textContent = "복사했습니다";
-  } catch {
-    explanationOpener = button;
-    $("#explanation-content").innerHTML =
-      `<h2 id="explanation-title">메모 복사</h2><p>아래 내용을 선택해 복사하세요.</p><textarea class="copy-fallback" aria-label="복사할 메모" readonly>${esc(value)}</textarea>`;
-    $("#explanation-dialog").showModal();
-    $(".copy-fallback").select();
-  }
-}
-render();
+boot();
