@@ -328,3 +328,45 @@ test("real repository data and wiki remain compatible", async () => {
     assert.ok(semi.stages.some((s) => s.id === c.stage));
   }
 });
+
+test("upcoming events respect official local days and exact release times", () => {
+  const meeting = {
+    id: "fomc",
+    title: "FOMC",
+    date: "2026-12-08",
+    end_date: "2026-12-09",
+    date_precision: "day",
+    time_zone: "America/New_York",
+    url: "https://example.org/fomc",
+  };
+  assert.equal(
+    normalizeEvents([meeting], Date.parse("2026-12-09T23:00:00Z")).length,
+    1,
+  ); // December 10 in Korea, still December 9 in New York.
+  assert.equal(
+    normalizeEvents([meeting], Date.parse("2026-12-10T06:00:00Z")).length,
+    0,
+  );
+  const release = {
+    id: "cpi",
+    title: "CPI",
+    date: "2026-12-10T08:30:00-05:00",
+    date_precision: "time",
+    url: "https://example.org/cpi",
+  };
+  assert.equal(
+    normalizeEvents([release], Date.parse("2026-12-10T13:29:00Z")).length,
+    1,
+  );
+  assert.equal(
+    normalizeEvents([release], Date.parse("2026-12-10T13:31:00Z")).length,
+    0,
+  );
+  assert.equal(
+    normalizeEvents(
+      [{ ...release, date: "2026-12-10T08:30:00" }],
+      Date.parse("2026-12-09T00:00:00Z"),
+    ).length,
+    0,
+  );
+});

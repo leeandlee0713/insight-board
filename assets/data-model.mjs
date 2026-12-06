@@ -217,9 +217,6 @@ export function clusterSignals(input, domains = DOMAINS) {
   return clusters;
 }
 export function normalizeEvents(input, now = Date.now()) {
-  const startOfDay = new Date(
-    new Date(now + 9 * 3600e3).toISOString().slice(0, 10) + "T00:00:00+09:00",
-  ).getTime();
   return array(input?.events || input)
     .flatMap((e) => {
       if (
@@ -231,16 +228,53 @@ export function normalizeEvents(input, now = Date.now()) {
         return [];
       const when = timestamp(e.end_date || e.date),
         begin = timestamp(e.date);
-      if (!when || !begin || when < startOfDay || when - now > 370 * 86400e3)
+      if (!when || !begin || when < begin || when - now > 370 * 86400e3)
         return [];
+      const timed = e.date_precision === "time" || e.date.includes("T");
+      let zone =
+        e.time_zone === "미국 현지일"
+          ? "America/New_York"
+          : text(e.time_zone) || "Asia/Seoul";
+      let parts;
+      try {
+        parts = new Intl.DateTimeFormat("en-CA", {
+          timeZone: zone,
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit",
+        }).formatToParts(now);
+      } catch {
+        zone = "Asia/Seoul";
+        parts = new Intl.DateTimeFormat("en-CA", {
+          timeZone: zone,
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit",
+        }).formatToParts(now);
+      }
+      if (timed) {
+        // Timestamp events need an explicit offset; never infer the machine's timezone.
+        if (!/(?:Z|[+-]\d{2}:\d{2})$/.test(e.date) || when < now) return [];
+      } else {
+        const endDay = (e.end_date || e.date).slice(0, 10);
+        const localDay = ["year", "month", "day"]
+          .map((k) => parts.find((p) => p.type === k).value)
+          .join("-");
+        if (
+          new Date(begin).toISOString().slice(0, 10) !== e.date ||
+          new Date(when).toISOString().slice(0, 10) !== endDay ||
+          endDay < localDay
+        )
+          return [];
+      }
       return [
         {
           id: text(e.id) || stableId(e.title + e.date),
           title: text(e.title, 100),
           date: e.date,
           end_date: text(e.end_date, 35),
-          time_zone: text(e.time_zone, 50) || "일정 원문 기준",
-          date_precision: e.date_precision === "time" ? "time" : "day",
+          time_zone: zone,
+          date_precision: timed ? "time" : "day",
           source: text(e.source, 80),
           url: safeURL(e.url),
           note: text(e.note, 180),
