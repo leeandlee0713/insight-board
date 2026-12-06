@@ -75,6 +75,7 @@ try {
   await p.locator("#tab-overview").focus();
   await p.keyboard.press("ArrowRight");
   await p.waitForURL("**/#current");
+  await p.waitForSelector("#tab-current[aria-selected=true]");
   assert.equal(
     await p.locator("#tab-current").getAttribute("aria-selected"),
     "true",
@@ -88,6 +89,7 @@ try {
   checks++;
   await p.locator("[data-news-domain=macro]").click();
   await p.waitForURL("**/\#current?domain=macro");
+  await p.waitForSelector("[data-news-domain=macro][aria-pressed=true]");
   assert.equal(
     await p
       .locator(".news-feed .badge")
@@ -130,6 +132,7 @@ try {
     ),
   );
   await p.keyboard.press("Escape");
+  await p.waitForSelector("dialog", { state: "hidden" });
   assert.equal(await p.locator("dialog").isVisible(), false);
   assert.equal(
     await p
@@ -271,6 +274,13 @@ try {
             sources: [news[2]],
             analysis_kind: "gemini",
           },
+          {
+            actor: "미국 행정부",
+            statement: "다른 기관의 발언",
+            interpretation: "다른 시장 해석",
+            sources: [news[0]],
+            analysis_kind: "gemini",
+          },
         ],
         stock_insights: [
           {
@@ -303,8 +313,13 @@ try {
   await q.locator("#tab-current").click();
   await q.locator(".related-news summary").click();
   assert.equal(await q.locator(".related-news[open] li").count(), 1);
+  assert.equal(await q.locator(".statement-card").count(), 2);
   await q.locator("#actor-filter").selectOption("연준·파월");
-  await q.waitForFunction(() => location.hash.includes("actor="));
+  await q.waitForFunction(
+    () =>
+      location.hash.includes("actor=") &&
+      document.querySelectorAll(".statement-card").length === 1,
+  );
   assert.equal(await q.locator(".statement-card").count(), 1);
   assert.ok(
     (await q.locator(".industry-effects").innerText()).includes("산업 B"),
