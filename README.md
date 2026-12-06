@@ -1,32 +1,52 @@
-# 시장·정책 교차 브리핑 (insight-board)
+# 시장·정책 교차 브리핑 · Insight Board
 
-정치·정책 뉴스, 거시 지표, 기업 공시·주가를 함께 모은 뒤, 두 영역 이상을 엮은 **교차 인사이트**로 정리합니다. 30분마다 자동으로 갱신하고 GitHub Pages에 올립니다.
+거시·정책·기업 정보를 연결하는 **4개 탭의 정적 인사이트 플랫폼**입니다. RSS, Yahoo Finance, SEC EDGAR, OpenDART에서 수집한 데이터를 30분마다 갱신하고 GitHub Pages로 제공합니다.
 
-## 구조
+| 화면            | 주요 기능                                                                       |
+| --------------- | ------------------------------------------------------------------------------- |
+| 종합            | 시장 국면, 3줄 종합 결론, 영역별 요약, 촉발→전이→영향 분석, 지표 5개, 공식 일정 |
+| 시사            | 정책 진행 단계와 산업 영향, 제목 유사도 기반 기사 묶음, 인물·기관 발언 필터     |
+| 주식            | 등락률 히트맵, 원인 단서·52주 낙폭 표, 종목별 공시 AI 요약, 기업 기사           |
+| 인사이트 (위키) | 반도체 4단계 공급망, 기업 13개 팝오버, 핵심 용어 12개. 다른 분야는 확장 준비    |
 
-| 단계 | 내용 | 파일 |
-|---|---|---|
-| 수집 | 구글 뉴스 RSS 11개 쿼리, 연준 보도자료, Yahoo 시세(지수 8·종목 8), SEC EDGAR, OpenDART를 `Promise.allSettled`로 병렬 수집합니다. 소스 하나가 실패해도 나머지는 계속 진행합니다. | `scripts/collect.mjs` |
-| 중복 제거 | URL을 SHA-256으로 해시해 `state/seen.json`(cursor 포함, 14일 보관)과 비교하고, 새로 들어온 것만 신규로 표시합니다. | 〃 |
-| 교차 분석 | Gemini가 36시간 안의 기사를 번호로 참조해 인사이트를 만듭니다. 근거가 실제 목록에 있고 두 영역 이상에 걸친 것만 통과시킵니다. 키가 없으면 규칙 기반 묶음 모드(`mode: "rule"`)로 동작합니다. | `scripts/insight.mjs` |
-| 출력 | `data/briefing.json` → `{briefing_id, market_snapshot, top_insights:[{title, domains, summary, affected_tickers, sentiment, sources[]}]}` | `data/` |
-| 화면 | 1단 KPI 5개와 스파크라인 → 2단 인사이트와 원인 차트 2개 → 3단 관심 종목 표(행을 누르면 공시와 기사가 펼쳐짐) | `index.html`, `assets/` |
-| 디자인 점검 | 그라데이션, 보라색, 글래스, 이모지, 대문자, 파이 차트를 차단하고 tabular-nums와 keep-all이 적용됐는지 확인합니다. | `scripts/slop-audit.mjs` |
+`index.html`과 `assets/`가 JSON을 읽는 SPA입니다. 상대 경로와 해시 주소를 사용하므로 기존 GitHub Pages 배포 설정을 그대로 사용합니다. 별도 빌드·서버·프론트엔드 프레임워크가 필요하지 않습니다.
 
-## 설정 (Settings → Secrets and variables → Actions)
+## 로컬 실행과 검증
 
-| 이름 | 필수 | 용도 |
-|---|---|---|
-| `GEMINI_API_KEY` | 권장 | 교차 인사이트 문장 생성. 없으면 규칙 기반 묶음 모드로 동작합니다. aistudio.google.com에서 무료로 발급받을 수 있습니다. |
-| `DART_API_KEY` | 선택 | 국내 공시. opendart.fss.or.kr에서 무료로 발급받을 수 있습니다. |
-| `SEC_USER_AGENT` | 선택 | SEC 요청 식별용입니다(예: `insight-board 내이메일@example.com`). |
+Node.js 22 이상과 Python 3을 사용합니다.
 
-관심 종목, 지수, 뉴스 쿼리는 `config.json`에서 고칩니다. 지수는 3~5개로 유지해야 디자인 점검을 통과합니다.
+```bash
+npm ci
+npm run check
+npx playwright install chromium
+npm run test:browser
+python -m http.server 3000
+```
 
-## 매일 쓰는 법
+이미 설치된 Chromium을 쓰려면 `CHROMIUM_PATH=/usr/bin/chromium npm run test:browser`로 실행합니다. 테스트 서버는 임의의 로컬 포트를 사용합니다. 브라우저 테스트는 360/375/390/420/768/1440px, 주소 복원·뒤로가기·키보드·팝오버·구버전/빈/실패 JSON·위험한 링크·모션 감소 설정을 확인합니다. 실제 Gemini 호출이나 API 키 없이 실행됩니다.
 
-- 그냥 사이트를 열면 됩니다. 30분마다 자동으로 갱신됩니다.
-- 바로 갱신하려면 Actions → "시장·정책 브리핑 갱신" → Run workflow를 누릅니다. 인사이트를 다시 만들려면 `force_insight`를 체크합니다.
-- 수집 상태는 사이트 하단의 "수집 상태 보기"(`data/status.json`)에서 확인합니다.
+## 수집 설정
 
-투자 권유가 아닙니다. 시세는 지연될 수 있으니 원문 링크를 확인하세요.
+Settings → Secrets and variables → Actions에 필요한 값을 설정합니다.
+
+| 이름             | 용도                                                                              |
+| ---------------- | --------------------------------------------------------------------------------- |
+| `GEMINI_API_KEY` | 구조화된 교차 분석과 공시 본문 요약. 없거나 실패하면 근거를 유지한 규칙 기반 표시 |
+| `DART_API_KEY`   | 국내 관심 종목 공시 목록과 본문. 없으면 DART 수집 건너뜀                          |
+| `SEC_USER_AGENT` | SEC 요청 식별 문자열. 연락 가능한 이메일을 포함하는 형식 권장                     |
+
+`config.json`에서 지표·관심 종목·검색 쿼리·별칭을 편집합니다. 지표는 3~5개입니다. 추가 기업의 한국 공시는 `dart`, 미국 공시는 `sec` 필드를 지정합니다. 로컬 수집은 필요한 환경 변수를 설정한 뒤 `npm run collect`로 실행합니다. 키를 저장소에 커밋하지 않습니다.
+
+Actions → **시장·정책 브리핑 갱신** → Run workflow의 `force_insight`를 켜면 강제로 분석을 재생성합니다. 새 기사·구버전 스키마·6시간 이상 지난 분석도 재생성 대상입니다. 결과와 부분 실패는 `data/status.json`에 기록됩니다. 갱신 봇은 다른 커밋을 반영한 뒤 push하며, 충돌하면 원격 변경을 덮어쓰지 않고 실패로 남깁니다.
+
+## 데이터 편집과 확장
+
+- `data/wiki.json`: 공급망·기업·용어. 기업 시가총액은 기준일이 있는 참고 규모이며 자동 갱신되지 않습니다.
+- `data/events.json`: 출처·시간대가 확인된 공식 일정. 지난 일정은 자동으로 숨깁니다.
+- `data/items.json`, `market.json`, `briefing.json`, `status.json`, `state/`: 수집기가 관리하는 결과입니다.
+- [데이터 계약·분석 근거](docs/data-contract.md): 전체 필드, AI 검증, 구버전 호환, 데이터 한계.
+- [briefing v2 JSON Schema](schemas/briefing.schema.json): `npm run check`에서 대체 생성 결과를 검증합니다.
+
+`Validate insight platform` CI는 코드·위키·일정 변경 PR에서 데이터/디자인/브라우저 검사를 실행합니다. 기존 데이터만 갱신하는 주기적 커밋에는 브라우저 CI를 다시 실행하지 않습니다.
+
+시세는 거래소별 지연이 있으며 실제 거래 시각과 수집 시각을 구분합니다. 공시 제목만 확보한 경우에는 호재·악재를 추정하지 않습니다. AI 해석과 규칙 기반 정보는 별도 배지로 표시하며, 기사 연결은 입증된 인과관계를 뜻하지 않습니다.

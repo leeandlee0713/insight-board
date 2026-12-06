@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-06",
+  "events": [
+    {
+      "id": "fomc-2026-12",
+      "title": "FOMC 회의 · 경제전망 발표 예정",
+      "date": "2026-12-08",
+      "end_date": "2026-12-09",
+      "date_precision": "day",
+      "time_zone": "America/New_York",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "note": "회의 기간은 미국 현지일 기준. 확정 시각은 공식 안내를 확인하세요.",
+      "domain": "거시"
+    },
+    {
+      "id": "us-cpi-2026-11",
+      "title": "미국 11월 소비자물가지수(CPI)",
+      "date": "2026-12-10T08:30:00-05:00",
+      "date_precision": "time",
+      "time_zone": "America/New_York",
+      "source": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "note": "미 동부 08:30 / 한국 22:30 발표 예정.",
+      "domain": "거시"
+    },
+    {
+      "id": "us-ppi-2026-11",
+      "title": "미국 11월 생산자물가지수(PPI)",
+      "date": "2026-12-15T08:30:00-05:00",
+      "date_precision": "time",
+      "time_zone": "America/New_York",
+      "source": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "note": "미 동부 08:30 / 한국 22:30 발표 예정.",
+      "domain": "거시"
+    }
+  ]
+}

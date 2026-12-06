@@ -1,0 +1,57 @@
+# 데이터 계약과 분석 근거
+
+## 기존 구조와 변경 범위
+
+기존 수집기는 RSS·Yahoo Finance·SEC·OpenDART → URL 중복 제거 → Gemini 교차 요약 → JSON 저장 순서였다. 화면은 단일 문서에서 지표, 인사이트, 종목, 기사 목록을 렌더링했다. 빌드 서버나 런타임 백엔드는 없다.
+
+현재도 GitHub Actions가 JSON을 생성하고 GitHub Pages가 저장소 루트의 HTML/CSS/JS와 JSON을 제공한다. 프론트엔드는 ES 모듈이며 모든 경로는 상대 경로여서 `/insight-board/` 같은 프로젝트 Pages 경로에서 동작한다. npm 패키지는 검증용 개발 의존성뿐이다.
+
+| 파일                           | 역할                                                                                 |
+| ------------------------------ | ------------------------------------------------------------------------------------ |
+| `assets/data-model.mjs`        | 브라우저·수집기가 공유하는 정규화, 구버전 변환, 제목 클러스터, 규칙 기반 대체 데이터 |
+| `scripts/collect.mjs`          | 독립 소스 수집·보관, 종목별 실패 격리, 공시 본문 확보                                |
+| `scripts/source-utils.mjs`     | 크기 제한 다운로드, DART ZIP XML, 시세·발췌 처리                                     |
+| `scripts/insight.mjs`          | Gemini 구조화 출력 프롬프트·응답 스키마·근거 번호 검증                               |
+| `schemas/briefing.schema.json` | 저장되는 briefing v2의 JSON Schema                                                   |
+| `data/events.json`             | 원문·시각·시간대가 확인된 수동 관리 일정                                             |
+| `data/wiki.json`               | 반도체 공급망, 13개 기업, 12개 용어와 자료 출처                                      |
+
+## briefing v2
+
+- `schema_version: 2`, `briefing_id`, `generated_at`, `mode`, `item_count`, `market_snapshot`은 문서 식별과 기준 시점이다.
+- `market_regime`: `state`, `label`, `summary`, `sources`, `quote_symbols`, `analysis_kind`. 상태는 `risk_on / risk_off / mixed / neutral / unknown`이다.
+- `synthesis_conclusion`: 정확히 3개의 `{text, sources, quote_symbols}`. 검증된 AI 결론이 3개 미만이면 전부 규칙 기반 대체 문장으로 유지한다. `synthesis_kind`로 구분한다.
+- `domain_summaries`: 거시·정치/정책·기업/주가별 `{domain, summary, sentiment, sources, analysis_kind}` 3개.
+- `cross_insights`: `{id, title, domains, trigger, channel, impact, summary, affected_tickers, sentiment, sources, analysis_kind}`. 실제 원문 두 개 이상과 서로 다른 영역 두 개 이상을 요구한다. 기존 `top_insights`도 같은 내용으로 유지한다.
+- `policy_issues`: `{id, label, stage, summary, beneficiaries, adversely_affected, sources, analysis_kind, note}`. 단계는 `statement / proposed / passed / implemented / unknown`. AI가 실패하면 제목 기반 주제만 표시하며 단계와 산업 영향은 미확인으로 남긴다.
+- `clustered_signals`: `{id, domain, title, representative, related, item_ids, method}`. AI 제안과 무관하게 실제 기사 ID와 제목으로 서버에서 재구성한다. 같은 영역, 48시간 이내, 정규화 토큰/문자열 유사도 0.68 이상만 묶는다. 충돌하는 백분율 수치는 분리한다. 의미 기반 완전 중복 제거는 아니므로 유사한 기사도 별도 이슈로 남을 수 있다.
+- `statements`: `{id, actor, statement, interpretation, direct_quote:false, analysis_kind, sources}`. 근거에 등장한 주체만 허용하며 직접 인용을 만들어내지 않는다.
+- `stock_insights`: `{symbol, driver_tag, summary, sources, analysis_kind, note}`. 설정한 종목과 관련 근거만 허용하고 태그는 최대 10자다. 가격 움직임의 원인 가설임을 표시한다.
+- `filing_summaries`: `{item_id, ticker, summary, sentiment, content_basis, analysis_kind, sources}`. `excerpt`를 확보한 공시만 AI 해석을 허용한다. 제목만 있을 때는 `unknown`/판단 보류로 유지한다. 긍정·부정·혼재·중립은 투자 수익을 보장하는 분류가 아니다.
+- `upcoming_events`: `{id, title, date, end_date, date_precision, time_zone, source, url, note, domain, status}`. 공식 일정 목록만 사용하고 AI가 날짜를 추가하거나 변경할 수 없다. 시각 지정 이벤트는 한국 시각으로, 날짜만 있는 이벤트는 원문 현지일로 표시한다.
+
+`mode: gemini`여도 일부 영역만 AI일 수 있다. 각 필드의 `analysis_kind`와 `synthesis_kind`를 우선하여 대체 분석이 AI 결과로 잘못 표시되지 않게 한다. API 키 없음, 제한·타임아웃·잘못된 응답, 근거 부족 시 유효한 규칙 기반 문서를 반환한다. 규칙 기반 카드는 인과 분석이 완료됐다고 주장하지 않는다.
+
+## 시세·공시 수집
+
+Yahoo Finance 일봉 1년과 메타데이터를 요청한다. `fiftyTwoWeekHigh`와 `drawdownPct=(price/high-1)*100`를 저장한다. 메타데이터가 없으면 충분한 1년 일봉의 고가를 사용하며, 1개월 고점을 대신 쓰지 않는다. 고가가 없으면 낙폭은 `null`/‘—’다. 전일 기준 가격은 `regularMarketPreviousClose` 또는 `previousClose`, 그다음 최근 일봉 전일 종가를 사용한다. 1년 차트의 `chartPreviousClose`를 전일 종가로 사용하지 않는다.
+
+`marketTime`은 실제 거래 시각, `fetchedAt`은 수집 시각이다. 일부 종목 수집이 실패해도 그 종목의 이전 값에 `stale:true`를 붙여 보존한다. 사이트는 지연 시세·기준 시점을 표시하며 실시간 체결 데이터로 소개하지 않는다.
+
+SEC는 8-K/10-Q/10-K/6-K 원문, DART는 관심 종목의 기업코드별 공시 전체 유형을 조회한다. DART 기업코드는 공식 ZIP을 읽어 30일 캐시한다. 본문 발췌는 회당 최대 8건, 실패한 문서는 24시간 후 재시도한다. 다운로드·압축 해제 용량을 제한하며 API 키가 포함된 요청 URL을 오류 메시지에 남기지 않는다. 뉴스는 72시간, 공시는 45일 보관한다. AI에는 최근 36시간 뉴스 최대 100건과 최근 45일 공시 최대 20건을 전달한다. 이 제한으로 일부 항목은 제목 기반 대체 표시를 유지할 수 있다.
+
+## 위키와 일정 편집
+
+`wiki.categories[]`에 `id`, `label`, `enabled`, `description`을 둔다. 사용 가능한 분야에는 `stages[]`, `companies[]`, `terms[]`, `sources[]`, `flow_note`를 추가한다. 준비 중인 분야는 `enabled:false`이며 빈 데이터가 완성된 콘텐츠처럼 보이지 않는다.
+
+기업은 `id/name/flag/country/ticker/stage/business/position`, 강점 두 개 `strengths`, 리스크 두 개 `risks`, `market_cap:{label,as_of,note,url}`, `sources`로 관리한다. 시가총액은 2026-12-04~06에 확인한 참고 규모로 자동 갱신되지 않는다. 기업의 사업 설명과 강점·리스크는 원문을 바탕으로 한 편집 요약이다. 공급망은 개념도이며 장비가 후공정에도 공급되고 제조 기업이 패키징을 겸하는 점을 명시한다. 기업 `ticker`가 관심 종목과 일치하면 최근 수집된 등락률을 함께 표시한다.
+
+일정은 연준 FOMC 캘린더와 BLS의 2026년 12월 공표 일정을 2026-12-06에 확인했다. 날짜만 지정한 행사는 해당 `time_zone`의 현지일로 종료 여부를 판단하고, 시각이 지정된 발표는 정확한 발표 시각 이후 숨긴다. `time_zone`은 IANA 이름을 사용하고, 시각이 지정된 `date`에는 UTC 오프셋을 포함한다. 새 일정이 없을 때 추측하지 않고 공식 캘린더 링크를 제공한다. 실적 일정도 공식 IR에서 확인한 경우 같은 형식으로 추가한다.
+
+## SPA·접근성·호환성
+
+- `#overview`, `#current?domain=macro&actor=...`, `#stocks?symbol=NVDA`, `#wiki?category=semiconductors&section=terms`로 상태를 복원한다. 서버 리라이트가 필요 없다.
+- 주 탭·위키 탭은 방향키/Home/End로 이동한다. 기업 미니 모달은 `<dialog>`로 포커스를 가두고 Escape/닫기/바깥 클릭으로 닫은 뒤 호출 버튼에 포커스를 돌려준다.
+- 좁은 화면에서는 종목 표를 카드로, 공급망을 세로 흐름으로 바꾼다. 색상에 더해 ▲/▼와 숫자로 등락을 구분한다. `prefers-reduced-motion`에서는 전환을 끈다.
+- 구버전 `top_insights`는 ‘기존 분석’으로 표시한다. 새로운 필드가 없으면 실제 기사와 시세에서 대체 화면을 만든다. 다음 수집 실행은 구버전 스키마를 감지해 v2를 생성한다.
+- 누락·잘못된 JSON·빈 배열·수집 실패가 다른 탭을 막지 않는다. 외부 텍스트는 HTML 이스케이프하고 출처 링크는 자격 증명 없는 HTTP(S)만 허용한다.

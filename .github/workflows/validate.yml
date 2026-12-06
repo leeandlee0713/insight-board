@@ -1,0 +1,46 @@
+name: Validate insight platform
+on:
+  pull_request:
+    paths:
+      - "assets/**"
+      - "scripts/**"
+      - "tests/**"
+      - "schemas/**"
+      - "index.html"
+      - "config.json"
+      - "package*.json"
+      - "data/wiki.json"
+      - "data/events.json"
+      - ".github/workflows/**"
+  push:
+    branches: [main]
+    paths:
+      - "assets/**"
+      - "scripts/**"
+      - "tests/**"
+      - "schemas/**"
+      - "index.html"
+      - "config.json"
+      - "package*.json"
+      - "data/wiki.json"
+      - "data/events.json"
+      - ".github/workflows/**"
+permissions:
+  contents: read
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser

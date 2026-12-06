@@ -1,40 +1,146 @@
 {
   "indices": [
-    { "symbol": "^KS11", "label": "코스피", "unit": "pt" },
-    { "symbol": "^GSPC", "label": "S&P 500", "unit": "pt" },
-    { "symbol": "KRW=X", "label": "원/달러", "unit": "원" },
-    { "symbol": "^TNX", "label": "미 국채 10년", "unit": "%" },
-    { "symbol": "CL=F", "label": "WTI 유가", "unit": "$" }
+    {
+      "symbol": "^KS11",
+      "label": "코스피",
+      "unit": "pt"
+    },
+    {
+      "symbol": "^GSPC",
+      "label": "S&P 500",
+      "unit": "pt"
+    },
+    {
+      "symbol": "KRW=X",
+      "label": "원/달러",
+      "unit": "원"
+    },
+    {
+      "symbol": "^TNX",
+      "label": "미 국채 10년",
+      "unit": "%"
+    },
+    {
+      "symbol": "CL=F",
+      "label": "WTI 유가",
+      "unit": "$"
+    }
   ],
   "extra": [
-    { "symbol": "^KQ11", "label": "코스닥" },
-    { "symbol": "^IXIC", "label": "나스닥" },
-    { "symbol": "GC=F", "label": "금" }
+    {
+      "symbol": "^KQ11",
+      "label": "코스닥"
+    },
+    {
+      "symbol": "^IXIC",
+      "label": "나스닥"
+    },
+    {
+      "symbol": "GC=F",
+      "label": "금"
+    }
   ],
   "watchlist": [
-    { "symbol": "005930.KS", "label": "삼성전자", "dart": "삼성전자" },
-    { "symbol": "000660.KS", "label": "SK하이닉스", "dart": "SK하이닉스" },
-    { "symbol": "005380.KS", "label": "현대차", "dart": "현대자동차" },
-    { "symbol": "035420.KS", "label": "NAVER", "dart": "NAVER" },
-    { "symbol": "NVDA", "label": "엔비디아", "sec": "NVDA" },
-    { "symbol": "AAPL", "label": "애플", "sec": "AAPL" },
-    { "symbol": "MSFT", "label": "마이크로소프트", "sec": "MSFT" },
-    { "symbol": "TSLA", "label": "테슬라", "sec": "TSLA" }
+    {
+      "symbol": "005930.KS",
+      "label": "삼성전자",
+      "dart": "삼성전자",
+      "aliases": ["Samsung"]
+    },
+    {
+      "symbol": "000660.KS",
+      "label": "SK하이닉스",
+      "dart": "SK하이닉스",
+      "aliases": ["SK hynix", "SK Hynix"]
+    },
+    {
+      "symbol": "005380.KS",
+      "label": "현대차",
+      "dart": "현대자동차",
+      "aliases": ["현대자동차", "Hyundai"]
+    },
+    {
+      "symbol": "035420.KS",
+      "label": "NAVER",
+      "dart": "NAVER",
+      "aliases": ["네이버"]
+    },
+    {
+      "symbol": "NVDA",
+      "label": "엔비디아",
+      "sec": "NVDA",
+      "aliases": ["NVIDIA"]
+    },
+    {
+      "symbol": "AAPL",
+      "label": "애플",
+      "sec": "AAPL",
+      "aliases": ["Apple"]
+    },
+    {
+      "symbol": "MSFT",
+      "label": "마이크로소프트",
+      "sec": "MSFT",
+      "aliases": ["Microsoft"]
+    },
+    {
+      "symbol": "TSLA",
+      "label": "테슬라",
+      "sec": "TSLA",
+      "aliases": ["Tesla"]
+    }
   ],
   "news": [
-    { "domain": "정치·정책", "q": "정부 경제정책 when:1d" },
-    { "domain": "정치·정책", "q": "국회 법안 기업 when:1d" },
-    { "domain": "정치·정책", "q": "관세 무역 정책 when:1d" },
-    { "domain": "거시", "q": "한국은행 기준금리 when:2d" },
-    { "domain": "거시", "q": "소비자물가 고용 지표 when:2d" },
-    { "domain": "거시", "q": "원달러 환율 when:1d" },
-    { "domain": "거시", "q": "미국 연준 금리 when:1d" },
-    { "domain": "기업·주가", "q": "코스피 마감 when:1d" },
-    { "domain": "기업·주가", "q": "반도체 실적 when:2d" },
-    { "domain": "기업·주가", "q": "삼성전자 OR SK하이닉스 OR 현대차 when:1d" },
-    { "domain": "기업·주가", "q": "엔비디아 OR 애플 OR 테슬라 주가 when:1d" }
+    {
+      "domain": "정치·정책",
+      "q": "정부 경제정책 when:1d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "국회 법안 기업 when:1d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "관세 무역 정책 when:1d"
+    },
+    {
+      "domain": "거시",
+      "q": "한국은행 기준금리 when:2d"
+    },
+    {
+      "domain": "거시",
+      "q": "소비자물가 고용 지표 when:2d"
+    },
+    {
+      "domain": "거시",
+      "q": "원달러 환율 when:1d"
+    },
+    {
+      "domain": "거시",
+      "q": "미국 연준 금리 when:1d"
+    },
+    {
+      "domain": "기업·주가",
+      "q": "코스피 마감 when:1d"
+    },
+    {
+      "domain": "기업·주가",
+      "q": "반도체 실적 when:2d"
+    },
+    {
+      "domain": "기업·주가",
+      "q": "삼성전자 OR SK하이닉스 OR 현대차 when:1d"
+    },
+    {
+      "domain": "기업·주가",
+      "q": "엔비디아 OR 애플 OR 테슬라 주가 when:1d"
+    }
   ],
   "rss": [
-    { "domain": "거시", "source": "Federal Reserve", "url": "https://www.federalreserve.gov/feeds/press_all.xml" }
+    {
+      "domain": "거시",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    }
   ]
 }
