@@ -40,6 +40,8 @@ test("collector preserves stale quotes, ingests SEC + DART ZIP documents, and em
       "scripts/insight.mjs",
       "scripts/source-utils.mjs",
       "assets/data-model.mjs",
+      "assets/content-quality.mjs",
+      "assets/korean.mjs",
     ])
       await fs.copyFile(
         new URL("../" + file, import.meta.url),
@@ -54,7 +56,11 @@ test("collector preserves stale quotes, ingests SEC + DART ZIP documents, and em
       ],
       news: [{ domain: "정치·정책", q: "관세" }],
       rss: [
-        { domain: "거시", url: "https://fixture.test/feed", source: "Fixture" },
+        {
+          domain: "거시",
+          url: "https://fixture.test/feed",
+          source: "연합뉴스",
+        },
       ],
     };
     await fs.writeFile(join(dir, "config.json"), JSON.stringify(config));
@@ -80,8 +86,8 @@ test("collector preserves stale quotes, ingests SEC + DART ZIP documents, and em
 const now=Date.now(),day=new Date(now).toISOString().slice(0,10);
 globalThis.fetch=async function(url,options){
  const u=new URL(url);
- if(u.hostname==='news.google.com'||u.hostname==='fixture.test')return new Response('<rss><channel><item><title>관세 정책 발표와 경제 변화</title><link>https://fixture.test/'+(u.hostname==='news.google.com'?'policy':'macro')+'</link><source>Fixture</source><pubDate>'+new Date(now).toUTCString()+'</pubDate></item></channel></rss>');
- if(u.hostname==='query1.finance.yahoo.com'){if(u.pathname.endsWith('/FAIL'))return new Response('limited',{status:429});return Response.json({chart:{result:[{meta:{regularMarketPrice:80,regularMarketPreviousClose:100,fiftyTwoWeekHigh:120,regularMarketTime:Math.floor(now/1000),currency:'USD'},timestamp:[Math.floor(now/1000)-86400,Math.floor(now/1000)],indicators:{quote:[{close:[100,80],high:[120,90]}]}}]}});}
+ if(u.hostname==='news.google.com'||u.hostname==='fixture.test')return new Response('<rss><channel><item><title>반도체 관세 정책 발표와 경제 변화</title><link>https://fixture.test/'+(u.hostname==='news.google.com'?'policy':'macro')+'</link><source>연합뉴스</source><pubDate>'+new Date(now).toUTCString()+'</pubDate></item></channel></rss>');
+ if(/^query[12]\.finance\.yahoo\.com$/.test(u.hostname)){if(u.pathname.endsWith('/FAIL'))return new Response('limited',{status:429});return Response.json({chart:{result:[{meta:{regularMarketPrice:80,regularMarketPreviousClose:100,fiftyTwoWeekHigh:120,regularMarketTime:Math.floor(now/1000),currency:'USD'},timestamp:[Math.floor(now/1000)-86400,Math.floor(now/1000)],indicators:{quote:[{close:[100,80],high:[120,90]}]}}]}});}
  if(u.pathname==='/files/company_tickers.json')return Response.json({'0':{ticker:'NVDA',cik_str:1045810}});
  if(u.hostname==='data.sec.gov')return Response.json({filings:{recent:{form:['8-K'],filingDate:[day],accessionNumber:['0001045810-26-000001'],primaryDocument:['report.htm'],primaryDocDescription:['Earnings report']}}});
  if(u.hostname==='www.sec.gov')return new Response(${JSON.stringify(body)});

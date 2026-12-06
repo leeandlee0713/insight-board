@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
@@ -59,11 +60,40 @@ const noOverflow = async (p) =>
   );
 try {
   const p = await page({ viewport: { width: 1440, height: 1000 } });
-  for (const width of [360, 375, 390, 420, 768, 1440]) {
-    await p.setViewportSize({ width, height: 950 });
+  for (const width of [360, 375, 390, 420, 768, 1280, 1440]) {
+    await p.setViewportSize({ width, height: width <= 420 ? 800 : 950 });
     for (const tab of ["overview", "current", "stocks", "wiki"]) {
       await visit(p, "#" + tab);
       await noOverflow(p);
+      assert.doesNotMatch(
+        await p.locator(`#panel-${tab}`).innerText(),
+        /자동 분석 키 미설정|규칙 기반 묶음|구버전 분석에는|단계 미확인|근거 확인 중|기사 원문에서 확인하세요|AI 판정은 대기 중입니다/,
+      );
+      if (tab === "overview" && width <= 420) {
+        assert.ok(
+          await p
+            .locator('[data-kpi="^GSPC"]')
+            .evaluate((e) => e.getBoundingClientRect().bottom < innerHeight),
+        );
+        assert.ok(
+          await p
+            .locator(".regime-card")
+            .evaluate((e) => e.getBoundingClientRect().bottom < innerHeight),
+        );
+      }
+      if (tab === "stocks")
+        assert.equal(
+          await p
+            .locator(".heat-tile b")
+            .evaluateAll((es) =>
+              es.every(
+                (e) =>
+                  getComputedStyle(e).whiteSpace === "nowrap" &&
+                  e.scrollWidth <= e.clientWidth,
+              ),
+            ),
+          true,
+        );
       assert.equal(
         await p.locator("[role=tabpanel].view-panel:visible").count(),
         1,
@@ -93,7 +123,11 @@ try {
   assert.equal(
     await p
       .locator(".news-feed .badge")
-      .evaluateAll((ns) => ns.every((n) => n.textContent === "거시")),
+      .evaluateAll((ns) =>
+        ns.every((n) =>
+          ["거시", "정치·정책", "기업·주가"].includes(n.textContent),
+        ),
+      ),
     true,
   );
   await p.reload();
@@ -120,20 +154,16 @@ try {
   await p.waitForSelector(".supply-chain");
   assert.ok((await p.locator(".company-node").count()) >= 10);
   await p.locator("[data-company=nvidia]").click();
-  assert.equal(await p.locator("dialog").isVisible(), true);
+  assert.equal(await p.locator("#company-popover").isVisible(), true);
   assert.ok(
     (await p.locator("#company-content").innerText()).includes(
       "관심 종목 연동",
     ),
   );
-  assert.ok(
-    (await p.locator("#company-content").innerText()).includes(
-      "자동 갱신 아님",
-    ),
-  );
+  assert.ok((await p.locator("#company-content").innerText()).includes("기준"));
   await p.keyboard.press("Escape");
-  await p.waitForSelector("dialog", { state: "hidden" });
-  assert.equal(await p.locator("dialog").isVisible(), false);
+  await p.waitForSelector("#company-popover", { state: "hidden" });
+  assert.equal(await p.locator("#company-popover").isVisible(), false);
   assert.equal(
     await p
       .locator("[data-company=nvidia]")
@@ -146,11 +176,10 @@ try {
   assert.ok((await p.locator(".term-grid dt").count()) >= 10);
   await p.reload();
   await p.waitForSelector(".term-grid");
-  await p.locator("[data-wiki-category=ai-infrastructure]").click();
-  await p.waitForSelector("#wiki-content .empty");
-  assert.ok((await p.locator("#wiki-content").innerText()).includes("준비 중"));
-  await p.goBack();
-  await p.waitForSelector(".term-grid");
+  assert.equal(
+    await p.locator("[data-wiki-category=ai-infrastructure]").count(),
+    0,
+  );
   checks++;
   await p.emulateMedia({ reducedMotion: "reduce" });
   assert.equal(
@@ -169,7 +198,7 @@ try {
       id: "a",
       url: "https://example.org/a",
       title: "테스트 관세 300% 인상 검토",
-      source: "공식 자료",
+      source: "연합뉴스",
       domain: "정치·정책",
       published: now,
     },
@@ -177,7 +206,7 @@ try {
       id: "b",
       url: "https://example.org/b",
       title: "테스트 관세 300% 인상 검토",
-      source: "관련 보도",
+      source: "한국경제",
       domain: "정치·정책",
       published: now - 1000,
     },
@@ -313,7 +342,7 @@ try {
   await q.locator("#tab-current").click();
   await q.locator(".related-news summary").click();
   assert.equal(await q.locator(".related-news[open] li").count(), 1);
-  assert.equal(await q.locator(".statement-card").count(), 2);
+  assert.equal(await q.locator(".statement-card").count(), 1);
   await q.locator("#actor-filter").selectOption("연준·파월");
   await q.waitForFunction(
     () =>
@@ -371,6 +400,153 @@ try {
     await p.close();
     checks++;
   }
+  // P0/P1 regressions: empty analysis, feed pagination, KRW/highs, image gestures and failure.
+  const quality = await page({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+  });
+  const many = Array.from({ length: 65 }, (_, i) => ({
+    id: `feed-${i}`,
+    url: `https://example.org/feed-${i}`,
+    title: `Finance ${createHash("sha256").update(String(i)).digest("hex")}`,
+    source: "연합뉴스",
+    domain: "거시",
+    published: Date.now() - i * 1000,
+  }));
+  many[1].title = many[0].title;
+  await quality.route("**/data/items.json", (r) => r.fulfill({ json: many }));
+  await quality.route("**/data/briefing.json", (r) => r.fulfill({ json: {} }));
+  await quality.route("**/data/market.json", (r) =>
+    r.fulfill({
+      json: {
+        quotes: [
+          {
+            symbol: "005930.KS",
+            price: 188800,
+            currency: "KRW",
+            changePct: -6.07,
+            marketTime: Date.now(),
+          },
+        ],
+      },
+    }),
+  );
+  await visit(quality, "#current");
+  assert.equal(await quality.locator(".news-item").count(), 20);
+  assert.equal(
+    await quality
+      .locator(".policy-card,.statement-card,.interpretation")
+      .count(),
+    0,
+  );
+  await quality.locator(".related-news summary").click();
+  await quality.locator("[data-more-news]").click();
+  assert.equal(await quality.locator(".news-item").count(), 40);
+  assert.equal(await quality.locator(".related-news[open]").count(), 1);
+  await quality.locator("[data-more-news]").click();
+  assert.equal(await quality.locator(".news-item").count(), 60);
+  await quality.locator("[data-more-news]").click();
+  assert.equal(await quality.locator(".news-item").count(), 64);
+  assert.equal(await quality.locator("[data-more-news]").count(), 0);
+  checks++;
+  await quality.locator("#tab-stocks").click();
+  await quality.waitForSelector(".stock-table");
+  assert.equal(await quality.locator(".stock-table th").count(), 5);
+  assert.equal(
+    await quality.locator('[data-label="52주 고점 대비"]').count(),
+    0,
+  );
+  assert.match(
+    await quality.locator('[data-row-symbol="005930.KS"]').innerText(),
+    /188,800원/,
+  );
+  assert.equal(await quality.locator(".heat-tile small").count(), 0);
+  assert.equal(
+    await quality
+      .locator(".heat-tile b")
+      .evaluateAll((es) =>
+        es.every(
+          (e) =>
+            getComputedStyle(e).whiteSpace === "nowrap" &&
+            e.scrollWidth <= e.clientWidth,
+        ),
+      ),
+    true,
+  );
+  assert.equal(
+    await quality
+      .locator('[data-label="원인 단서"]')
+      .evaluateAll((es) => es.every((e) => e.textContent.trim() === "—")),
+    true,
+  );
+  checks++;
+  await quality.locator("#tab-wiki").click();
+  await quality.waitForFunction(
+    () => document.querySelector("[data-supply-image]")?.naturalWidth > 0,
+  );
+  assert.equal(await quality.locator("[data-wiki-category]").count(), 1);
+  assert.ok((await quality.locator(".company-change").count()) > 0);
+  await quality.locator("[data-open-lightbox]").click();
+  await quality.locator("[data-zoom=in]").click();
+  assert.equal(await quality.locator("#zoom-value").textContent(), "150%");
+  assert.equal(
+    await quality
+      .locator(".lightbox-viewport")
+      .evaluate((e) => e.scrollWidth > e.clientWidth),
+    true,
+  );
+  await quality.locator("[data-zoom=fit]").click();
+  const box = await quality.locator(".lightbox-viewport").boundingBox();
+  const session = await quality.context().newCDPSession(quality);
+  const y = box.y + 100;
+  await session.send("Input.dispatchTouchEvent", {
+    type: "touchStart",
+    touchPoints: [
+      { x: 140, y, id: 1 },
+      { x: 240, y, id: 2 },
+    ],
+  });
+  await session.send("Input.dispatchTouchEvent", {
+    type: "touchMove",
+    touchPoints: [
+      { x: 90, y, id: 1 },
+      { x: 290, y, id: 2 },
+    ],
+  });
+  await session.send("Input.dispatchTouchEvent", {
+    type: "touchEnd",
+    touchPoints: [],
+  });
+  assert.ok(parseInt(await quality.locator("#zoom-value").textContent()) > 150);
+  await quality
+    .locator(".lightbox-viewport")
+    .evaluate((e) => (e.scrollLeft = 100));
+  assert.ok(
+    (await quality
+      .locator(".lightbox-viewport")
+      .evaluate((e) => e.scrollLeft)) > 0,
+  );
+  await quality.keyboard.press("Escape");
+  assert.equal(await quality.locator("#supply-lightbox").isVisible(), false);
+  assert.equal(
+    await quality
+      .locator("[data-open-lightbox]")
+      .evaluate((e) => e === document.activeElement),
+    true,
+  );
+  checks++;
+  await quality.route("**/assets/semiconductor-supply-chain.png", (r) =>
+    r.fulfill({ status: 404, body: "" }),
+  );
+  await quality.reload();
+  await quality.waitForSelector(".supply-figure[hidden]", {
+    state: "attached",
+  });
+  assert.equal(await quality.locator(".supply-figure").isVisible(), false);
+  assert.ok((await quality.locator(".company-node").count()) >= 10);
+  checks++;
+  await quality.close();
+
   const x = await page();
   await x.route("**/data/items.json", (r) =>
     r.fulfill({
@@ -398,7 +574,7 @@ try {
   checks++;
   assert.deepEqual(errors, []);
   console.log(
-    `Browser checks passed: ${checks}; widths 360/375/390/420/768/1440, legacy/v2/empty/malformed/offline, navigation, keyboard, dialogs, XSS, reduced motion.`,
+    `Browser checks passed: ${checks}; widths 360/375/390/420/768/1280/1440, legacy/v2/empty/malformed/offline, navigation, keyboard, dialogs, XSS, reduced motion.`,
   );
 } finally {
   await browser.close();

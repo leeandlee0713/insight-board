@@ -1,3 +1,7 @@
+import {
+  filterNewsItems,
+  CONTENT_POLICY_VERSION,
+} from "../assets/content-quality.mjs";
 // 목표 3: 병렬 다중 수집 → SHA-256 중복 제거 → 교차 인사이트 → data/*.json
 // 각 소스는 Promise.allSettled로 격리: 하나가 실패해도 나머지는 반영된다.
 import fs from "node:fs/promises";
@@ -6,7 +10,7 @@ import { crossInsights } from "./insight.mjs";
 import {
   fetchBytes,
   unzipText,
-  parseQuote,
+  fetchYahooQuote,
   mergeQuotes,
   filingExcerpt,
 } from "./source-utils.mjs";
@@ -65,6 +69,7 @@ function parseRSS(xml) {
         title,
         url: g("link"),
         source,
+        source_url: decode(it.match(/<source[^>]*url="([^"]+)"/)?.[1] || ""),
         published: Date.parse(g("pubDate")) || NOW,
       };
     })
@@ -77,7 +82,7 @@ async function news() {
     getText(
       `https://news.google.com/rss/search?q=${encodeURIComponent(n.q)}&hl=ko&gl=KR&ceid=KR:ko`,
     ).then((x) =>
-      parseRSS(x)
+      filterNewsItems(parseRSS(x))
         .slice(0, 15)
         .map((i) => ({ ...i, domain: n.domain, query: n.q })),
     ),
@@ -85,9 +90,13 @@ async function news() {
   jobs.push(
     ...CFG.rss.map((f) =>
       getText(f.url).then((x) =>
-        parseRSS(x)
-          .slice(0, 10)
-          .map((i) => ({ ...i, domain: f.domain, source: f.source })),
+        filterNewsItems(
+          parseRSS(x).map((i) => ({
+            ...i,
+            domain: f.domain,
+            source: f.source,
+          })),
+        ).slice(0, 10),
       ),
     ),
   );
@@ -99,14 +108,7 @@ async function news() {
   return res.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
 }
 
-async function quote(symbol) {
-  const j = JSON.parse(
-    await getText(
-      `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=1y&interval=1d`,
-    ),
-  );
-  return parseQuote(j, symbol, NOW);
-}
+const quote = (symbol) => fetchYahooQuote(symbol, NOW);
 async function market() {
   const all = [...CFG.indices, ...CFG.extra, ...CFG.watchlist];
   const res = await Promise.allSettled(
@@ -229,21 +231,19 @@ async function dartFilings() {
         );
         if (!["000", "013"].includes(j.status))
           throw new Error(`DART status ${j.status}`);
-        return (j.list || [])
-          .slice(0, 12)
-          .map((x) => ({
-            domain: "기업·주가",
-            kind: "filing",
-            ticker: w.symbol,
-            label: w.label,
-            title: `${x.corp_name} ${x.report_nm.trim()}`,
-            url: `https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${x.rcept_no}`,
-            source: "DART",
-            receipt: x.rcept_no,
-            published: Date.parse(
-              `${x.rcept_dt.slice(0, 4)}-${x.rcept_dt.slice(4, 6)}-${x.rcept_dt.slice(6)}T09:00:00+09:00`,
-            ),
-          }));
+        return (j.list || []).slice(0, 12).map((x) => ({
+          domain: "기업·주가",
+          kind: "filing",
+          ticker: w.symbol,
+          label: w.label,
+          title: `${x.corp_name} ${x.report_nm.trim()}`,
+          url: `https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${x.rcept_no}`,
+          source: "DART",
+          receipt: x.rcept_no,
+          published: Date.parse(
+            `${x.rcept_dt.slice(0, 4)}-${x.rcept_dt.slice(4, 6)}-${x.rcept_dt.slice(6)}T09:00:00+09:00`,
+          ),
+        }));
       }),
   );
   res.forEach((r, i) => {
@@ -319,7 +319,7 @@ const newsItems = pick(n, "news") || [],
 // 중복 제거: URL SHA-256 + 커서
 const seen = await readJSON("state/seen.json", { cursor: 0, hashes: {} });
 const items = await readJSON("data/items.json", []);
-const byHash = new Map(items.map((i) => [i.id, i]));
+const byHash = new Map(filterNewsItems(items).map((i) => [i.id, i]));
 let fresh = 0;
 for (const it of [...newsItems, ...sec, ...dart]) {
   const id = sha(it.url);
@@ -363,6 +363,7 @@ if (
   fresh > 0 ||
   !briefing ||
   briefing.schema_version !== 2 ||
+  briefing.content_policy_version !== CONTENT_POLICY_VERSION ||
   NOW - Date.parse(briefing.generated_at || "") > 6 * 3600e3 ||
   process.env.FORCE_INSIGHT
 ) {
@@ -379,6 +380,7 @@ if (
           .map((i) => i.id),
       ),
     });
+    briefing.content_policy_version = CONTENT_POLICY_VERSION;
     status.ok.insight = `${briefing.mode} ${briefing.top_insights.length}`;
   } catch (e) {
     status.errors.insight = String(e.message);

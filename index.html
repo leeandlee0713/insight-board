@@ -21,9 +21,7 @@
           Insight Board <span class="brand-line"></span> Market & Policy
         </p>
         <h1>시장·정책 교차 브리핑</h1>
-        <p class="masthead-note">
-          흩어진 신호를 연결하고, 시장의 맥락을 읽습니다.
-        </p>
+        <p class="masthead-note">시장 지표와 정책·기업의 주요 소식.</p>
       </div>
       <div class="edition">
         <span id="edition-date">데이터 확인 중</span
@@ -124,11 +122,7 @@
     </main>
     <footer class="wrap footer">
       <span>Insight Board · 원문과 맥락을 함께</span>
-      <p>
-        Yahoo Finance · RSS · SEC EDGAR · OpenDART<br />시세는 거래소별 지연이
-        있으며, AI 해석은 원문 확인이 필요합니다. 투자 판단을 위한 보조
-        자료입니다.
-      </p>
+      <p>시세는 지연될 수 있으며, 분석은 투자 판단을 위한 참고 자료입니다.</p>
       <a
         href="https://github.com/leeandlee0713/insight-board"
         target="_blank"
@@ -150,6 +144,39 @@
         닫기 ×
       </button>
       <div id="company-content"></div>
+    </dialog>
+    <dialog
+      id="supply-lightbox"
+      class="supply-lightbox"
+      aria-labelledby="lightbox-title"
+    >
+      <header class="lightbox-toolbar">
+        <h2 id="lightbox-title">반도체 공급망</h2>
+        <div class="lightbox-controls">
+          <button type="button" data-zoom="out" aria-label="축소">−</button
+          ><output id="zoom-value" aria-live="polite">100%</output
+          ><button type="button" data-zoom="in" aria-label="확대">+</button
+          ><button type="button" data-zoom="fit">맞춤</button
+          ><button type="button" data-close-lightbox aria-label="이미지 닫기">
+            닫기 ×
+          </button>
+        </div>
+      </header>
+      <p class="lightbox-help">
+        두 손가락으로 확대하거나 + 버튼을 누르세요. 확대 후 드래그·스크롤로
+        이동할 수 있습니다.
+      </p>
+      <div
+        class="lightbox-viewport"
+        tabindex="0"
+        aria-label="확대 이미지, 방향키로 이동"
+      >
+        <img
+          src="assets/semiconductor-supply-chain.png"
+          alt="설계, 장비·소재, 제조, 후공정으로 이어지는 반도체 공급망"
+          draggable="false"
+        />
+      </div>
     </dialog>
   </body>
 </html>

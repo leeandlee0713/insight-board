@@ -1,3 +1,13 @@
+import {
+  filterNewsItems,
+  isSpeechHeadline,
+  sameIssue,
+  issueTopic,
+  newsPriority,
+  cleanAnalysisText,
+  cleanDriverTag,
+  specificDriverTag,
+} from "./content-quality.mjs";
 // Shared, dependency-free data contract. Also used by the collector and Node tests.
 export const DOMAINS = ["거시", "정치·정책", "기업·주가"];
 export const SENTIMENTS = ["positive", "negative", "mixed", "neutral"];
@@ -135,7 +145,7 @@ export function normalizeMarket(value) {
   };
 }
 const STOP = new Set(
-  "기자 뉴스 오늘 관련 대해 위해 지난 이번 올해 내년 발표 전망 예정 최대 최고 속보 단독 종합 마감 하락 상승 경제 시장 the a of to in and for on".split(
+  "한국 인상 기자 뉴스 오늘 관련 대해 위해 지난 이번 올해 내년 발표 전망 예정 최대 최고 속보 단독 종합 마감 하락 상승 경제 시장 the a of to in and for on".split(
     " ",
   ),
 );
@@ -192,21 +202,23 @@ export function clusterSignals(input, domains = DOMAINS) {
   for (const item of rows) {
     const group = clusters.find(
       (c) =>
-        c.domain === item.domain &&
         Math.abs((c.representative.published || 0) - (item.published || 0)) <=
           48 * 3600e3 &&
-        featureSimilarity(
-          features.get(c.representative.id),
-          features.get(item.id),
-        ) >= 0.68,
+        (sameIssue(c.title, item.title) ||
+          featureSimilarity(
+            features.get(c.representative.id),
+            features.get(item.id),
+          ) >= 0.56),
     );
     if (group) {
       group.related.push(item);
       group.item_ids.push(item.id);
+      group.domains = [...new Set([...group.domains, item.domain])];
     } else
       clusters.push({
         id: `cluster-${stableId(item.domain + item.url)}`,
         domain: item.domain,
+        domains: [item.domain],
         title: item.title,
         representative: item,
         related: [],
@@ -214,7 +226,11 @@ export function clusterSignals(input, domains = DOMAINS) {
         method: "title_similarity",
       });
   }
-  return clusters;
+  return clusters.sort(
+    (a, b) =>
+      newsPriority(b.title) - newsPriority(a.title) ||
+      (b.representative.published || 0) - (a.representative.published || 0),
+  );
 }
 export function normalizeEvents(input, now = Date.now()) {
   return array(input?.events || input)
@@ -309,27 +325,8 @@ const THEMES = [
     test: /중동|전쟁|휴전|제재|이란|러시아|OPEC|유가/i,
   },
 ];
-export function derivePolicies(items) {
-  const rows = normalizeItems(items).filter((i) =>
-    ["거시", "정치·정책"].includes(i.domain),
-  );
-  return THEMES.flatMap((t) => {
-    const refs = rows.filter((i) => t.test.test(i.title)).slice(0, 4);
-    if (!refs.length) return [];
-    return [
-      {
-        id: t.id,
-        label: t.label,
-        stage: "unknown",
-        summary: refs[0].title,
-        beneficiaries: [],
-        adversely_affected: [],
-        sources: sourcesOf(refs),
-        analysis_kind: "rule",
-        note: "원문에서 진행 단계와 산업 영향을 확인하세요.",
-      },
-    ];
-  });
+export function derivePolicies() {
+  return [];
 }
 export function deriveStatements(items) {
   const actors = [
@@ -337,25 +334,22 @@ export function deriveStatements(items) {
     ["미국 행정부·트럼프", /트럼프|백악관|미국 대통령/],
     ["국회·한국 정부", /국회|정부|기재부|기획재정부|산업부|한국은행/],
   ];
-  return normalizeItems(items)
-    .filter((i) =>
-      /발언|밝[혔힌]|말[했하]|강조|경고|시사|촉구|언급|성명|기자회견|statement/i.test(
-        i.title,
-      ),
-    )
-    .flatMap((i) => {
-      const actor = actors.find(([, test]) => test.test(i.title));
+  return clusterSignals(
+    filterNewsItems(items).filter((i) => isSpeechHeadline(i.title)),
+  )
+    .flatMap((c) => {
+      const i = c.representative,
+        actor = actors.find(([, test]) => test.test(i.title));
       return actor
         ? [
             {
               id: `statement-${i.id}`,
               actor: actor[0],
               statement: i.title,
-              interpretation:
-                "기사 제목에서 포착한 발언입니다. 발언 전문과 시장 영향을 원문에서 확인하세요.",
+              interpretation: "",
               direct_quote: false,
               analysis_kind: "rule",
-              sources: sourcesOf([i]),
+              sources: sourcesOf([i, ...c.related]),
             },
           ]
         : [];
@@ -389,24 +383,14 @@ export function deriveStockInsights(items, watchlist) {
       .filter((i) => i.kind !== "filing")
       .slice(0, 2);
     const title = related[0]?.title || "";
-    const tag = !title
-      ? "근거 대기"
-      : /실적|영업이익|매출/.test(title)
-        ? "실적 관련"
-        : /관세|규제|제재/.test(title)
-          ? "정책 관련"
-          : /HBM|반도체|GPU|AI/.test(title)
-            ? "산업 관련"
-            : /투자|설비|공장/.test(title)
-              ? "투자 관련"
-              : "관련 보도";
+    const tag = specificDriverTag(title);
     return {
       symbol: w.symbol,
       driver_tag: tag,
-      summary: title || "최근 관련 기사를 확보하지 못했습니다.",
+      summary: title,
       sources: sourcesOf(related),
       analysis_kind: "rule",
-      note: "관련 보도 주제이며 주가 변동의 원인으로 확정하지 않습니다.",
+      note: "",
     };
   });
 }
@@ -414,7 +398,7 @@ export function fallbackFiling(item) {
   return {
     item_id: item.id,
     ticker: item.ticker,
-    summary: `${item.title} 제출. 공시 내용과 주가 영향은 원문 확인이 필요합니다.`,
+    summary: item.title,
     sentiment: "unknown",
     content_basis: item.content_basis === "excerpt" ? "excerpt" : "title_only",
     analysis_kind: "rule",
@@ -428,7 +412,7 @@ export function deriveBriefing({
   events = [],
   now = Date.now(),
 } = {}) {
-  const rows = normalizeItems(items),
+  const rows = normalizeItems(filterNewsItems(items)),
     cfg = normalizeConfig(config),
     m = normalizeMarket(market);
   const fresh = rows.filter(
@@ -446,19 +430,23 @@ export function deriveBriefing({
         v.marketTime &&
         now - v.marketTime < 7 * 86400e3,
     );
+  const average =
+    equities.length === 2
+      ? equities.reduce((sum, v) => sum + v.changePct, 0) / 2
+      : null;
   const state =
-    equities.length < 2
+    average === null
       ? "unknown"
-      : equities.every((v) => v.changePct < -0.5)
+      : average <= -1
         ? "risk_off"
-        : equities.every((v) => v.changePct > 0.5)
+        : average >= 1
           ? "risk_on"
-          : "mixed";
+          : "neutral";
   const labels = {
-    risk_off: "Risk-Off · 주가지수 동반 하락",
-    risk_on: "Risk-On · 주가지수 동반 상승",
-    mixed: "혼조 · 지수별 흐름 분화",
-    unknown: "판단 대기 · 시장 근거 부족",
+    risk_off: "Risk-Off · 주요 지수 약세",
+    risk_on: "Risk-On · 주요 지수 강세",
+    neutral: "중립 · 주요 지수 제한적 변동",
+    unknown: "",
   };
   const macro =
     equities.length === 2
@@ -468,7 +456,7 @@ export function deriveBriefing({
               `${v.label || v.symbol} ${v.changePct >= 0 ? "+" : ""}${v.changePct.toFixed(2)}%`,
           )
           .join(" · ")
-      : "주요 지수의 최신 시세를 확인 중입니다.";
+      : "";
   const domains = DOMAINS.map((domain) => {
     const candidates = fresh.filter(
       (i) => i.domain === domain && i.kind !== "filing",
@@ -484,8 +472,15 @@ export function deriveBriefing({
       summary:
         domain === "거시" && equities.length === 2
           ? macro
-          : src[0]?.title || "최근 확인된 시그널이 없습니다.",
-      sentiment: "neutral",
+          : src[0]?.title || "",
+      sentiment:
+        domain === "거시" && average !== null
+          ? average <= -1
+            ? "negative"
+            : average >= 1
+              ? "positive"
+              : "neutral"
+          : "neutral",
       sources: sourcesOf(src),
       analysis_kind: "rule",
     };
@@ -494,10 +489,13 @@ export function deriveBriefing({
   fresh
     .filter((i) => i.kind !== "filing")
     .forEach((item) => {
-      THEMES.filter((t) => t.test.test(item.title)).forEach((t) => {
-        if (!byTheme.has(t.id)) byTheme.set(t.id, { ...t, items: [] });
-        byTheme.get(t.id).items.push(item);
-      });
+      [issueTopic(item.title)]
+        .filter(Boolean)
+        .map(([id, label]) => ({ id, label }))
+        .forEach((t) => {
+          if (!byTheme.has(t.id)) byTheme.set(t.id, { ...t, items: [] });
+          byTheme.get(t.id).items.push(item);
+        });
     });
   const cross = [...byTheme.values()]
     .filter((t) => new Set(t.items.map((i) => i.domain)).size >= 2)
@@ -508,14 +506,12 @@ export function deriveBriefing({
       );
       return {
         id: `cross-${t.id}`,
-        title: `${t.label}, 여러 영역의 보도 연결`,
+        title: t.label,
         domains: [...new Set(selected.map((i) => i.domain))],
-        trigger: selected[0].title,
-        channel: `${[...new Set(selected.map((i) => i.domain))].join(" · ")}에서 같은 주제의 보도가 포착됐습니다.`,
-        impact:
-          "인과관계와 시장 영향은 아직 분석되지 않았습니다. 연결된 원문을 비교하세요.",
-        summary:
-          "공통 주제로 묶은 근거 목록입니다. 자동 인과 분석이 완료되면 전이 경로와 영향을 보여줍니다.",
+        trigger: "",
+        channel: "",
+        impact: "",
+        summary: "",
         affected_tickers: cfg.watchlist
           .filter((w) => relatedItems(selected, w).length)
           .map((w) => w.symbol),
@@ -539,31 +535,13 @@ export function deriveBriefing({
     market_regime: {
       state,
       label: labels[state],
-      summary:
-        "주요 지수의 등락 방향을 기준으로 분류했습니다. 정책·기업 요인을 종합한 AI 판정은 대기 중입니다.",
+      summary: macro,
       quote_symbols: equities.map((v) => v.symbol),
       sources: [],
       analysis_kind: "rule",
     },
-    synthesis_conclusion: [
-      {
-        text: macro,
-        sources: [],
-        quote_symbols: equities.map((v) => v.symbol),
-      },
-      {
-        text: fresh.length
-          ? `최근 36시간 시그널 ${fresh.length}건에서 정책·거시·기업의 연결 고리를 확인합니다.`
-          : "최근 36시간의 기사·공시 근거를 아직 확보하지 못했습니다.",
-        sources: [],
-        quote_symbols: [],
-      },
-      {
-        text: "최종 인과 분석은 대기 중입니다. 가격 움직임과 기사 동시 보도를 원인·결과로 단정하지 않습니다.",
-        sources: [],
-        quote_symbols: [],
-      },
-    ],
+    synthesis_kind: "rule",
+    synthesis_conclusion: [],
     domain_summaries: domains,
     cross_insights: cross,
     top_insights: cross,
@@ -581,7 +559,16 @@ export function normalizeBriefing(input, context = {}) {
   const base = deriveBriefing(context),
     b =
       input && typeof input === "object" && !Array.isArray(input) ? input : {};
-  const refs = sourcesOf;
+  const refs = (values) =>
+    sourcesOf(
+      filterNewsItems(
+        array(values).map((x) => ({
+          ...x,
+          kind: /SEC|DART/.test(x?.source || "") ? "filing" : x?.kind,
+        })),
+      ),
+    );
+  const clean = cleanAnalysisText;
   const kind = (x) =>
     ["gemini", "rule", "legacy"].includes(x?.analysis_kind)
       ? x.analysis_kind
@@ -594,16 +581,21 @@ export function normalizeBriefing(input, context = {}) {
     ? b.cross_insights
     : b.top_insights;
   const cross = array(crossInput)
-    .filter((x) => x && text(x.title))
+    .filter(
+      (x) =>
+        x &&
+        clean(x.title) &&
+        kind(x) !== "rule" &&
+        !/^(?:한국|인상|발표)(?:[, ·]|$)/.test(x.title),
+    )
     .map((x) => ({
       id: text(x.id) || stableId(x.title),
       title: text(x.title, 120),
-      domains: array(x.domains).filter((d) => DOMAINS.includes(d)),
-      trigger: text(x.trigger) || "기사 원문에서 촉발 요인을 확인하세요.",
-      channel: text(x.channel) || text(x.summary),
-      impact:
-        text(x.impact) || "구버전 분석에는 영향이 별도 구분돼 있지 않습니다.",
-      summary: text(x.summary),
+      domains: [...new Set(refs(x.sources).map((s) => s.domain))],
+      trigger: clean(x.trigger),
+      channel: clean(x.channel),
+      impact: clean(x.impact),
+      summary: clean(x.summary),
       affected_tickers: array(x.affected_tickers).filter(
         (t) => typeof t === "string",
       ),
@@ -611,28 +603,43 @@ export function normalizeBriefing(input, context = {}) {
       sources: refs(x.sources),
       analysis_kind: kind(x),
     }))
-    .filter((x) => x.sources.length);
+    .filter((x) => x.sources.length >= 2 && x.domains.length >= 2);
   const domains = DOMAINS.map((d) => {
     const x = array(b.domain_summaries).find((v) => v?.domain === d);
-    return x && text(x.summary)
+    return x && kind(x) !== "rule" && clean(x.summary) && refs(x.sources).length
       ? {
           domain: d,
-          summary: text(x.summary, 240),
-          sentiment: SENTIMENTS.includes(x.sentiment) ? x.sentiment : "neutral",
+          summary: clean(x.summary, 240),
+          sentiment:
+            d === "거시" && base.market_regime.state !== "unknown"
+              ? base.domain_summaries[0].sentiment
+              : SENTIMENTS.includes(x.sentiment)
+                ? x.sentiment
+                : "neutral",
           sources: refs(x.sources),
           analysis_kind: kind(x),
         }
       : base.domain_summaries.find((v) => v.domain === d);
   });
-  const validRegime = b.market_regime && text(b.market_regime.label);
-  const synthesis = array(b.synthesis_conclusion)
+  const validRegime =
+    b.market_regime &&
+    kind(b.market_regime) === "gemini" &&
+    clean(b.market_regime.label) &&
+    clean(b.market_regime.summary) &&
+    (refs(b.market_regime.sources).length ||
+      array(b.market_regime.quote_symbols).length);
+  const synthesis = array(
+    b.synthesis_kind === "gemini" || b.mode === "gemini"
+      ? b.synthesis_conclusion
+      : [],
+  )
     .flatMap((x) =>
-      typeof x === "string"
-        ? [{ text: text(x), sources: [], quote_symbols: [] }]
-        : x && text(x.text)
+      typeof x === "string" && clean(x)
+        ? [{ text: clean(x), sources: [], quote_symbols: [] }]
+        : x && clean(x.text)
           ? [
               {
-                text: text(x.text),
+                text: clean(x.text),
                 sources: refs(x.sources),
                 quote_symbols: array(x.quote_symbols).filter(
                   (s) => typeof s === "string",
@@ -643,7 +650,14 @@ export function normalizeBriefing(input, context = {}) {
     )
     .slice(0, 3);
   const policies = array(b.policy_issues).flatMap((x) =>
-    x && text(x.label) && refs(x.sources).length
+    x &&
+    kind(x) !== "rule" &&
+    clean(x.label) &&
+    clean(x.summary) &&
+    refs(x.sources).length &&
+    (["statement", "proposed", "passed", "implemented"].includes(x.stage) ||
+      array(x.beneficiaries).length ||
+      array(x.adversely_affected).length)
       ? [
           {
             id: text(x.id) || stableId(x.label),
@@ -653,28 +667,33 @@ export function normalizeBriefing(input, context = {}) {
             )
               ? x.stage
               : "unknown",
-            summary: text(x.summary),
+            summary: clean(x.summary),
             beneficiaries: array(x.beneficiaries)
-              .filter((s) => typeof s === "string")
+              .map((s) => clean(s, 60))
+              .filter(Boolean)
               .slice(0, 4),
             adversely_affected: array(x.adversely_affected)
-              .filter((s) => typeof s === "string")
+              .map((s) => clean(s, 60))
+              .filter(Boolean)
               .slice(0, 4),
             sources: refs(x.sources),
             analysis_kind: kind(x),
-            note: text(x.note),
+            note: clean(x.note),
           },
         ]
       : [],
   );
   const statements = array(b.statements).flatMap((x) =>
-    x && text(x.actor) && text(x.statement) && refs(x.sources).length
+    x &&
+    clean(x.actor) &&
+    clean(x.statement) &&
+    refs(x.sources).some((r) => isSpeechHeadline(r.title))
       ? [
           {
             id: text(x.id) || stableId(x.statement),
             actor: text(x.actor, 80),
             statement: text(x.statement),
-            interpretation: text(x.interpretation),
+            interpretation: kind(x) === "rule" ? "" : clean(x.interpretation),
             sources: refs(x.sources),
             direct_quote: false,
             analysis_kind: kind(x),
@@ -687,12 +706,11 @@ export function normalizeBriefing(input, context = {}) {
       ? [
           {
             symbol: text(x.symbol, 30),
-            driver_tag:
-              [...text(x.driver_tag)].slice(0, 10).join("") || "관련 보도",
-            summary: text(x.summary),
+            driver_tag: cleanDriverTag(x.driver_tag),
+            summary: clean(x.summary),
             sources: refs(x.sources),
             analysis_kind: kind(x),
-            note: text(x.note),
+            note: clean(x.note),
           },
         ]
       : [],
@@ -703,7 +721,7 @@ export function normalizeBriefing(input, context = {}) {
           {
             item_id: x.item_id,
             ticker: text(x.ticker),
-            summary: text(x.summary),
+            summary: clean(x.summary),
             content_basis:
               x.content_basis === "excerpt" ? "excerpt" : "title_only",
             sentiment:
@@ -737,7 +755,7 @@ export function normalizeBriefing(input, context = {}) {
             ? b.market_regime.state
             : "unknown",
           label: text(b.market_regime.label, 100),
-          summary: text(b.market_regime.summary),
+          summary: clean(b.market_regime.summary),
           sources: refs(b.market_regime.sources),
           quote_symbols: array(b.market_regime.quote_symbols).filter(
             (s) => typeof s === "string",
@@ -749,10 +767,7 @@ export function normalizeBriefing(input, context = {}) {
       b.synthesis_kind === "gemini" && synthesis.length === 3
         ? "gemini"
         : "rule",
-    synthesis_conclusion: [
-      ...synthesis,
-      ...base.synthesis_conclusion.slice(synthesis.length),
-    ].slice(0, 3),
+    synthesis_conclusion: synthesis,
     domain_summaries: domains,
     cross_insights: cross.length ? cross : base.cross_insights,
     upcoming_events: normalizeEvents(
@@ -760,7 +775,16 @@ export function normalizeBriefing(input, context = {}) {
       context.now || Date.now(),
     ).filter((e, i, a) => a.findIndex((v) => v.id === e.id) === i),
     policy_issues: policies.length ? policies : base.policy_issues,
-    statements: statements.length ? statements : base.statements,
+    statements: statements.length
+      ? statements.filter(
+          (s, i, a) =>
+            a.findIndex(
+              (v) =>
+                titleSimilarity(v.statement, s.statement) >= 0.56 ||
+                sameIssue(v.statement, s.statement),
+            ) === i,
+        )
+      : base.statements,
     stock_insights: base.stock_insights.map(
       (x) => stocks.find((s) => s.symbol === x.symbol) || x,
     ),
