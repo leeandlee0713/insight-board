@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:17:52.920Z",
-  "evidence_signature": "19epqxp",
-  "mode": "editorial",
+  "generated_at": "2026-12-06T20:23:52.721Z",
+  "evidence_signature": "1u3kszl",
+  "mode": "gemini",
   "topics": [
     {
       "id": "ai-payback",
@@ -172,8 +172,14 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "오픈에이아이의 매출이 목표보다 낮다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39",
+        "da835b8ad616d9a2736b684badfbc15eb801ddd4a939dee4639d6142ef3e3325"
+      ]
     },
     {
       "id": "nvidia-shock",
@@ -344,8 +350,14 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "엔비디아가 재무보고 체계 문제로 분기 보고서 제출을 연기했다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d",
+        "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87"
+      ]
     },
     {
       "id": "fed-hike",
@@ -513,8 +525,14 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "트럼프가 금리를 대폭 낮춰야 한다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
+        "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6"
+      ]
     },
     {
       "id": "bok-household",
@@ -682,8 +700,14 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "일본은행이 기준금리를 1.5% 정도로 올릴 방침이라는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e",
+        "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f"
+      ]
     },
     {
       "id": "chip-half",
@@ -853,8 +877,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "에스케이하이닉스는 일본과 대만과 손잡고 미국에서 낸드 생산을 다각화한다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
+      ]
     },
     {
       "id": "hormuz-oil",
@@ -956,8 +985,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "유가가 19퍼센트 빠졌음에도 세계 중앙은행들이 금리를 올린다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
+      ]
     },
     {
       "id": "tariff-law",
@@ -1124,8 +1158,14 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "삼성과 에스케이 등이 과잉 생산이라는 낙인과 함께 삼백퍼센트 관세 압박을 받는다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b",
+        "20bd4f1ff99369c47f84773c189b7cd53160d945a283372312e772d44f5bc654"
+      ]
     },
     {
       "id": "us-congress",
@@ -1294,8 +1334,13 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "엔비디아의 시가총액 증발과 관련해 젠슨 황 청문회가 열릴 것이라는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124"
+      ]
     },
     {
       "id": "korea-budget",
@@ -1463,8 +1508,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "국민일보는 담합 막으려 기업 퇴출한다는 공정위 관련 국회 보고서가 경쟁을 저해한다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "86ec523e72c54a8c5adbc802e8f484b834ab6b7b5e28c93d480aaaf170e3f5bc"
+      ]
     },
     {
       "id": "risk-signals",
@@ -1642,14 +1692,19 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "아시아경제는 원·엔 환율이 19년래 최저치를 찍었다는 보도가 나왔다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
+      ]
     }
   ],
   "coverage": {
     "from": "2026-11-29T23:07:59.000Z",
     "to": "2026-12-06T16:44:00.000Z",
-    "news_count": 418,
+    "news_count": 419,
     "filing_count": 1,
     "quote_count": 23,
     "window_days": 7
@@ -1693,5 +1748,12 @@
       "action": "수요가 약해졌다는 설명이 고용·생산·기업 주문 자료에서도 맞는지 확인한다.",
       "complete": true
     }
-  ]
+  ],
+  "accepted_topics": 10,
+  "model": "gemini-3.5-flash-lite",
+  "analysis_status": {
+    "requested_topics": 10,
+    "returned_topics": 10,
+    "failures": []
+  }
 }
