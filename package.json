@@ -1,0 +1,21 @@
+{
+  "name": "insight-board",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "audit:design": "node scripts/slop-audit.mjs",
+    "check": "npm test && npm run audit:design && node scripts/check-data.mjs",
+    "collect": "node scripts/collect.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.17.1",
+    "playwright": "1.58.2",
+    "prettier": "3.5.3"
+  }
+}

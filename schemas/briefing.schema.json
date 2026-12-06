@@ -1,0 +1,827 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://leeandlee0713.github.io/insight-board/schemas/briefing.schema.json",
+  "title": "Insight Board briefing v2",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "briefing_id": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": ["gemini", "rule"]
+    },
+    "item_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "market_snapshot": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "minItems": 0
+    },
+    "market_regime": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": ["risk_on", "risk_off", "mixed", "neutral", "unknown"]
+        },
+        "label": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "quote_symbols": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "source": {
+                "type": "string"
+              },
+              "domain": {
+                "enum": ["거시", "정치·정책", "기업·주가"]
+              },
+              "published": {
+                "type": ["number", "null"]
+              }
+            },
+            "required": ["title", "url", "domain"]
+          },
+          "minItems": 0
+        },
+        "analysis_kind": {
+          "enum": ["rule", "gemini", "legacy"]
+        }
+      },
+      "required": [
+        "state",
+        "label",
+        "summary",
+        "quote_symbols",
+        "sources",
+        "analysis_kind"
+      ]
+    },
+    "synthesis_kind": {
+      "enum": ["rule", "gemini", "legacy"]
+    },
+    "synthesis_conclusion": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 0
+          },
+          "quote_symbols": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0
+          }
+        },
+        "required": ["text", "sources", "quote_symbols"]
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "domain_summaries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "enum": ["거시", "정치·정책", "기업·주가"]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "sentiment": {
+            "enum": ["positive", "negative", "mixed", "neutral"]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 0
+          },
+          "analysis_kind": {
+            "enum": ["rule", "gemini", "legacy"]
+          }
+        },
+        "required": [
+          "domain",
+          "summary",
+          "sentiment",
+          "sources",
+          "analysis_kind"
+        ]
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "cross_insights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "domains": {
+            "type": "array",
+            "items": {
+              "enum": ["거시", "정치·정책", "기업·주가"]
+            },
+            "minItems": 2
+          },
+          "trigger": {
+            "type": "string"
+          },
+          "channel": {
+            "type": "string"
+          },
+          "impact": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "affected_tickers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0
+          },
+          "sentiment": {
+            "enum": ["positive", "negative", "mixed", "neutral"]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 2
+          },
+          "analysis_kind": {
+            "enum": ["rule", "gemini", "legacy"]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "domains",
+          "trigger",
+          "channel",
+          "impact",
+          "summary",
+          "affected_tickers",
+          "sentiment",
+          "sources",
+          "analysis_kind"
+        ]
+      },
+      "minItems": 0
+    },
+    "top_insights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "domains": {
+            "type": "array",
+            "items": {
+              "enum": ["거시", "정치·정책", "기업·주가"]
+            },
+            "minItems": 2
+          },
+          "trigger": {
+            "type": "string"
+          },
+          "channel": {
+            "type": "string"
+          },
+          "impact": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "affected_tickers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0
+          },
+          "sentiment": {
+            "enum": ["positive", "negative", "mixed", "neutral"]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 2
+          },
+          "analysis_kind": {
+            "enum": ["rule", "gemini", "legacy"]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "domains",
+          "trigger",
+          "channel",
+          "impact",
+          "summary",
+          "affected_tickers",
+          "sentiment",
+          "sources",
+          "analysis_kind"
+        ]
+      },
+      "minItems": 0
+    },
+    "upcoming_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "end_date": {
+            "type": "string"
+          },
+          "time_zone": {
+            "type": "string"
+          },
+          "date_precision": {
+            "enum": ["day", "time"]
+          },
+          "source": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://"
+          },
+          "note": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          },
+          "status": {
+            "const": "scheduled"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "date",
+          "end_date",
+          "time_zone",
+          "date_precision",
+          "source",
+          "url",
+          "note",
+          "domain",
+          "status"
+        ]
+      },
+      "minItems": 0
+    },
+    "policy_issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "stage": {
+            "enum": [
+              "statement",
+              "proposed",
+              "passed",
+              "implemented",
+              "unknown"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "beneficiaries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0
+          },
+          "adversely_affected": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 1
+          },
+          "analysis_kind": {
+            "enum": ["rule", "gemini", "legacy"]
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "stage",
+          "summary",
+          "beneficiaries",
+          "adversely_affected",
+          "sources",
+          "analysis_kind",
+          "note"
+        ]
+      },
+      "minItems": 0
+    },
+    "clustered_signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "representative": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "source": {
+                "type": "string"
+              },
+              "domain": {
+                "enum": ["거시", "정치·정책", "기업·주가"]
+              },
+              "published": {
+                "type": ["number", "null"]
+              }
+            },
+            "required": ["title", "url", "domain"]
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 0
+          },
+          "item_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0
+          },
+          "method": {
+            "const": "title_similarity"
+          }
+        },
+        "required": [
+          "id",
+          "domain",
+          "title",
+          "representative",
+          "related",
+          "item_ids",
+          "method"
+        ]
+      },
+      "minItems": 0
+    },
+    "statements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "actor": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "interpretation": {
+            "type": "string"
+          },
+          "direct_quote": {
+            "const": false
+          },
+          "analysis_kind": {
+            "enum": ["rule", "gemini", "legacy"]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "actor",
+          "statement",
+          "interpretation",
+          "direct_quote",
+          "analysis_kind",
+          "sources"
+        ]
+      },
+      "minItems": 0
+    },
+    "stock_insights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string"
+          },
+          "driver_tag": {
+            "type": "string",
+            "maxLength": 10
+          },
+          "summary": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 0
+          },
+          "analysis_kind": {
+            "enum": ["rule", "gemini", "legacy"]
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "symbol",
+          "driver_tag",
+          "summary",
+          "sources",
+          "analysis_kind",
+          "note"
+        ]
+      },
+      "minItems": 0
+    },
+    "filing_summaries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item_id": {
+            "type": "string"
+          },
+          "ticker": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "sentiment": {
+            "enum": ["positive", "negative", "mixed", "neutral", "unknown"]
+          },
+          "content_basis": {
+            "enum": ["excerpt", "title_only"]
+          },
+          "analysis_kind": {
+            "enum": ["rule", "gemini", "legacy"]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https?://"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "domain": {
+                  "enum": ["거시", "정치·정책", "기업·주가"]
+                },
+                "published": {
+                  "type": ["number", "null"]
+                }
+              },
+              "required": ["title", "url", "domain"]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "item_id",
+          "ticker",
+          "summary",
+          "sentiment",
+          "content_basis",
+          "analysis_kind",
+          "sources"
+        ]
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "briefing_id",
+    "generated_at",
+    "mode",
+    "item_count",
+    "market_snapshot",
+    "market_regime",
+    "synthesis_kind",
+    "synthesis_conclusion",
+    "domain_summaries",
+    "cross_insights",
+    "top_insights",
+    "upcoming_events",
+    "policy_issues",
+    "clustered_signals",
+    "statements",
+    "stock_insights",
+    "filing_summaries"
+  ]
+}

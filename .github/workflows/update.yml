@@ -1,7 +1,7 @@
 name: 시장·정책 브리핑 갱신
 on:
   schedule:
-    - cron: "7,37 * * * *"   # 30분마다 (UTC)
+    - cron: "7,37 * * * *" # 30분마다 (UTC)
   workflow_dispatch:
     inputs:
       force_insight:
@@ -38,7 +38,18 @@ jobs:
         run: |
           git config user.name "insight-bot"
           git config user.email "insight-bot@users.noreply.github.com"
-          git add data state
+          git add data/items.json data/market.json data/briefing.json data/status.json state
           git diff --cached --quiet && echo "변경 없음" && exit 0
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          for i in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            if ! git rebase "origin/$GITHUB_REF_NAME"; then
+              git rebase --abort
+              echo "Concurrent data conflict; retaining remote work and failing this update."
+              exit 1
+            fi
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            sleep 5
+          done
+          echo "Unable to publish after three attempts."
+          exit 1

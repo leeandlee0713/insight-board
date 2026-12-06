@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-06",
+  "categories": [
+    {
+      "id": "semiconductors",
+      "label": "반도체",
+      "enabled": true,
+      "description": "칩 한 개가 만들어지는 과정에서 기업과 기술의 연결을 살펴봅니다.",
+      "flow_note": "산업 구조를 단순화한 개념도입니다. 장비·소재는 전공정과 후공정에 모두 공급되며, 제조 기업도 설계·패키징을 겸할 수 있습니다. 한미반도체는 OSAT가 아닌 후공정 장비 공급사입니다.",
+      "stages": [
+        {
+          "id": "design",
+          "name": "설계",
+          "subtitle": "팹리스 · IP · EDA",
+          "description": "기능과 구조를 설계하고 검증합니다. 팹리스는 칩을 기획·설계하며, IP와 EDA 기업은 설계 자산과 도구를 제공합니다.",
+          "output": "검증된 설계 데이터"
+        },
+        {
+          "id": "equipment",
+          "name": "장비·소재",
+          "subtitle": "노광 · 증착 · 웨이퍼 · 접합",
+          "description": "설계를 실물로 만들 정밀 장비와 고순도 소재를 공급합니다. 전공정뿐 아니라 후공정에도 투입됩니다.",
+          "output": "제조 기반과 공정 재료"
+        },
+        {
+          "id": "manufacturing",
+          "name": "제조",
+          "subtitle": "파운드리 · IDM",
+          "description": "웨이퍼 위에 회로를 형성합니다. 파운드리는 위탁생산을, IDM은 자체 설계와 제조를 함께 수행합니다.",
+          "output": "회로가 형성된 웨이퍼"
+        },
+        {
+          "id": "packaging",
+          "name": "후공정",
+          "subtitle": "OSAT · 패키징 · 테스트",
+          "description": "칩을 분리·연결·보호하고 검사합니다. HBM과 칩렛에서는 패키징이 성능과 공급능력을 좌우하는 주요 공정입니다.",
+          "output": "시스템에 탑재할 반도체"
+        }
+      ],
+      "companies": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA",
+          "flag": "🇺🇸",
+          "country": "미국",
+          "ticker": "NVDA",
+          "stage": "design",
+          "business": "GPU·AI 가속 컴퓨팅 플랫폼",
+          "position": "팹리스 / 설계 및 시스템",
+          "strengths": [
+            "CUDA 소프트웨어와 개발자 생태계",
+            "GPU·네트워킹·시스템을 결합한 플랫폼"
+          ],
+          "risks": [
+            "AI 설비투자와 주요 고객 수요에 대한 의존",
+            "수출 규제 및 파운드리·HBM 공급 제약"
+          ],
+          "market_cap": {
+            "label": "미화 약 3조~4조 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://companiesmarketcap.com/semiconductors/largest-semiconductor-companies-by-market-cap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+            }
+          ]
+        },
+        {
+          "id": "arm",
+          "name": "Arm",
+          "flag": "🇬🇧",
+          "country": "영국",
+          "ticker": "ARM",
+          "stage": "design",
+          "business": "CPU 아키텍처·프로세서 IP",
+          "position": "IP / 설계 라이선스",
+          "strengths": [
+            "모바일에서 축적한 소프트웨어 호환 생태계",
+            "설계 라이선스와 출하량 연동 로열티 구조"
+          ],
+          "risks": [
+            "RISC-V 등 대체 아키텍처와 경쟁",
+            "고객의 자체 설계 및 스마트폰 수요 변화"
+          ],
+          "market_cap": {
+            "label": "미화 약 1,500억~2,000억 달러",
+            "as_of": "2026-12-05",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://www.shizhibang.com/company/arm-holdings/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.arm.com/company"
+            }
+          ]
+        },
+        {
+          "id": "synopsys",
+          "name": "Synopsys",
+          "flag": "🇺🇸",
+          "country": "미국",
+          "ticker": "SNPS",
+          "stage": "design",
+          "business": "전자설계자동화(EDA)·반도체 IP",
+          "position": "EDA / 설계·검증 도구",
+          "strengths": [
+            "설계부터 검증까지 이어지는 도구군",
+            "파운드리 공정과 연계된 IP·설계 생태계"
+          ],
+          "risks": [
+            "대형 인수 통합 비용과 실행 위험",
+            "수출 규제 및 고객 R&D 투자 둔화"
+          ],
+          "market_cap": {
+            "label": "미화 약 700억~900억 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://www.shizhibang.com/segment/eda-ip/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.synopsys.com/company.html"
+            }
+          ]
+        },
+        {
+          "id": "cadence",
+          "name": "Cadence",
+          "flag": "🇺🇸",
+          "country": "미국",
+          "ticker": "CDNS",
+          "stage": "design",
+          "business": "EDA·시스템 설계·해석",
+          "position": "EDA / 설계·검증 도구",
+          "strengths": [
+            "디지털·아날로그 설계 및 검증 도구의 연결",
+            "반도체에서 시스템까지 확장한 해석 역량"
+          ],
+          "risks": [
+            "EDA 경쟁과 높은 연구개발 투자 부담",
+            "고객 설계 예산 및 수출 정책 변화"
+          ],
+          "market_cap": {
+            "label": "미화 약 700억~900억 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://www.shizhibang.com/segment/eda-ip/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.cadence.com/en_US/home/company.html"
+            }
+          ]
+        },
+        {
+          "id": "asml",
+          "name": "ASML",
+          "flag": "🇳🇱",
+          "country": "네덜란드",
+          "ticker": "ASML",
+          "stage": "equipment",
+          "business": "노광 장비·계측",
+          "position": "장비 / 전공정 노광",
+          "strengths": [
+            "상용 EUV 노광 시스템의 독보적 공급 위치",
+            "광학·정밀제어 기술 및 설치 장비 서비스 기반"
+          ],
+          "risks": [
+            "첨단 장비 수출 통제",
+            "소수 대형 고객의 설비투자와 핵심 부품 의존"
+          ],
+          "market_cap": {
+            "label": "미화 약 5,000억 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://companiesmarketcap.com/asml/marketcap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.asml.com/en/products/euv-lithography-systems"
+            }
+          ]
+        },
+        {
+          "id": "applied",
+          "name": "Applied Materials",
+          "flag": "🇺🇸",
+          "country": "미국",
+          "ticker": "AMAT",
+          "stage": "equipment",
+          "business": "증착·식각 등 재료공학 장비",
+          "position": "장비 / 전공정·패키징",
+          "strengths": [
+            "여러 제조 공정을 아우르는 장비 포트폴리오",
+            "설치 장비 기반의 서비스와 공정 통합 역량"
+          ],
+          "risks": ["반도체 설비투자 사이클", "수출 통제 및 공정별 경쟁 심화"],
+          "market_cap": {
+            "label": "미화 약 2,500억 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://companiesmarketcap.com/applied-materials/marketcap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.appliedmaterials.com/us/en/semiconductor.html"
+            }
+          ]
+        },
+        {
+          "id": "shinetsu",
+          "name": "Shin-Etsu Chemical",
+          "flag": "🇯🇵",
+          "country": "일본",
+          "ticker": "4063.T",
+          "stage": "equipment",
+          "business": "실리콘 웨이퍼·포토레지스트 등 소재",
+          "position": "소재 / 전공정 원재료",
+          "strengths": [
+            "고순도 소재 제조와 고객 인증 경험",
+            "웨이퍼·전자재료를 아우르는 공급 기반"
+          ],
+          "risks": [
+            "웨이퍼 재고 조정과 가동률 하락",
+            "대규모 설비투자 회수 및 환율 변동"
+          ],
+          "market_cap": {
+            "label": "미화 약 600억~700억 달러",
+            "as_of": "2026-12-06",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://companiesmarketcap.com/shin-etsu-chemical/marketcap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.shinetsu.co.jp/en/products-2/"
+            }
+          ]
+        },
+        {
+          "id": "hanmi",
+          "name": "한미반도체",
+          "flag": "🇰🇷",
+          "country": "대한민국",
+          "ticker": "042700.KS",
+          "stage": "equipment",
+          "business": "HBM TC 본더·반도체 후공정 장비",
+          "position": "장비 / 후공정에 공급",
+          "strengths": [
+            "정밀 접합·패키징 장비 개발 경험",
+            "장비 설계·가공·조립을 연결한 생산 역량"
+          ],
+          "risks": [
+            "HBM 고객의 투자 일정과 수요 집중",
+            "하이브리드 본딩 등 접합 기술 전환과 경쟁"
+          ],
+          "market_cap": {
+            "label": "약 16조 원",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://stockanalysis.com/quote/krx/042700/market-cap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://expo.semi.org/korea2026/Public/eBooth.aspx?BoothID=634672"
+            }
+          ]
+        },
+        {
+          "id": "tsmc",
+          "name": "TSMC",
+          "flag": "🇹🇼",
+          "country": "대만",
+          "ticker": "TSM",
+          "stage": "manufacturing",
+          "business": "반도체 위탁생산·첨단 패키징",
+          "position": "파운드리 / 제조·패키징",
+          "strengths": [
+            "전용 파운드리의 고객·설계 파트너 생태계",
+            "첨단 공정과 3DFabric 패키징을 연계한 서비스"
+          ],
+          "risks": [
+            "대만에 집중된 생산과 지정학 위험",
+            "해외 공장 투자 비용 및 고객 수요 변동"
+          ],
+          "market_cap": {
+            "label": "미화 약 1조~2조 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://companiesmarketcap.com/semiconductors/largest-semiconductor-companies-by-market-cap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.tsmc.com/english/aboutTSMC"
+            }
+          ]
+        },
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "flag": "🇰🇷",
+          "country": "대한민국",
+          "ticker": "005930.KS",
+          "stage": "manufacturing",
+          "business": "메모리·파운드리·시스템 반도체",
+          "position": "IDM / 설계·제조·패키징",
+          "strengths": [
+            "메모리부터 시스템 반도체까지 넓은 사업 기반",
+            "대규모 제조·연구개발 투자 역량"
+          ],
+          "risks": [
+            "메모리 가격 사이클과 수익성 변동",
+            "첨단 파운드리 수율·고객 확보 경쟁"
+          ],
+          "market_cap": {
+            "label": "약 1,200조 원",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://stockanalysis.com/quote/krx/005930/market-cap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://semiconductor.samsung.com/about-us/business-area/"
+            }
+          ]
+        },
+        {
+          "id": "hynix",
+          "name": "SK하이닉스",
+          "flag": "🇰🇷",
+          "country": "대한민국",
+          "ticker": "000660.KS",
+          "stage": "manufacturing",
+          "business": "DRAM·NAND·HBM 메모리",
+          "position": "IDM / 메모리 제조·패키징",
+          "strengths": [
+            "HBM 개발과 고객 협업 경험",
+            "DRAM·NAND 제조 및 메모리 패키징 역량"
+          ],
+          "risks": [
+            "메모리 가격과 설비투자의 순환성",
+            "HBM 고객 집중과 기술·수율 경쟁"
+          ],
+          "market_cap": {
+            "label": "미화 약 6,000억~7,000억 달러",
+            "as_of": "2026-12-05",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://www.shizhibang.com/company/sk-hynix/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://www.skhynix.com/ir/UI-FR-IR01/"
+            }
+          ]
+        },
+        {
+          "id": "ase",
+          "name": "ASE Technology",
+          "flag": "🇹🇼",
+          "country": "대만",
+          "ticker": "ASX",
+          "stage": "packaging",
+          "business": "반도체 패키징·테스트",
+          "position": "OSAT / 후공정 외주",
+          "strengths": [
+            "여러 고객·제품을 처리하는 패키징과 테스트 규모",
+            "첨단 패키징 및 시스템 통합 서비스"
+          ],
+          "risks": [
+            "고객 주문과 후공정 가동률의 변동",
+            "파운드리·IDM의 패키징 내재화 경쟁"
+          ],
+          "market_cap": {
+            "label": "미화 약 700억~800억 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://stockanalysis.com/stocks/asx/market-cap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://aseglobal.com/"
+            }
+          ]
+        },
+        {
+          "id": "amkor",
+          "name": "Amkor",
+          "flag": "🇺🇸",
+          "country": "미국",
+          "ticker": "AMKR",
+          "stage": "packaging",
+          "business": "반도체 패키징·테스트",
+          "position": "OSAT / 후공정 외주",
+          "strengths": [
+            "자동차·통신 등 다양한 패키징 적용 경험",
+            "여러 지역에 분산된 제조·고객 지원 기반"
+          ],
+          "risks": [
+            "대규모 공장 투자와 가동률 관리",
+            "주요 고객 수요 및 패키징 경쟁 변화"
+          ],
+          "market_cap": {
+            "label": "미화 약 80억 달러",
+            "as_of": "2026-12-04",
+            "note": "대략적 참고 규모. 통화·상장주식 기준에 따라 차이가 있으며 자동 갱신하지 않습니다.",
+            "url": "https://stockanalysis.com/stocks/amkr/market-cap/"
+          },
+          "sources": [
+            {
+              "label": "기업·사업 자료",
+              "url": "https://amkor.com/company/"
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "term": "팹리스",
+          "definition": "제조 공장을 직접 운영하지 않고 칩 설계에 집중하는 사업 모델.",
+          "watch": "제품 경쟁력·설계 채택·파운드리 공급능력을 함께 봅니다."
+        },
+        {
+          "term": "파운드리 · IDM",
+          "definition": "파운드리는 외부 고객의 설계를 위탁생산하고, IDM은 자체 칩 설계와 제조를 함께 수행합니다.",
+          "watch": "한 기업이 여러 사업 모델을 병행할 수 있습니다."
+        },
+        {
+          "term": "IP · EDA",
+          "definition": "IP는 재사용 가능한 설계 자산, EDA는 설계·배치·검증을 자동화하는 소프트웨어입니다.",
+          "watch": "IP 로열티와 EDA 라이선스 매출은 수익 인식 구조가 다릅니다."
+        },
+        {
+          "term": "EUV",
+          "definition": "극자외선을 이용해 미세 회로 패턴을 만드는 노광 기술.",
+          "watch": "장비 출하만으로 고객의 양산 수율을 판단할 수 없습니다."
+        },
+        {
+          "term": "공정 노드 (nm)",
+          "definition": "제조 세대를 구분하는 공정 명칭.",
+          "watch": "서로 다른 회사의 같은 숫자가 동일한 물리 길이·성능을 뜻하지 않습니다."
+        },
+        {
+          "term": "수율",
+          "definition": "투입한 칩 가운데 요구 성능과 품질 기준을 충족한 비율.",
+          "watch": "공정·제품·측정 기준이 달라 회사 간 단순 비교에 주의합니다."
+        },
+        {
+          "term": "HBM",
+          "definition": "여러 DRAM 다이를 적층해 넓은 대역폭을 제공하는 메모리.",
+          "watch": "DRAM 공정뿐 아니라 적층·접합·패키징 능력과 고객 인증을 봅니다."
+        },
+        {
+          "term": "첨단 패키징 · 칩렛",
+          "definition": "여러 칩이나 메모리를 가깝게 연결해 시스템 성능을 높이는 통합 방식.",
+          "watch": "전공정 축소를 대체하는 단일 기술이 아니라 보완하는 여러 방식의 집합입니다."
+        },
+        {
+          "term": "OSAT",
+          "definition": "다른 반도체 기업을 위해 패키징과 테스트를 제공하는 외주 사업.",
+          "watch": "파운드리와 IDM도 일부 첨단 패키징을 자체 수행합니다."
+        },
+        {
+          "term": "설비투자 (CAPEX) · 가동률",
+          "definition": "CAPEX는 미래 생산능력에 대한 지출, 가동률은 현재 설비를 사용하는 정도.",
+          "watch": "투자 발표와 실제 생산·매출 사이에는 긴 시차가 생길 수 있습니다."
+        },
+        {
+          "term": "ASP · 메모리 사이클",
+          "definition": "ASP는 평균판매가격. 수요·재고·공급 증감에 따라 메모리 가격과 이익이 순환합니다.",
+          "watch": "제품 구성 변화도 ASP에 영향을 주므로 단가 상승을 수요 증가로만 해석하지 않습니다."
+        },
+        {
+          "term": "52주 고점 대비 낙폭",
+          "definition": "(최근 가격 ÷ 52주 고가 − 1) × 100으로 계산한 가격 거리.",
+          "watch": "밸류에이션이나 저평가 판단 지표가 아니며, 가격·고가의 조정 기준도 확인해야 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "ai-infrastructure",
+      "label": "AI 인프라",
+      "enabled": false,
+      "description": "가속기·네트워크·전력·데이터센터를 연결하는 지식 지도를 준비하고 있습니다."
+    },
+    {
+      "id": "macroeconomics",
+      "label": "거시경제 기초",
+      "enabled": false,
+      "description": "금리·물가·고용·환율의 관계를 정리하는 지식 지도를 준비하고 있습니다."
+    }
+  ]
+}
