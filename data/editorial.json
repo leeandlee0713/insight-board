@@ -95,7 +95,7 @@
   {
    "id": "fed-hike",
    "title": "미국이 금리를 또 올릴까",
-   "pattern": "연준|Fed|FOMC|워시|Warsh|금리 인상|CPI|소비자물가|국채",
+   "pattern": "연준|Fed|FOMC|워시|Warsh|미국 CPI|미 CPI|미국 소비자물가|미 국채",
    "quote_symbols": [
     "^TNX",
     "^IRX"
@@ -137,7 +137,7 @@
   {
    "id": "bok-household",
    "title": "한국은행 세 번째 인상, 대출 있는 집의 겨울",
-   "pattern": "한국은행|한은|신현송|기준금리|가계대출|대출 금리|민간소비|성장률 전망",
+   "pattern": "한국은행|한은|신현송|금통위|가계대출|주담대|민간소비",
    "quote_symbols": [
     "KRW=X",
     "^KS11"
@@ -348,7 +348,7 @@
   {
    "id": "korea-budget",
    "title": "825조 예산은 합의, 다음 날은 탄핵 공방",
-   "pattern": "예산|국회|종부세|종합부동산세|가상자산 과세|세법|탄핵|대법원장|계엄",
+   "pattern": "예산안|예산 부수|종부세|종합부동산세|가상자산 과세|세법 개정|대법원장|탄핵|계엄",
    "quote_symbols": [
     "^KS11",
     "^KQ11"

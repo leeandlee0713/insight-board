@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:23:52.721Z",
-  "evidence_signature": "1u3kszl",
-  "mode": "gemini",
+  "generated_at": "2026-12-06T20:25:50.011Z",
+  "evidence_signature": "1f6aj90",
+  "mode": "editorial",
   "topics": [
     {
       "id": "ai-payback",
@@ -172,14 +172,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "오픈에이아이의 매출이 목표보다 낮다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39",
-        "da835b8ad616d9a2736b684badfbc15eb801ddd4a939dee4639d6142ef3e3325"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "nvidia-shock",
@@ -350,19 +344,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "엔비디아가 재무보고 체계 문제로 분기 보고서 제출을 연기했다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d",
-        "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "fed-hike",
       "title": "미국이 금리를 또 올릴까",
-      "pattern": "연준|Fed|FOMC|워시|Warsh|금리 인상|CPI|소비자물가|국채",
+      "pattern": "연준|Fed|FOMC|워시|Warsh|미국 CPI|미 CPI|미국 소비자물가|미 국채",
       "quote_symbols": [
         "^TNX",
         "^IRX"
@@ -525,19 +513,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "트럼프가 금리를 대폭 낮춰야 한다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
-        "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "bok-household",
       "title": "한국은행 세 번째 인상, 대출 있는 집의 겨울",
-      "pattern": "한국은행|한은|신현송|기준금리|가계대출|대출 금리|민간소비|성장률 전망",
+      "pattern": "한국은행|한은|신현송|금통위|가계대출|주담대|민간소비",
       "quote_symbols": [
         "KRW=X",
         "^KS11"
@@ -577,14 +559,14 @@
       ],
       "facts": [
         {
-          "text": "\"일본은행, 이달 기준금리 '1.5% 정도'로 인상 방침...정부에 전달\"",
+          "text": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
           "type": "보도 제목",
-          "source_id": "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e"
+          "source_id": "52190d5b2b4fa38005e9eba7a7f0b9db65da8ea2ccfd6e55440291e3bc4e5d26"
         },
         {
-          "text": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+          "text": "한은 신뉴스심리지수, 원·달러 환율",
           "type": "보도 제목",
-          "source_id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f"
+          "source_id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400"
         },
         {
           "text": "원/달러 1,318.08 원 · 전일 대비 0.13%",
@@ -599,66 +581,6 @@
       ],
       "sources": [
         {
-          "id": "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e",
-          "title": "\"일본은행, 이달 기준금리 '1.5% 정도'로 인상 방침...정부에 전달\"",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX0ROUGhnaVhjMTE1ajBfOEpFcWVTendZMjhtbTNOVl9jNUg3QmVlVC1nRTBweEJrRm01ZnVRX2ZHQ2dESU5QeFVTT3VxbmcyX0ZOVXpScEFLQ2FYOURKMDVhUWlPMi0tTmNzaDNSWG12Ulc0Q2c?oc=5",
-          "source": "YTN",
-          "domain": "거시",
-          "published": 1796565840000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796572079391,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
-          "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
-          "source": "연합뉴스",
-          "domain": "정치·정책",
-          "published": 1796545164000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796545785000,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "9e7f81298f7b3c3bae4a08ffdd8f5318825df8762c5a442ba88c3f990f4f4243",
-          "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bNIBYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bA?oc=5",
-          "source": "연합뉴스",
-          "domain": "정치·정책",
-          "published": 1796545164000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796552975815,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800",
-          "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
-          "source": "뉴스1",
-          "domain": "거시",
-          "published": 1796543306000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796568731038,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "52190d5b2b4fa38005e9eba7a7f0b9db65da8ea2ccfd6e55440291e3bc4e5d26",
           "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUGhrYnJIMXI5ZUJjamtyLXBieWVLTmZfZjdWN2dZMVZGYnM4cHNSYzNOOXc3YUtLQ2ZaT3hDRFJSZG9hUGRKOHhibUFBbXQ1Tlk5bi1YUU1ySXF5NXhWdkRqR2hwWlp5aHFj?oc=5",
@@ -669,6 +591,66 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1796525604225,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
+          "title": "한은 신뉴스심리지수, 원·달러 환율",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTM1V05WNzhFMHlHWUVOSFd5dWdFMWpscHRPcHYtRl96UlVEbDJUNWp4UkpkZFY4N2hVX0xuM0c5cXItUTNKc0tWbDQ1RGFFc01rWUhhZ2ljcE1fLW5vdXIzMXItMlAx?oc=5",
+          "source": "이투데이",
+          "domain": "거시",
+          "published": 1796511306000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "623b0f8088bcffaec7d91a106e2b3087e3265b8bab3c6050160aeaac8577ecd7",
+          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EUXdJazBuV0szaHh6UDFoX1NXQ3dXMnBHQUJsQmMxbTlWYmxyUXR5VWZfelBZWmhpRDRZNEwwYmdUREZKZ3I2LWdvN05XYmstUnc?oc=5",
+          "source": "매일경제",
+          "domain": "거시",
+          "published": 1796505061000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796505776449,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "e4afbff858aac6c5ef1a3ed3d672f369810b130a7b6bdb9160e40bc33a82bf54",
+          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBdUlHaTQ1LXd1OFJIc2hucnZxT1E4QnRaQWtJZG9ueHl3NFNxQl9SelRUdkg5cmRNcEFDLU45ajU0dGNrSElGTlB3MlhsQzEwN1c5TDZjRTl6ZVNrUDBJatIBYEFVX3lxTFBBdUlHaTQ1LXd1OFJIc2hucnZxT1E4QnRaQWtJZG9ueHl3NFNxQl9SelRUdkg5cmRNcEFDLU45ajU0dGNrSElGTlB3MlhsQzEwN1c5TDZjRTl6ZVNrUDBJag?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1796505061000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796512681315,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ea9c39893b1d60c33950bf13f965f449eb46799959df41be33ef50beaebdd160",
+          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGc18xR1NuWS1iTEhNMWJpV0VqZ2hkbDlDWXFMMkM5czlBQ1NBSnJxdjVIaWVfZVF1cGx2SVdkdGtJMkMzQ09ZZVpTb2VsU2NNZTR6ZWxWTHJINW_SAWBBVV95cUxQQXVJR2k0NS13dThSSHNobnJ2cU9ROEJ0WkFrSWRvbnh5dzRTcUJfUnpUVHZIOXJkTXBBQy1OOWo1NHRja0hJRk5QdzJYbEMxMDdXOUw2Y0U5emVTa1AwSWo?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1796505061000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796516343602,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -700,14 +682,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "일본은행이 기준금리를 1.5% 정도로 올릴 방침이라는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e",
-        "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "chip-half",
@@ -877,13 +853,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "에스케이하이닉스는 일본과 대만과 손잡고 미국에서 낸드 생산을 다각화한다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "hormuz-oil",
@@ -985,13 +956,8 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "유가가 19퍼센트 빠졌음에도 세계 중앙은행들이 금리를 올린다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "tariff-law",
@@ -1158,14 +1124,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "삼성과 에스케이 등이 과잉 생산이라는 낙인과 함께 삼백퍼센트 관세 압박을 받는다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b",
-        "20bd4f1ff99369c47f84773c189b7cd53160d945a283372312e772d44f5bc654"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-congress",
@@ -1334,18 +1294,13 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "엔비디아의 시가총액 증발과 관련해 젠슨 황 청문회가 열릴 것이라는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "korea-budget",
       "title": "825조 예산은 합의, 다음 날은 탄핵 공방",
-      "pattern": "예산|국회|종부세|종합부동산세|가상자산 과세|세법|탄핵|대법원장|계엄",
+      "pattern": "예산안|예산 부수|종부세|종합부동산세|가상자산 과세|세법 개정|대법원장|탄핵|계엄",
       "quote_symbols": [
         "^KS11",
         "^KQ11"
@@ -1385,14 +1340,14 @@
       ],
       "facts": [
         {
-          "text": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "text": "'계엄 2년' 충남 찾은 장동혁…민생 챙기며 국회행사엔 거리두기",
           "type": "보도 제목",
-          "source_id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056"
+          "source_id": "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8"
         },
         {
-          "text": "담합 막으려 기업 퇴출한다는 공정위...국회 보고서 \"오히려 경쟁 저해\"",
+          "text": "계엄 2년…코스피, 2360→5340선 뛰었지만 '반도체 쏠림'은 과제",
           "type": "보도 제목",
-          "source_id": "86ec523e72c54a8c5adbc802e8f484b834ab6b7b5e28c93d480aaaf170e3f5bc"
+          "source_id": "1dd913341fc3f32a1ae58f80c5e0e7b2202a054618fb62ce85380d111642a115"
         },
         {
           "text": "코스피 5,241.55 pt · 전일 대비 -5.01%",
@@ -1407,76 +1362,61 @@
       ],
       "sources": [
         {
-          "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
-          "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
-          "source": "뉴스핌",
-          "domain": "거시",
-          "published": 1796569440000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796572079391,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "86ec523e72c54a8c5adbc802e8f484b834ab6b7b5e28c93d480aaaf170e3f5bc",
-          "title": "담합 막으려 기업 퇴출한다는 공정위...국회 보고서 \"오히려 경쟁 저해\"",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZWWFZT0VRdVFuY0syblVWMWxYQmZzeVpnX3hXaHM0VEpxeERWNng3VHN0QmZzS25RMzN0a1k0NUpnc1VNMl9GQ0k3Q0dkSjdwWk92N2FGUzU3ZWNqcEltT0lMOU9INDh1X0t4MW1n0gFzQVVfeXFMTVFqT1dfTXNfTHpHc2doZ2Q5bWEyN05KUlg2X3l5ZzE1YkRmWW5majQyNjNNNk9LTzJDQVlFTVkwODNUbGl1YTBsQnEzbWQxc1lGUjRYX3J5a3VHWnZuQ0gyMTBXRG9YaE01VzVEVUlqc1AzRQ?oc=5",
-          "source": "한국일보",
-          "domain": "정치·정책",
-          "published": 1796545020000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796549230922,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "9387a51ed062a9fe428a850259d88723f8806aab627b3db0fb7d17ccbba17f84",
-          "title": "담합 막으려 기업 퇴출한다는 공정위...국회 보고서 \"오히려 경쟁 저해\"",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Rak9XX01zX0x6R3NnaGdkOW1hMjdOSlJYNl95eWcxNWJEZlluZmo0MjYzTTZPS08yQ0FZRU1ZMDgzVGxpdWEwbEJxM21kMXNZRlI0WF9yeWt1R1p2bkNIMjEwV0RvWGhNNVc1RFVJanNQM0XSAXNBVV95cUxNUWpPV19Nc19MekdzZ2hnZDltYTI3TkpSWDZfeXlnMTViRGZZbmZqNDI2M002T0tPMkNBWUVNWTA4M1RsaXVhMGxCcTNtZDFzWUZSNFhfcnlrdUdadm5DSDIxMFdEb1hoTTVXNURVSWpzUDNF?oc=5",
-          "source": "한국일보",
-          "domain": "정치·정책",
-          "published": 1796545020000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796552975815,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "bcc01f12a031270a872691e3517702e8022dbf0e3d9d56d9772e90925af7135a",
-          "title": "825조 예산 통과 직후 추경론까지…'K-배당', 물가 부담 우려 [국민배당 논쟁③]",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JU0hkMFVKeHE5QnkxXzFESzF4XzlzaW41M09pMW5OU1lPR3JWektyNUo3dkVhQXFfSEoyVUI0emVsSTdCSnNOTHdZUU1ZSVItX2hGRi1CcXNpNmxzamNwbdIBeEFVX3lxTE91T0J4TGJmTGVEQWloeVNVTU42YjVvd042UGFQWEpCYmpBd3ZaUV9lNDlFOFg4aTNDd2Z1ZmRabDVZV0NlS0VlQk9PN0l4TVRycHNzSlVhYnhOX2x6aDJhWFhGUl9LMnJNbjIyampPRVZhSE1mTEtJUQ?oc=5",
-          "source": "뉴시스",
-          "domain": "거시",
-          "published": 1796511600000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796512681315,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "8e2d61d6facb34ecbded5b40ad797a0fb1435c321856489666a0d6c2210e1920",
-          "title": "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xZFRTTTNWaWkzdjR3YzZ5SEpmTS1OS0hUVER5N2hESGt3a2xuU3dBempFNnNhZ2pSNk9mb29MRXA0ZUZsZ2hIZVNnQU9qWkw5TGlkOGp1ZkhIR1nSAWBBVV95cUxNRHZpcTJ5WE0tenRhZEpINF9Xbkw2WFdjNGhXSEVTeGFzdlhTYUZMckZfUDNVM3RILVYtUXJrUlp4N1JJVDhZNjB2MDdDUTJ6aHM3QWhRT3NTWlV6ZHczMEE?oc=5",
+          "id": "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8",
+          "title": "'계엄 2년' 충남 찾은 장동혁…민생 챙기며 국회행사엔 거리두기",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tR0ZHZFBwakFnMDdNVHdXOGQ4QjZyR29POHA3TXkzRXY4eGlXRlN0NFoyTHUxZk9WemtEZWI3TUJhRFNYdnQ3anFjaENmRlM1ZUFSMUdwX0FYcmPSAWBBVV95cUxOMVJvX3hVN211czdqRjU4c2E3czE1NnA4RlItVmk2TzNWN2JNcmJQQnREaEF4Q1FHYlEyWWdYMVdBR3FBcG5MbkFKcVhVb1dlVHVqMUdRUzAycHpqY3dwVHk?oc=5",
           "source": "연합뉴스",
           "domain": "정치·정책",
-          "published": 1796507700000,
+          "published": 1796280602000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796509203948,
+          "firstSeen": 1796575755360,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "1dd913341fc3f32a1ae58f80c5e0e7b2202a054618fb62ce85380d111642a115",
+          "title": "계엄 2년…코스피, 2360→5340선 뛰었지만 '반도체 쏠림'은 과제",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01QmgtbjI2aWFId2NVRzJ5d2xMRTNueUd2amxZZTB6TVJ6N1lNY0pkNEwwTlQtdFhOSnYwRC05NTlrd19PN2ZoUTkxRi0zMVhvV0dwQ040NEpfaW83bjVFT2NoWFcyV2xuekZic2pCWi1SY3k0T0Z2btIBeEFVX3lxTE01QmgtbjI2aWFId2NVRzJ5d2xMRTNueUd2amxZZTB6TVJ6N1lNY0pkNEwwTlQtdFhOSnYwRC05NTlrd19PN2ZoUTkxRi0zMVhvV0dwQ040NEpfaW83bjVFT2NoWFcyV2xuekZic2pCWi1SY3k0T0Z2bg?oc=5",
+          "source": "뉴시스",
+          "domain": "기업·주가",
+          "published": 1796263371000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796574653521,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "0f5918b61ed62de2e7d773ece82c63dc3a77553b875abc498ebf0e9631dc28e6",
+          "title": "계엄 2년…코스피, 2360→5340선 뛰었지만 '반도체 쏠림'은 과제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PejhseGlwbm0wVWg2a3lOWlNVU21LdHFhM3E5RXFsQjdULUZaZDN4TU4ydFRMSTA0cVlDaVltYkFvQ3VKWXJ6TUZSamxMMS1oOXRsM04zeTRBSVpHMFZFYdIBeEFVX3lxTE01QmgtbjI2aWFId2NVRzJ5d2xMRTNueUd2amxZZTB6TVJ6N1lNY0pkNEwwTlQtdFhOSnYwRC05NTlrd19PN2ZoUTkxRi0zMVhvV0dwQ040NEpfaW83bjVFT2NoWFcyV2xuekZic2pCWi1SY3k0T0Z2bg?oc=5",
+          "source": "뉴시스",
+          "domain": "기업·주가",
+          "published": 1796263371000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796583101132,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "aa7502ee0a599980f193b234acbd8c44489f7803d22c684abafa57f6158f0b00",
+          "title": "종부세 실거주 차등·전기차 세액공제 등 예산부수법안 국회 본회의 통과",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFSFhtbm41Nk84SnljMzI1Ui1ZMVR2YmY2cmZKd3hyUWhfbm0zZ1hMX1J4LWlMMU42bXBLWmxEaGN4bnFqMUdpSHNiVUhtRnFYTHlHOTY1WTNjNS1vM00taNIBeEFVX3lxTE1weHZpQVBack9mczRzYU1xZzRSM2lTc1REanZjcU1RWjI5UzJfS0JzX2JQUVBiREtxNDVXT2pCMkFzWEV1cVdUMXM4Z0pfLU03YnJ3OVJsdEx4TTY3TFM2ZWhWR3pxSmI5LUlCSzNJeVB1SnNJQnNQNQ?oc=5",
+          "source": "뉴시스",
+          "domain": "정치·정책",
+          "published": 1796215870000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796574653521,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1507,14 +1447,9 @@
           "kind": "background"
         }
       ],
-      "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "국민일보는 담합 막으려 기업 퇴출한다는 공정위 관련 국회 보고서가 경쟁을 저해한다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "86ec523e72c54a8c5adbc802e8f484b834ab6b7b5e28c93d480aaaf170e3f5bc"
-      ]
+      "scope": "domestic",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "risk-signals",
@@ -1692,13 +1627,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "아시아경제는 원·엔 환율이 19년래 최저치를 찍었다는 보도가 나왔다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     }
   ],
   "coverage": {
@@ -1748,12 +1678,5 @@
       "action": "수요가 약해졌다는 설명이 고용·생산·기업 주문 자료에서도 맞는지 확인한다.",
       "complete": true
     }
-  ],
-  "accepted_topics": 10,
-  "model": "gemini-3.5-flash-lite",
-  "analysis_status": {
-    "requested_topics": 10,
-    "returned_topics": 10,
-    "failures": []
-  }
+  ]
 }

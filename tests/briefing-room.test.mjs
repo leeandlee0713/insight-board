@@ -93,6 +93,12 @@ test("AI cannot invent references or unsupported figures and stale analysis is r
     0,
   );
   assert.equal(
+    applyTopicAnalysis(base, {
+      topics: [{ ...valid, today_note: "유가가 십구 퍼센트 빠졌다는 보도가 있었다." }],
+    }).accepted_topics,
+    0,
+  );
+  assert.equal(
     normalizeDesk(good, context).topics.find((x) => x.id === t.id).analysis_kind,
     "gemini",
   );
