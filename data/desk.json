@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T22:48:36.349Z",
-  "evidence_signature": "10l04rs",
-  "mode": "mixed",
+  "generated_at": "2026-12-06T23:46:00.619Z",
+  "evidence_signature": "ymakh5",
+  "mode": "gemini",
   "topics": [
     {
       "id": "ai-payback",
@@ -174,10 +174,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 오픈AI발 악재에 코스피 향배가 흔들린다고 전했다.",
+      "today_note": "파이낸셜뉴스는 오픈AI의 매출 목표 미달 보도가 나왔다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "da835b8ad616d9a2736b684badfbc15eb801ddd4a939dee4639d6142ef3e3325"
+        "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39"
       ]
     },
     {
@@ -351,10 +351,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "조선일보는 엔비디아가 20년 만에 분기보고서 제출을 연기했다고 전했다.",
+      "today_note": "한국경제는 엔비디아가 재무보고 체계 구멍을 이유로 3분기 보고서 제출을 연기했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d"
+        "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87"
       ]
     },
     {
@@ -467,27 +467,27 @@
           "form": ""
         },
         {
+          "id": "c46c05c1ccbf2b22373b7973f011128b2712e96426a718495f67893872492f40",
+          "title": "트럼프 “미국 금리 너무 높은 건 연준 잘못…대폭 인하해야”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cTRwaXNYMHk1am82TkhXNTM1Y0Mta0VxdDlTYTVFVExqRHRwTVRhaVk3QjlKVDFiVDB6U2JYd3c5a3E2VzlvRVJ4NzdWYUNVN0dZb3lsWmNzZGs?oc=5",
+          "source": "KBS",
+          "domain": "거시",
+          "published": 1796584800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796600759608,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
           "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
           "source": "연합뉴스TV",
           "domain": "거시",
           "published": 1796575440000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796575755360,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
-          "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWHlubE9VRHVDU3MtdWNwMVVmVWtJNmlJeVM1MDQ2ZXBvZTFBNGNJNm1RdnFxcFRlTFc5djJBU2ZoN0lBeS02WUwxMWpPVWxGbUE?oc=5",
-          "source": "매일경제",
-          "domain": "거시",
-          "published": 1796575123000,
           "kind": "news",
           "ticker": "",
           "label": "",
@@ -525,7 +525,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 트럼프가 금리를 대폭 내려야 한다며 인상 전망 속 연준을 압박했다고 전했다",
+      "today_note": "한국경제는 트럼프가 금리를 대폭 내려야 한다며 인상 전망 속에서 연준을 압박했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7"
@@ -584,7 +584,7 @@
           "source_id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400"
         },
         {
-          "text": "원/달러 1,316.59 원 · 전일 대비 0.02%",
+          "text": "원/달러 1,317.33 원 · 전일 대비 0.07%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
@@ -672,10 +672,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,316.59 원 · 전일 대비 0.02%",
+          "title": "원/달러 1,317.33 원 · 전일 대비 0.07%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796597054000,
+          "published": 1796600756000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -699,10 +699,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "비즈워치는 미 연준 빅스텝 가능성에 한은 긴축 시계가 빨라질지 살펴봤다고 전했다",
+      "today_note": "연합뉴스는 한은은 4.1%와 노무라는 2.9%로 내년 한국 경제 전망이 엇갈린다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "52190d5b2b4fa38005e9eba7a7f0b9db65da8ea2ccfd6e55440291e3bc4e5d26"
+        "e4afbff858aac6c5ef1a3ed3d672f369810b130a7b6bdb9160e40bc33a82bf54"
       ]
     },
     {
@@ -875,7 +875,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울신문은 SK하이닉스가 日·대만 AI 동맹을 맺고 美선 낸드 생산 다각화에 나선다고 전했다.",
+      "today_note": "서울신문은 SK하이닉스가 日·대만 AI 동맹을 맺고 美선 낸드 생산을 다각화하는 승부수를 던졌다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
@@ -928,12 +928,12 @@
           "source_id": "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
         },
         {
-          "text": "WTI 유가 83.15 $ · 전일 대비 -1.43%",
+          "text": "WTI 유가 82.93 $ · 전일 대비 -0.26%",
           "type": "최근 거래",
           "source_id": "quote:CL=F"
         },
         {
-          "text": "금 3,783.3 $ / oz · 전일 대비 0.33%",
+          "text": "금 3,829.9 $ / oz · 전일 대비 1.23%",
           "type": "최근 거래",
           "source_id": "quote:GC=F"
         }
@@ -956,19 +956,19 @@
         },
         {
           "id": "quote:CL=F",
-          "title": "WTI 유가 83.15 $ · 전일 대비 -1.43%",
+          "title": "WTI 유가 82.93 $ · 전일 대비 -0.26%",
           "url": "https://finance.yahoo.com/quote/CL%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796421598000,
+          "published": 1796600146000,
           "kind": "quote",
           "symbol": "CL=F"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,783.3 $ / oz · 전일 대비 0.33%",
+          "title": "금 3,829.9 $ / oz · 전일 대비 1.23%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796421598000,
+          "published": 1796600157000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -981,8 +981,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "이데일리는 유가가 19% 빠져도 세계 중앙은행이 금리를 올린다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
+      ]
     },
     {
       "id": "tariff-law",
@@ -1041,7 +1046,7 @@
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,316.59 원 · 전일 대비 0.02%",
+          "text": "원/달러 1,317.33 원 · 전일 대비 0.07%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1133,10 +1138,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,316.59 원 · 전일 대비 0.02%",
+          "title": "원/달러 1,317.33 원 · 전일 대비 0.07%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796597054000,
+          "published": 1796600756000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1151,7 +1156,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "JTBC는 트럼프 입에서 또 나온 한국…이번엔 300% 관세 압박라고 전했다",
+      "today_note": "JTBC는 트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b"
@@ -1216,7 +1221,7 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러지수 104.945 pt · 전일 대비 0.04%",
+          "text": "달러지수 104.985 pt · 전일 대비 0.08%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
@@ -1308,10 +1313,10 @@
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러지수 104.945 pt · 전일 대비 0.04%",
+          "title": "달러지수 104.985 pt · 전일 대비 0.08%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796594661000,
+          "published": 1796600156000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1326,7 +1331,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 젠슨 황 청문회는 노다지…美 주주 집단소송 변호인단 쾌재라고 전했다",
+      "today_note": "연합뉴스는 \"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
@@ -1485,7 +1490,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 '계엄 2년' 충남 찾은 장동혁…민생 챙기며 국회행사엔 거리두기라고 전했다.",
+      "today_note": "연합뉴스는 장동혁 의원이 충남을 찾아 민생을 챙기며 국회 행사에 거리두기를 했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8"
@@ -1550,7 +1555,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,316.59 원 · 전일 대비 0.02%",
+          "text": "원/달러 1,317.33 원 · 전일 대비 0.07%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1642,19 +1647,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,316.59 원 · 전일 대비 0.02%",
+          "title": "원/달러 1,317.33 원 · 전일 대비 0.07%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796597054000,
+          "published": 1796600756000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,783.3 $ / oz · 전일 대비 0.33%",
+          "title": "금 3,829.9 $ / oz · 전일 대비 1.23%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796421598000,
+          "published": 1796600157000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1669,17 +1674,17 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "아시아경제는 19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]라고 전했다.",
+      "today_note": "아시아경제는 환율이 내리자 달러 매수가 급증했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
+        "09561028f09e3ed9b94c3f68fef95a5be65e7fc0a9b9f7f660eb2b45098e2ea8"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-11-29T23:07:59.000Z",
-    "to": "2026-12-06T22:02:00.000Z",
-    "news_count": 432,
+    "from": "2026-11-30T00:05:25.000Z",
+    "to": "2026-12-06T23:32:44.000Z",
+    "news_count": 435,
     "filing_count": 1,
     "quote_count": 23,
     "window_days": 7
@@ -1724,7 +1729,7 @@
       "complete": true
     }
   ],
-  "accepted_topics": 9,
+  "accepted_topics": 10,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,

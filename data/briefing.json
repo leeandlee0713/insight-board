@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612062248",
- "generated_at": "2026-12-06T22:48:35.408Z",
+ "briefing_id": "brf-202612062345",
+ "generated_at": "2026-12-06T23:45:59.608Z",
  "mode": "rule",
- "item_count": 181,
+ "item_count": 183,
  "market_snapshot": [
   {
    "symbol": "^KS11",
@@ -20,8 +20,8 @@
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1316.59,
-   "changePct": 0.015191952942283926
+   "price": 1317.33,
+   "changePct": 0.0714062960902595
   },
   {
    "symbol": "^TNX",
@@ -32,8 +32,8 @@
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 83.15,
-   "changePct": -1.4343297790387677
+   "price": 82.93,
+   "changePct": -0.2645839108137982
   },
   {
    "symbol": "^KQ11",
@@ -50,8 +50,8 @@
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3783.3,
-   "changePct": 0.32883656361557545
+   "price": 3829.9,
+   "changePct": 1.2317276073915862
   },
   {
    "symbol": "^DJI",
@@ -62,8 +62,8 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러지수",
-   "price": 104.945,
-   "changePct": 0.042896542866088794
+   "price": 104.985,
+   "changePct": 0.08102809617225315
   },
   {
    "symbol": "^VIX",
@@ -92,8 +92,8 @@
   {
    "symbol": "HG=F",
    "label": "구리 선물",
-   "price": 5.6555,
-   "changePct": 0.6674967831740375
+   "price": 5.678,
+   "changePct": 1.7927560076095528
   },
   {
    "symbol": "005930.KS",
@@ -330,6 +330,21 @@
      "form": ""
     },
     {
+     "id": "c46c05c1ccbf2b22373b7973f011128b2712e96426a718495f67893872492f40",
+     "title": "트럼프 “미국 금리 너무 높은 건 연준 잘못…대폭 인하해야”",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cTRwaXNYMHk1am82TkhXNTM1Y0Mta0VxdDlTYTVFVExqRHRwTVRhaVk3QjlKVDFiVDB6U2JYd3c5a3E2VzlvRVJ4NzdWYUNVN0dZb3lsWmNzZGs?oc=5",
+     "source": "KBS",
+     "domain": "거시",
+     "published": 1796584800000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796600759608,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
      "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
@@ -544,6 +559,7 @@
     "c6d6d42c6732a79ad76bdaeb27ccd2bda9a2db8e2446488aeebb3d2c650c2707",
     "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7",
     "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
+    "c46c05c1ccbf2b22373b7973f011128b2712e96426a718495f67893872492f40",
     "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
     "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
     "b57b2739ea3b0f05c017dbf99498010154c5a966d562d7e6efd80cb692285629",
@@ -1758,9 +1774,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "295d05c72c0fa278e573f6847d4a2686d82eba9779a3c655d6e24f3679d22888",
+     "title": "코스피 반등 탄력 시험대…젠슨 황 후폭풍·FOMC 주목",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tMWNuNTJ6RmFINHVSdkJVck5xSm9SNjY4d2hOdmt3VDBYTDVuam9yZjZUUS03TV9veUo2SHQ2UVNldzJ1b0ktOEtfcDNjbG9VVGpLaUw1M3RLT05LMk5jdTZtY2VyQzlRRnh0TUcyeldaV0U?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796516728000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796600759608,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "417f2e6d9fcc9d3011ebbc73314a11a556b8336bda6ecdc0e4826c3ee32880c0"
+    "417f2e6d9fcc9d3011ebbc73314a11a556b8336bda6ecdc0e4826c3ee32880c0",
+    "295d05c72c0fa278e573f6847d4a2686d82eba9779a3c655d6e24f3679d22888"
    ],
    "method": "title_similarity"
   },
@@ -3063,6 +3096,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1j85rfn",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "KB證, “BAAJA 법안 美 하원 통과로 ‘삼전·닉스’ 실적 기대↑”",
+   "representative": {
+    "id": "86bf7c58a2cea3ee81c84eac802e4e1fce6711d1ceffeecab4642dd637802eb4",
+    "title": "KB證, “BAAJA 법안 美 하원 통과로 ‘삼전·닉스’ 실적 기대↑”",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAydVh2Ukd4b0lPWmh0OVZWMUctR0FaSFdUX1J1WTNEN2REU3l4QTBUazhIcDJRQVN4NTN2cnN0SjdUTENDYlVlLUZUaV9EelN1THFnTA?oc=5",
+    "source": "이투데이",
+    "domain": "기업·주가",
+    "published": 1796252760000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796600759608,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "86bf7c58a2cea3ee81c84eac802e4e1fce6711d1ceffeecab4642dd637802eb4"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1dsad19",
    "domain": "정치·정책",
    "domains": [
@@ -3590,86 +3651,30 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-3kt9cm",
-   "domain": "거시",
+   "id": "cluster-1y8ald0",
+   "domain": "정치·정책",
    "domains": [
-    "거시"
+    "정치·정책"
    ],
-   "title": "[국제금융리포트] 美 고용·소비 호조에도 고물가 지속…연준 긴축 압박",
+   "title": "소진공, 지방정부와 지역 소비 데이터 공유…상권 활성화 지원",
    "representative": {
-    "id": "2961d78db07224538f8a354eea13da2ac6aea60bc2e867a643685dec0903366c",
-    "title": "[국제금융리포트] 美 고용·소비 호조에도 고물가 지속…연준 긴축 압박",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jYzZxZ2Z2VW9uZ3lVWmFWSUhMcnJsT2didU8xZjViZGdFZFI1X2VXVHRNR19NVU1rd1BPQi1MSGUzaXliUUFNTkxsOFVpUnNua2lTRTR1VjFkQdIBWEFVX3lxTE85OEdOZ1g0RndnVC1HRDRNVGtXTzZGOF9yaEZNejd5ektLNlBKcEI5ZWphdi1tYTQtcFBUdndQbzBuZVJ6dC1ZNWhjWTMwNmxySlBFdTdqV3o?oc=5",
-    "source": "아주경제",
-    "domain": "거시",
-    "published": 1795995723000,
+    "id": "b90fc4db8f5d01d68263640269b5ff526932ee3bcdfe89d30d322cd8e61d2183",
+    "title": "소진공, 지방정부와 지역 소비 데이터 공유…상권 활성화 지원",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wWXJWSkppUXBwY2tUWjE2OEVfQXNSYjJJRXRkeGVKTkpTVll6VEMxM0piRXhTVE16VWlyMHdsaGdEclFUdUc1NVN6ZEYxdDlsRF9pOWFHLWRKWHfSAWBBVV95cUxNeEVnM3AzcENneEp2U1REOFpyNzFGOUxOX0QtV1J6YjROTjFFNkVqTUx0RUVaUUhWOFF5RjlzVnIyb0lTZlZ4NE0yYTJGMHlmLVNLUUNLQ1p2WmJRU2N0U3E?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1796599964000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796574653521,
+    "firstSeen": 1796600759608,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "2961d78db07224538f8a354eea13da2ac6aea60bc2e867a643685dec0903366c"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1d1q4aq",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "[오늘의 증권가 콜] \"실적보다 밸류에이션이 문제\"…증권가, 반도체 소재·부품 목표주가 일제히 낮춰",
-   "representative": {
-    "id": "ea4e88e978e488f67d3a09e62fe468ef7e295bee99504fa34b3fc58748669ade",
-    "title": "[오늘의 증권가 콜] \"실적보다 밸류에이션이 문제\"…증권가, 반도체 소재·부품 목표주가 일제히 낮춰",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53Yll3RVhzYm5fVWlSOTdudXAyVVpnMXFaNzAxbmRKYVRnNkFraDJMb0xweGVId1RDRGZ3bS1qdi04YUplNzRWU2dWTFMxYmNJV1JfQktqdVBTQQ?oc=5",
-    "source": "한국경제",
-    "domain": "기업·주가",
-    "published": 1795994953000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "ea4e88e978e488f67d3a09e62fe468ef7e295bee99504fa34b3fc58748669ade"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1sj6idd",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
-   "representative": {
-    "id": "35a839a7bb04314bf801d08c8bb2e407c908d64d81c6435dc009b3d5d9055516",
-    "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
-    "source": "이데일리",
-    "domain": "거시",
-    "published": 1795993679000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "35a839a7bb04314bf801d08c8bb2e407c908d64d81c6435dc009b3d5d9055516"
+    "b90fc4db8f5d01d68263640269b5ff526932ee3bcdfe89d30d322cd8e61d2183"
    ],
    "method": "title_similarity"
   },
@@ -8691,6 +8696,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-f7cko8",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "테슬라, 크리스마스 전 스페이스X와 합병 합의 추진 소식에 주가 강세",
+   "representative": {
+    "id": "4c959080edbe660cd3b302a186fd072612721f353b991d887cc0182666494041",
+    "title": "테슬라, 크리스마스 전 스페이스X와 합병 합의 추진 소식에 주가 강세",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0ajd1Q0dnUmc1YVk4b05CVXBYQUxXQldIeWtWdU0tQkYyWmlma3EybkwxLWRRQmQweEZHaGtTWnZadHVtOU9xQlBPUWJ4V3BHcm1GOUM4alFqSVRRSjlEaGgxbm55RG15Mi10MFdIdU5HNTQ?oc=5",
+    "source": "이데일리",
+    "domain": "기업·주가",
+    "published": 1796317021000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796600759608,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4c959080edbe660cd3b302a186fd072612721f353b991d887cc0182666494041"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-11jka8",
    "domain": "기업·주가",
    "domains": [
@@ -9045,6 +9078,34 @@
    "related": [],
    "item_ids": [
     "41a56b85c83de5758c253ae597ad5188bfa0823c33f444227e675934324fa939"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1izfbzs",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "현대차, 더 뉴 싼타페 티저 이미지 공개…강인하고 정제된 인상",
+   "representative": {
+    "id": "2482eafcf99a5e701a7f1813d60a98bd113728c1c090ac0ec3be78fed7d6629b",
+    "title": "현대차, 더 뉴 싼타페 티저 이미지 공개…강인하고 정제된 인상",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zTDc0ZXhtd0RKVzNFeGtJdjhHODE4SXJ2QzBiajJEcGNkcGhsZDVHUDVfOHVxWWQyY1RhSzJYdFU3OWYzbDhTdmpPRWx1YUFtS0VCOUhkLXZCME3SAWBBVV95cUxPczdqWnoxdmZPQUpCOFAwWVFPQ3M4WHRYSnZZVGdjRDVacHc0ZVlzWl9BWEUzRjlRTVFROU9OMmtGMnlXaFFfams4bzdVUTJEUzloak9CZmFFeHdDbV9PemY?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1796255725000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796600759608,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "2482eafcf99a5e701a7f1813d60a98bd113728c1c090ac0ec3be78fed7d6629b"
    ],
    "method": "title_similarity"
   },
