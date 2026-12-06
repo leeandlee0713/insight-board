@@ -1,5 +1,6 @@
 import { filterNewsItems } from "./content-quality.mjs";
-import { initLightbox } from "./lightbox.mjs";
+import { normalizeDesk, classifyScope } from "./briefing-room.mjs";
+import { createRoleUI } from "./role-ui.mjs";
 import {
   array,
   text,
@@ -10,6 +11,7 @@ import {
   normalizeMarket,
   normalizeConfig,
   normalizeBriefing,
+  clusterSignals,
   relatedItems,
 } from "./data-model.mjs";
 
@@ -77,15 +79,27 @@ async function load(path, fallback) {
     return fallback;
   }
 }
-const [rawConfig, rawMarket, rawItems, rawBriefing, rawWiki, events] =
-  await Promise.all([
-    load("config.json", {}),
-    load("data/market.json", {}),
-    load("data/items.json", []),
-    load("data/briefing.json", {}),
-    load("data/wiki.json", {}),
-    load("data/events.json", []),
-  ]);
+const [
+  rawConfig,
+  rawMarket,
+  rawItems,
+  rawBriefing,
+  rawWiki,
+  events,
+  editorial,
+  rawDesk,
+  learning,
+] = await Promise.all([
+  load("config.json", {}),
+  load("data/market.json", {}),
+  load("data/items.json", []),
+  load("data/briefing.json", {}),
+  load("data/wiki.json", {}),
+  load("data/events.json", []),
+  load("data/editorial.json", { topics: [] }),
+  load("data/desk.json", {}),
+  load("data/learning.json", { glossary: [] }),
+]);
 const config = normalizeConfig(rawConfig),
   market = normalizeMarket(rawMarket),
   items = normalizeItems(filterNewsItems(rawItems));
@@ -95,6 +109,14 @@ const briefing = normalizeBriefing(rawBriefing, {
   items,
   events,
 });
+const desk = normalizeDesk(rawDesk, {
+  config,
+  market,
+  items,
+  events,
+  editorial,
+});
+let room, explanationOpener;
 const categories = array(rawWiki?.categories).filter(
   (c) => c && c.enabled === true && text(c.id) && text(c.label),
 );
@@ -148,9 +170,22 @@ function renderOverview() {
   <section class="market-overview" aria-label="핵심 시장 지표"><div class="kpi-grid">${config.indices
     .map((w) => {
       const q = quotes.get(w.symbol);
-      return `<article class="kpi" data-kpi="${esc(w.symbol)}"><h3>${esc(w.label)}</h3><div class="kpi-value">${fmt(q?.price)} <small>${esc(w.unit)}</small></div><div class="kpi-delta ${direction(q?.changePct)}">${change(q?.changePct)}</div>${spark(q)}<small class="quote-time">${esc(quoteNote(q))}</small></article>`;
+      return `<article class="kpi" data-kpi="${esc(w.symbol)}"><button type="button" class="kpi-help" data-explain="quote:${esc(w.symbol)}" aria-label="${esc(w.label)} 쉽게 보기"></button><h3>${esc(w.label)}</h3><div class="kpi-value">${fmt(q?.price)} <small>${esc(w.unit)}</small></div><div class="kpi-delta ${direction(q?.changePct)}">${
+        w.unit === "%"
+          ? (() => {
+              const v =
+                number(q?.prev) === null || number(q?.price) === null
+                  ? null
+                  : (q.price - q.prev) * 100;
+              return v === null
+                ? "—"
+                : `${v > 0 ? "▲ +" : v < 0 ? "▼ " : ""}${fmt(v)}bp`;
+            })()
+          : change(q?.changePct)
+      }</div>${spark(q)}<small class="quote-time">${esc(quoteNote(q))}</small></article>`;
     })
     .join("")}</div></section>
+  ${room.topics()}
   ${briefing.synthesis_conclusion.length ? `<section class="synthesis"><h2 class="synthesis-label">종합 결론 ${provenance(briefing.synthesis_kind)}</h2><ol>${briefing.synthesis_conclusion.map((x) => `<li><p>${esc(x.text)}</p>${sources(x.sources)}</li>`).join("")}</ol></section>` : ""}
   <div class="domain-grid">${briefing.domain_summaries
     .filter((d) => d.summary)
@@ -200,8 +235,17 @@ function renderOverview() {
 }
 const feedLimits = new Map();
 const feedClusters = (domains) =>
-  briefing.clustered_signals.filter((c) =>
-    (c.domains || [c.domain]).some((d) => domains.includes(d)),
+  clusterSignals(
+    items.filter((i) => Date.now() - (i.published || 0) <= 7 * 86400e3),
+  ).filter(
+    (c) =>
+      (c.domains || [c.domain]).some((d) => domains.includes(d)) &&
+      (route.view !== "current" ||
+        !route.params.get("scope") ||
+        route.params.get("scope") === "all" ||
+        ["both", route.params.get("scope")].includes(
+          classifyScope(c.representative.title),
+        )),
   );
 const newsCard = (c) =>
   `<article class="news-item"><div class="card-meta"><span class="badge">${esc(c.domain)}</span><span>${esc(c.representative.source)} · ${datetime(c.representative.published)}</span></div><h3>${link(c.representative.url, c.representative.title)}</h3>${c.related.length ? `<details class="related-news"><summary>+${c.related.length}건 관련 기사</summary><ul>${c.related.map((r) => `<li>${link(r.url, r.title)}<small>${esc(r.source)} · ${datetime(r.published)}</small></li>`).join("")}</ul></details>` : ""}</article>`;
@@ -243,7 +287,7 @@ function renderCurrent() {
     passed: "통과",
     implemented: "시행",
   };
-  return `<div class="page-intro"><h2>시사·정책</h2><p>정책과 발언, 시장에 영향을 주는 주요 소식.</p></div>
+  return `${room.currentDesk()}
   ${briefing.policy_issues.length ? `<section>${heading("01", "핵심 정책·이슈 트래커")}<div class="policy-tags">${briefing.policy_issues.map((p, i) => `<button type="button" class="chip" data-policy="policy-${i}">${esc(p.label)}${stages[p.stage] ? ` <span>${stages[p.stage]}</span>` : ""}</button>`).join("")}</div><div class="policy-grid">${briefing.policy_issues.map((p, i) => `<article id="policy-${i}" class="policy-card" tabindex="-1"><div class="card-meta">${stages[p.stage] ? `<span class="badge">${stages[p.stage]}</span>` : ""}${provenance(p.analysis_kind)}</div><h3>${esc(p.label)}</h3><p>${esc(p.summary)}</p>${p.beneficiaries.length || p.adversely_affected.length ? `<dl class="industry-effects">${p.beneficiaries.length ? `<div><dt>수혜 가능</dt><dd>${esc(p.beneficiaries.join(" · "))}</dd></div>` : ""}${p.adversely_affected.length ? `<div><dt>부담 가능</dt><dd>${esc(p.adversely_affected.join(" · "))}</dd></div>` : ""}</dl>` : ""}${sources(p.sources)}</article>`).join("")}</div></section>` : ""}
   ${briefing.statements.length ? `<section>${heading("02", "주요 인물·기관 발언", "", `<label class="select-label">발언 주체 <select id="actor-filter" data-filter="actor"><option value="">전체</option>${[...new Set(briefing.statements.map((s) => s.actor))].map((a) => `<option value="${esc(a)}" ${actor === a ? "selected" : ""}>${esc(a)}</option>`).join("")}</select></label>`)}<div class="statement-grid">${statements.map((s) => `<article class="statement-card"><div class="card-meta"><strong>${esc(s.actor)}</strong>${provenance(s.analysis_kind)}</div><h3>${esc(s.statement)}</h3>${s.interpretation ? `<p class="interpretation"><span>시장 해석</span>${esc(s.interpretation)}</p>` : ""}${sources(s.sources)}</article>`).join("")}</div></section>` : ""}
   <section>${heading("03", "시사·거시 시그널")}<div class="segmented" aria-label="기사 영역">${[
@@ -295,7 +339,7 @@ function renderStocks() {
   const showDrawdown = config.watchlist.some(
     (w) => number(quotes.get(w.symbol)?.drawdownPct) !== null,
   );
-  return `<div class="page-intro"><h2>주식·기업</h2><p>가격, 원인 단서, 공시를 한 화면에서 확인합니다.</p></div>
+  return `${room.marketDesk()}<details class="watchlist-drawer" ${selected ? "open" : ""}><summary>관심 종목 · 개별 기업 들여다보기 <span>${config.watchlist.length}개 기업</span></summary>
   <section>${heading("01", "관심 종목 히트맵", "최근 거래 기준 · 채도는 등락폭", `<span class="heat-legend"><span class="down">▼ 하락</span> · 보합 · <span class="up">▲ 상승</span></span>`)}<div class="heatmap">${
     config.watchlist
       .map((w) => {
@@ -316,7 +360,7 @@ function renderStocks() {
     .join(
       "",
     )}</tbody></table></div>${showDrawdown ? `<p class="table-note">52주 고점 대비 = (최근 가격 ÷ 52주 고가 − 1) × 100</p>` : ""}${stockDetail(selected)}</section>
-  <section>${heading("03", "기업·주가 시그널", "기업·주가 기사만 모아 동일 이슈를 묶었습니다.")}${newsFeed(["기업·주가"])}</section>`;
+  </details><section>${heading("03", "기업·주가 시그널", "기업·주가 기사만 모아 동일 이슈를 묶었습니다.")}${newsFeed(["기업·주가"])}</section>`;
 }
 const companyButton = (c, detailed = false) => {
   const q = config.watchlist.some((w) => w.symbol === c.ticker)
@@ -328,59 +372,60 @@ function renderWiki() {
   const category =
     categories.find((c) => c.id === route.params.get("category")) ||
     categories[0];
-  const section = ["companies", "terms"].includes(route.params.get("section"))
+  const section = ["companies", "terms", "study"].includes(
+    route.params.get("section"),
+  )
     ? route.params.get("section")
     : "supply-chain";
-  const stages = array(category?.stages).filter((s) => s && text(s.id)),
-    companies = array(category?.companies).filter((c) => c && text(c.id));
-  return `<div class="wiki-categories segmented" role="tablist" aria-label="지식 분야">${categories.map((c) => `<button id="wiki-category-${esc(c.id)}" role="tab" type="button" aria-selected="${c === category}" tabindex="${c === category ? "0" : "-1"}" aria-controls="wiki-content" data-wiki-category="${esc(c.id)}">${esc(c.label)}</button>`).join("")}</div><div id="wiki-content" role="tabpanel" aria-labelledby="wiki-category-${esc(category?.id)}">${
-    !category
-      ? empty("지식 데이터를 불러오지 못했습니다.")
-      : !category.enabled
-        ? empty(`${category.label} · 준비 중`, category.description)
-        : `<div class="wiki-sections" role="tablist" aria-label="반도체 지식 섹션">${[
-            ["supply-chain", "공급망 구조"],
-            ["companies", "단계별 주요 기업"],
-            ["terms", "핵심 용어·지표"],
-          ]
+  if (!category) return empty("지식 데이터를 불러오지 못했습니다.");
+  const stages = array(category.stages),
+    companies = array(category.companies);
+  return `<div class="wiki-categories segmented" role="tablist" aria-label="지식 분야">${categories.map((c) => `<button id="wiki-category-${esc(c.id)}" role="tab" type="button" aria-selected="${c === category}" tabindex="${c === category ? 0 : -1}" aria-controls="wiki-content" data-wiki-category="${esc(c.id)}">${esc(c.label)}</button>`).join("")}</div><div id="wiki-content" role="tabpanel" aria-labelledby="wiki-category-${esc(category.id)}"><p class="learning-intro">${esc(category.description)}</p><div class="wiki-sections" role="tablist" aria-label="지식 섹션">${[
+    ["supply-chain", "공급망 구조"],
+    ["companies", "주요 기업"],
+    ["terms", "용어·지표"],
+    ["study", "학습 확인"],
+  ]
+    .map(
+      ([id, label]) =>
+        `<button id="wiki-section-${id}" type="button" role="tab" aria-controls="wiki-section-content" aria-selected="${id === section}" tabindex="${id === section ? 0 : -1}" data-wiki-section="${id}">${label}</button>`,
+    )
+    .join(
+      "",
+    )}</div><div id="wiki-section-content" role="tabpanel" aria-labelledby="wiki-section-${section}">${
+    section === "supply-chain"
+      ? `<ol class="supply-chain conventional-flow">${stages
+          .map(
+            (st, i) =>
+              `<li class="supply-stage"><div class="stage-head"><span class="stage-number">0${i + 1}</span><h3>${esc(st.name)}</h3><p>${esc(st.subtitle)}</p>${room.help("stage:" + category.id + ":" + st.id, "이 단계 알아보기")}</div><div class="company-nodes">${companies
+                .filter((c) => c.stage === st.id)
+                .map((c) => companyButton(c))
+                .join(
+                  "",
+                )}</div><div class="stage-output">${esc(st.output)}</div></li>`,
+          )
+          .join(
+            "",
+          )}</ol><p class="flow-note">${esc(category.flow_note)}</p><div class="study-prompt"><span>흐름을 이해했다면 내 말로 설명해 보세요.</span><button type="button" class="text-button" data-wiki-section="study">학습 확인 →</button></div>`
+      : section === "companies"
+        ? `<div class="company-directory">${stages
             .map(
-              ([id, label]) =>
-                `<button id="wiki-section-${id}" type="button" role="tab" aria-controls="wiki-section-content" aria-selected="${id === section}" tabindex="${id === section ? "0" : "-1"}" data-wiki-section="${id}">${label}</button>`,
+              (st) =>
+                `<section><h3>${esc(st.name)}</h3><div>${companies
+                  .filter((c) => c.stage === st.id)
+                  .map((c) => companyButton(c, true))
+                  .join("")}</div></section>`,
             )
-            .join(
-              "",
-            )}</div><div id="wiki-section-content" role="tabpanel" aria-labelledby="wiki-section-${section}">${
-            section === "supply-chain"
-              ? `<figure class="supply-figure"><button type="button" data-open-lightbox aria-label="반도체 공급망 이미지 크게 보기"><img src="assets/semiconductor-supply-chain.png" alt="설계 → 장비·소재 → 제조 → 후공정의 반도체 공급망" width="1672" height="941" data-supply-image /></button><figcaption><span>반도체 공급망 · 개념도</span><span>🔍 클릭하여 크게 보기</span></figcaption></figure><ol class="supply-chain">${stages
-                  .map(
-                    (s, i) =>
-                      `<li class="supply-stage"><div class="stage-head"><span class="stage-number">0${i + 1}</span><h3>${esc(s.name)}</h3><p>${esc(s.subtitle)}</p></div><div class="company-nodes">${companies
-                        .filter((c) => c.stage === s.id)
-                        .map((c) => companyButton(c))
-                        .join("")}</div></li>`,
-                  )
-                  .join(
-                    "",
-                  )}</ol><p class="flow-note">${esc(category.flow_note)}</p>`
-              : section === "companies"
-                ? `<div class="company-directory">${stages
-                    .map(
-                      (s) =>
-                        `<section><h3>${esc(s.name)} <small>${esc(s.subtitle)}</small></h3><div>${companies
-                          .filter((c) => c.stage === s.id)
-                          .map((c) => companyButton(c, true))
-                          .join("")}</div></section>`,
-                    )
-                    .join("")}</div>`
-                : `<dl class="term-grid">${array(category.terms)
-                    .filter((t) => t && text(t.term))
-                    .map(
-                      (t) =>
-                        `<div><dt>${esc(t.term)}</dt><dd>${esc(t.definition)}<p><span>읽는 포인트</span>${esc(t.watch)}</p></dd></div>`,
-                    )
-                    .join("")}</dl>`
-          }</div><div class="wiki-source-note"><p>자료 검토 ${esc(rawWiki.reviewed_at)} · 기업의 주요 역할을 기준으로 분류했습니다.</p>${sources(category.sources)}</div>`
-  }</div>`;
+            .join("")}</div>`
+        : section === "study"
+          ? room.study(category)
+          : `<dl class="term-grid">${array(category.terms)
+              .map(
+                (t, i) =>
+                  `<div><dt><button type="button" class="inline-term" data-explain="${esc(category.id)}-${i}">${esc(t.term)}</button></dt><dd>${esc(t.definition)}<p><span>읽는 포인트</span>${esc(t.watch)}</p></dd></div>`,
+              )
+              .join("")}</dl>`
+  }</div><div class="wiki-source-note"><p>자료 검토 ${esc(rawWiki.reviewed_at)} · 주요 역할을 기준으로 분류 · 장단점은 사업 구조에 대한 해석</p>${sources(category.sources)}</div></div>`;
 }
 function showCompany(id, opener) {
   const companies = categories.flatMap((c) => array(c.companies));
@@ -393,7 +438,7 @@ function showCompany(id, opener) {
     c.market_cap && typeof c.market_cap === "object" ? c.market_cap : {};
   dialogOpener = opener;
   $("#company-content").innerHTML =
-    `<p class="eyebrow">${esc(c.flag)} ${esc(c.country)} · ${esc(c.ticker)}</p><h2 id="company-title">${esc(c.name)}</h2><p class="company-position">${esc(c.position)}</p><p>${esc(c.business)}</p>${q ? `<div class="live-quote"><span>관심 종목 연동</span><strong class="${direction(q.changePct)}">${change(q.changePct)}</strong><small>${esc(quoteNote(q))}</small></div>` : ""}<dl class="cap-info"><dt>시가총액 · 참고 규모</dt><dd>${esc(cap.label || "미확인")}<small>${esc(cap.as_of || "기준일 미확인")} 기준</small></dd></dl><p class="small muted">${esc(cap.note)}</p><div class="company-pros-cons"><section><h3>핵심 경쟁력</h3><ul>${array(
+    `<p class="eyebrow">${esc(c.flag)} ${esc(c.country)} · ${esc(c.ticker)}</p><h2 id="company-title">${esc(c.name)}</h2><p class="company-position">${esc(c.position)}</p><p>${esc(c.business)}</p>${q ? `<div class="live-quote"><span>관심 종목 연동</span><strong class="${direction(q.changePct)}">${change(q.changePct)}</strong><small>${esc(quoteNote(q))}</small></div>` : ""}${cap.label ? `<dl class="cap-info"><dt>시가총액 · 참고 규모</dt><dd>${esc(cap.label)}<small>${esc(cap.as_of)} 기준</small></dd></dl><p class="small muted">${esc(cap.note)}</p>` : ""}<div class="company-pros-cons"><section><h3>핵심 경쟁력</h3><ul>${array(
       c.strengths,
     )
       .slice(0, 2)
@@ -406,7 +451,7 @@ function showCompany(id, opener) {
     )
       .filter(Boolean)
       .map((s) => link(s.url, s.label))
-      .join(" ")} ${link(cap.url, "시가총액 출처")}</div>`;
+      .join(" ")} ${cap.url ? link(cap.url, "시가총액 출처") : ""}</div>`;
   $("#company-popover").showModal();
 }
 function closeCompany() {
@@ -416,6 +461,7 @@ function closeCompany() {
 function render() {
   const focusId = document.activeElement?.id;
   route = readRoute();
+  if ($("#explanation-dialog").open) closeExplanation();
   if ($("#company-popover").open) closeCompany();
   for (const view of tabs) {
     const active = view === route.view;
@@ -464,6 +510,25 @@ function render() {
 }
 document.addEventListener("click", (e) => {
   const b = e.target.closest("button");
+  if (b?.dataset.explain) {
+    showExplanation(b.dataset.explain, b);
+    return;
+  }
+  if (b?.hasAttribute("data-close-explanation")) {
+    closeExplanation();
+    return;
+  }
+  if (b?.dataset.routeKey) {
+    setParam(b.dataset.routeKey, b.dataset.routeValue);
+    return;
+  }
+  if (b?.hasAttribute("data-copy-brief") || b?.dataset.copyTopic) {
+    const rows = b.dataset.copyTopic
+      ? desk.topics.filter((t) => t.id === b.dataset.copyTopic)
+      : desk.topics;
+    copyMemo(rows.map(room.memo).join("\n\n────────\n\n"), b);
+    return;
+  }
   if (b?.dataset.moreNews) {
     showMoreNews(b);
     return;
@@ -520,6 +585,21 @@ document.addEventListener("click", (e) => {
     go("stocks", { symbol: row.dataset.rowSymbol });
 });
 document.addEventListener("change", (e) => {
+  if (e.target.dataset.learned) {
+    let done = [];
+    try {
+      done = JSON.parse(localStorage.getItem("insight-learned") || "[]");
+      if (!Array.isArray(done)) done = [];
+    } catch {}
+    done = done.filter((id) => id !== e.target.dataset.learned);
+    if (e.target.checked) done.push(e.target.dataset.learned);
+    try {
+      localStorage.setItem("insight-learned", JSON.stringify(done));
+    } catch {}
+    const boxes = [...document.querySelectorAll("[data-learned]")];
+    $("#learning-progress").textContent =
+      `${boxes.filter((b) => b.checked).length} / ${boxes.length} 완료`;
+  }
   if (e.target.dataset.filter)
     setParam(e.target.dataset.filter, e.target.value);
 });
@@ -575,5 +655,63 @@ if (
   $("#data-notice").textContent =
     "자료를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
 }
-initLightbox();
+room = createRoleUI({
+  desk,
+  learning,
+  config,
+  quotes,
+  briefing,
+  items,
+  categories,
+  esc,
+  link,
+  sources,
+  datetime,
+  fmt,
+  change,
+  direction,
+  route: () => route,
+  companyButton,
+  spark,
+});
+function showExplanation(id, opener) {
+  const entry = room.explain(id);
+  if (!entry) return;
+  explanationOpener = opener;
+  $("#explanation-content").innerHTML =
+    `<p class="eyebrow">쉽게 이해하기</p><h2 id="explanation-title">${esc(entry.term)}</h2>${entry.value ? `<p class="explanation-value">${esc(entry.value)}</p>` : ""}<p>${esc(entry.definition)}</p>${entry.example ? `<h3>예를 들면</h3><p>${esc(entry.example)}</p>` : ""}${entry.watch ? `<h3>함께 볼 것</h3><p>${esc(entry.watch)}</p>` : ""}${sources(entry.sources)}`;
+  $("#explanation-dialog").showModal();
+}
+function closeExplanation() {
+  $("#explanation-dialog").close();
+  if (explanationOpener?.isConnected) explanationOpener.focus();
+}
+$("#explanation-dialog").addEventListener("cancel", (e) => {
+  e.preventDefault();
+  closeExplanation();
+});
+$("#explanation-dialog").addEventListener("click", (e) => {
+  if (e.target === $("#explanation-dialog")) {
+    const r = e.target.getBoundingClientRect();
+    if (
+      e.clientX < r.left ||
+      e.clientX > r.right ||
+      e.clientY < r.top ||
+      e.clientY > r.bottom
+    )
+      closeExplanation();
+  }
+});
+async function copyMemo(value, button) {
+  try {
+    await navigator.clipboard.writeText(value);
+    button.textContent = "복사했습니다";
+  } catch {
+    explanationOpener = button;
+    $("#explanation-content").innerHTML =
+      `<h2 id="explanation-title">메모 복사</h2><p>아래 내용을 선택해 복사하세요.</p><textarea class="copy-fallback" aria-label="복사할 메모" readonly>${esc(value)}</textarea>`;
+    $("#explanation-dialog").showModal();
+    $(".copy-fallback").select();
+  }
+}
 render();

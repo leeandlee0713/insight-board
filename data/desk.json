@@ -1,0 +1,1513 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-06T16:19:29.558Z",
+  "evidence_signature": "1ut3fx6",
+  "mode": "editorial",
+  "topics": [
+    {
+      "id": "rates",
+      "title": "금리가 바뀌면 누가 먼저 영향을 받을까",
+      "pattern": "금리|연준|파월|한국은행|일본은행|FOMC",
+      "quote_symbols": [
+        "^TNX",
+        "^FVX"
+      ],
+      "roles": [
+        "trader",
+        "aide"
+      ],
+      "plain": "금리는 돈을 빌리는 값이다. 대출을 자주 바꾸는 가계와 기업이 먼저 영향을 받고, 오래 뒤에 벌 돈을 기대하는 기업의 가격도 흔들릴 수 있다.",
+      "think_about": [
+        "금리 변화가 물가 때문인지, 경기가 약해졌기 때문인지 구분한다.",
+        "발언과 실제 결정, 단기 금리와 장기 금리가 같은 방향인지 살핀다."
+      ],
+      "judgment": "금리가 내려도 매출과 고용이 함께 약해진다면 좋은 소식으로만 보지 않는다.",
+      "action": "다음 금리 결정 전에 물가·고용 발표 날짜와 회사의 빚 만기를 적어 둔다.",
+      "conversation_question": "금리가 내려가는 이유가 물가 안정인가요, 경기 둔화인가요?",
+      "change_mind": "물가와 고용이 예상과 반대로 움직이거나 중앙은행의 설명이 바뀔 때 판단을 다시 한다.",
+      "term": "금리",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.federalreserve.gov/monetarypolicy.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "type": "보도 제목",
+          "source_id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056"
+        },
+        {
+          "text": "[김정식칼럼] 금리정책의 딜레마",
+          "type": "보도 제목",
+          "source_id": "f1651073dfdea9a9528d496057d810786d68824f7d07c6e2650b1e424578c1fc"
+        },
+        {
+          "text": "미 국채 10년 5.022 % · 전일 대비 -5.40bp",
+          "type": "최근 거래",
+          "source_id": "quote:^TNX"
+        }
+      ],
+      "sources": [
+        {
+          "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
+          "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
+          "source": "뉴스핌",
+          "domain": "거시",
+          "published": 1796569440000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f1651073dfdea9a9528d496057d810786d68824f7d07c6e2650b1e424578c1fc",
+          "title": "[김정식칼럼] 금리정책의 딜레마",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xU1pld2tpbGRKRTQtR1ptVXVaWUJqX2QtRVBqX2tRaEZCRHVQNGp5eU03X1ZYMTV3X05KNlNNYS1WSzFpWEVDcGhkakI0ZUo4LUR1SjNZNU93aWlqM1M3Y0NvbWpfdThnY1HSAVRBVV95cUxNTVBiYUpYeEFBdFB5ZEt5M3k3VGdJaDdjWWFKcFR0eUM5RmFDV1ZKd2lmQXJKcm1ydmRQZDRmbkZLRm1MY1BHZ19hWVRyS1RFaTJJaGo?oc=5",
+          "source": "세계일보",
+          "domain": "정치·정책",
+          "published": 1796568147000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e",
+          "title": "\"일본은행, 이달 기준금리 '1.5% 정도'로 인상 방침...정부에 전달\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX0ROUGhnaVhjMTE1ajBfOEpFcWVTendZMjhtbTNOVl9jNUg3QmVlVC1nRTBweEJrRm01ZnVRX2ZHQ2dESU5QeFVTT3VxbmcyX0ZOVXpScEFLQ2FYOURKMDVhUWlPMi0tTmNzaDNSWG12Ulc0Q2c?oc=5",
+          "source": "YTN",
+          "domain": "거시",
+          "published": 1796565840000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "e62273533a45932b8c61635d7cd315f85d1c87a3f8dea4c8f75c65ab64d9f935",
+          "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0NPRE50bnJEUXl3NmhvZTFHd1JnRkVaa0o4NE5ndE9YVDdZYzYwdk5Xc2ZNODN0cDJPV1AxNURNdnBCbk43QzhkTHZjZXBveE9BV1pGZ0xCX1oxYWZCaXhFZWM4MU5JNGRtdlpLcXVpQ3lOSlBOek55UGlESjBhZQ?oc=5",
+          "source": "이데일리",
+          "domain": "거시",
+          "published": 1796560363000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796568731038,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "2dcd0e2d9712e9935be553c4816ff8047d23c87fe6a845fb59305f499e6bfadf",
+          "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
+          "source": "헤럴드경제",
+          "domain": "정치·정책",
+          "published": 1796551200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "quote:^TNX",
+          "title": "미 국채 10년 5.022 % · 전일 대비 -5.40bp",
+          "url": "https://finance.yahoo.com/quote/%5ETNX/",
+          "source": "Yahoo Finance",
+          "published": 1796414394000,
+          "kind": "quote",
+          "symbol": "^TNX"
+        },
+        {
+          "id": "background:rates:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.federalreserve.gov/monetarypolicy.htm",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "equities",
+      "title": "한국과 미국 주식이 다르게 움직이는 이유는",
+      "pattern": "코스피|코스닥|나스닥|증시|주가|외국인",
+      "quote_symbols": [
+        "^KS11",
+        "^GSPC",
+        "^IXIC"
+      ],
+      "roles": [
+        "trader"
+      ],
+      "plain": "주가지수는 여러 회사의 주가를 한 바구니에 담은 숫자다. 바구니마다 반도체·은행·서비스 기업의 비중이 달라 같은 뉴스에도 다르게 움직인다.",
+      "think_about": [
+        "지수 전체가 움직였는지, 비중이 큰 몇 회사가 끌고 갔는지 나눈다.",
+        "기업 이익 전망과 환율, 해외 투자자의 자금 흐름을 따로 확인한다."
+      ],
+      "judgment": "하루의 급등락을 경제 전체의 성적표로 단정하지 않는다. 거래 시각이 다른 지수끼리 비교할 때도 주의한다.",
+      "action": "자신의 판단을 지수 방향, 기업 이익, 환율의 세 문장으로 따로 써 본다.",
+      "conversation_question": "이번 움직임은 이익 전망의 변화인가요, 같은 이익에 매기는 가격의 변화인가요?",
+      "change_mind": "주가가 회복해도 이익 전망이 계속 나빠지거나, 반대로 이익이 개선되면 판단을 조정한다.",
+      "term": "주가지수",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks"
+        }
+      ],
+      "facts": [
+        {
+          "text": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "type": "보도 제목",
+          "source_id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056"
+        },
+        {
+          "text": "멀미 나는 '롤러코스피'…실적 꾸준한 종목으로 피난 갈까 [투자톡]",
+          "type": "보도 제목",
+          "source_id": "f8ffe8702b79a6bef262de650fae684e2981062f24d037985cdc1e1629129c7c"
+        },
+        {
+          "text": "코스피 5,241.55 pt · 전일 대비 -5.01%",
+          "type": "최근 거래",
+          "source_id": "quote:^KS11"
+        },
+        {
+          "text": "S&P 500 7,297.07 pt · 전일 대비 -1.47%",
+          "type": "최근 거래",
+          "source_id": "quote:^GSPC"
+        }
+      ],
+      "sources": [
+        {
+          "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
+          "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
+          "source": "뉴스핌",
+          "domain": "거시",
+          "published": 1796569440000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f8ffe8702b79a6bef262de650fae684e2981062f24d037985cdc1e1629129c7c",
+          "title": "멀미 나는 '롤러코스피'…실적 꾸준한 종목으로 피난 갈까 [투자톡]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTlF5TklvcjdIdm1HSjA3cHgxRUtsY0dXRjVMakgtTlpRdzJOZGtOZWVnMm9uSXVxWTlnU0FOMXNEaW5FdTdTOFdfWjU1WjFsX05UcW80TVZydw?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796554801000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796556371245,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "20a36769be0ac57e833fb4ae678c4ee5e24a9f388015ddc82df822d4a684a5fd",
+          "title": "“행여 주가 더 빠질라”…與, 의무공개매수제 수정 검토",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10SjBWMlM3SzVhZEh0RXM2c0tDT21mV2wxTFhvTEotbE1sdV94WC1QVXNCelRjSVZiNE5BMEhLQWRMQThfRXlGcFZpeXdMcmtULWc?oc=5",
+          "source": "매일경제",
+          "domain": "정치·정책",
+          "published": 1796539337000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "7d83dd16f9faefa64c1b0ded060c0daf8e8d12a2b84c3038b9ce90c4f95ee508",
+          "title": "다음주부터 밤낮없이 美주식 산다…코스피 수급은?",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVW1OZUt4SWI4SWtXaVVOcGRNR0tBYVZiY1QyTVJHMy1HYXZDTVZBRkRCa1NLZ2tGX3BTVVNvVkpqUWFzZkEtcHFCRWRuQ2JPcUNzWQ?oc=5",
+          "source": "매일경제",
+          "domain": "기업·주가",
+          "published": 1796532193000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796536834219,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "8754c37b942e08c4c66adf0d71deeedd122b32b1f060ca7a40b91053d8bb94fe",
+          "title": "코스피, 7000 찍고 6797.70 마감⋯삼",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1INE1yRTdfdFg2SC1uYm54X2tuWUN5YnVGamVxQjdmQXVTSERVME1IQS15S1YtUGlpcFowb2Nya2ZRc1RzS3pqcmZIMHlaSGxzaUxfaURvMUtPYTBraEFSWllLZnVZMWZU?oc=5",
+          "source": "이투데이",
+          "domain": "기업·주가",
+          "published": 1796527827000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796536834219,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "quote:^KS11",
+          "title": "코스피 5,241.55 pt · 전일 대비 -5.01%",
+          "url": "https://finance.yahoo.com/quote/%5EKS11/",
+          "source": "Yahoo Finance",
+          "published": 1796382340000,
+          "kind": "quote",
+          "symbol": "^KS11"
+        },
+        {
+          "id": "quote:^GSPC",
+          "title": "S&P 500 7,297.07 pt · 전일 대비 -1.47%",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+          "source": "Yahoo Finance",
+          "published": 1796420725000,
+          "kind": "quote",
+          "symbol": "^GSPC"
+        },
+        {
+          "id": "quote:^IXIC",
+          "title": "나스닥 24,186.78 pt · 전일 대비 -2.37%",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+          "source": "Yahoo Finance",
+          "published": 1796422559000,
+          "kind": "quote",
+          "symbol": "^IXIC"
+        },
+        {
+          "id": "background:equities:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "fx",
+      "title": "달러가 비싸지면 수출 기업은 무조건 좋을까",
+      "pattern": "환율|원달러|원·달러|달러|엔화",
+      "quote_symbols": [
+        "KRW=X",
+        "DX-Y.NYB"
+      ],
+      "roles": [
+        "trader",
+        "aide"
+      ],
+      "plain": "원/달러 환율이 오르면 같은 1달러를 사는 데 더 많은 원화가 든다. 수출 대금을 원화로 바꿀 때는 유리할 수 있지만, 수입 원료나 달러 빚의 부담은 커진다.",
+      "think_about": [
+        "매출을 받는 통화와 원료·이자를 내는 통화가 무엇인지 본다.",
+        "환율 변화를 미리 고정한 계약이 있는지 확인한다."
+      ],
+      "judgment": "수출 기업이라는 이유만으로 환율 상승의 수혜라고 판단하지 않는다. 비용과 빚을 함께 계산한다.",
+      "action": "대화할 기업의 해외 매출, 수입 비용, 외화 빚을 한 표에 정리한다.",
+      "conversation_question": "그 회사는 달러를 버는 쪽인가요, 실제로 남기는 쪽인가요?",
+      "change_mind": "원료값이나 환율 고정 계약 때문에 예상한 이익이 나타나지 않으면 가정을 바꾼다.",
+      "term": "환율",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.bok.or.kr/portal/main/main.do"
+        }
+      ],
+      "facts": [
+        {
+          "text": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
+          "type": "보도 제목",
+          "source_id": "2dcd0e2d9712e9935be553c4816ff8047d23c87fe6a845fb59305f499e6bfadf"
+        },
+        {
+          "text": "19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]",
+          "type": "보도 제목",
+          "source_id": "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
+        },
+        {
+          "text": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "type": "최근 거래",
+          "source_id": "quote:KRW=X"
+        }
+      ],
+      "sources": [
+        {
+          "id": "2dcd0e2d9712e9935be553c4816ff8047d23c87fe6a845fb59305f499e6bfadf",
+          "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
+          "source": "헤럴드경제",
+          "domain": "정치·정책",
+          "published": 1796551200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e",
+          "title": "19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQkExMGlrR0U2bEpCQnhnTDF6VWYtc09RTS1ES2l4N3hKYkh0VkU2dWxEN2VEd1RmWFN0QUZpZkhKX2phYnFILTk4X2hnTGlJT05UamQ3Mk1CWldFYV9xYQ?oc=5",
+          "source": "아시아경제",
+          "domain": "거시",
+          "published": 1796550060000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "09561028f09e3ed9b94c3f68fef95a5be65e7fc0a9b9f7f660eb2b45098e2ea8",
+          "title": "'지금이라도 달러 사야 되나'…환율 내리자 달러 매수 급증 [주末머니]",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKS0prYUN3S0lEaE02OGhGb0hzWkVpWFV1bVUta25hSUdXR0VyckxqUGdydDV0TXhKM0I4anV5d1FoVk5lQlAxcTBDZ3RGN1lGM3BPZWJKbTNCbm5fS3JlVg?oc=5",
+          "source": "아시아경제",
+          "domain": "거시",
+          "published": 1796548020000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796549230922,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "8b8e17d8e8ff779ae21f9fbf7c4a120b4cf755c6ea7bb64613d17cd833830055",
+          "title": "\"달러 약세 베팅 빗나갔다\"…AI·매파 연준에 10% 반등",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWRIZWx1WkxhTzg0V1F1aWt1UUZYTmZaQzRFem1vd0hqWEpwS2VCNEhtNmxSRWNaYUFCeXV2U3llXzVrUFYzQjF4bXhnM3U2SjdYWWdqMjh1UGg2LTE3SDJ1RGlOQm5aNWUtaHB0X1pzTVpQVnVQRUx2TUFxM09Jeg?oc=5",
+          "source": "이데일리",
+          "domain": "거시",
+          "published": 1796543182000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796568731038,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "1fb8b2dfd637a4362c3910971a809bd87c327111b09d9c7c9222129fec12ca01",
+          "title": "무역협회 \"내년 수출 1조4000억 달러 전망… IT 호조 계속\"",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QZi0xNi1MR2lWRnphZnEyMnczVFI2RDZqam1KNjdVcGp2b2ZXVFd1RjVYYXJkOEdGR3Znd3otS3VvNC1vd3NYWlk1TUJqR19DeTJvRUNxY3N1VFp6aC0yekI5MnBZVXhOSjduSE9jbWFJZkXSAXNBVV95cUxOUGYtMTYtTEdpVkZ6YWZxMjJ3M1RSNkQ2amptSjY3VXBqdm9mV1RXdUY1WGFyZDhHRkd2Z3d6LUt1bzQtb3dzWFpZNU1CakdfQ3kyb0VDcWNzdVRaemgtMnpCOTJwWVV4Tko3bkhPY21hSWZF?oc=5",
+          "source": "한국일보",
+          "domain": "정치·정책",
+          "published": 1796532900000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "quote:KRW=X",
+          "title": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+          "source": "Yahoo Finance",
+          "published": 1796569163000,
+          "kind": "quote",
+          "symbol": "KRW=X"
+        },
+        {
+          "id": "background:fx:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.bok.or.kr/portal/main/main.do",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "international",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "trade",
+      "title": "관세의 비용은 누구에게 넘어갈까",
+      "pattern": "관세|통상|무역|수출규제|수출 통제|tariff",
+      "quote_symbols": [],
+      "roles": [
+        "aide",
+        "trader"
+      ],
+      "plain": "관세는 국경을 넘어오는 물건에 붙는 세금이다. 수입하는 회사가 먼저 내지만, 가격을 올리거나 납품 값을 낮추면 소비자나 다른 회사도 부담을 나눠 질 수 있다.",
+      "think_about": [
+        "정치인의 발언인지, 법적 효력이 있는 조치인지 구분한다.",
+        "적용 품목·국가·시행일과 예외 조항을 확인한다."
+      ],
+      "judgment": "큰 관세율이 제목에 나와도 모든 품목에 즉시 적용된다고 가정하지 않는다.",
+      "action": "원문에서 적용 대상과 시행일을 확인한 뒤 영향을 받을 회사와 소비자 품목을 적는다.",
+      "conversation_question": "이 조치의 비용을 가격에 넘길 힘이 있는 회사는 어디인가요?",
+      "change_mind": "면제 범위나 시행 일정이 바뀌거나 실제 수입 가격이 예상과 다르면 판단을 고친다.",
+      "term": "관세",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.wto.org/english/tratop_e/tariffs_e/tariffs_e.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "무역협회 \"내년 수출 1조4000억 달러 전망… IT 호조 계속\"",
+          "type": "보도 제목",
+          "source_id": "1fb8b2dfd637a4362c3910971a809bd87c327111b09d9c7c9222129fec12ca01"
+        },
+        {
+          "text": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+          "type": "보도 제목",
+          "source_id": "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b"
+        }
+      ],
+      "sources": [
+        {
+          "id": "1fb8b2dfd637a4362c3910971a809bd87c327111b09d9c7c9222129fec12ca01",
+          "title": "무역협회 \"내년 수출 1조4000억 달러 전망… IT 호조 계속\"",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QZi0xNi1MR2lWRnphZnEyMnczVFI2RDZqam1KNjdVcGp2b2ZXVFd1RjVYYXJkOEdGR3Znd3otS3VvNC1vd3NYWlk1TUJqR19DeTJvRUNxY3N1VFp6aC0yekI5MnBZVXhOSjduSE9jbWFJZkXSAXNBVV95cUxOUGYtMTYtTEdpVkZ6YWZxMjJ3M1RSNkQ2amptSjY3VXBqdm9mV1RXdUY1WGFyZDhHRkd2Z3d6LUt1bzQtb3dzWFpZNU1CakdfQ3kyb0VDcWNzdVRaemgtMnpCOTJwWVV4Tko3bkhPY21hSWZF?oc=5",
+          "source": "한국일보",
+          "domain": "정치·정책",
+          "published": 1796532900000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b",
+          "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNG5xcUZOQ3pEdmlOeWQ2VWNJbU5UM212X2lWT1VLV29VVTFPWWxRamx5RXp0cTAwNlI0LVpKMDZtLXFUMDRsZ3lvRUd0SnZwZWc?oc=5",
+          "source": "JTBC",
+          "domain": "정치·정책",
+          "published": 1796532034000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "20bd4f1ff99369c47f84773c189b7cd53160d945a283372312e772d44f5bc654",
+          "title": "삼성·SK ‘과잉생산’ 낙인에 300% 관세까지…美 대선 앞두고 투자 압박 더 세진다",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LLXlaSnp5TExjRTNSeHRLZHVoVFd2SnliQmtvd19LN2pSM2U1eTVwUTc1SmZUNUdNY2ZKQXVIZUctdG1vekhYNGdIYkJEZGx3N3M3ZVpR?oc=5",
+          "source": "헤럴드경제",
+          "domain": "정치·정책",
+          "published": 1796506200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796529496247,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "0495f0b49e2fd73080c88d87adab2244a0042e4de2f84afe83760b8a2d63e950",
+          "title": "트럼프, 美 공장 안 지으면 '300% 관세' 경고…한국도 거론",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSWG5hSUFmUzJWNTFQWEotdXhzQUEtakRubnhQMFVCSndPRGJ4RGJiWm5ZUlZaaHloSVlIb2xwbElkV3NscmY0OUx2dGExd0NZYlR4RTV5UGl5MTRZ?oc=5",
+          "source": "뉴스핌",
+          "domain": "정치·정책",
+          "published": 1796465820000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796491254289,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "44a4c8193e662a197d6f7fb22a642a943431886ed98f728d43d7aea764882459",
+          "title": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
+          "source": "JTBC",
+          "domain": "정치·정책",
+          "published": 1796456820000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796491254289,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "background:trade:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.wto.org/english/tratop_e/tariffs_e/tariffs_e.htm",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "ai",
+      "title": "AI에 쓴 돈은 언제 실제 이익으로 돌아올까",
+      "pattern": "AI|인공지능|엔비디아|NVIDIA|데이터센터|클라우드",
+      "quote_symbols": [
+        "NVDA",
+        "MSFT"
+      ],
+      "roles": [
+        "trader",
+        "professor"
+      ],
+      "plain": "AI 서비스 뒤에는 칩, 데이터센터, 전기, 소프트웨어가 있다. 서비스를 많이 쓰는 것과 운영하는 회사가 돈을 남기는 것은 서로 다른 문제다.",
+      "think_about": [
+        "사용자 수보다 고객이 내는 돈과 서비스 한 번의 비용을 함께 본다.",
+        "지금 설비를 파는 기업과 몇 년 뒤 수익을 기대하는 기업을 구분한다."
+      ],
+      "judgment": "투자 계획이 크다는 사실만으로 수익성이 증명됐다고 판단하지 않는다.",
+      "action": "설비투자, 매출 증가, 현금흐름을 같은 기간으로 비교하고 회수 기간을 질문한다.",
+      "conversation_question": "이 AI 서비스가 고객에게 아껴 주는 돈은 이용료보다 큰가요?",
+      "change_mind": "수요가 늘어도 가격이 급격히 떨어지거나 전기·칩 비용이 줄지 않으면 수익 가정을 낮춘다.",
+      "term": "설비투자",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.nvidia.com/en-us/data-center/"
+        }
+      ],
+      "facts": [
+        {
+          "text": "엔비디아, 20년 만에 분기보고서 제출 연기",
+          "type": "보도 제목",
+          "source_id": "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d"
+        },
+        {
+          "text": "SK하이닉스, 日·대만 AI 동맹… 美선 낸드 생산 다각화 ‘승부수’",
+          "type": "보도 제목",
+          "source_id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
+        },
+        {
+          "text": "엔비디아 138.81 USD · 전일 대비 -7.81%",
+          "type": "최근 거래",
+          "source_id": "quote:NVDA"
+        },
+        {
+          "text": "마이크로소프트 450 USD · 전일 대비 -3.66%",
+          "type": "최근 거래",
+          "source_id": "quote:MSFT"
+        }
+      ],
+      "sources": [
+        {
+          "id": "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d",
+          "title": "엔비디아, 20년 만에 분기보고서 제출 연기",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0VLcG5GUTVoLUQycUstYV9OVzdzQy1JMXJ5OWJLcE5Wazd5VzNhRG9nQXl6NjNsUDZvSmVSVEtaRlJKVDBabXQxdjVEVEs4ZDJVYW0zaXAwRGRaUHZ6aGpHdFp0bFNldnVXcGhFdEhLSy1zRjdJZ2JyWmE2MzVEbHdfWQ?oc=5",
+          "source": "조선일보",
+          "domain": "기업·주가",
+          "published": 1796571240000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29",
+          "title": "SK하이닉스, 日·대만 AI 동맹… 美선 낸드 생산 다각화 ‘승부수’",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55R3dXemdUMThUb18zazZsaE4wYkZqTmVjVVpXMkx5bk5rYVhHOW1TUDAwWWJkVk9YZDVpS1R2SGxHWXI1ZHBJSWh5VnR2b0YyTnk5MlptX3pmc2o5dnJYUmZfNk1YNE40Rk1Tb3cwak1oX3o4dzNFR0NHOA?oc=5",
+          "source": "서울신문",
+          "domain": "기업·주가",
+          "published": 1796566833000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796568731038,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f004aae27e60f7c292838fadb42d290df7145565c1090eeb4fc5555d5b593b48",
+          "title": "현대차, ‘수소 굴기’ 중국서 승부수…수소차 넘어 AI 전력까지",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAybklxSnI0QWU2LUEwZ01FY0R4alNxd2J5TTlrdTQ5RldMRHJicWV6WmJQYjBkTGV0aHVYOHlyMXVhbDBsb1pBVXkzU3pMRnJaaGdKZ0lGd0lyWEZKVEd2OFRNRHEtM20zNlhYT3MxUnRWQQ?oc=5",
+          "source": "한겨레",
+          "domain": "기업·주가",
+          "published": 1796548740000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796549230922,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87",
+          "title": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyM0tsWUV2SWRnMDkxSVc4bTdHNFRSWUhVcFlFZjcyRDVBaFRQQ2txbHAxRFNnX3d2NFI3cEZFN281SXZzVm9yTUpvOUJhV1Z0RHJDVnluNlhsdw?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796547485000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796549230922,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "9cbaca865262d119208279a14af41f55f0793a499ba6c407d1bf9bc5c3856af4",
+          "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQUdKSGNSdVluYXZVOVRQNHdVOGpPRjFHQ3lVdDhHQU9VZXVvbWN3aFZ4TExfbkRBVE91M3E1XzQ2TS11ejNGY012MzlQbDNReUlFdDJDMWpsZw?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796544015000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "quote:NVDA",
+          "title": "엔비디아 138.81 USD · 전일 대비 -7.81%",
+          "url": "https://finance.yahoo.com/quote/NVDA/",
+          "source": "Yahoo Finance",
+          "published": 1796418001000,
+          "kind": "quote",
+          "symbol": "NVDA"
+        },
+        {
+          "id": "quote:MSFT",
+          "title": "마이크로소프트 450 USD · 전일 대비 -3.66%",
+          "url": "https://finance.yahoo.com/quote/MSFT/",
+          "source": "Yahoo Finance",
+          "published": 1796418001000,
+          "kind": "quote",
+          "symbol": "MSFT"
+        },
+        {
+          "id": "background:ai:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.nvidia.com/en-us/data-center/",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "international",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "chips",
+      "title": "반도체는 어느 단계가 막히면 공급이 멈출까",
+      "pattern": "반도체|HBM|하이닉스|삼성전자|TSMC|ASML",
+      "quote_symbols": [
+        "005930.KS",
+        "000660.KS"
+      ],
+      "roles": [
+        "professor",
+        "trader",
+        "aide"
+      ],
+      "plain": "칩은 설계만 잘한다고 완성되지 않는다. 장비와 재료, 공장, 칩을 연결하고 검사하는 공정이 함께 준비돼야 한다. 한 단계의 부족이 전체 납기를 늦출 수 있다.",
+      "think_about": [
+        "성능 좋은 설계와 실제로 잘 만들어지는 비율을 구분한다.",
+        "주문 증가가 고객 한 곳에 집중돼 있는지, 다른 고객도 있는지 본다."
+      ],
+      "judgment": "잘 알려진 회사보다 지금 부족한 공정의 공급능력과 대체 가능성을 먼저 살핀다.",
+      "action": "공급망 도식에서 병목 단계와 주요 기업을 찾아 납기·생산능력·고객 구성을 비교한다.",
+      "conversation_question": "이 제품을 더 만들려면 가장 먼저 무엇이 더 필요하나요?",
+      "change_mind": "경쟁사가 생산능력을 늘리거나 고객이 다른 방식의 칩을 선택하면 부족 프리미엄을 다시 평가한다.",
+      "term": "수율",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.asml.com/en/technology/all-about-microchips"
+        }
+      ],
+      "facts": [
+        {
+          "text": "SK하이닉스, 日·대만 AI 동맹… 美선 낸드 생산 다각화 ‘승부수’",
+          "type": "보도 제목",
+          "source_id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
+        },
+        {
+          "text": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
+          "type": "보도 제목",
+          "source_id": "243ef8eaa149d25760799f5de1c722d302de3d98bafaaf5e9d519dcaed50772f"
+        },
+        {
+          "text": "삼성전자 188,800 KRW · 전일 대비 -6.07%",
+          "type": "최근 거래",
+          "source_id": "quote:005930.KS"
+        },
+        {
+          "text": "SK하이닉스 1,253,000 KRW · 전일 대비 -6.28%",
+          "type": "최근 거래",
+          "source_id": "quote:000660.KS"
+        }
+      ],
+      "sources": [
+        {
+          "id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29",
+          "title": "SK하이닉스, 日·대만 AI 동맹… 美선 낸드 생산 다각화 ‘승부수’",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55R3dXemdUMThUb18zazZsaE4wYkZqTmVjVVpXMkx5bk5rYVhHOW1TUDAwWWJkVk9YZDVpS1R2SGxHWXI1ZHBJSWh5VnR2b0YyTnk5MlptX3pmc2o5dnJYUmZfNk1YNE40Rk1Tb3cwak1oX3o4dzNFR0NHOA?oc=5",
+          "source": "서울신문",
+          "domain": "기업·주가",
+          "published": 1796566833000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796568731038,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "243ef8eaa149d25760799f5de1c722d302de3d98bafaaf5e9d519dcaed50772f",
+          "title": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMDhhVURfbndma2lYbk00RnEzbVg5VUFra2x1MEtwMUVQTjFuc0Q0aFd0UG13V1BqSFFOWWFfOUNUWktxYzZQd25sNnpVdw?oc=5",
+          "source": "전자신문",
+          "domain": "기업·주가",
+          "published": 1796562293000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796568731038,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "729937f68a2c5af6f2b6e04d931399794bb918ee6447c8f83d678fce3a5d435c",
+          "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuV29ReFgxeXNMeXZRMEZERXRGTzVzSENncE1JWktpMWoyUURwbnYwb1JoSkNxZ2hwTWhOYTNad1BtNXYzRHdzVllvRkRUQQ?oc=5",
+          "source": "전자신문",
+          "domain": "기업·주가",
+          "published": 1796550411000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "5b3d532c24e2942d0a123efa60dc58c76f34abf86f34799c4f289b6011748fa1",
+          "title": "\"반도체, 축복이자 리스크… 노동시장·서비스업 규제 풀어야\"['반도체만 호황' 韓 경제의 앞날]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mU3FtVkUxTlJodnNXcFp6a0JyT1cxc1FkMWM2Q21MM3owSjVYNGFUNVkzWUFoX3JjcU5SRUdJam5FQUlEdy1xUEhDbEpPZnVLWjhkSTFFZDdnZw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "정치·정책",
+          "published": 1796549317000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "b1346a886e3f174d814cb12fc399f65953868bd5040a10f4b59f264b79dd3036",
+          "title": "SK하이닉스·TSMC, 엔비디아 의존 줄이기…젠슨 황 사태 여파",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMElfdHN1WS0tSVB6TUhtNzFEMHp2V0h3dldLX0NiMDVlcVZ0MWVXUi14akdUU1NPV2JaOVVnRkFrbnhjT0UxYXFHV0ZxOTc4MVJkWlhDSWxEMXNEd2NmUlNrM0VVNmxsMVhwLWM0eUxORFl0eWVZVTVwb1NqT2NMaQ?oc=5",
+          "source": "이데일리",
+          "domain": "기업·주가",
+          "published": 1796540356000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796549230922,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "quote:005930.KS",
+          "title": "삼성전자 188,800 KRW · 전일 대비 -6.07%",
+          "url": "https://finance.yahoo.com/quote/005930.KS/",
+          "source": "Yahoo Finance",
+          "published": 1796365803000,
+          "kind": "quote",
+          "symbol": "005930.KS"
+        },
+        {
+          "id": "quote:000660.KS",
+          "title": "SK하이닉스 1,253,000 KRW · 전일 대비 -6.28%",
+          "url": "https://finance.yahoo.com/quote/000660.KS/",
+          "source": "Yahoo Finance",
+          "published": 1796365810000,
+          "kind": "quote",
+          "symbol": "000660.KS"
+        },
+        {
+          "id": "background:chips:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.asml.com/en/technology/all-about-microchips",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "shared",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "energy",
+      "title": "AI와 기후테크의 공통 과제는 전기일까",
+      "pattern": "전력|전기|에너지|원유|유가|기후|수소|배터리|데이터센터",
+      "quote_symbols": [
+        "CL=F",
+        "GC=F"
+      ],
+      "roles": [
+        "aide",
+        "professor",
+        "trader"
+      ],
+      "plain": "서버도 공장도 안정적인 전기가 필요하다. 발전소를 짓는 것뿐 아니라 전기를 보내는 망, 저장 장치, 냉각 설비가 함께 있어야 한다.",
+      "think_about": [
+        "발전량과 실제로 전기를 연결할 수 있는 시점을 구분한다.",
+        "시설을 짓는 비용, 운영 비용, 배출량, 주민 부담을 함께 본다."
+      ],
+      "judgment": "유가 하락을 전력 문제의 해결로 읽지 않는다. 전력망과 인허가에는 별도의 시간이 걸린다.",
+      "action": "사업 계획에서 전력 연결일과 계약 가격, 배출량 측정 방식을 확인한다.",
+      "conversation_question": "이 사업의 가장 큰 제약은 기술인가요, 전기인가요, 허가인가요?",
+      "change_mind": "전력 연결이 지연되거나 보조금 없이 수익을 내기 어려우면 투자와 정책의 우선순위를 다시 정한다.",
+      "term": "전력망",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence"
+        }
+      ],
+      "facts": [
+        {
+          "text": "현대차, ‘수소 굴기’ 중국서 승부수…수소차 넘어 AI 전력까지",
+          "type": "보도 제목",
+          "source_id": "f004aae27e60f7c292838fadb42d290df7145565c1090eeb4fc5555d5b593b48"
+        },
+        {
+          "text": "유가 19% 빠져도 금리 올린다…세계 중앙은행 '인상 막차'",
+          "type": "보도 제목",
+          "source_id": "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
+        },
+        {
+          "text": "WTI 유가 83.15 $ · 전일 대비 -1.43%",
+          "type": "최근 거래",
+          "source_id": "quote:CL=F"
+        },
+        {
+          "text": "금 3,783.3 $ / oz · 전일 대비 0.33%",
+          "type": "최근 거래",
+          "source_id": "quote:GC=F"
+        }
+      ],
+      "sources": [
+        {
+          "id": "f004aae27e60f7c292838fadb42d290df7145565c1090eeb4fc5555d5b593b48",
+          "title": "현대차, ‘수소 굴기’ 중국서 승부수…수소차 넘어 AI 전력까지",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAybklxSnI0QWU2LUEwZ01FY0R4alNxd2J5TTlrdTQ5RldMRHJicWV6WmJQYjBkTGV0aHVYOHlyMXVhbDBsb1pBVXkzU3pMRnJaaGdKZ0lGd0lyWEZKVEd2OFRNRHEtM20zNlhYT3MxUnRWQQ?oc=5",
+          "source": "한겨레",
+          "domain": "기업·주가",
+          "published": 1796548740000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796549230922,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36",
+          "title": "유가 19% 빠져도 금리 올린다…세계 중앙은행 '인상 막차'",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGtDQ19HTFc5aTgwY3ZzNzJBcXBkTi03U0lUZ3NURERYV0dqVEdBZm84NUdaYmtvbEdOQ2l3YU1uNDItXzllSUd5dldTRktCanFXeURuQTlxcDVKN09lR2l1cGhjODB6elItSW9zS0NGRlE3blFIRzVsWjRkZmxpMQ?oc=5",
+          "source": "이데일리",
+          "domain": "거시",
+          "published": 1796517388000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796521910267,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "6521ebbc158260e5203b494fdae9a9a61099787331a76a4b5d25933e6fac0476",
+          "title": "정의선號 현대차 2.6조 베팅…30년만의 국내 新공장으로 정면 돌파 [K전기차의 대반격②]",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNlU1cXp0UHYyVHZlSUg1VUZqNGRaWVpqbktEOE5ka3RjcHlFcEgyLUtmcUkxYlIwREpOYzRCcThReG53U1g4aVFQS201X2ZWdmwxLVZva1NXbWN0UlNTSNIBeEFVX3lxTFBiNFFJNWgwbXhWN3A0MmNuanpLa3lUVnNLNlF0czgzNGZOQkFDTU1Cc0ROZ09ua0MyMFlGc2lGRmRqdHJKWU1pTWU5QmtrVnZnVHhUdENlbWRIR3czZlhrd1gyamhDQjRIUnNTelBFTHNWMjh0VDhzMA?oc=5",
+          "source": "뉴시스",
+          "domain": "기업·주가",
+          "published": 1796504400000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796505776449,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "36d5ffbce42fc7b61b9e024454f97d7aa8f451e77fdbbd2277120ba37789a58c",
+          "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
+          "source": "머니투데이",
+          "domain": "기업·주가",
+          "published": 1796484405000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796491254289,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "quote:CL=F",
+          "title": "WTI 유가 83.15 $ · 전일 대비 -1.43%",
+          "url": "https://finance.yahoo.com/quote/CL%3DF/",
+          "source": "Yahoo Finance",
+          "published": 1796421598000,
+          "kind": "quote",
+          "symbol": "CL=F"
+        },
+        {
+          "id": "quote:GC=F",
+          "title": "금 3,783.3 $ / oz · 전일 대비 0.33%",
+          "url": "https://finance.yahoo.com/quote/GC%3DF/",
+          "source": "Yahoo Finance",
+          "published": 1796421598000,
+          "kind": "quote",
+          "symbol": "GC=F"
+        },
+        {
+          "id": "background:energy:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "finance",
+      "title": "은행이 이자를 더 받아도 이익이 줄 수 있을까",
+      "pattern": "은행|예금|대출|금융|채권|MMF|CP|유동성",
+      "quote_symbols": [
+        "^TNX",
+        "^IRX"
+      ],
+      "roles": [
+        "aide",
+        "trader",
+        "professor"
+      ],
+      "plain": "은행은 예금 등으로 돈을 마련해 빌려주고 차이를 남긴다. 대출 이자가 올라도 예금 이자와 떼일 돈이 더 늘면 이익은 줄 수 있다.",
+      "think_about": [
+        "대출 금리와 자금을 마련하는 비용의 차이를 본다.",
+        "연체율, 손실에 대비한 돈, 자본 여유를 함께 본다."
+      ],
+      "judgment": "금리 상승만으로 은행에 유리하다고 단정하지 않는다. 수익과 손실 위험을 한 쌍으로 본다.",
+      "action": "실적 자료에서 이자 수익, 자금 비용, 연체 관련 수치를 같은 기간으로 비교한다.",
+      "conversation_question": "지금 늘어난 이익은 가격 경쟁력 덕분인가요, 더 큰 위험을 받은 대가인가요?",
+      "change_mind": "예금 유출이나 연체가 예상보다 늘면 이익 전망보다 자금과 자본의 여유를 먼저 확인한다.",
+      "term": "순이자마진",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+        }
+      ],
+      "facts": [
+        {
+          "text": "\"일본은행, 이달 기준금리 '1.5% 정도'로 인상 방침...정부에 전달\"",
+          "type": "보도 제목",
+          "source_id": "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e"
+        },
+        {
+          "text": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+          "type": "보도 제목",
+          "source_id": "e62273533a45932b8c61635d7cd315f85d1c87a3f8dea4c8f75c65ab64d9f935"
+        },
+        {
+          "text": "미 국채 10년 5.022 % · 전일 대비 -5.40bp",
+          "type": "최근 거래",
+          "source_id": "quote:^TNX"
+        }
+      ],
+      "sources": [
+        {
+          "id": "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e",
+          "title": "\"일본은행, 이달 기준금리 '1.5% 정도'로 인상 방침...정부에 전달\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX0ROUGhnaVhjMTE1ajBfOEpFcWVTendZMjhtbTNOVl9jNUg3QmVlVC1nRTBweEJrRm01ZnVRX2ZHQ2dESU5QeFVTT3VxbmcyX0ZOVXpScEFLQ2FYOURKMDVhUWlPMi0tTmNzaDNSWG12Ulc0Q2c?oc=5",
+          "source": "YTN",
+          "domain": "거시",
+          "published": 1796565840000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "e62273533a45932b8c61635d7cd315f85d1c87a3f8dea4c8f75c65ab64d9f935",
+          "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0NPRE50bnJEUXl3NmhvZTFHd1JnRkVaa0o4NE5ndE9YVDdZYzYwdk5Xc2ZNODN0cDJPV1AxNURNdnBCbk43QzhkTHZjZXBveE9BV1pGZ0xCX1oxYWZCaXhFZWM4MU5JNGRtdlpLcXVpQ3lOSlBOek55UGlESjBhZQ?oc=5",
+          "source": "이데일리",
+          "domain": "거시",
+          "published": 1796560363000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796568731038,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "31e2716f0305e6c67b29003e9b413a3924c88311ef09d4770952d96d0ce34d73",
+          "title": "다시 늘어난 4%대 정기예금…최고 연 4.15% 어디?",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRWMtSUIybFZkYTNheFJoM1ZXcnQyNEJaYWhqQzYyUTV0M1pVQTlrR2pzOVR6cnF2VWNkb1pBYkZjVElBYjZLTV9kQmZwcnJ4WU1BOUl4ZFoxLUlicTBMOGFia2pMN25DTDgxQmhETlJSb3VnUUHSAWZBVV95cUxPWktKNGU4S1BZb25LcmpsVFpTTnRhTXNZdHNSM1FnWEdTWXZjeFNxb0xUN1B1TUpQMWdYR0RrTWctem9nVDl6X3BTV1R3amdFT3doYUdVOV96V0NPRnBseGlmUk4xcHc?oc=5",
+          "source": "동아일보",
+          "domain": "거시",
+          "published": 1796550720000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796556371245,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "2882dec0954d30661c316816a440cdf674850e7140dbb16066e3fab3fa2c570c",
+          "title": "MMF 환매· CP 추가 발행 가능성... 채권시장 \"연말 기업 돈줄 마를라\"[증안펀드 분담 논의]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TUYwWWpoUHphUFEyaDlCT1Q4dTF1cFl6SmkzTEZBRWl1MTFZc1BJS0M0OVNYNTA3MnZJcVlwUWtjclZvR0F0TGhuQ1RhRS11amlYR3dyZmlvUQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "거시",
+          "published": 1796549524000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
+          "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
+          "source": "연합뉴스",
+          "domain": "정치·정책",
+          "published": 1796545164000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "quote:^TNX",
+          "title": "미 국채 10년 5.022 % · 전일 대비 -5.40bp",
+          "url": "https://finance.yahoo.com/quote/%5ETNX/",
+          "source": "Yahoo Finance",
+          "published": 1796414394000,
+          "kind": "quote",
+          "symbol": "^TNX"
+        },
+        {
+          "id": "background:finance:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "policy",
+      "title": "정책 발표는 언제 사람과 기업의 생활을 바꿀까",
+      "pattern": "국회|정부|법안|예산|규제|세액|정책|입법",
+      "quote_symbols": [],
+      "roles": [
+        "aide",
+        "professor"
+      ],
+      "plain": "정책은 말로 발표한 뒤 법과 예산, 집행 준비를 거쳐 실제로 적용된다. 발표와 시행 사이에 대상과 비용이 달라질 수 있다.",
+      "think_about": [
+        "누가 이익을 얻고 누가 비용을 내는지 적는다.",
+        "법안, 예산, 시행령, 집행 기관 가운데 무엇이 아직 필요한지 확인한다."
+      ],
+      "judgment": "좋은 취지와 실행 가능한 설계를 나눠 판단한다. 통과 전의 법안을 확정된 규칙처럼 설명하지 않는다.",
+      "action": "의원에게 보고할 때 현재 단계, 재원, 시행 시점, 확인할 담당 기관을 한 장에 적는다.",
+      "conversation_question": "이 정책이 시행되려면 지금 남은 절차와 돈은 무엇인가요?",
+      "change_mind": "재원이나 시행 일정이 바뀌면 수혜 예상과 질의 순서를 함께 바꾼다.",
+      "term": "정책 단계",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://likms.assembly.go.kr/bill/main.do"
+        }
+      ],
+      "facts": [
+        {
+          "text": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "type": "보도 제목",
+          "source_id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056"
+        },
+        {
+          "text": "[김정식칼럼] 금리정책의 딜레마",
+          "type": "보도 제목",
+          "source_id": "f1651073dfdea9a9528d496057d810786d68824f7d07c6e2650b1e424578c1fc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
+          "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
+          "source": "뉴스핌",
+          "domain": "거시",
+          "published": 1796569440000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f1651073dfdea9a9528d496057d810786d68824f7d07c6e2650b1e424578c1fc",
+          "title": "[김정식칼럼] 금리정책의 딜레마",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xU1pld2tpbGRKRTQtR1ptVXVaWUJqX2QtRVBqX2tRaEZCRHVQNGp5eU03X1ZYMTV3X05KNlNNYS1WSzFpWEVDcGhkakI0ZUo4LUR1SjNZNU93aWlqM1M3Y0NvbWpfdThnY1HSAVRBVV95cUxNTVBiYUpYeEFBdFB5ZEt5M3k3VGdJaDdjWWFKcFR0eUM5RmFDV1ZKd2lmQXJKcm1ydmRQZDRmbkZLRm1MY1BHZ19hWVRyS1RFaTJJaGo?oc=5",
+          "source": "세계일보",
+          "domain": "정치·정책",
+          "published": 1796568147000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e",
+          "title": "\"일본은행, 이달 기준금리 '1.5% 정도'로 인상 방침...정부에 전달\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX0ROUGhnaVhjMTE1ajBfOEpFcWVTendZMjhtbTNOVl9jNUg3QmVlVC1nRTBweEJrRm01ZnVRX2ZHQ2dESU5QeFVTT3VxbmcyX0ZOVXpScEFLQ2FYOURKMDVhUWlPMi0tTmNzaDNSWG12Ulc0Q2c?oc=5",
+          "source": "YTN",
+          "domain": "거시",
+          "published": 1796565840000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "1b3efadac28afe87388d603b649244a69b75ab16c090bac746f25bab7cea5655",
+          "title": "[사설] 규제합리화 외치면서 기업 옥죄는 입법 서두르나",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VbnhJbGs1T3RNdkRyRVVXaUxRM3FEcmpzMUYtbjQ3aHpfcjF1S3I1c3JZU3k1MXJsZ3lLOE9lOEFBdWo1blBsT3NzRFk5bWppc2IteU5qcE1Kdw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "정치·정책",
+          "published": 1796550136000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "5b3d532c24e2942d0a123efa60dc58c76f34abf86f34799c4f289b6011748fa1",
+          "title": "\"반도체, 축복이자 리스크… 노동시장·서비스업 규제 풀어야\"['반도체만 호황' 韓 경제의 앞날]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mU3FtVkUxTlJodnNXcFp6a0JyT1cxc1FkMWM2Q21MM3owSjVYNGFUNVkzWUFoX3JjcU5SRUdJam5FQUlEdy1xUEhDbEpPZnVLWjhkSTFFZDdnZw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "정치·정책",
+          "published": 1796549317000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796552975815,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "background:policy:0",
+          "title": "배경 지식 원문",
+          "url": "https://likms.assembly.go.kr/bill/main.do",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    },
+    {
+      "id": "catalysts",
+      "title": "어떤 새 정보가 내 생각을 바꾸게 할까",
+      "pattern": "물가|고용|실적|공시|발표|FOMC",
+      "quote_symbols": [],
+      "roles": [
+        "trader",
+        "aide",
+        "professor"
+      ],
+      "plain": "판단은 고정된 답보다 고칠 수 있는 가설에 가깝다. 다음 발표에서 무엇을 보면 생각을 바꿀지 미리 정해 두면 큰 제목에 휩쓸릴 가능성이 줄어든다.",
+      "think_about": [
+        "발표 날짜와 실제 적용 날짜를 구분한다.",
+        "숫자가 좋아 보이는지보다 기존 기대와 얼마나 다른지 확인한다."
+      ],
+      "judgment": "한 발표로 모든 전망을 바꾸지 않는다. 앞서 세운 이유 중 무엇이 달라졌는지 설명한다.",
+      "action": "다가오는 일정에서 한 가지를 고르고, 예상과 다른 결과가 나올 때 확인할 자료를 정한다.",
+      "conversation_question": "어떤 결과가 나오면 지금 의견을 바꾸시겠어요?",
+      "change_mind": "예상과 다른 결과가 여러 자료에서 이어지면 기존 설명을 고집하지 않고 가설을 바꾼다.",
+      "term": "FOMC",
+      "background_sources": [
+        {
+          "label": "배경 지식 원문",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ],
+      "facts": [
+        {
+          "text": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "type": "보도 제목",
+          "source_id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056"
+        },
+        {
+          "text": "멀미 나는 '롤러코스피'…실적 꾸준한 종목으로 피난 갈까 [투자톡]",
+          "type": "보도 제목",
+          "source_id": "f8ffe8702b79a6bef262de650fae684e2981062f24d037985cdc1e1629129c7c"
+        },
+        {
+          "text": "FOMC 회의 · 경제전망 발표 예정 · 2026-12-08",
+          "type": "예정 일정",
+          "source_id": "event:fomc-2026-12"
+        },
+        {
+          "text": "미국 11월 소비자물가지수(CPI) · 2026-12-10T08:30:00-05:00",
+          "type": "예정 일정",
+          "source_id": "event:us-cpi-2026-11"
+        }
+      ],
+      "sources": [
+        {
+          "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
+          "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
+          "source": "뉴스핌",
+          "domain": "거시",
+          "published": 1796569440000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796572079391,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f8ffe8702b79a6bef262de650fae684e2981062f24d037985cdc1e1629129c7c",
+          "title": "멀미 나는 '롤러코스피'…실적 꾸준한 종목으로 피난 갈까 [투자톡]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTlF5TklvcjdIdm1HSjA3cHgxRUtsY0dXRjVMakgtTlpRdzJOZGtOZWVnMm9uSXVxWTlnU0FOMXNEaW5FdTdTOFdfWjU1WjFsX05UcW80TVZydw?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796554801000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796556371245,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50",
+          "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+          "source": "이데일리",
+          "domain": "거시",
+          "published": 1796549367000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796568731038,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "9cbaca865262d119208279a14af41f55f0793a499ba6c407d1bf9bc5c3856af4",
+          "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQUdKSGNSdVluYXZVOVRQNHdVOGpPRjFHQ3lVdDhHQU9VZXVvbWN3aFZ4TExfbkRBVE91M3E1XzQ2TS11ejNGY012MzlQbDNReUlFdDJDMWpsZw?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796544015000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "653ab1e1f7d419ea7897683dede0d9dca0cf13f8c8e7985ec0a4542dd66d21e1",
+          "title": "반짝 랠리 벌써 끝났나...美 FOMC, 올해 마지막 네 마녀의 날 분수령",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQY0pGMGJ1V0REcmJvTGw3RU5Dc3lQQ0tzYUdmT3pwakdFWnRJbjZJTllNWG5RUTNXVG1sLWl1dnNHSEFub2cxaFFqNHJaQXZ2VWZfVVB2MlhMZ9IBWEFVX3lxTE0tRlBITmFHU2VPZlVQVXF1YWdYY2NEajRxcml1OTZpS1lRMlM0R2JYSWwyUDYwZWd1RGhYYmRmMWRaZ0dYenBuNnVxNV95WHVmZEMzMjRMTEM?oc=5",
+          "source": "아주경제",
+          "domain": "기업·주가",
+          "published": 1796543108000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796545785000,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "event:fomc-2026-12",
+          "title": "FOMC 회의 · 경제전망 발표 예정 · 2026-12-08",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "source": "Federal Reserve",
+          "published": 1796688000000,
+          "kind": "event"
+        },
+        {
+          "id": "event:us-cpi-2026-11",
+          "title": "미국 11월 소비자물가지수(CPI) · 2026-12-10T08:30:00-05:00",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+          "source": "U.S. Bureau of Labor Statistics",
+          "published": 1796909400000,
+          "kind": "event"
+        },
+        {
+          "id": "event:us-ppi-2026-11",
+          "title": "미국 11월 생산자물가지수(PPI) · 2026-12-15T08:30:00-05:00",
+          "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+          "source": "U.S. Bureau of Labor Statistics",
+          "published": 1797341400000,
+          "kind": "event"
+        },
+        {
+          "id": "background:catalysts:0",
+          "title": "배경 지식 원문",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "source": "배경 지식",
+          "kind": "background"
+        }
+      ],
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
+    }
+  ],
+  "coverage": {
+    "from": "2026-12-03T21:15:00.000Z",
+    "to": "2026-12-06T15:34:00.000Z",
+    "news_count": 241,
+    "filing_count": 1,
+    "quote_count": 16,
+    "window_days": 7
+  },
+  "market_scenarios": [
+    {
+      "id": "risk",
+      "title": "주식 하락과 불안 지표가 함께 움직일 때",
+      "symbols": [
+        "^GSPC",
+        "^VIX",
+        "DX-Y.NYB"
+      ],
+      "observed": false,
+      "plain": "주식이 내리고 달러와 변동성이 오르면 투자자가 위험을 줄이는지 살펴볼 이유가 생긴다. 서로 다른 거래 시점의 수치일 수 있다.",
+      "action": "같은 시간대의 움직임인지 먼저 확인하고, 감당할 손실과 빚을 이용한 투자 규모를 다시 점검한다.",
+      "complete": false
+    },
+    {
+      "id": "inflation",
+      "title": "유가와 장기 금리가 함께 오를 때",
+      "symbols": [
+        "CL=F",
+        "^TNX"
+      ],
+      "observed": false,
+      "plain": "에너지 비용과 돈을 빌리는 비용이 동시에 오를 수 있다. 다만 원인이 물가인지 수요 회복인지는 추가 자료가 필요하다.",
+      "action": "운송·제조 기업의 원가와 소비자물가 발표를 함께 확인한다.",
+      "complete": true
+    },
+    {
+      "id": "growth",
+      "title": "주식과 원자재가 함께 약해질 때",
+      "symbols": [
+        "^GSPC",
+        "HG=F",
+        "CL=F"
+      ],
+      "observed": false,
+      "plain": "기업 활동에 쓰는 원자재와 주식이 함께 내리면 수요 둔화를 의심해 볼 수 있다. 공급 증가나 일시적인 거래도 원인이 될 수 있다.",
+      "action": "수요가 약해졌다는 설명이 고용·생산·기업 주문 자료에서도 맞는지 확인한다.",
+      "complete": false
+    }
+  ]
+}

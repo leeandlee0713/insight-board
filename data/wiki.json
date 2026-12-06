@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-06",
+  "reviewed_at": "2026-12-07",
   "categories": [
     {
       "id": "semiconductors",
@@ -202,7 +202,10 @@
             "여러 제조 공정을 아우르는 장비 포트폴리오",
             "설치 장비 기반의 서비스와 공정 통합 역량"
           ],
-          "risks": ["반도체 설비투자 사이클", "수출 통제 및 공정별 경쟁 심화"],
+          "risks": [
+            "반도체 설비투자 사이클",
+            "수출 통제 및 공정별 경쟁 심화"
+          ],
           "market_cap": {
             "label": "미화 약 2,500억 달러",
             "as_of": "2026-12-04",
@@ -502,19 +505,670 @@
           "label": "SEMI 산업 자료",
           "url": "https://www.semi.org/"
         }
+      ],
+      "pattern": "반도체|HBM|엔비디아|파운드리|하이닉스",
+      "lessons": [
+        {
+          "id": "semi-1",
+          "question": "설계 회사의 주문이 늘면 제조사의 이익도 바로 늘까요?",
+          "answer": "공장이 실제로 생산할 여력이 있고 제품이 검사를 통과해야 매출로 이어집니다. 주문, 생산, 납품을 구분하세요."
+        },
+        {
+          "id": "semi-2",
+          "question": "한미반도체는 칩을 포장해 주는 OSAT인가요?",
+          "answer": "한미반도체는 후공정 장비를 공급합니다. 포장 서비스를 맡는 기업과 장비를 파는 기업은 수익 구조가 다릅니다."
+        }
       ]
     },
     {
       "id": "ai-infrastructure",
       "label": "AI 인프라",
-      "enabled": false,
-      "description": "가속기·네트워크·전력·데이터센터를 연결하는 지식 지도를 준비하고 있습니다."
+      "enabled": true,
+      "description": "AI가 답을 만들 때 전기, 칩, 컴퓨터, 서비스를 거칩니다.",
+      "flow_note": "물리적 시설에서 서비스로 이어지는 관계입니다. 클라우드 기업도 자체 칩과 모델을 개발하며, 기업 하나가 여러 단계에 참여합니다.",
+      "pattern": "AI|인공지능|데이터센터|클라우드",
+      "stages": [
+        {
+          "id": "power",
+          "name": "전력·냉각",
+          "subtitle": "전기와 온도 관리",
+          "description": "큰 컴퓨터는 전기를 많이 쓰고 열을 냅니다. 안정적인 전원과 냉각 장치가 필요합니다.",
+          "output": "전기와 온도 관리"
+        },
+        {
+          "id": "compute",
+          "name": "칩·네트워크",
+          "subtitle": "연결된 계산 장치",
+          "description": "가속기가 계산하고 통신 장비가 여러 컴퓨터를 연결합니다.",
+          "output": "연결된 계산 장치"
+        },
+        {
+          "id": "cloud",
+          "name": "클라우드",
+          "subtitle": "필요할 때 쓰는 컴퓨터",
+          "description": "설비를 운영하며 고객에게 필요한 계산 능력을 빌려줍니다.",
+          "output": "필요할 때 쓰는 컴퓨터"
+        },
+        {
+          "id": "service",
+          "name": "모델·서비스",
+          "subtitle": "사용자가 쓰는 도구",
+          "description": "모델이 데이터를 배우고 질문에 답합니다. 유료 고객이 늘어야 투자를 회수할 수 있습니다.",
+          "output": "사용자가 쓰는 도구"
+        }
+      ],
+      "companies": [
+        {
+          "id": "vertiv",
+          "name": "Vertiv",
+          "ticker": "VRT",
+          "stage": "power",
+          "business": "데이터센터 전원·냉각 장비",
+          "position": "데이터센터 전원·냉각 장비",
+          "strengths": [
+            "전력과 냉각 제품군",
+            "시설 운영·유지보수 경험"
+          ],
+          "risks": [
+            "데이터센터 투자 속도에 민감",
+            "장비 납품과 설치의 실행 위험"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.vertiv.com/en-us/about/about-us/"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "schneider-ai",
+          "name": "Schneider Electric",
+          "ticker": "SU.PA",
+          "stage": "power",
+          "business": "전력 관리·자동화",
+          "position": "전력 관리·자동화",
+          "strengths": [
+            "배전과 제어 제품군",
+            "산업·건물 고객 기반"
+          ],
+          "risks": [
+            "설비 투자 감소 가능성",
+            "복잡한 프로젝트의 납기 위험"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.se.com/ww/en/about-us/"
+            }
+          ],
+          "country": "프랑스",
+          "flag": "🇫🇷"
+        },
+        {
+          "id": "nvidia-ai",
+          "name": "NVIDIA",
+          "ticker": "NVDA",
+          "stage": "compute",
+          "business": "GPU와 네트워크로 AI 계산 지원",
+          "position": "GPU와 네트워크로 AI 계산 지원",
+          "strengths": [
+            "가속기와 소프트웨어 생태계",
+            "네트워크·시스템 통합"
+          ],
+          "risks": [
+            "대형 고객 투자에 민감",
+            "수출 규제와 공급 제약"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.nvidia.com/en-us/data-center/"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "arista",
+          "name": "Arista Networks",
+          "ticker": "ANET",
+          "stage": "compute",
+          "business": "데이터센터 네트워크 스위치",
+          "position": "데이터센터 네트워크 스위치",
+          "strengths": [
+            "소프트웨어 중심 네트워크 운영",
+            "대형 데이터센터 고객 경험"
+          ],
+          "risks": [
+            "일부 대형 고객 의존",
+            "네트워크 기술 경쟁"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.arista.com/en/company/company-overview"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "microsoft",
+          "name": "Microsoft",
+          "ticker": "MSFT",
+          "stage": "cloud",
+          "business": "Azure와 기업용 AI 서비스",
+          "position": "Azure와 기업용 AI 서비스",
+          "strengths": [
+            "기업 소프트웨어 고객 기반",
+            "클라우드와 업무 도구의 결합"
+          ],
+          "risks": [
+            "AI 설비 비용 부담",
+            "경쟁·보안·규제 위험"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.microsoft.com/investor/reports/ar26/"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "amazon",
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "stage": "cloud",
+          "business": "AWS 클라우드·계산 인프라",
+          "position": "AWS 클라우드·계산 인프라",
+          "strengths": [
+            "폭넓은 클라우드 제품",
+            "규모를 갖춘 운영 기반"
+          ],
+          "risks": [
+            "설비 투자 회수 기간",
+            "클라우드 가격 경쟁"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://aws.amazon.com/what-is-aws/"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "alphabet",
+          "name": "Alphabet",
+          "ticker": "GOOGL",
+          "stage": "service",
+          "business": "Google의 AI 모델·검색·클라우드",
+          "position": "Google의 AI 모델·검색·클라우드",
+          "strengths": [
+            "검색과 개발 도구 이용자 기반",
+            "모델·칩·클라우드 연구 역량"
+          ],
+          "risks": [
+            "검색 수익 구조 변화",
+            "경쟁·규제 부담"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://abc.xyz/investor/"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        }
+      ],
+      "terms": [
+        {
+          "term": "학습과 추론",
+          "definition": "학습은 규칙을 배우는 과정, 추론은 배운 모델로 답을 만드는 과정입니다.",
+          "watch": "사용량이 늘수록 답 한 번당 비용도 중요합니다."
+        },
+        {
+          "term": "설비투자",
+          "definition": "미래에 쓸 건물·컴퓨터·장비를 마련하는 돈입니다.",
+          "watch": "투자액, 실제 사용률, 매출 증가를 따로 봅니다."
+        },
+        {
+          "term": "병목",
+          "definition": "다른 부분이 빨라도 전체 속도를 늦추는 좁은 구간입니다.",
+          "watch": "칩뿐 아니라 전기 연결, 냉각, 네트워크도 병목이 됩니다."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ai-1",
+          "question": "AI 이용자가 늘면 모든 관련 기업의 이익도 늘까요?",
+          "answer": "아닙니다. 사용료보다 전기·장비·운영비가 더 빠르게 늘 수 있습니다. 매출과 비용을 같이 보세요."
+        },
+        {
+          "id": "ai-2",
+          "question": "좋은 칩을 샀는데 서비스를 시작하지 못하는 이유는?",
+          "answer": "전력망 연결, 건물 허가, 냉각 설치가 끝나지 않았을 수 있습니다. 투자 발표와 가동 시작은 다릅니다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "IEA · AI와 전력망",
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence"
+        }
+      ]
     },
     {
-      "id": "macroeconomics",
-      "label": "거시경제 기초",
-      "enabled": false,
-      "description": "금리·물가·고용·환율의 관계를 정리하는 지식 지도를 준비하고 있습니다."
+      "id": "climate-tech",
+      "label": "기후테크",
+      "enabled": true,
+      "description": "전기를 만들고, 옮기고, 저장하고, 덜 쓰는 사업을 구분합니다.",
+      "flow_note": "발전·전력망·저장·효율은 서로 연결된 기능입니다. 저장 장치가 모든 전기를 거치는 필수 단계라는 뜻은 아닙니다.",
+      "pattern": "기후|전력|배터리|재생|태양광|풍력",
+      "stages": [
+        {
+          "id": "generation",
+          "name": "발전",
+          "subtitle": "전기 생산",
+          "description": "태양과 바람 등으로 전기를 만듭니다. 날씨에 따라 생산량이 달라질 수 있습니다.",
+          "output": "전기 생산"
+        },
+        {
+          "id": "grid",
+          "name": "전력망",
+          "subtitle": "송전·배전",
+          "description": "생산한 전기를 필요한 곳으로 옮깁니다. 발전소가 있어도 연결 용량이 부족할 수 있습니다.",
+          "output": "송전·배전"
+        },
+        {
+          "id": "storage",
+          "name": "저장",
+          "subtitle": "배터리·ESS",
+          "description": "전기를 저장했다가 필요한 때 꺼내 씁니다. 배터리 가격과 수명이 사업성을 바꿉니다.",
+          "output": "배터리·ESS"
+        },
+        {
+          "id": "efficiency",
+          "name": "효율",
+          "subtitle": "낭비 줄이기",
+          "description": "제어 장치와 소프트웨어로 같은 일을 하면서 전기를 덜 쓰게 합니다.",
+          "output": "낭비 줄이기"
+        }
+      ],
+      "companies": [
+        {
+          "id": "first-solar",
+          "name": "First Solar",
+          "ticker": "FSLR",
+          "stage": "generation",
+          "business": "박막 태양광 모듈",
+          "position": "박막 태양광 모듈",
+          "strengths": [
+            "박막 제조 기술",
+            "대형 발전용 모듈 생산 경험"
+          ],
+          "risks": [
+            "지원 정책 변화",
+            "태양광 가격·수요 경쟁"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.firstsolar.com/About-Us/Overview"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "vestas",
+          "name": "Vestas",
+          "ticker": "VWS.CO",
+          "stage": "generation",
+          "business": "풍력 터빈·정비",
+          "position": "풍력 터빈·정비",
+          "strengths": [
+            "풍력 설계·운영 경험",
+            "설치 후 서비스 사업"
+          ],
+          "risks": [
+            "프로젝트 지연",
+            "원가와 보증 비용"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.vestas.com/en/about"
+            }
+          ],
+          "country": "덴마크",
+          "flag": "🇩🇰"
+        },
+        {
+          "id": "ge-vernova",
+          "name": "GE Vernova",
+          "ticker": "GEV",
+          "stage": "grid",
+          "business": "발전·전력망 장비",
+          "position": "발전·전력망 장비",
+          "strengths": [
+            "발전과 전력망 제품군",
+            "설치 기반과 서비스"
+          ],
+          "risks": [
+            "대형 계약 실행 위험",
+            "전력 설비 투자 주기"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.gevernova.com/"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "lges",
+          "name": "LG에너지솔루션",
+          "ticker": "373220.KS",
+          "stage": "storage",
+          "business": "전기차·에너지저장 배터리",
+          "position": "전기차·에너지저장 배터리",
+          "strengths": [
+            "배터리 양산 경험",
+            "자동차·저장장치 고객 기반"
+          ],
+          "risks": [
+            "전기차 수요 변화",
+            "광물 가격과 품질 비용"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.lgensol.com/"
+            }
+          ],
+          "country": "한국",
+          "flag": "🇰🇷"
+        },
+        {
+          "id": "catl",
+          "name": "CATL",
+          "ticker": "300750.SZ",
+          "stage": "storage",
+          "business": "차량·에너지저장 배터리",
+          "position": "차량·에너지저장 배터리",
+          "strengths": [
+            "배터리 제조 규모",
+            "다양한 화학계 제품"
+          ],
+          "risks": [
+            "국가별 무역 규제",
+            "가격 경쟁과 원재료 비용"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.catl.com/en/"
+            }
+          ],
+          "country": "중국",
+          "flag": "🇨🇳"
+        },
+        {
+          "id": "schneider",
+          "name": "Schneider Electric",
+          "ticker": "SU.PA",
+          "stage": "efficiency",
+          "business": "전력 관리·산업 자동화",
+          "position": "전력 관리·산업 자동화",
+          "strengths": [
+            "전력과 제어 제품의 결합",
+            "산업·건물 운영 고객"
+          ],
+          "risks": [
+            "경기 민감 설비 투자",
+            "복잡한 현장 구축 비용"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.se.com/ww/en/about-us/"
+            }
+          ],
+          "country": "프랑스",
+          "flag": "🇫🇷"
+        }
+      ],
+      "terms": [
+        {
+          "term": "ESS",
+          "definition": "전기를 저장하는 장치입니다. 큰 충전식 배터리를 떠올리면 됩니다.",
+          "watch": "전기 가격 차이, 수명, 안전 비용을 함께 봅니다."
+        },
+        {
+          "term": "전력망 연결",
+          "definition": "발전소나 데이터센터를 전선과 변전소에 연결하는 일입니다.",
+          "watch": "장비 주문과 연결 허가가 끝나는 시점은 다릅니다."
+        },
+        {
+          "term": "기후테크",
+          "definition": "온실가스를 줄이거나 기후 변화에 대응하는 기술·사업입니다.",
+          "watch": "탄소 감축 효과와 회사의 수익성을 각각 검토합니다."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "climate-1",
+          "question": "태양광 패널 값이 내리면 모두에게 좋은가요?",
+          "answer": "발전소를 짓는 사람은 비용을 아낄 수 있지만 패널 제조사는 판매 이익이 줄 수 있습니다."
+        },
+        {
+          "id": "climate-2",
+          "question": "배터리가 싸지면 저장 사업은 항상 돈을 벌까요?",
+          "answer": "전기 가격 차이가 작거나 수명이 짧으면 수익이 줄 수 있습니다. 구매 가격만으로 판단할 수 없습니다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "IEA · 에너지와 AI",
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융업",
+      "enabled": true,
+      "description": "돈을 맡기고 빌리고 옮기고 투자하는 역할을 구분합니다.",
+      "flow_note": "돈과 서비스의 흐름을 단순화했습니다. 은행, 결제망, 자산운용사는 서로 다른 수익과 위험을 갖고 있으며 한 회사가 여러 역할을 수행할 수 있습니다.",
+      "pattern": "은행|금융|대출|예금|증권|토큰|결제",
+      "stages": [
+        {
+          "id": "bank",
+          "name": "예금·대출",
+          "subtitle": "이자와 신용 위험",
+          "description": "은행은 돈을 맡아 보관하고 필요한 사람과 기업에게 빌려줍니다.",
+          "output": "이자와 신용 위험"
+        },
+        {
+          "id": "payments",
+          "name": "결제",
+          "subtitle": "거래를 잇는 망",
+          "description": "물건을 살 때 은행과 가게 사이에 거래 정보를 전달하고 정산을 돕습니다.",
+          "output": "거래를 잇는 망"
+        },
+        {
+          "id": "investment",
+          "name": "투자·운용",
+          "subtitle": "고객 자산 관리",
+          "description": "고객 자금을 주식·채권 등으로 나누어 운용합니다.",
+          "output": "고객 자산 관리"
+        }
+      ],
+      "companies": [
+        {
+          "id": "jpm",
+          "name": "JPMorgan Chase",
+          "ticker": "JPM",
+          "stage": "bank",
+          "business": "은행·기업금융·자산관리",
+          "position": "은행·기업금융·자산관리",
+          "strengths": [
+            "다양한 금융 사업",
+            "예금·기업 고객 기반"
+          ],
+          "risks": [
+            "대출 부실과 경기 둔화",
+            "자본 규제와 운영 위험"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.jpmorganchase.com/about"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "kb",
+          "name": "KB금융",
+          "ticker": "105560.KS",
+          "stage": "bank",
+          "business": "은행·보험·증권 금융그룹",
+          "position": "은행·보험·증권 금융그룹",
+          "strengths": [
+            "국내 금융 고객 기반",
+            "여러 금융 사업의 결합"
+          ],
+          "risks": [
+            "가계·기업 신용 위험",
+            "금리 변화와 규제"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.kbfg.com/"
+            }
+          ],
+          "country": "한국",
+          "flag": "🇰🇷"
+        },
+        {
+          "id": "visa",
+          "name": "Visa",
+          "ticker": "V",
+          "stage": "payments",
+          "business": "전자결제 네트워크",
+          "position": "전자결제 네트워크",
+          "strengths": [
+            "광범위한 결제 연결망",
+            "결제·위험관리 기술"
+          ],
+          "risks": [
+            "수수료 규제",
+            "대체 결제 기술 경쟁"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000104/v-20260630.htm"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "mastercard",
+          "name": "Mastercard",
+          "ticker": "MA",
+          "stage": "payments",
+          "business": "결제 네트워크·데이터 서비스",
+          "position": "결제 네트워크·데이터 서비스",
+          "strengths": [
+            "국제 결제 연결망",
+            "보안·데이터 서비스"
+          ],
+          "risks": [
+            "결제 수수료 규제",
+            "다른 결제 수단과 경쟁"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.mastercard.com/global/en.html"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        },
+        {
+          "id": "blackrock",
+          "name": "BlackRock",
+          "ticker": "BLK",
+          "stage": "investment",
+          "business": "자산운용·투자 기술",
+          "position": "자산운용·투자 기술",
+          "strengths": [
+            "다양한 투자 상품",
+            "기관 고객과 운용 기술"
+          ],
+          "risks": [
+            "시장 하락에 따른 수수료 감소",
+            "낮은 보수 경쟁과 규제"
+          ],
+          "sources": [
+            {
+              "label": "사업 소개 · 공식 자료",
+              "url": "https://www.blackrock.com/corporate/about-us"
+            }
+          ],
+          "country": "미국",
+          "flag": "🇺🇸"
+        }
+      ],
+      "terms": [
+        {
+          "term": "순이자마진",
+          "definition": "은행이 빌려준 돈에서 받는 이자와 조달 비용의 차이를 자산 규모에 견준 비율입니다.",
+          "watch": "금리가 오르더라도 예금 이자가 더 빨리 오르면 마진은 줄 수 있습니다."
+        },
+        {
+          "term": "대손충당금",
+          "definition": "빌려준 돈을 못 받을 가능성에 대비해 비용으로 잡는 금액입니다.",
+          "watch": "대출 성장과 함께 부실·충당금도 확인합니다."
+        },
+        {
+          "term": "토큰화",
+          "definition": "자산의 권리를 디지털 장부에서 다루도록 표시하는 방식입니다.",
+          "watch": "기술 이름보다 권리, 상환 방법, 책임 주체를 확인합니다."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "finance-1",
+          "question": "Visa는 카드 이용자에게 직접 돈을 빌려주나요?",
+          "answer": "Visa는 주로 결제망을 운영합니다. 카드를 발급하고 대출하는 금융회사와 역할이 다릅니다."
+        },
+        {
+          "id": "finance-2",
+          "question": "금리 상승은 은행에 늘 이득인가요?",
+          "answer": "받는 이자와 예금 비용이 함께 바뀌고, 대출을 못 갚는 고객도 늘 수 있습니다. 세 가지를 같이 봐야 합니다."
+        }
+      ],
+      "sources": [
+        {
+          "label": "BIS · 금융 시스템과 토큰화",
+          "url": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+        }
+      ]
     }
   ]
 }

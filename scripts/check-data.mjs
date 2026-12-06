@@ -41,7 +41,7 @@ for (const category of wiki.categories) {
     assert.equal(c.strengths.length, 2);
     assert.equal(c.risks.length, 2);
     assert.ok(c.sources.length && c.sources.every((s) => safeURL(s.url)));
-    assert.ok(
+    if (c.market_cap) assert.ok(
       safeURL(c.market_cap.url) &&
         /^\d{4}-\d{2}-\d{2}$/.test(c.market_cap.as_of),
     );
