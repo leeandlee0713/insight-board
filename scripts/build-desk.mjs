@@ -50,7 +50,7 @@ export async function generateDesk(
   context,
   {
     apiKey = "",
-    model = "gemini-flash-latest",
+    model = "gemini-3.5-flash-lite",
     fetchImpl = fetch,
     timeout = 120000,
   } = {},
@@ -171,7 +171,10 @@ if (
     { items, market, config, events, editorial },
     {
       apiKey: process.env.GEMINI_API_KEY,
-      model: process.env.GEMINI_MODEL || "gemini-flash-latest",
+      model:
+        process.env.GEMINI_DESK_MODEL ||
+        process.env.GEMINI_MODEL ||
+        "gemini-3.5-flash-lite",
     },
   );
   await fs.writeFile(
