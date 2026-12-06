@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612061630",
- "generated_at": "2026-12-06T16:30:53.521Z",
+ "briefing_id": "brf-202612061649",
+ "generated_at": "2026-12-06T16:49:15.360Z",
  "mode": "rule",
- "item_count": 190,
+ "item_count": 191,
  "market_snapshot": [
   {
    "symbol": "^KS11",
@@ -164,20 +164,20 @@
    "sentiment": "negative",
    "sources": [
     {
-     "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
-     "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
-     "source": "뉴스핌",
+     "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
+     "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
+     "source": "연합뉴스TV",
      "domain": "거시",
-     "published": 1796569440000
+     "published": 1796575440000
     },
     {
-     "id": "972d7cde60abba2f8ba092ce808fdfd8fc5e168373b5c2cf362108f081d9b87e",
-     "title": "\"일본은행, 이달 기준금리 '1.5% 정도'로 인상 방침...정부에 전달\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX0ROUGhnaVhjMTE1ajBfOEpFcWVTendZMjhtbTNOVl9jNUg3QmVlVC1nRTBweEJrRm01ZnVRX2ZHQ2dESU5QeFVTT3VxbmcyX0ZOVXpScEFLQ2FYOURKMDVhUWlPMi0tTmNzaDNSWG12Ulc0Q2c?oc=5",
-     "source": "YTN",
+     "id": "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
+     "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWHlubE9VRHVDU3MtdWNwMVVmVWtJNmlJeVM1MDQ2ZXBvZTFBNGNJNm1RdnFxcFRlTFc5djJBU2ZoN0lBeS02WUwxMWpPVWxGbUE?oc=5",
+     "source": "매일경제",
      "domain": "거시",
-     "published": 1796565840000
+     "published": 1796575123000
     }
    ],
    "analysis_kind": "rule"
@@ -277,28 +277,58 @@
  "policy_issues": [],
  "clustered_signals": [
   {
-   "id": "cluster-1959hy0",
+   "id": "cluster-18jefdw",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+   "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
    "representative": {
-    "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
-    "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
-    "source": "뉴스핌",
+    "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
+    "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
+    "source": "연합뉴스TV",
     "domain": "거시",
-    "published": 1796569440000,
+    "published": 1796575440000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796572079391,
+    "firstSeen": 1796575755360,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
+     "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWHlubE9VRHVDU3MtdWNwMVVmVWtJNmlJeVM1MDQ2ZXBvZTFBNGNJNm1RdnFxcFRlTFc5djJBU2ZoN0lBeS02WUwxMWpPVWxGbUE?oc=5",
+     "source": "매일경제",
+     "domain": "거시",
+     "published": 1796575123000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796575755360,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
+     "title": "[중국증시 주간 포인트] ①美 연준 금리인상, 中 정치국회의 개최, 中 11월 물가∙수출입 지표, 中 금 매입 랠리, 美 주식 23시간 거래 시대, A주∙홍콩지수 리밸런싱 등",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSnQzX2dSS0RQU2MwOTJaY2lTSUdYODZyVS1vRTVScUZPY0Y5dlZTM3Q0M0hic2d1ZUVNYloxSFA3ZnZqdW83OGxtZ1psMjdmM2lmZmFkMHZGLWtZ?oc=5",
+     "source": "뉴스핌",
+     "domain": "거시",
+     "published": 1796569440000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796572079391,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
      "title": "트럼프 \"금리 내려야\" 압박에도…연준 이달 인상확률 100%",
@@ -493,24 +523,11 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
-    },
-    {
-     "id": "26b29f0425e2ce1b1bcdcc0b1a0c726bc26925351108673552297b72f76f06f4",
-     "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DZ095UTlfNmQxQ2dXQkloSDduYWtWUmktcFZZbEZyNG1idHUxTklxMnVVcWlEMTZIaG5wYl8yTzNyeTRlVl81NHROV3NZdVloNzF5RnlzM3Q?oc=5",
-     "source": "뉴스1",
-     "domain": "거시",
-     "published": 1796402035000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
     }
    ],
    "item_ids": [
+    "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
+    "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
     "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
     "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
     "9fa758037cf5a634109c530a611904d60ff90bbba2e139c49911a5657781e0ba",
@@ -524,8 +541,7 @@
     "07655a9bcb3d7cc23a65406cce8654905d3832e08c647963251a4086adf8a02c",
     "7d4bb9a605fbd4f16500242b00c8f01d5b5cc8a43ac857bf4b2a3670b5ed2c84",
     "c747006f998920af3188b55b87756d76a6e641a73bfddd9d39b6f054ea374d49",
-    "425df23b7778ba142493a443b9dfcd77060bbeb468fd5d90cfa1bb91cb428564",
-    "26b29f0425e2ce1b1bcdcc0b1a0c726bc26925351108673552297b72f76f06f4"
+    "425df23b7778ba142493a443b9dfcd77060bbeb468fd5d90cfa1bb91cb428564"
    ],
    "method": "title_similarity"
   },
@@ -2303,6 +2319,131 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-vnxw5v",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
+   "representative": {
+    "id": "26b29f0425e2ce1b1bcdcc0b1a0c726bc26925351108673552297b72f76f06f4",
+    "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DZ095UTlfNmQxQ2dXQkloSDduYWtWUmktcFZZbEZyNG1idHUxTklxMnVVcWlEMTZIaG5wYl8yTzNyeTRlVl81NHROV3NZdVloNzF5RnlzM3Q?oc=5",
+    "source": "뉴스1",
+    "domain": "거시",
+    "published": 1796402035000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796574653521,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912",
+     "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc0l2RkEwLVN2bGRYQUVzaC1RMWVRVzM2TFREWUdVbG93elVaa21HQXVpMWxKN2JXVU9zUXdtRFdWMTNlaVBKU3BuSHluS25aVzVGZ19VM0M5LTVFeFE?oc=5",
+     "source": "YTN",
+     "domain": "거시",
+     "published": 1796398620000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "c0f3521206127f0e9ff6bef596b1a5b5f99dd65f6f8f27b311c71883e478b399",
+     "title": "트럼프, 워시 연준의장과 통화…다음주 FOMC 앞두고 금리 인하 촉구",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KREgtbVo3OWJmaXd0Rk83aVdvNmpWUEFCOWVSemlMRWp2SGFWYkJIOVJGbXppejFXV25rSV9MUjR6dzdQZ0FDRExyTDZjRjFrclhYVU9mcUJpd9IBWEFVX3lxTE94RXdTbUVOamdPUzdONHp0ZndVejJKNzFzc0d0d0RpZ1FYMkhqZVRSSHgtdTFyZUVOVXlsQVZzTk9aV3JmYUdpVy1iUzlISlhILVNzc3MxZFQ?oc=5",
+     "source": "아주경제",
+     "domain": "거시",
+     "published": 1796346798000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "b05e9a96dfa3a1c9d83f0ac1da9279590086749e19ad9304d1caf06f083c0aff",
+     "title": "[글로벌 경제지표] FOMC 결과에 모든 시선…금리인상 가능성·점도표·워시 발언 주목",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vbjc4M0xjajhJNXlqRTNwZDdTMzJ1NTNsUzhjQTFaTGxGbHctalZvSGZJazV3WU5kaldxeTN6emZaajZSRzdBdVh2eC14Y2F5b2ticWtnRjPSAVhBVV95cUxNb243ODNMY2o4STV5akUzcGQ3UzMydTUzbFM4Y0ExWkxsRmx3LWpWb0hmSWs1d1lOZGpXcXkzenpmWmo2Ukc3QXVYdngteGNheW9rYnFrZ0Yz?oc=5",
+     "source": "SBS Biz",
+     "domain": "거시",
+     "published": 1796346600000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "91dadcb2654777d5344701606fbd6dab8a9da541b343db6957a16e5f7b858c07",
+     "title": "트럼프 \"워시 연준 의장과 통화…금리 인하해야\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQmd6T0Jsd1ZSeVpkd1RlTFp2NXJyRGxzM0FYb3FmTzFKQ2pUc1Jkd2JEMXRhX2NadG9mNVZrOG52eGxNNDVkdFdTalpaS3VDdXE0Sy05aC1hMGZwd05VZNIBeEFVX3lxTE5UUkc1WUg1ei1hak5IRVotOHNFczJzajQ4aVZRckJHT0xZc0lRbFdFcjVBUTNFdEF3aWNNZEFZWGQ5V3NRR190ZmpVOG1rVDNvODJ6NEt5dnR5bmNTMG5DdWpYc2l2RWhYRlA5VExQUUtRRGYzb0dueQ?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796338720000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "56afe3763ae6944af8c00e52b6dac3081fe5f35d16af8a566291507e67c33210",
+     "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QYkZRLWxLOW90a1FDVVc4X1BCdXk1VlhWMl8wYXYzOU96eTlwVWpESVIzczdxOG56empuWWtKY2RRdWRhdk5aWGhKZjhGVzRFbk92cU9TM09qSmFsYWFheVZJSVFyblJEbWNSaUF3RDlvYjNEZ2c?oc=5",
+     "source": "YTN",
+     "domain": "거시",
+     "published": 1796337900000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "435e32dfa0b8d1c43b0b58ccd08613a813c7bb4737f635a8b85c2378554050cc",
+     "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Pa21XMUJOTmpNdUZhV2cweS1kUjNQZWlJLXg1dFpLZDBLVGkzVl9pd21CYVhfRmR5TFNWNEZKd1I5UzNyUjlZMkRZUFZ2Sl9lN0lkbF9PdHdMcTTSAWBBVV95cUxPUzZZa2RHRVhfTkFlbFNxY2VIZk5zNk9JR3RJbTNCZXIyNTRRTkR4RThGbmhtNDE3X3QxSlBJTE1NazNpNHo5LTNUR1AydkctdjNkdkRVN1NHaTIwYTMyYnQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796335519000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "26b29f0425e2ce1b1bcdcc0b1a0c726bc26925351108673552297b72f76f06f4",
+    "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912",
+    "c0f3521206127f0e9ff6bef596b1a5b5f99dd65f6f8f27b311c71883e478b399",
+    "b05e9a96dfa3a1c9d83f0ac1da9279590086749e19ad9304d1caf06f083c0aff",
+    "91dadcb2654777d5344701606fbd6dab8a9da541b343db6957a16e5f7b858c07",
+    "56afe3763ae6944af8c00e52b6dac3081fe5f35d16af8a566291507e67c33210",
+    "435e32dfa0b8d1c43b0b58ccd08613a813c7bb4737f635a8b85c2378554050cc"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-mv73bm",
    "domain": "거시",
    "domains": [
@@ -2327,34 +2468,6 @@
    "related": [],
    "item_ids": [
     "334ee9b5bc6e823b2a9cdeeec6d04d6838e74d1ed410fef12c025a865fb03f8d"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-15cdtgv",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
-   "representative": {
-    "id": "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912",
-    "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc0l2RkEwLVN2bGRYQUVzaC1RMWVRVzM2TFREWUdVbG93elVaa21HQXVpMWxKN2JXVU9zUXdtRFdWMTNlaVBKU3BuSHluS25aVzVGZ19VM0M5LTVFeFE?oc=5",
-    "source": "YTN",
-    "domain": "거시",
-    "published": 1796398620000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912"
    ],
    "method": "title_similarity"
   },
@@ -2495,99 +2608,6 @@
    "related": [],
    "item_ids": [
     "5a423254e0f48c0ac3089b3bf80c726d7bf94f8244a9a6bd55541f1646a6a79f"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-gw3pz",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "트럼프, 워시 연준의장과 통화…다음주 FOMC 앞두고 금리 인하 촉구",
-   "representative": {
-    "id": "c0f3521206127f0e9ff6bef596b1a5b5f99dd65f6f8f27b311c71883e478b399",
-    "title": "트럼프, 워시 연준의장과 통화…다음주 FOMC 앞두고 금리 인하 촉구",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KREgtbVo3OWJmaXd0Rk83aVdvNmpWUEFCOWVSemlMRWp2SGFWYkJIOVJGbXppejFXV25rSV9MUjR6dzdQZ0FDRExyTDZjRjFrclhYVU9mcUJpd9IBWEFVX3lxTE94RXdTbUVOamdPUzdONHp0ZndVejJKNzFzc0d0d0RpZ1FYMkhqZVRSSHgtdTFyZUVOVXlsQVZzTk9aV3JmYUdpVy1iUzlISlhILVNzc3MxZFQ?oc=5",
-    "source": "아주경제",
-    "domain": "거시",
-    "published": 1796346798000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "b05e9a96dfa3a1c9d83f0ac1da9279590086749e19ad9304d1caf06f083c0aff",
-     "title": "[글로벌 경제지표] FOMC 결과에 모든 시선…금리인상 가능성·점도표·워시 발언 주목",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vbjc4M0xjajhJNXlqRTNwZDdTMzJ1NTNsUzhjQTFaTGxGbHctalZvSGZJazV3WU5kaldxeTN6emZaajZSRzdBdVh2eC14Y2F5b2ticWtnRjPSAVhBVV95cUxNb243ODNMY2o4STV5akUzcGQ3UzMydTUzbFM4Y0ExWkxsRmx3LWpWb0hmSWs1d1lOZGpXcXkzenpmWmo2Ukc3QXVYdngteGNheW9rYnFrZ0Yz?oc=5",
-     "source": "SBS Biz",
-     "domain": "거시",
-     "published": 1796346600000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "91dadcb2654777d5344701606fbd6dab8a9da541b343db6957a16e5f7b858c07",
-     "title": "트럼프 \"워시 연준 의장과 통화…금리 인하해야\"",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQmd6T0Jsd1ZSeVpkd1RlTFp2NXJyRGxzM0FYb3FmTzFKQ2pUc1Jkd2JEMXRhX2NadG9mNVZrOG52eGxNNDVkdFdTalpaS3VDdXE0Sy05aC1hMGZwd05VZNIBeEFVX3lxTE5UUkc1WUg1ei1hak5IRVotOHNFczJzajQ4aVZRckJHT0xZc0lRbFdFcjVBUTNFdEF3aWNNZEFZWGQ5V3NRR190ZmpVOG1rVDNvODJ6NEt5dnR5bmNTMG5DdWpYc2l2RWhYRlA5VExQUUtRRGYzb0dueQ?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796338720000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "56afe3763ae6944af8c00e52b6dac3081fe5f35d16af8a566291507e67c33210",
-     "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QYkZRLWxLOW90a1FDVVc4X1BCdXk1VlhWMl8wYXYzOU96eTlwVWpESVIzczdxOG56empuWWtKY2RRdWRhdk5aWGhKZjhGVzRFbk92cU9TM09qSmFsYWFheVZJSVFyblJEbWNSaUF3RDlvYjNEZ2c?oc=5",
-     "source": "YTN",
-     "domain": "거시",
-     "published": 1796337900000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "435e32dfa0b8d1c43b0b58ccd08613a813c7bb4737f635a8b85c2378554050cc",
-     "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Pa21XMUJOTmpNdUZhV2cweS1kUjNQZWlJLXg1dFpLZDBLVGkzVl9pd21CYVhfRmR5TFNWNEZKd1I5UzNyUjlZMkRZUFZ2Sl9lN0lkbF9PdHdMcTTSAWBBVV95cUxPUzZZa2RHRVhfTkFlbFNxY2VIZk5zNk9JR3RJbTNCZXIyNTRRTkR4RThGbmhtNDE3X3QxSlBJTE1NazNpNHo5LTNUR1AydkctdjNkdkRVN1NHaTIwYTMyYnQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796335519000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "c0f3521206127f0e9ff6bef596b1a5b5f99dd65f6f8f27b311c71883e478b399",
-    "b05e9a96dfa3a1c9d83f0ac1da9279590086749e19ad9304d1caf06f083c0aff",
-    "91dadcb2654777d5344701606fbd6dab8a9da541b343db6957a16e5f7b858c07",
-    "56afe3763ae6944af8c00e52b6dac3081fe5f35d16af8a566291507e67c33210",
-    "435e32dfa0b8d1c43b0b58ccd08613a813c7bb4737f635a8b85c2378554050cc"
    ],
    "method": "title_similarity"
   },
@@ -5552,9 +5572,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "c5c878e9210c3ade4ddc2ee82b5923f5e71cbf1da3734f3593c47f1bb94b17c1",
+     "title": "현대차 싼타페 하이브리드 미국서 '질주'…연간 최다 판매 경신",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0aVFzM0o2QVBiTVBlR1I2RnV6RzBBNVlTempodUdWYWdFSng3RkdVcVZ4US1lYUtxV1hselQyZk9Fa1UySWM2REtWMDk0UnZXUlE2UWNZX2NUTzDSAWBBVV95cUxOeWY2eW9VT1BNcUtpbzdzMUJja25KZ2Q5OWVhamY4SFhkeXFpVy05Uks5bDdUb2NhcTFiemMzYk9scGxUR3I5WjAxbnRKRlJUN2NPaTg1eTJraUpQcGtEblk?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1796385960000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796575755360,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "31948fbbbec779539228ce3fffe9f32ece343b5941807c532cb0dd7f982dd2c3"
+    "31948fbbbec779539228ce3fffe9f32ece343b5941807c532cb0dd7f982dd2c3",
+    "c5c878e9210c3ade4ddc2ee82b5923f5e71cbf1da3734f3593c47f1bb94b17c1"
    ],
    "method": "title_similarity"
   },
@@ -7293,11 +7330,27 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
+    },
+    {
+     "id": "a147a5bec46274c5e9572ea0d767e54c35aa901d14373c1fb386a523ff9c8d3b",
+     "title": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
+     "source": "MBC",
+     "domain": "기업·주가",
+     "published": 1796391894000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796575755360,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
     }
    ],
    "item_ids": [
     "055e2b779cae23222f6e8791148311f7fe960d5e9b60cde444de3d6477529334",
-    "197615cefcaeee532560f4e0790db36205cf4f1888fb858a4e0120bd7313abe4"
+    "197615cefcaeee532560f4e0790db36205cf4f1888fb858a4e0120bd7313abe4",
+    "a147a5bec46274c5e9572ea0d767e54c35aa901d14373c1fb386a523ff9c8d3b"
    ],
    "method": "title_similarity"
   },
@@ -7627,6 +7680,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1fa2rng",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "'상승 출발' 코스피, 'AI 수익성 우려' 재차 불거지자 5% 급락 마감",
+   "representative": {
+    "id": "6fd33b702837169f5b8f2d6a82e8ecfa901171ec88d728329f74051483d79a14",
+    "title": "'상승 출발' 코스피, 'AI 수익성 우려' 재차 불거지자 5% 급락 마감",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jQ242dEZSNy1fOEtpdFN0V0tDcjRLanZXSHVaZFN0bno1OFVQSUY0OWctdVNqdjRwR1ZsY3JTZG1FRFVhTlNRWjBvNV8yVWw4aDhNNFdqbmlvSTVfOEwteVI5WENvUjhoMFJEMGZESzc5cGZm0gF0QVVfeXFMUDVWX3B5SVdJZmJvUXpNai1ibnFXRmZEVTNGVmRnM09VZDFvUG5uYWk2WFByQURYWERuSHZMWmtQSnpFOHFBb1VsX1VHbGV2WDlodzBwZ2RrcUFiekdOZm5Oa0NCcHVFRU9mTVgzdFkwdGcxY3o?oc=5",
+    "source": "MBC",
+    "domain": "기업·주가",
+    "published": 1796366619000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796575755360,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "6fd33b702837169f5b8f2d6a82e8ecfa901171ec88d728329f74051483d79a14"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-15686xa",
    "domain": "기업·주가",
    "domains": [
@@ -7648,9 +7729,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "89fa4673a1c62bef370230b24827fb2d4fb4a85d24bb6a84c99a482b50395ae1",
+     "title": "[속보] 코스피, 7거래일만에 상승세 꺾여…5% 급락 마감",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjczBHNV84NlFac3pZYUJyU3V5c2JXY0h4ZXdseGFuMkVyeUUzckF6bVd1OXExeTZKN3gweXh2V3R4ajdCaFFmVXR2dG5DcGFMSkl1MWhRNmliTDjSAWBBVV95cUxQZk9lcXRCank2T19yVjc5U2FkMml1RG81bm1ZUWxLMGE5Zm5Lc2ZHMG9QcGU2T09uRFROQUtyai1qVVYzYXdXT2xUVTBOZG50dVRLc2h2dXlMUmFqQkpGZWU?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1796366083000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796575755360,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "b84c39078c24756e4c5d31fd08378bc3c6d6f2eb42229b64345f6f480e0fd966"
+    "b84c39078c24756e4c5d31fd08378bc3c6d6f2eb42229b64345f6f480e0fd966",
+    "89fa4673a1c62bef370230b24827fb2d4fb4a85d24bb6a84c99a482b50395ae1"
    ],
    "method": "title_similarity"
   },
@@ -8266,6 +8364,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-m32vww",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "'계엄 2년' 충남 찾은 장동혁…민생 챙기며 국회행사엔 거리두기",
+   "representative": {
+    "id": "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8",
+    "title": "'계엄 2년' 충남 찾은 장동혁…민생 챙기며 국회행사엔 거리두기",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tR0ZHZFBwakFnMDdNVHdXOGQ4QjZyR29POHA3TXkzRXY4eGlXRlN0NFoyTHUxZk9WemtEZWI3TUJhRFNYdnQ3anFjaENmRlM1ZUFSMUdwX0FYcmPSAWBBVV95cUxOMVJvX3hVN211czdqRjU4c2E3czE1NnA4RlItVmk2TzNWN2JNcmJQQnREaEF4Q1FHYlEyWWdYMVdBR3FBcG5MbkFKcVhVb1dlVHVqMUdRUzAycHpqY3dwVHk?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1796280602000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796575755360,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-11uhesk",
    "domain": "거시",
    "domains": [
@@ -8290,6 +8416,34 @@
    "related": [],
    "item_ids": [
     "46df304f431f66187d8d4c7678ac8754b1094e20e93f11efca0c6f8cacd9ab53"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1gmzxgn",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "SK하이닉스, 미국 빅테크 전담조직 신설…맞춤형 AI메모리 공략(종합)",
+   "representative": {
+    "id": "1825aa3b60c4a1fcf2f1caa460a38d5252bd3d2d9165f766b5f8ed48699542dc",
+    "title": "SK하이닉스, 미국 빅테크 전담조직 신설…맞춤형 AI메모리 공략(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ySlJRMzQxTkNvMzJOR01jaHpVTzVhbU1Yd21SODVOREo0Qm1oTGVJWjA3SGRXemJQVWUzaVR2dk50UGp1NHBaQUY5OExtUml1d3h1R1dfVDhvQmPSAWBBVV95cUxNTTZSbEJ1WWtuOEF3R2FlZXhNbFdJeHJ5VHB3U0tGMHNHWkVpbTJUMGk3alB1bjZtUUJnOTdyZDN1QUJTMUtRdTVrUVg4SnJjWG9GajcwRlRrQW1KUWZYdXU?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1796278459000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796575755360,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "1825aa3b60c4a1fcf2f1caa460a38d5252bd3d2d9165f766b5f8ed48699542dc"
    ],
    "method": "title_similarity"
   },
@@ -9947,6 +10101,34 @@
    "item_ids": [
     "c1f2b0fa656dbd7b9bc996b0531e57104bfddf4736bee2d8e485674bb03e065e",
     "a4c076c6962e3992225a47022bd3a465cfdc0f25c23916f397b96eaddc1b7053"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-oz3jgi",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "“애들 학원 하나씩 끊어야 해”…5% 육박 주담대 금리, 추가 인상 가능성도",
+   "representative": {
+    "id": "35538026f4648c60f9eb7ecf4d75c1aca46583173ebb12bb32c7f961c1cf0a81",
+    "title": "“애들 학원 하나씩 끊어야 해”…5% 육박 주담대 금리, 추가 인상 가능성도",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rX0ROWVNDMVBIZDJRMFlBTFFRR2Y0eU9Tb0lqdGZmd0dqRUJ0azlKSVR0bE50RTNTVFZvNU5Bb0RfLXZGNUhVQ1A3UG1QWGxTN3RDZQ?oc=5",
+    "source": "매일경제",
+    "domain": "거시",
+    "published": 1796002908000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796575755360,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "35538026f4648c60f9eb7ecf4d75c1aca46583173ebb12bb32c7f961c1cf0a81"
    ],
    "method": "title_similarity"
   },
