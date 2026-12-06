@@ -24,6 +24,9 @@ const briefing = await crossInsights({
 });
 const validate = new Ajv2020({ allErrors: true }).compile(schema);
 assert.ok(validate(briefing), JSON.stringify(validate.errors));
+const stored = await read("data/briefing.json");
+if (stored.schema_version === 2)
+  assert.ok(validate(stored), JSON.stringify(validate.errors));
 const ids = new Set();
 for (const category of wiki.categories) {
   assert.ok(category.id && !ids.has(category.id));

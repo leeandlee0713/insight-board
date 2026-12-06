@@ -160,3 +160,26 @@ test("Korean particles respect final consonants without modifying unquoted words
   );
   assert.equal(fixKoreanParticles("아이와 경제 이야기"), "아이와 경제 이야기");
 });
+
+test("filtering stale analysis sources preserves the two-domain evidence requirement", () => {
+  const good = row("good", "반도체 수출 증가", "연합뉴스", "기업·주가");
+  const bad = row("bad", "반도체 정책 분석", "위키트리", "정치·정책");
+  const result = normalizeBriefing(
+    {
+      schema_version: 2,
+      mode: "gemini",
+      cross_insights: [
+        {
+          title: "반도체 정책",
+          trigger: "정책",
+          channel: "수출",
+          impact: "실적",
+          domains: ["정치·정책", "기업·주가"],
+          sources: [good, bad],
+        },
+      ],
+    },
+    { items: [good, bad], now },
+  );
+  assert.deepEqual(result.cross_insights, []);
+});

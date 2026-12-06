@@ -591,7 +591,7 @@ export function normalizeBriefing(input, context = {}) {
     .map((x) => ({
       id: text(x.id) || stableId(x.title),
       title: text(x.title, 120),
-      domains: array(x.domains).filter((d) => DOMAINS.includes(d)),
+      domains: [...new Set(refs(x.sources).map((s) => s.domain))],
       trigger: clean(x.trigger),
       channel: clean(x.channel),
       impact: clean(x.impact),
@@ -603,7 +603,7 @@ export function normalizeBriefing(input, context = {}) {
       sources: refs(x.sources),
       analysis_kind: kind(x),
     }))
-    .filter((x) => x.sources.length);
+    .filter((x) => x.sources.length >= 2 && x.domains.length >= 2);
   const domains = DOMAINS.map((d) => {
     const x = array(b.domain_summaries).find((v) => v?.domain === d);
     return x && kind(x) !== "rule" && clean(x.summary) && refs(x.sources).length
