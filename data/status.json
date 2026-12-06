@@ -1,13 +1,15 @@
 {
- "startedAt": "2026-12-06T06:00:34.219Z",
+ "startedAt": "2026-12-06T07:11:13.088Z",
  "ok": {
   "dart": 0,
-  "news": 175,
+  "news": 160,
   "market": 16,
   "sec": 18,
-  "fresh": 24,
+  "fresh": 26,
   "insight": "gemini 4"
  },
- "errors": {},
- "finishedAt": "2026-12-06T06:02:12.164Z"
+ "errors": {
+  "news2": "HTTP 429 https://news.google.com/rss/search?q=%EA%B4%80%EC%84%B8%20%EB%AC%B4%EC%97%AD%20%"
+ },
+ "finishedAt": "2026-12-06T07:11:33.654Z"
 }
