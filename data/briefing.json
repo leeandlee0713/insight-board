@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612062240",
- "generated_at": "2026-12-06T14:35:54.085Z",
- "mode": "rule",
- "item_count": 120,
+ "briefing_id": "brf-202612061452",
+ "generated_at": "2026-12-06T14:52:11.038Z",
+ "mode": "gemini",
+ "item_count": 189,
  "market_snapshot": [
   {
    "symbol": "^KS11",
@@ -20,8 +20,8 @@
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1322.7,
-   "changePct": 0.47934011055588144
+   "price": 1318.08,
+   "changePct": 0.12838029252399963
   },
   {
    "symbol": "^TNX",
@@ -104,23 +104,98 @@
  ],
  "market_regime": {
   "state": "risk_off",
-  "label": "Risk-Off · 주요 지수 약세",
-  "summary": "코스피 -5.01% · S&P 500 -1.47%",
+  "label": "글로벌 긴축 경계감 및 기술주 회계 불확실성에 따른 위험회피",
+  "summary": "연준과 일본은행 등 주요국 중앙은행의 연말 금리 인상 전망과 엔비디아의 분기보고서 제출 지연 사태가 겹치며 국내외 증시가 일제히 급락세를 나타내고 있습니다.",
+  "sources": [
+   {
+    "id": "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50",
+    "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+    "source": "이데일리",
+    "domain": "거시",
+    "published": 1796549367000
+   },
+   {
+    "id": "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
+    "title": "트럼프 \"금리 내려야\" 압박에도…연준 이달 인상확률 100%",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtUFk1Z2RKRHV2OFZIcUlPblBadVpCUTZ4Tktua2ZRN1g4ZHNtTVFObjVmVTUzX2hPRjR3M2lTdFhtdVBadUQzb0ZnYkFUSXpsdTN3MTVkWU5xdw?oc=5",
+    "source": "파이낸셜뉴스",
+    "domain": "거시",
+    "published": 1796549145000
+   },
+   {
+    "id": "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87",
+    "title": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyM0tsWUV2SWRnMDkxSVc4bTdHNFRSWUhVcFlFZjcyRDVBaFRQQ2txbHAxRFNnX3d2NFI3cEZFN281SXZzVm9yTUpvOUJhV1Z0RHJDVnluNlhsdw?oc=5",
+    "source": "한국경제",
+    "domain": "기업·주가",
+    "published": 1796547485000
+   },
+   {
+    "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
+    "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1796545164000
+   },
+   {
+    "id": "9cbaca865262d119208279a14af41f55f0793a499ba6c407d1bf9bc5c3856af4",
+    "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQUdKSGNSdVluYXZVOVRQNHdVOGpPRjFHQ3lVdDhHQU9VZXVvbWN3aFZ4TExfbkRBVE91M3E1XzQ2TS11ejNGY012MzlQbDNReUlFdDJDMWpsZw?oc=5",
+    "source": "한국경제",
+    "domain": "기업·주가",
+    "published": 1796544015000
+   },
+   {
+    "id": "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800",
+    "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
+    "source": "뉴스1",
+    "domain": "거시",
+    "published": 1796543306000
+   },
+   {
+    "id": "9864e9d322d02717fd2f679a4631e0fb658589e455b26c2a97152aae6a647ee5",
+    "title": "올해 마지막 미 FOMC 긴축 경계감",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QT2x6bXFReFNyTlFNWUcyaU9INi1Mdk1abXRnaUxPMUtKTVFWQ2xpSEliMDl5bkx5cWhJYUVTT3dKcmJkejM4alpNb1p2aG5EekNOcE1XZU1kZmk3ZS1HRFZFWWJVZERxSVlDTERFWUd2UQ?oc=5",
+    "source": "한겨레",
+    "domain": "거시",
+    "published": 1796536620000
+   },
+   {
+    "id": "334b14d7b11905f9b6e0e889bcbfe66e298bede0f906de2259a774fecf20d89c",
+    "title": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0hnbjJxcVpkNmUxbEVmUlpPNWhTOHVjNDROZUZybnREOFpBNGVhajNPZWY5d01od3ROSUR0S1lmUVd3RnhzOXdoQkxRb01VQ0hic0JRRVk3UXRtNWcyb1h3R0dtUUF4SU4xc3hrN1ZiZXRsSTczRFVuMzc3OUJVYjFmYw?oc=5",
+    "source": "조선일보",
+    "domain": "기업·주가",
+    "published": 1796531520000
+   }
+  ],
   "quote_symbols": [
    "^KS11",
-   "^GSPC"
+   "^GSPC",
+   "^KQ11",
+   "^IXIC",
+   "NVDA",
+   "005930.KS",
+   "000660.KS"
   ],
-  "sources": [],
-  "analysis_kind": "rule"
+  "analysis_kind": "gemini"
  },
- "synthesis_kind": "rule",
- "synthesis_conclusion": [],
- "domain_summaries": [
+ "synthesis_kind": "gemini",
+ "synthesis_conclusion": [
   {
-   "domain": "거시",
-   "summary": "코스피 -5.01% · S&P 500 -1.47%",
-   "sentiment": "negative",
+   "text": "미 연준과 일본은행의 연말 기준금리 인상 관측이 확산되며 글로벌 위험자산 투자심리가 급격히 냉각되고 있습니다.",
    "sources": [
+    {
+     "id": "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50",
+     "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796549367000
+    },
     {
      "id": "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
      "title": "트럼프 \"금리 내려야\" 압박에도…연준 이달 인상확률 100%",
@@ -130,21 +205,142 @@
      "published": 1796549145000
     },
     {
-     "id": "c4f67beb9c4a306b71138a61b6dbb7c256d244f7d4bb5af39d5f55a7c6565733",
-     "title": "[동여의도 위클리] 올 마지막 워시에 쏠린 눈…전문가 대다수 \"금리 인상\"",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45TEcwcV9GalA3dGxRTXE1SF9fbEFRVzJ2ejBJY2MwdWFhTkNDUlpvRHMwbTBJNDdvWkZyMmlhbGhYU0tXWHc?oc=5",
-     "source": "매일경제",
+     "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
+     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1796545164000
+    },
+    {
+     "id": "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800",
+     "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
+     "source": "뉴스1",
      "domain": "거시",
-     "published": 1796542167000
+     "published": 1796543306000
+    },
+    {
+     "id": "9fa758037cf5a634109c530a611904d60ff90bbba2e139c49911a5657781e0ba",
+     "title": "美연준 ‘연말 금리인상 릴레이’ 시작하나⋯캐나다ㆍ유럽ㆍ일본까지 대기",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XcnliUmhFN2NfLU1MOG8tcFNPUVJTZDJnNVRMM1A2ZGs4Uk4tOG5XWHZudzlvTVNpODJSTlE5TG9pUUNQZy1Sa1VSc2FiRUJUTGNycw?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796536260000
     }
    ],
-   "analysis_kind": "rule"
+   "quote_symbols": [
+    "^KS11",
+    "^GSPC",
+    "^IXIC"
+   ]
   },
   {
-   "domain": "정치·정책",
-   "summary": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-   "sentiment": "neutral",
+   "text": "엔비디아의 분기보고서 제출 연기 및 회계 불일치 우려로 반도체 및 대형 기술주 중심의 하락 압력이 가중되었습니다.",
    "sources": [
+    {
+     "id": "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87",
+     "title": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyM0tsWUV2SWRnMDkxSVc4bTdHNFRSWUhVcFlFZjcyRDVBaFRQQ2txbHAxRFNnX3d2NFI3cEZFN281SXZzVm9yTUpvOUJhV1Z0RHJDVnluNlhsdw?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가",
+     "published": 1796547485000
+    },
+    {
+     "id": "9cbaca865262d119208279a14af41f55f0793a499ba6c407d1bf9bc5c3856af4",
+     "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQUdKSGNSdVluYXZVOVRQNHdVOGpPRjFHQ3lVdDhHQU9VZXVvbWN3aFZ4TExfbkRBVE91M3E1XzQ2TS11ejNGY012MzlQbDNReUlFdDJDMWpsZw?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가",
+     "published": 1796544015000
+    },
+    {
+     "id": "ced6c28f8d25aa9eddebbfdc898b9d2fa60de6c98d0324279019ff73e7362666",
+     "title": "분기보고서 미제출 엔비디아…\"젠슨황 의회 증언과 회계 불일치 우려\"",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNG0zN2gxWjRmd2hxRHRwZkt5WU9NRk0tY3c2UjZlVWtfWmR1LU93ZVU2UWEyNUlLNFRvNWt6UHVvTDJPLXFHOFMxSzhXaFFKVmsxUG03dUI?oc=5",
+     "source": "뉴스1",
+     "domain": "기업·주가",
+     "published": 1796541913000
+    },
+    {
+     "id": "334b14d7b11905f9b6e0e889bcbfe66e298bede0f906de2259a774fecf20d89c",
+     "title": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0hnbjJxcVpkNmUxbEVmUlpPNWhTOHVjNDROZUZybnREOFpBNGVhajNPZWY5d01od3ROSUR0S1lmUVd3RnhzOXdoQkxRb01VQ0hic0JRRVk3UXRtNWcyb1h3R0dtUUF4SU4xc3hrN1ZiZXRsSTczRFVuMzc3OUJVYjFmYw?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1796531520000
+    }
+   ],
+   "quote_symbols": [
+    "NVDA",
+    "005930.KS",
+    "000660.KS"
+   ]
+  },
+  {
+   "text": "정부의 주가누르기 방지법 수정 지시 등 정책적 부양 의지에도 불구하고 증시 전반의 급락세를 되돌리지는 못하고 있습니다.",
+   "sources": [
+    {
+     "id": "40507f35f82cc019a17816406fae6be9c96610a6a20a3d56c79bbf65c39499c5",
+     "title": "李대통령 \"국가 역량 총동원해 기업 저평가 요인 신속하게 제거\"",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2xxR2dxX002MF9INDBxNElJdWJsNHliYVh2OFd6Wm1xdUlOMkgyWnZkbTVIS1VhSlUtTVhueEd4SE5rRnpPU1ZOcTF1LTZEX2hRcDZRX21KX05ReXNQa2VpeS1kLWFmRXJzcEhxVi11U01LQWxVMDV2ckZpOWpsZm9nMmpKZ2R2?oc=5",
+     "source": "조선일보",
+     "domain": "정치·정책",
+     "published": 1796524800000
+    },
+    {
+     "id": "adc816297d7582f0332744d47c8d912e5b9e45ab42415efca5d93c0584abfaa2",
+     "title": "李대통령, 주가누르기 방지법 수정 지시…靑 \"독소조항 걷어내\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcNIBYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcA?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1796522916000
+    },
+    {
+     "id": "c53ce959f39df51267ff36453c839b92705aec41101a52e9795374861ab0ad97",
+     "title": "靑 \"'주가 누르기 방지법' 독소조항, 李대통령 지시로 삭제\" |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16c29EVmR6ZUZUMEJZVElSdkhGMm9qaDJ1QUpJVml1T1hhSXQwb3lVbnNhSUl5YnJxa0Vfd1NkdFBkVUUzSnFCanZVVGJhUVJ6eHQtamtCaVBTRldaSTlJanNQSG9CQWE2aHZCbjN4aFFTRmlC?oc=5",
+     "source": "연합인포맥스",
+     "domain": "정치·정책",
+     "published": 1796522652000
+    }
+   ],
+   "quote_symbols": [
+    "^KS11",
+    "005930.KS"
+   ]
+  }
+ ],
+ "domain_summaries": [
+  {
+   "domain": "거시",
+   "summary": "미국과 일본 등 글로벌 중앙은행의 기준금리 인상 기조와 시중은행 수신금리 4%대 복귀로 유동성 축소 우려가 심화하고 있습니다.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "id": "e62273533a45932b8c61635d7cd315f85d1c87a3f8dea4c8f75c65ab64d9f935",
+     "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0NPRE50bnJEUXl3NmhvZTFHd1JnRkVaa0o4NE5ndE9YVDdZYzYwdk5Xc2ZNODN0cDJPV1AxNURNdnBCbk43QzhkTHZjZXBveE9BV1pGZ0xCX1oxYWZCaXhFZWM4MU5JNGRtdlpLcXVpQ3lOSlBOek55UGlESjBhZQ?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796560363000
+    },
+    {
+     "id": "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50",
+     "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796549367000
+    },
+    {
+     "id": "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
+     "title": "트럼프 \"금리 내려야\" 압박에도…연준 이달 인상확률 100%",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtUFk1Z2RKRHV2OFZIcUlPblBadVpCUTZ4Tktua2ZRN1g4ZHNtTVFObjVmVTUzX2hPRjR3M2lTdFhtdVBadUQzb0ZnYkFUSXpsdTN3MTVkWU5xdw?oc=5",
+     "source": "파이낸셜뉴스",
+     "domain": "거시",
+     "published": 1796549145000
+    },
     {
      "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
      "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
@@ -154,213 +350,355 @@
      "published": 1796545164000
     },
     {
-     "id": "9e7f81298f7b3c3bae4a08ffdd8f5318825df8762c5a442ba88c3f990f4f4243",
-     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bNIBYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bA?oc=5",
-     "source": "연합뉴스",
-     "domain": "정치·정책",
-     "published": 1796545164000
+     "id": "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800",
+     "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
+     "source": "뉴스1",
+     "domain": "거시",
+     "published": 1796543306000
+    },
+    {
+     "id": "9fa758037cf5a634109c530a611904d60ff90bbba2e139c49911a5657781e0ba",
+     "title": "美연준 ‘연말 금리인상 릴레이’ 시작하나⋯캐나다ㆍ유럽ㆍ일본까지 대기",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XcnliUmhFN2NfLU1MOG8tcFNPUVJTZDJnNVRMM1A2ZGs4Uk4tOG5XWHZudzlvTVNpODJSTlE5TG9pUUNQZy1Sa1VSc2FiRUJUTGNycw?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796536260000
     }
    ],
-   "analysis_kind": "rule"
+   "analysis_kind": "gemini"
   },
   {
-   "domain": "기업·주가",
-   "summary": "반짝 랠리 벌써 끝났나...美 FOMC, 올해 마지막 네 마녀의 날 분수령",
+   "domain": "정치·정책",
+   "summary": "정부가 주가누르기 방지법 독소조항 삭제를 지시하며 기업 저평가 요인 제거에 착수했으나 시장 불확실성은 지속되고 있습니다.",
    "sentiment": "neutral",
    "sources": [
     {
-     "id": "653ab1e1f7d419ea7897683dede0d9dca0cf13f8c8e7985ec0a4542dd66d21e1",
-     "title": "반짝 랠리 벌써 끝났나...美 FOMC, 올해 마지막 네 마녀의 날 분수령",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQY0pGMGJ1V0REcmJvTGw3RU5Dc3lQQ0tzYUdmT3pwakdFWnRJbjZJTllNWG5RUTNXVG1sLWl1dnNHSEFub2cxaFFqNHJaQXZ2VWZfVVB2MlhMZ9IBWEFVX3lxTE0tRlBITmFHU2VPZlVQVXF1YWdYY2NEajRxcml1OTZpS1lRMlM0R2JYSWwyUDYwZWd1RGhYYmRmMWRaZ0dYenBuNnVxNV95WHVmZEMzMjRMTEM?oc=5",
-     "source": "아주경제",
-     "domain": "기업·주가",
-     "published": 1796543108000
+     "id": "40507f35f82cc019a17816406fae6be9c96610a6a20a3d56c79bbf65c39499c5",
+     "title": "李대통령 \"국가 역량 총동원해 기업 저평가 요인 신속하게 제거\"",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2xxR2dxX002MF9INDBxNElJdWJsNHliYVh2OFd6Wm1xdUlOMkgyWnZkbTVIS1VhSlUtTVhueEd4SE5rRnpPU1ZOcTF1LTZEX2hRcDZRX21KX05ReXNQa2VpeS1kLWFmRXJzcEhxVi11U01LQWxVMDV2ckZpOWpsZm9nMmpKZ2R2?oc=5",
+     "source": "조선일보",
+     "domain": "정치·정책",
+     "published": 1796524800000
     },
     {
-     "id": "8abf1548238091e249c76311e0d11d40e4c6ab4626e74d57da547ea5311e07b1",
-     "title": "지난주 롤러코스터 증시, 이번주 전망은?...미 FOMC 주목",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sRWZHaVY3NTVxMWlEeUNCV21hVzBJRE1wRFJPNVE0WVdCSW96UHh5V3JYVkMzR19zNlJqLS1NRWZYZmdHMnoyQ3JRbmF6X2VFX3Azb25HdEMyc2g5azdrMTh5cnZ2LXlYR2RRc2JwZWhWWF85SVE?oc=5",
-     "source": "YTN",
-     "domain": "기업·주가",
-     "published": 1796526960000
+     "id": "adc816297d7582f0332744d47c8d912e5b9e45ab42415efca5d93c0584abfaa2",
+     "title": "李대통령, 주가누르기 방지법 수정 지시…靑 \"독소조항 걷어내\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcNIBYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcA?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1796522916000
+    },
+    {
+     "id": "c53ce959f39df51267ff36453c839b92705aec41101a52e9795374861ab0ad97",
+     "title": "靑 \"'주가 누르기 방지법' 독소조항, 李대통령 지시로 삭제\" |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16c29EVmR6ZUZUMEJZVElSdkhGMm9qaDJ1QUpJVml1T1hhSXQwb3lVbnNhSUl5YnJxa0Vfd1NkdFBkVUUzSnFCanZVVGJhUVJ6eHQtamtCaVBTRldaSTlJanNQSG9CQWE2aHZCbjN4aFFTRmlC?oc=5",
+     "source": "연합인포맥스",
+     "domain": "정치·정책",
+     "published": 1796522652000
     }
    ],
-   "analysis_kind": "rule"
+   "analysis_kind": "gemini"
+  },
+  {
+   "domain": "기업·주가",
+   "summary": "엔비디아의 10-Q 지연 및 젠슨 황 관련 법적 공방과 삼성전자 노조 내부 갈등이 기술주 전반에 악재로 작용하고 있습니다.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "id": "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87",
+     "title": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyM0tsWUV2SWRnMDkxSVc4bTdHNFRSWUhVcFlFZjcyRDVBaFRQQ2txbHAxRFNnX3d2NFI3cEZFN281SXZzVm9yTUpvOUJhV1Z0RHJDVnluNlhsdw?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가",
+     "published": 1796547485000
+    },
+    {
+     "id": "9cbaca865262d119208279a14af41f55f0793a499ba6c407d1bf9bc5c3856af4",
+     "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQUdKSGNSdVluYXZVOVRQNHdVOGpPRjFHQ3lVdDhHQU9VZXVvbWN3aFZ4TExfbkRBVE91M3E1XzQ2TS11ejNGY012MzlQbDNReUlFdDJDMWpsZw?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가",
+     "published": 1796544015000
+    },
+    {
+     "id": "be09cb72dd2704f98c61b40d2fc39a44e55e8550e60cd445e52e1b898bf6b3aa",
+     "title": "삼성전자 전삼노, 반도체 특별성과급 합의 거부…DX 위주로 전환",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUFScGFyTTJQVl8yV3BqcWVUVUJKaFFMc08tbDI5eXdGLURDMlQ2SHpQR2JJUXV2T0RLdVFrNVZ3Z0haVW14TVhiTmpWZXBsVkNCTFNlY3dxUWtWeFVhQVEtR211MDQxRWMwaGtiWWNPa0Q0RFdkSVIyMk9pUElCbjY0SQ?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1796539980000
+    },
+    {
+     "id": "f105c00816fa144bd72243605dcde0ebb2ec3772ef19e693155a016bf81cb805",
+     "title": "성과급 갈등에 두 쪽 난 삼성전자 노조…반도체·완제품 대립에 내년 임단협 ‘가시밭길’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FbkFCSjE0enI1d2VOX0xuSkFVSE1CUzNnVFFZV3Q0eDQzUUUxb0U0VkU4RUhlTjdVUEZwcE1YcUZ4YWVFaUQ2T0NnanRpWi1sTWlXVGhR?oc=5",
+     "source": "중앙일보",
+     "domain": "기업·주가",
+     "published": 1796535173000
+    },
+    {
+     "id": "334b14d7b11905f9b6e0e889bcbfe66e298bede0f906de2259a774fecf20d89c",
+     "title": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0hnbjJxcVpkNmUxbEVmUlpPNWhTOHVjNDROZUZybnREOFpBNGVhajNPZWY5d01od3ROSUR0S1lmUVd3RnhzOXdoQkxRb01VQ0hic0JRRVk3UXRtNWcyb1h3R0dtUUF4SU4xc3hrN1ZiZXRsSTczRFVuMzc3OUJVYjFmYw?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1796531520000
+    },
+    {
+     "id": "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124",
+     "title": "엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 “젠슨 황 청문회는 노다지”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DYzZXcDNnLS02VERWV0FjTlo5ZFVjQk1ORTNJUWpVYlZGTmpqTDJyeU5abFNVajlFV3JHSXBKVjVNbkRXNUhnb3VBQ1FBV0JOb1JYZ1d3?oc=5",
+     "source": "중앙일보",
+     "domain": "기업·주가",
+     "published": 1796517684000
+    }
+   ],
+   "analysis_kind": "gemini"
   }
  ],
  "cross_insights": [
   {
-   "id": "12ihd67",
-   "title": "'금리' 이슈, 거시 × 정치·정책 동시 보도",
+   "id": "cross-1jt0psd",
+   "title": "글로벌 긴축 공조 우려와 기술주 할인율 부담",
    "domains": [
-    "정치·정책",
-    "거시"
+    "거시",
+    "정치·정책"
    ],
-   "trigger": "",
-   "channel": "",
-   "impact": "",
-   "summary": "",
-   "affected_tickers": [],
-   "sentiment": "neutral",
+   "trigger": "연준의 연말 금리 인상 확률 급증 및 일본은행 1.5% 인상 방침 정부 전달",
+   "channel": "달러화 반등 및 시장금리 압박에 따른 성장주 밸류에이션 부담 확대",
+   "impact": "나스닥 및 코스피 대형 기술주의 추가 조정 및 자금 이탈 지속 가능성",
+   "summary": "미국과 일본의 연말 기준금리 인상 가시화로 유동성 축소 우려가 커지며 고밸류에이션 기술주를 중심으로 매도세가 집중되고 있습니다.",
+   "affected_tickers": [
+    "MSFT",
+    "NVDA",
+    "005930.KS"
+   ],
+   "sentiment": "negative",
    "sources": [
     {
-     "id": "dnn05a",
-     "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
-     "source": "헤럴드경제",
-     "domain": "정치·정책",
-     "published": null
+     "id": "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50",
+     "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796549367000
     },
     {
-     "id": "wh9enq",
+     "id": "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
      "title": "트럼프 \"금리 내려야\" 압박에도…연준 이달 인상확률 100%",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtUFk1Z2RKRHV2OFZIcUlPblBadVpCUTZ4Tktua2ZRN1g4ZHNtTVFObjVmVTUzX2hPRjR3M2lTdFhtdVBadUQzb0ZnYkFUSXpsdTN3MTVkWU5xdw?oc=5",
      "source": "파이낸셜뉴스",
      "domain": "거시",
-     "published": null
+     "published": 1796549145000
     },
     {
-     "id": "1fe2j74",
-     "title": "연 금리 4%대 은행 정기예금 줄줄이 등장",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllENFZBX1hCY0h4UmFTem9GSEU5NnpweU9CMVZuaTZXYlB6Qy0wWl9HWG1fajFQcFBOS08tMWJZdGIzOE44TS0xdUJmZUptdE9sU29LSDFlTDBRblRXWm9iZjlWMUQ5SkVWbEp2VDN6STNVZF9yOFdwV3E1eHZjM9IBlAFBVV95cUxQZEpnSlo0U1VlR09pOXFVOHRDVERBVzV1OFo5N0djT2xGSE45MGM5dUgwd3dBU19mV1J5anREZmdVNkgwSmMxOFFTMTl2bkwwVE5tRkhpS2s1MmFzb29qLWlJYVVadmlTbzJ0ckdNVFFwbUU2UGo3OUxmVXNwTFFEUkRIU1hua1QycjZqa3I1ZmtnclRZ?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": null
+     "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
+     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1796545164000
     },
     {
-     "id": "1ih8885",
-     "title": "[동여의도 위클리] 올 마지막 워시에 쏠린 눈…전문가 대다수 \"금리 인상\"",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45TEcwcV9GalA3dGxRTXE1SF9fbEFRVzJ2ejBJY2MwdWFhTkNDUlpvRHMwbTBJNDdvWkZyMmlhbGhYU0tXWHc?oc=5",
-     "source": "매일경제",
+     "id": "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800",
+     "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
+     "source": "뉴스1",
      "domain": "거시",
-     "published": null
+     "published": 1796543306000
+    },
+    {
+     "id": "8b8e17d8e8ff779ae21f9fbf7c4a120b4cf755c6ea7bb64613d17cd833830055",
+     "title": "\"달러 약세 베팅 빗나갔다\"…AI·매파 연준에 10% 반등",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWRIZWx1WkxhTzg0V1F1aWt1UUZYTmZaQzRFem1vd0hqWEpwS2VCNEhtNmxSRWNaYUFCeXV2U3llXzVrUFYzQjF4bXhnM3U2SjdYWWdqMjh1UGg2LTE3SDJ1RGlOQm5aNWUtaHB0X1pzTVpQVnVQRUx2TUFxM09Jeg?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796543182000
+    },
+    {
+     "id": "9fa758037cf5a634109c530a611904d60ff90bbba2e139c49911a5657781e0ba",
+     "title": "美연준 ‘연말 금리인상 릴레이’ 시작하나⋯캐나다ㆍ유럽ㆍ일본까지 대기",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XcnliUmhFN2NfLU1MOG8tcFNPUVJTZDJnNVRMM1A2ZGs4Uk4tOG5XWHZudzlvTVNpODJSTlE5TG9pUUNQZy1Sa1VSc2FiRUJUTGNycw?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796536260000
     }
    ],
-   "analysis_kind": "legacy"
+   "analysis_kind": "gemini"
   },
   {
-   "id": "zo45eq",
-   "title": "'반도체' 이슈, 정치·정책 × 기업·주가 × 거시 동시 보도",
+   "id": "cross-px8zno",
+   "title": "수익성 개선 기대와 통상 압박이 교차하는 완성차 업종",
    "domains": [
-    "정치·정책",
-    "기업·주가"
+    "기업·주가",
+    "정치·정책"
    ],
-   "trigger": "",
-   "channel": "",
-   "impact": "",
-   "summary": "",
+   "trigger": "현대차 싼타페 HEV 미국 판매 호조 속 트럼프 측의 300% 관세 압박 발언",
+   "channel": "북미 친환경차 판매 실적 개선 모멘텀과 대미 수출 관세 불확실성의 충돌",
+   "impact": "견조한 북미 하이브리드 판매에도 불구하고 관세 리스크로 인한 주가 상단 제약 가능성",
+   "summary": "현대차의 미국 하이브리드 판매량이 호조를 보이고 있으나, 미 행정부의 관세 위협 및 수출 둔화 전망이 겹쳐 밸류에이션 반등이 제약받고 있습니다.",
    "affected_tickers": [
-    "005930.KS",
-    "000660.KS"
+    "005380.KS"
    ],
-   "sentiment": "neutral",
+   "sentiment": "mixed",
    "sources": [
     {
-     "id": "dcnb7b",
-     "title": "\"반도체, 축복이자 리스크… 노동시장·서비스업 규제 풀어야\"['반도체만 호황' 韓 경제의 앞날]",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mU3FtVkUxTlJodnNXcFp6a0JyT1cxc1FkMWM2Q21MM3owSjVYNGFUNVkzWUFoX3JjcU5SRUdJam5FQUlEdy1xUEhDbEpPZnVLWjhkSTFFZDdnZw?oc=5",
-     "source": "파이낸셜뉴스",
-     "domain": "정치·정책",
-     "published": null
+     "id": "ea70a20350c10bb95cc60b5258ef768fbf3d675d7e80af633f3917028b895eb0",
+     "title": "현대차 싼타페 하이브리드 美 판매 ‘날개’...연간 7만대 돌파 예상",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xNUkxcDl3NldHVWtwS0huMG96R0RETE1HTmMwRk41TEN5NzQ4UGgydWY2dDJqYWhDdGhWakZIS1FhRGtIM3ZMcGtGQWI3bms2bEx6YQ?oc=5",
+     "source": "이투데이",
+     "domain": "기업·주가",
+     "published": 1796542320000
     },
     {
-     "id": "1hyycre",
-     "title": "삼성전자 전삼노, 반도체 특별성과급 합의 거부…DX 위주로 전환",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUFScGFyTTJQVl8yV3BqcWVUVUJKaFFMc08tbDI5eXdGLURDMlQ2SHpQR2JJUXV2T0RLdVFrNVZ3Z0haVW14TVhiTmpWZXBsVkNCTFNlY3dxUWtWeFVhQVEtR211MDQxRWMwaGtiWWNPa0Q0RFdkSVIyMk9pUElCbjY0SQ?oc=5",
-     "source": "조선일보",
+     "id": "19981b0cac11e3ef102b0d598ecb404ae846815146c7f63b3fb3bfb6c594699c",
+     "title": "수출 비중 10%→6% 줄어든 車⋯내년에도 뒷걸음 전망",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GWmM0a0lGQXBaa0d6X09yUUFBNC1NU3hFakdrTmpuM3FjUTBFUnBOajEwSkZrWENhM1pJSHNGUkxpdTFWS0lpeTlGZ3dOeDZzcVFjVg?oc=5",
+     "source": "이투데이",
+     "domain": "정치·정책",
+     "published": 1796537460000
+    },
+    {
+     "id": "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b",
+     "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNG5xcUZOQ3pEdmlOeWQ2VWNJbU5UM212X2lWT1VLV29VVTFPWWxRamx5RXp0cTAwNlI0LVpKMDZtLXFUMDRsZ3lvRUd0SnZwZWc?oc=5",
+     "source": "JTBC",
+     "domain": "정치·정책",
+     "published": 1796532034000
+    },
+    {
+     "id": "de04e2590550c7ff49c99057764b1e0bfa29f198630ceebdc382505b6dbf70cc",
+     "title": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXN2hLdkFibkpIT2VBVlhRek1SbFVfQU9xZk9nenlqZkVOTHlFMEttZU80MGtiTmlfU21yZVRMb21TQmRucHpLZ1QzbGgydw?oc=5",
+     "source": "전자신문",
      "domain": "기업·주가",
-     "published": null
+     "published": 1796522079000
     }
    ],
-   "analysis_kind": "legacy"
+   "analysis_kind": "gemini"
   }
  ],
  "top_insights": [
   {
-   "id": "12ihd67",
-   "title": "'금리' 이슈, 거시 × 정치·정책 동시 보도",
+   "id": "cross-1jt0psd",
+   "title": "글로벌 긴축 공조 우려와 기술주 할인율 부담",
    "domains": [
-    "정치·정책",
-    "거시"
+    "거시",
+    "정치·정책"
    ],
-   "trigger": "",
-   "channel": "",
-   "impact": "",
-   "summary": "",
-   "affected_tickers": [],
-   "sentiment": "neutral",
+   "trigger": "연준의 연말 금리 인상 확률 급증 및 일본은행 1.5% 인상 방침 정부 전달",
+   "channel": "달러화 반등 및 시장금리 압박에 따른 성장주 밸류에이션 부담 확대",
+   "impact": "나스닥 및 코스피 대형 기술주의 추가 조정 및 자금 이탈 지속 가능성",
+   "summary": "미국과 일본의 연말 기준금리 인상 가시화로 유동성 축소 우려가 커지며 고밸류에이션 기술주를 중심으로 매도세가 집중되고 있습니다.",
+   "affected_tickers": [
+    "MSFT",
+    "NVDA",
+    "005930.KS"
+   ],
+   "sentiment": "negative",
    "sources": [
     {
-     "id": "dnn05a",
-     "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
-     "source": "헤럴드경제",
-     "domain": "정치·정책",
-     "published": null
+     "id": "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50",
+     "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796549367000
     },
     {
-     "id": "wh9enq",
+     "id": "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
      "title": "트럼프 \"금리 내려야\" 압박에도…연준 이달 인상확률 100%",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtUFk1Z2RKRHV2OFZIcUlPblBadVpCUTZ4Tktua2ZRN1g4ZHNtTVFObjVmVTUzX2hPRjR3M2lTdFhtdVBadUQzb0ZnYkFUSXpsdTN3MTVkWU5xdw?oc=5",
      "source": "파이낸셜뉴스",
      "domain": "거시",
-     "published": null
+     "published": 1796549145000
     },
     {
-     "id": "1fe2j74",
-     "title": "연 금리 4%대 은행 정기예금 줄줄이 등장",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllENFZBX1hCY0h4UmFTem9GSEU5NnpweU9CMVZuaTZXYlB6Qy0wWl9HWG1fajFQcFBOS08tMWJZdGIzOE44TS0xdUJmZUptdE9sU29LSDFlTDBRblRXWm9iZjlWMUQ5SkVWbEp2VDN6STNVZF9yOFdwV3E1eHZjM9IBlAFBVV95cUxQZEpnSlo0U1VlR09pOXFVOHRDVERBVzV1OFo5N0djT2xGSE45MGM5dUgwd3dBU19mV1J5anREZmdVNkgwSmMxOFFTMTl2bkwwVE5tRkhpS2s1MmFzb29qLWlJYVVadmlTbzJ0ckdNVFFwbUU2UGo3OUxmVXNwTFFEUkRIU1hua1QycjZqa3I1ZmtnclRZ?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": null
+     "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
+     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1796545164000
     },
     {
-     "id": "1ih8885",
-     "title": "[동여의도 위클리] 올 마지막 워시에 쏠린 눈…전문가 대다수 \"금리 인상\"",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45TEcwcV9GalA3dGxRTXE1SF9fbEFRVzJ2ejBJY2MwdWFhTkNDUlpvRHMwbTBJNDdvWkZyMmlhbGhYU0tXWHc?oc=5",
-     "source": "매일경제",
+     "id": "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800",
+     "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
+     "source": "뉴스1",
      "domain": "거시",
-     "published": null
+     "published": 1796543306000
+    },
+    {
+     "id": "8b8e17d8e8ff779ae21f9fbf7c4a120b4cf755c6ea7bb64613d17cd833830055",
+     "title": "\"달러 약세 베팅 빗나갔다\"…AI·매파 연준에 10% 반등",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWRIZWx1WkxhTzg0V1F1aWt1UUZYTmZaQzRFem1vd0hqWEpwS2VCNEhtNmxSRWNaYUFCeXV2U3llXzVrUFYzQjF4bXhnM3U2SjdYWWdqMjh1UGg2LTE3SDJ1RGlOQm5aNWUtaHB0X1pzTVpQVnVQRUx2TUFxM09Jeg?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796543182000
+    },
+    {
+     "id": "9fa758037cf5a634109c530a611904d60ff90bbba2e139c49911a5657781e0ba",
+     "title": "美연준 ‘연말 금리인상 릴레이’ 시작하나⋯캐나다ㆍ유럽ㆍ일본까지 대기",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XcnliUmhFN2NfLU1MOG8tcFNPUVJTZDJnNVRMM1A2ZGs4Uk4tOG5XWHZudzlvTVNpODJSTlE5TG9pUUNQZy1Sa1VSc2FiRUJUTGNycw?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796536260000
     }
    ],
-   "analysis_kind": "legacy"
+   "analysis_kind": "gemini"
   },
   {
-   "id": "zo45eq",
-   "title": "'반도체' 이슈, 정치·정책 × 기업·주가 × 거시 동시 보도",
+   "id": "cross-px8zno",
+   "title": "수익성 개선 기대와 통상 압박이 교차하는 완성차 업종",
    "domains": [
-    "정치·정책",
-    "기업·주가"
+    "기업·주가",
+    "정치·정책"
    ],
-   "trigger": "",
-   "channel": "",
-   "impact": "",
-   "summary": "",
+   "trigger": "현대차 싼타페 HEV 미국 판매 호조 속 트럼프 측의 300% 관세 압박 발언",
+   "channel": "북미 친환경차 판매 실적 개선 모멘텀과 대미 수출 관세 불확실성의 충돌",
+   "impact": "견조한 북미 하이브리드 판매에도 불구하고 관세 리스크로 인한 주가 상단 제약 가능성",
+   "summary": "현대차의 미국 하이브리드 판매량이 호조를 보이고 있으나, 미 행정부의 관세 위협 및 수출 둔화 전망이 겹쳐 밸류에이션 반등이 제약받고 있습니다.",
    "affected_tickers": [
-    "005930.KS",
-    "000660.KS"
+    "005380.KS"
    ],
-   "sentiment": "neutral",
+   "sentiment": "mixed",
    "sources": [
     {
-     "id": "dcnb7b",
-     "title": "\"반도체, 축복이자 리스크… 노동시장·서비스업 규제 풀어야\"['반도체만 호황' 韓 경제의 앞날]",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mU3FtVkUxTlJodnNXcFp6a0JyT1cxc1FkMWM2Q21MM3owSjVYNGFUNVkzWUFoX3JjcU5SRUdJam5FQUlEdy1xUEhDbEpPZnVLWjhkSTFFZDdnZw?oc=5",
-     "source": "파이낸셜뉴스",
-     "domain": "정치·정책",
-     "published": null
+     "id": "ea70a20350c10bb95cc60b5258ef768fbf3d675d7e80af633f3917028b895eb0",
+     "title": "현대차 싼타페 하이브리드 美 판매 ‘날개’...연간 7만대 돌파 예상",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xNUkxcDl3NldHVWtwS0huMG96R0RETE1HTmMwRk41TEN5NzQ4UGgydWY2dDJqYWhDdGhWakZIS1FhRGtIM3ZMcGtGQWI3bms2bEx6YQ?oc=5",
+     "source": "이투데이",
+     "domain": "기업·주가",
+     "published": 1796542320000
     },
     {
-     "id": "1hyycre",
-     "title": "삼성전자 전삼노, 반도체 특별성과급 합의 거부…DX 위주로 전환",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUFScGFyTTJQVl8yV3BqcWVUVUJKaFFMc08tbDI5eXdGLURDMlQ2SHpQR2JJUXV2T0RLdVFrNVZ3Z0haVW14TVhiTmpWZXBsVkNCTFNlY3dxUWtWeFVhQVEtR211MDQxRWMwaGtiWWNPa0Q0RFdkSVIyMk9pUElCbjY0SQ?oc=5",
-     "source": "조선일보",
+     "id": "19981b0cac11e3ef102b0d598ecb404ae846815146c7f63b3fb3bfb6c594699c",
+     "title": "수출 비중 10%→6% 줄어든 車⋯내년에도 뒷걸음 전망",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GWmM0a0lGQXBaa0d6X09yUUFBNC1NU3hFakdrTmpuM3FjUTBFUnBOajEwSkZrWENhM1pJSHNGUkxpdTFWS0lpeTlGZ3dOeDZzcVFjVg?oc=5",
+     "source": "이투데이",
+     "domain": "정치·정책",
+     "published": 1796537460000
+    },
+    {
+     "id": "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b",
+     "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNG5xcUZOQ3pEdmlOeWQ2VWNJbU5UM212X2lWT1VLV29VVTFPWWxRamx5RXp0cTAwNlI0LVpKMDZtLXFUMDRsZ3lvRUd0SnZwZWc?oc=5",
+     "source": "JTBC",
+     "domain": "정치·정책",
+     "published": 1796532034000
+    },
+    {
+     "id": "de04e2590550c7ff49c99057764b1e0bfa29f198630ceebdc382505b6dbf70cc",
+     "title": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXN2hLdkFibkpIT2VBVlhRek1SbFVfQU9xZk9nenlqZkVOTHlFMEttZU80MGtiTmlfU21yZVRMb21TQmRucHpLZ1QzbGgydw?oc=5",
+     "source": "전자신문",
      "domain": "기업·주가",
-     "published": null
+     "published": 1796522079000
     }
    ],
-   "analysis_kind": "legacy"
+   "analysis_kind": "gemini"
   }
  ],
  "upcoming_events": [
@@ -404,7 +742,66 @@
    "status": "scheduled"
   }
  ],
- "policy_issues": [],
+ "policy_issues": [
+  {
+   "id": "policy-1l3wy88",
+   "label": "주가 누르기 방지법(의무공개매수 등)",
+   "stage": "proposed",
+   "summary": "정부와 여당이 증시 추가 하락 방지를 위해 주가 누르기 방지법 내 독소조항을 삭제하고 수정을 검토하고 있습니다.",
+   "beneficiaries": [],
+   "adversely_affected": [],
+   "sources": [
+    {
+     "id": "20a36769be0ac57e833fb4ae678c4ee5e24a9f388015ddc82df822d4a684a5fd",
+     "title": "“행여 주가 더 빠질라”…與, 의무공개매수제 수정 검토",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10SjBWMlM3SzVhZEh0RXM2c0tDT21mV2wxTFhvTEotbE1sdV94WC1QVXNCelRjSVZiNE5BMEhLQWRMQThfRXlGcFZpeXdMcmtULWc?oc=5",
+     "source": "매일경제",
+     "domain": "정치·정책",
+     "published": 1796539337000
+    },
+    {
+     "id": "adc816297d7582f0332744d47c8d912e5b9e45ab42415efca5d93c0584abfaa2",
+     "title": "李대통령, 주가누르기 방지법 수정 지시…靑 \"독소조항 걷어내\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcNIBYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcA?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1796522916000
+    },
+    {
+     "id": "c53ce959f39df51267ff36453c839b92705aec41101a52e9795374861ab0ad97",
+     "title": "靑 \"'주가 누르기 방지법' 독소조항, 李대통령 지시로 삭제\" |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16c29EVmR6ZUZUMEJZVElSdkhGMm9qaDJ1QUpJVml1T1hhSXQwb3lVbnNhSUl5YnJxa0Vfd1NkdFBkVUUzSnFCanZVVGJhUVJ6eHQtamtCaVBTRldaSTlJanNQSG9CQWE2aHZCbjN4aFFTRmlC?oc=5",
+     "source": "연합인포맥스",
+     "domain": "정치·정책",
+     "published": 1796522652000
+    }
+   ],
+   "analysis_kind": "gemini",
+   "note": ""
+  },
+  {
+   "id": "policy-183vx8f",
+   "label": "대미 통상 관세 정책",
+   "stage": "statement",
+   "summary": "트럼프 전 대통령이 한국을 겨냥해 최대 300% 관세 부과를 거론하며 통상 압박 수위를 높이고 있습니다.",
+   "beneficiaries": [],
+   "adversely_affected": [
+    "자동차"
+   ],
+   "sources": [
+    {
+     "id": "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b",
+     "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNG5xcUZOQ3pEdmlOeWQ2VWNJbU5UM212X2lWT1VLV29VVTFPWWxRamx5RXp0cTAwNlI0LVpKMDZtLXFUMDRsZ3lvRUd0SnZwZWc?oc=5",
+     "source": "JTBC",
+     "domain": "정치·정책",
+     "published": 1796532034000
+    }
+   ],
+   "analysis_kind": "gemini",
+   "note": ""
+  }
+ ],
  "clustered_signals": [
   {
    "id": "cluster-g5c9rr",
@@ -459,6 +856,34 @@
    "related": [],
    "item_ids": [
     "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-xgowsl",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+   "representative": {
+    "id": "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50",
+    "title": "경기 둔화 우려에도 물가 방점…美·日·英 연말 긴축 랠리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGRNWW1wY3NoUkRJdl9SdHFTd0RIZFROR2M5SEhyWFcwUGhYRG5LNFp5aTJJQUstSS1xQ3BoVlVFb2RqRjNhWGpITFB3NENsdF9wZ0lTNDdwc19CZnRSVi1DT0dJT2lncE82ZU96cHFUOE51eWtiUmlZSFQtTEVYdQ?oc=5",
+    "source": "이데일리",
+    "domain": "거시",
+    "published": 1796549367000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "3b95ed101b9580d528117c602907ff8390e61aff0d5440538a96ffa6f8494c50"
    ],
    "method": "title_similarity"
   },
@@ -727,7 +1152,8 @@
    "id": "cluster-1rw733w",
    "domain": "정치·정책",
    "domains": [
-    "정치·정책"
+    "정치·정책",
+    "거시"
    ],
    "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
    "representative": {
@@ -760,11 +1186,27 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
+    },
+    {
+     "id": "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800",
+     "title": "일본은행, 이달 기준금리 1.5%로 인상 방침…31년 만에 최고 수준",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zQVp5Z2hQSW5wckYwZXJBeXpBNlA2VW10RkYyZmc1TndRaURBY3lxREZ2Yjl5c2VGR3JSU0tLenFEX0hzbUR6VlZfUmgtM1FyU2kxY053MEdpQzFrQVE?oc=5",
+     "source": "뉴스1",
+     "domain": "거시",
+     "published": 1796543306000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796568731038,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
     }
    ],
    "item_ids": [
     "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
-    "9e7f81298f7b3c3bae4a08ffdd8f5318825df8762c5a442ba88c3f990f4f4243"
+    "9e7f81298f7b3c3bae4a08ffdd8f5318825df8762c5a442ba88c3f990f4f4243",
+    "fff405bdca586082975dd6edfaa0dccf66298dacbee3f0937f12c6179b30f800"
    ],
    "method": "title_similarity"
   },
@@ -793,6 +1235,34 @@
    "related": [],
    "item_ids": [
     "9cbaca865262d119208279a14af41f55f0793a499ba6c407d1bf9bc5c3856af4"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-xo62py",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "\"달러 약세 베팅 빗나갔다\"…AI·매파 연준에 10% 반등",
+   "representative": {
+    "id": "8b8e17d8e8ff779ae21f9fbf7c4a120b4cf755c6ea7bb64613d17cd833830055",
+    "title": "\"달러 약세 베팅 빗나갔다\"…AI·매파 연준에 10% 반등",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWRIZWx1WkxhTzg0V1F1aWt1UUZYTmZaQzRFem1vd0hqWEpwS2VCNEhtNmxSRWNaYUFCeXV2U3llXzVrUFYzQjF4bXhnM3U2SjdYWWdqMjh1UGg2LTE3SDJ1RGlOQm5aNWUtaHB0X1pzTVpQVnVQRUx2TUFxM09Jeg?oc=5",
+    "source": "이데일리",
+    "domain": "거시",
+    "published": 1796543182000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8b8e17d8e8ff779ae21f9fbf7c4a120b4cf755c6ea7bb64613d17cd833830055"
    ],
    "method": "title_similarity"
   },
@@ -1433,9 +1903,54 @@
     "content_basis": "title_only",
     "form": ""
    },
+   "related": [
+    {
+     "id": "869aae0f1514a9b606cd528650e97ca6f9a198855b825833272224cf482e33c2",
+     "title": "[외환-주간] 다가온 연말, 연저점 또 낮출까…'美 FOMC·CPI' 대기",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81cUJOVWFJOFNvY1JFcWt6SHhMblViZXhVWVJtZlROZHJScUhGLVgzbkI2ZFpJMnloOENENVdxdXpDSGFpbmhMM1J5N3pVQW04VzQ4Z2J6QkpOVkd3RVA3LTFMWWFRWmg5N2dDbTRuR20?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796529602000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796568731038,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "fa06a7530313761be753dcdf7052560c5785f700ee5c3539e148d82fdf6a001e",
+    "869aae0f1514a9b606cd528650e97ca6f9a198855b825833272224cf482e33c2"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1ey9tvv",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "[채권-주간] AI 투심에 출렁인 채권시장…FOMC·국고채 장기물 비중 주목",
+   "representative": {
+    "id": "79c957d05d097dcd130042bc7c626114ca1bb8738010b0591c4c62a2a9136713",
+    "title": "[채권-주간] AI 투심에 출렁인 채권시장…FOMC·국고채 장기물 비중 주목",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zdE5DbDV6Nl9UM09TRDAyc1N5OUVDM2dPMXBKWDF5M09qMnM5UlNTNlFwZHEzU05oRGZ3ZlVnVmNucWQtNFB0V2tqbGZHMmU3SVpFYlNEMTNuZlBDVTZ0X0sxbzQ3V0RjQzBLbXBBSzc?oc=5",
+    "source": "연합인포맥스",
+    "domain": "거시",
+    "published": 1796529602000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
    "related": [],
    "item_ids": [
-    "fa06a7530313761be753dcdf7052560c5785f700ee5c3539e148d82fdf6a001e"
+    "79c957d05d097dcd130042bc7c626114ca1bb8738010b0591c4c62a2a9136713"
    ],
    "method": "title_similarity"
   },
@@ -1537,6 +2052,34 @@
    "related": [],
    "item_ids": [
     "56fc4b559e6b6c6b255c0cc5dc2d818b71218e6efee9104127e76faf8e61fa64"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1d0j8l7",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "코스피 반등 탄력 시험대…젠슨 황 후폭풍·FOMC 주목[주간증시전망]",
+   "representative": {
+    "id": "417f2e6d9fcc9d3011ebbc73314a11a556b8336bda6ecdc0e4826c3ee32880c0",
+    "title": "코스피 반등 탄력 시험대…젠슨 황 후폭풍·FOMC 주목[주간증시전망]",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONV9JR2stR3lma055Y0ZYOFFlM0lueE8xOThibjBTM0F6QTNnMVkyb0tSUjBxc0M3V21WOHc4ZnhUNkNpRTlncERTRkhqTXQ1TTJpUzlDVFVITVp2TmlsaEdoRGlJM3daV2NFOHZCd3p4VWo2cFh3amVLenIzaGJLbg?oc=5",
+    "source": "이데일리",
+    "domain": "거시",
+    "published": 1796516728000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "417f2e6d9fcc9d3011ebbc73314a11a556b8336bda6ecdc0e4826c3ee32880c0"
    ],
    "method": "title_similarity"
   },
@@ -2111,6 +2654,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-mv73bm",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
+   "representative": {
+    "id": "334ee9b5bc6e823b2a9cdeeec6d04d6838e74d1ed410fef12c025a865fb03f8d",
+    "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JVDNDOHNfdUJWeC11cFZpLUpkc3ZNTndDTWVEdjlZaFB6TVk0Y2hTaGl1VGJmSW12eTFKTENBMVdRQjRmeHNLNUV0MFhTbDRvc3hEajU4Ty05dw?oc=5",
+    "source": "한국경제",
+    "domain": "거시",
+    "published": 1796400285000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "334ee9b5bc6e823b2a9cdeeec6d04d6838e74d1ed410fef12c025a865fb03f8d"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-18masiv",
    "domain": "거시",
    "domains": [
@@ -2251,112 +2822,127 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-1rquljw",
+   "id": "cluster-e2r41b",
    "domain": "정치·정책",
    "domains": [
     "정치·정책"
    ],
-   "title": "카자흐스탄·카타르, 교역·투자 확대 합의",
+   "title": "\"이걸 어떻게 먹어?\" 손사래 쳤는데…600억 대박 난 곳",
    "representative": {
-    "id": "f5c9412f1bd98d1877e809aa6d5fc587042116ca399dd4f1778a465994bcd0ea",
-    "title": "카자흐스탄·카타르, 교역·투자 확대 합의",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBobG1KMy1SVGwyWDNuMzNtYXVMc3RET3RWbDF0VzF0WWFTazZFX01hNlNUNlVVeVgxNVU2dG5DdDhiNEpBWWxmb1NlZl9kYVJSYmR5aUxHZlAyQdIBWEFVX3lxTFA2X090b2dBX1FHaUUxWEpDeUNyTlNxMzJDcmJneUttcURlSkNtajE5NFNhQ0ZkNnZTU1drdU1BSWt0RzlyV01yZWVqVkZTUUlla0RacVRTY1I?oc=5",
-    "source": "아주경제",
+    "id": "67a621e3a0b676f9c87cc4ff6a0b8d9243a7b3ebccebb7473a8472604721a3ee",
+    "title": "\"이걸 어떻게 먹어?\" 손사래 쳤는데…600억 대박 난 곳",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rR0FnQmFaVkN6eFU3eG0tNG5zRWJkMDNrcHRnZjNwVDZIYzlRODN3b0hSVkNISmpHcm8yQXp5LVYwUWVJRmhJWENYUjdUMVJyRXF5VXBEZUI5QQ?oc=5",
+    "source": "한국경제",
     "domain": "정치·정책",
-    "published": 1796555969000,
+    "published": 1796567580000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796556371245,
+    "firstSeen": 1796568731038,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "f5c9412f1bd98d1877e809aa6d5fc587042116ca399dd4f1778a465994bcd0ea"
+    "67a621e3a0b676f9c87cc4ff6a0b8d9243a7b3ebccebb7473a8472604721a3ee"
    ],
    "method": "title_similarity"
   },
   {
-   "id": "cluster-n2jrq2",
+   "id": "cluster-frcfa8",
    "domain": "기업·주가",
    "domains": [
     "기업·주가"
    ],
-   "title": "스페이스X·테슬라 합병설에 동반 강세…추가 상승 여지는 [주末머니]",
+   "title": "SK하이닉스, 日·대만 AI 동맹… 美선 낸드 생산 다각화 ‘승부수’",
    "representative": {
-    "id": "7cb3e9d6e37463d26717154e5c45961b4fb8b90a7e84359061e3e7a260fadc79",
-    "title": "스페이스X·테슬라 합병설에 동반 강세…추가 상승 여지는 [주末머니]",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWjRyTFUtMDlkVVVzOG9ZTEhHXzNTNzMxLUlKN21aSTg5cHViZVFxYkFsaEh5ZE5mTWNkZGUxU1NlU0pnZm9fcGYtUHBIVnotZFFtQlJ2RjJaZ25fNXZVSQ?oc=5",
-    "source": "아시아경제",
+    "id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29",
+    "title": "SK하이닉스, 日·대만 AI 동맹… 美선 낸드 생산 다각화 ‘승부수’",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55R3dXemdUMThUb18zazZsaE4wYkZqTmVjVVpXMkx5bk5rYVhHOW1TUDAwWWJkVk9YZDVpS1R2SGxHWXI1ZHBJSWh5VnR2b0YyTnk5MlptX3pmc2o5dnJYUmZfNk1YNE40Rk1Tb3cwak1oX3o4dzNFR0NHOA?oc=5",
+    "source": "서울신문",
     "domain": "기업·주가",
-    "published": 1796554320000,
+    "published": 1796566833000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796556371245,
+    "firstSeen": 1796568731038,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "7cb3e9d6e37463d26717154e5c45961b4fb8b90a7e84359061e3e7a260fadc79"
+    "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
    ],
    "method": "title_similarity"
   },
   {
-   "id": "cluster-drcg0c",
-   "domain": "정치·정책",
+   "id": "cluster-1vzpyoy",
+   "domain": "기업·주가",
    "domains": [
-    "정치·정책"
+    "기업·주가"
    ],
-   "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
+   "title": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
    "representative": {
-    "id": "2dcd0e2d9712e9935be553c4816ff8047d23c87fe6a845fb59305f499e6bfadf",
-    "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
-    "source": "헤럴드경제",
-    "domain": "정치·정책",
-    "published": 1796551200000,
+    "id": "243ef8eaa149d25760799f5de1c722d302de3d98bafaaf5e9d519dcaed50772f",
+    "title": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMDhhVURfbndma2lYbk00RnEzbVg5VUFra2x1MEtwMUVQTjFuc0Q0aFd0UG13V1BqSFFOWWFfOUNUWktxYzZQd25sNnpVdw?oc=5",
+    "source": "전자신문",
+    "domain": "기업·주가",
+    "published": 1796562293000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796552975815,
+    "firstSeen": 1796568731038,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "2dcd0e2d9712e9935be553c4816ff8047d23c87fe6a845fb59305f499e6bfadf"
+    "243ef8eaa149d25760799f5de1c722d302de3d98bafaaf5e9d519dcaed50772f"
    ],
    "method": "title_similarity"
   },
   {
-   "id": "cluster-1911fxu",
+   "id": "cluster-1j3kav6",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "다시 늘어난 4%대 정기예금…최고 연 4.15% 어디?",
+   "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
    "representative": {
-    "id": "31e2716f0305e6c67b29003e9b413a3924c88311ef09d4770952d96d0ce34d73",
-    "title": "다시 늘어난 4%대 정기예금…최고 연 4.15% 어디?",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRWMtSUIybFZkYTNheFJoM1ZXcnQyNEJaYWhqQzYyUTV0M1pVQTlrR2pzOVR6cnF2VWNkb1pBYkZjVElBYjZLTV9kQmZwcnJ4WU1BOUl4ZFoxLUlicTBMOGFia2pMN25DTDgxQmhETlJSb3VnUUHSAWZBVV95cUxPWktKNGU4S1BZb25LcmpsVFpTTnRhTXNZdHNSM1FnWEdTWXZjeFNxb0xUN1B1TUpQMWdYR0RrTWctem9nVDl6X3BTV1R3amdFT3doYUdVOV96V0NPRnBseGlmUk4xcHc?oc=5",
-    "source": "동아일보",
+    "id": "e62273533a45932b8c61635d7cd315f85d1c87a3f8dea4c8f75c65ab64d9f935",
+    "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0NPRE50bnJEUXl3NmhvZTFHd1JnRkVaa0o4NE5ndE9YVDdZYzYwdk5Xc2ZNODN0cDJPV1AxNURNdnBCbk43QzhkTHZjZXBveE9BV1pGZ0xCX1oxYWZCaXhFZWM4MU5JNGRtdlpLcXVpQ3lOSlBOek55UGlESjBhZQ?oc=5",
+    "source": "이데일리",
     "domain": "거시",
-    "published": 1796550720000,
+    "published": 1796560363000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796556371245,
+    "firstSeen": 1796568731038,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "31e2716f0305e6c67b29003e9b413a3924c88311ef09d4770952d96d0ce34d73",
+     "title": "다시 늘어난 4%대 정기예금…최고 연 4.15% 어디?",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRWMtSUIybFZkYTNheFJoM1ZXcnQyNEJaYWhqQzYyUTV0M1pVQTlrR2pzOVR6cnF2VWNkb1pBYkZjVElBYjZLTV9kQmZwcnJ4WU1BOUl4ZFoxLUlicTBMOGFia2pMN25DTDgxQmhETlJSb3VnUUHSAWZBVV95cUxPWktKNGU4S1BZb25LcmpsVFpTTnRhTXNZdHNSM1FnWEdTWXZjeFNxb0xUN1B1TUpQMWdYR0RrTWctem9nVDl6X3BTV1R3amdFT3doYUdVOV96V0NPRnBseGlmUk4xcHc?oc=5",
+     "source": "동아일보",
+     "domain": "거시",
+     "published": 1796550720000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796556371245,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "693bd77a36f26cffde62a8bc509e37f2537169b209ecc810334d9b1288e841d5",
      "title": "연 금리 4%대 은행 정기예금 줄줄이 등장",
@@ -2383,6 +2969,21 @@
      "ticker": "",
      "label": "",
      "firstSeen": 1796536834219,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a6c682a51a57c9e1e1d4019ff52b1fac8d72e75276a32cc4bc64d00154804e6e",
+     "title": "은행권 정기예금 금리 줄인상…하나銀, 1년 만기 3.7%",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByM0RIbExyU1AxRnlLRUNQNHB4VTQ1emVodmdnT2xOUWpfODBfaWNPTlYyTW9MZlE3XzBZS0t1YUstX2UtLXhwaXVsdmM4TVhpRXpwNHFCYWx0bE0?oc=5",
+     "source": "디지털타임스",
+     "domain": "거시",
+     "published": 1796525237000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796568731038,
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
@@ -2509,9 +3110,11 @@
     }
    ],
    "item_ids": [
+    "e62273533a45932b8c61635d7cd315f85d1c87a3f8dea4c8f75c65ab64d9f935",
     "31e2716f0305e6c67b29003e9b413a3924c88311ef09d4770952d96d0ce34d73",
     "693bd77a36f26cffde62a8bc509e37f2537169b209ecc810334d9b1288e841d5",
     "172f852a130674539466ded17b2b2243e34fbb42d8c0671725c2f8bf6d778f2f",
+    "a6c682a51a57c9e1e1d4019ff52b1fac8d72e75276a32cc4bc64d00154804e6e",
     "18c4dabf71d70c74bb1dd55bcdaab3782940c8759cab9daaf0c41cb051845c9b",
     "a06c31b387fd655c346f1fa62434ef8f6156f9565d932ce4deb096547a8f2466",
     "abcd772c9f3540369ce8df8fc5d55bcb8ad917629cf9903f350b862c32880948",
@@ -2520,6 +3123,90 @@
     "86cadfe3a7a9ec8f6aa4d4c8f8687396d441f2ecefa4f556d632446f593e398e",
     "6b61860c06d0e90a5231eddf06e07ebd88b6bb5a75642604482c103d9044fdc2",
     "146ee0e8d4e0e75c66470cc9e2b1c54a40e53b29694f44407aa5c1b5da57737b"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1rquljw",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "카자흐스탄·카타르, 교역·투자 확대 합의",
+   "representative": {
+    "id": "f5c9412f1bd98d1877e809aa6d5fc587042116ca399dd4f1778a465994bcd0ea",
+    "title": "카자흐스탄·카타르, 교역·투자 확대 합의",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBobG1KMy1SVGwyWDNuMzNtYXVMc3RET3RWbDF0VzF0WWFTazZFX01hNlNUNlVVeVgxNVU2dG5DdDhiNEpBWWxmb1NlZl9kYVJSYmR5aUxHZlAyQdIBWEFVX3lxTFA2X090b2dBX1FHaUUxWEpDeUNyTlNxMzJDcmJneUttcURlSkNtajE5NFNhQ0ZkNnZTU1drdU1BSWt0RzlyV01yZWVqVkZTUUlla0RacVRTY1I?oc=5",
+    "source": "아주경제",
+    "domain": "정치·정책",
+    "published": 1796555969000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796556371245,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f5c9412f1bd98d1877e809aa6d5fc587042116ca399dd4f1778a465994bcd0ea"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-n2jrq2",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "스페이스X·테슬라 합병설에 동반 강세…추가 상승 여지는 [주末머니]",
+   "representative": {
+    "id": "7cb3e9d6e37463d26717154e5c45961b4fb8b90a7e84359061e3e7a260fadc79",
+    "title": "스페이스X·테슬라 합병설에 동반 강세…추가 상승 여지는 [주末머니]",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWjRyTFUtMDlkVVVzOG9ZTEhHXzNTNzMxLUlKN21aSTg5cHViZVFxYkFsaEh5ZE5mTWNkZGUxU1NlU0pnZm9fcGYtUHBIVnotZFFtQlJ2RjJaZ25fNXZVSQ?oc=5",
+    "source": "아시아경제",
+    "domain": "기업·주가",
+    "published": 1796554320000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796556371245,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "7cb3e9d6e37463d26717154e5c45961b4fb8b90a7e84359061e3e7a260fadc79"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-drcg0c",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
+   "representative": {
+    "id": "2dcd0e2d9712e9935be553c4816ff8047d23c87fe6a845fb59305f499e6bfadf",
+    "title": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
+    "source": "헤럴드경제",
+    "domain": "정치·정책",
+    "published": 1796551200000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796552975815,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "2dcd0e2d9712e9935be553c4816ff8047d23c87fe6a845fb59305f499e6bfadf"
    ],
    "method": "title_similarity"
   },
@@ -2716,6 +3403,34 @@
    "related": [],
    "item_ids": [
     "2f2a65a48898ebdaa11336afa8728f2ee9571acff4b4fd01ea6b408fc712e09c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-yp0rm6",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[단독] '여수 1호' 석화재편 타결…차등배당·독립이사가 묘수",
+   "representative": {
+    "id": "f8d4198b975d0605c4204d73f1125ad44644ec4ad48b4d3c5ae088316e55e591",
+    "title": "[단독] '여수 1호' 석화재편 타결…차등배당·독립이사가 묘수",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0SWZfQmxDSkVqaU9wb0prUlBtRm0wQkNwQ2NGYjhNbU5YNUowaHpUbFBVVzIxcmlHa2lmYkZzS1hZS3Y5Zk9YeWZOR1FSUS16eHk2cVRwS29EQQ?oc=5",
+    "source": "한국경제",
+    "domain": "정치·정책",
+    "published": 1796546059000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f8d4198b975d0605c4204d73f1125ad44644ec4ad48b4d3c5ae088316e55e591"
    ],
    "method": "title_similarity"
   },
@@ -3106,6 +3821,90 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1tq2pzr",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "수출 비중 10%→6% 줄어든 車⋯내년에도 뒷걸음 전망",
+   "representative": {
+    "id": "19981b0cac11e3ef102b0d598ecb404ae846815146c7f63b3fb3bfb6c594699c",
+    "title": "수출 비중 10%→6% 줄어든 車⋯내년에도 뒷걸음 전망",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GWmM0a0lGQXBaa0d6X09yUUFBNC1NU3hFakdrTmpuM3FjUTBFUnBOajEwSkZrWENhM1pJSHNGUkxpdTFWS0lpeTlGZ3dOeDZzcVFjVg?oc=5",
+    "source": "이투데이",
+    "domain": "정치·정책",
+    "published": 1796537460000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "19981b0cac11e3ef102b0d598ecb404ae846815146c7f63b3fb3bfb6c594699c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-dc8tku",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "'가격 논란' 딛고 판매 본궤도…아반떼·투싼, 현대차 반등 이끈다",
+   "representative": {
+    "id": "0b664001541fb92716785b618b557943c7d1db01617508b602796413445760a5",
+    "title": "'가격 논란' 딛고 판매 본궤도…아반떼·투싼, 현대차 반등 이끈다",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0pQMnBzQnZPS3VEWEo2TmxNN185MUpMcWxjamVVcEhQX21USmYxbkc3bE1sSE5RSkRoSEstWk03Z0tleFlvbFJZRUo5bEtZLVNDcXpMenMycUVoaVFMNlkwM3lidXdkT0VEZXduREpxS2JQcXVYSGZZRU1XNThKTg?oc=5",
+    "source": "이데일리",
+    "domain": "기업·주가",
+    "published": 1796536904000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "0b664001541fb92716785b618b557943c7d1db01617508b602796413445760a5"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-blpubo",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "\"오전에 1억 넣었는데 오후에 8750만원\"…삼전·하이닉스 무너뜨린 챗GPT의 쇼크 [머니 시그널]",
+   "representative": {
+    "id": "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39",
+    "title": "\"오전에 1억 넣었는데 오후에 8750만원\"…삼전·하이닉스 무너뜨린 챗GPT의 쇼크 [머니 시그널]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcWU4VF9kOGNXYWk0U3g1SFlnRVBHWk5Rc0RIV2FZOFMwaUU4T2gtUk1hVVpPVnd2X1Vabk5NM0VlN0tHM3k0RkplbkF3ZTR5Uk1NT2gxTDdqdw?oc=5",
+    "source": "파이낸셜뉴스",
+    "domain": "기업·주가",
+    "published": 1796533240000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1kum4ur",
    "domain": "정치·정책",
    "domains": [
@@ -3183,9 +3982,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "d5ef3e1675516f69e53c6d214fd7e8a13697166aca102ee9701384b548ebea2c",
+     "title": "엔비디아, 젠슨황 파장에 분기보고서 제출 연기",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lUmU2WlJtX2FYQjZGb2xZa0NYcFlZcWRZUlNaRHJ4eEVHZkhaLXF3N0oyNFVtdy1LZ0FEWkRaQWh4VnJsQkt6SlJpUklmdUk5TmNrVTY0N2dsaFpMbS1FRl9BSElwdVhDa0ZEM1VsOTHSAXRBVV95cUxOYUtVVGRoU0diYlM5dGpIMDNfMFdvRE9CVUVya1NoeldPeVYxd1JZaUdsSGxDdzFQcWVvTjJiSWZVeUQwMVVkSXVhMkdLNHJNbFNmQktwakhRLUNQWkc2cXpMTE4xeTFuLVFObU5KaWFuWi1LTg?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1796521328000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796568731038,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "334b14d7b11905f9b6e0e889bcbfe66e298bede0f906de2259a774fecf20d89c"
+    "334b14d7b11905f9b6e0e889bcbfe66e298bede0f906de2259a774fecf20d89c",
+    "d5ef3e1675516f69e53c6d214fd7e8a13697166aca102ee9701384b548ebea2c"
    ],
    "method": "title_similarity"
   },
@@ -3214,6 +4030,34 @@
    "related": [],
    "item_ids": [
     "8754c37b942e08c4c66adf0d71deeedd122b32b1f060ca7a40b91053d8bb94fe"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1ihwezq",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "산타랠리의 두 고비, 케빈 워시와 브로드컴 [12/7~12/11 투자캘린더]｜Global Money Club",
+   "representative": {
+    "id": "f15f303d0bcc2c90acede04493af1ef53416011a6ad550fe0091cb7a1772a810",
+    "title": "산타랠리의 두 고비, 케빈 워시와 브로드컴 [12/7~12/11 투자캘린더]｜Global Money Club",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRVY2cm9nZ2k3WUlxTHE4N25tdTVQaS02dDFJa28ycGhaY3RyRGEzd2dMcVR4UUhFQ2hERkxtellSLVpuR2h0V0kwN1FpbTlsWkFjaTZXYWRNM00?oc=5",
+    "source": "중앙일보",
+    "domain": "기업·주가",
+    "published": 1796526000000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f15f303d0bcc2c90acede04493af1ef53416011a6ad550fe0091cb7a1772a810"
    ],
    "method": "title_similarity"
   },
@@ -3319,6 +4163,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1n060wj",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "李대통령, 주가누르기 방지법 수정 지시…靑 \"독소조항 걷어내\"",
+   "representative": {
+    "id": "adc816297d7582f0332744d47c8d912e5b9e45ab42415efca5d93c0584abfaa2",
+    "title": "李대통령, 주가누르기 방지법 수정 지시…靑 \"독소조항 걷어내\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcNIBYEFVX3lxTE0yZV95b0FCY0ZFMWwxT3U2Y01BcjVHUm80NUJHeHdUXzh5YURld2NzU2NBYUhvaXRVN2RVaFlKc1dHSkR3TmU5YnA2SjJJUE1mRjZ3VENxOFE4RGU1cTUzcA?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1796522916000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "adc816297d7582f0332744d47c8d912e5b9e45ab42415efca5d93c0584abfaa2"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-6bvgxh",
    "domain": "정치·정책",
    "domains": [
@@ -3399,6 +4271,34 @@
    "related": [],
    "item_ids": [
     "d30f5f25f2757bb8d4370e17e75c73a115d1158eed2710f7d0ed5492881beec2"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-7vnz3a",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "밸류에이션 정상화 이어 산타랠리 나타날까?",
+   "representative": {
+    "id": "2ba1bdd5733375376e98f02282b2fb76cc8c2a1959eaea70cb33e04e9dc4cc19",
+    "title": "밸류에이션 정상화 이어 산타랠리 나타날까?",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tQ1J3U3BpTFdGZElZQjBaQ3R6N1hUZnFzbUhLZFFxczhxQ0lWQ0VFOTNhSkViMEg0V084V01QQUg3ZXBhYVE?oc=5",
+    "source": "매일경제",
+    "domain": "기업·주가",
+    "published": 1796519815000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "2ba1bdd5733375376e98f02282b2fb76cc8c2a1959eaea70cb33e04e9dc4cc19"
    ],
    "method": "title_similarity"
   },
@@ -3605,6 +4505,34 @@
     "e1e314c6a8149a35941f8f911061109d1179e0a633e2f762ea2461b9f8d2edcf",
     "0f5f5aeb053b13979b0d3e9b39ac486fdb2e287dd17366028343bae6189e5d1f",
     "f80bdd01b3ab1988f0a81f87e4d047c8c256d5c1189b4dba69b4bbf2f24589f5"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-ri6y79",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'",
+   "representative": {
+    "id": "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e",
+    "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1akpKS2JMRnpFdGdQNUtKRmp2REM3RTZaYXpCVlJ3QTN4MEhoMnQ2LWlhR0k2YUprTGJvR0NIRm9fR2VyRnQwZ1hlWnZrTEhUV0NWN1pVb1QyWE1hNm9zLdIBYEFVX3lxTFA1akpKS2JMRnpFdGdQNUtKRmp2REM3RTZaYXpCVlJ3QTN4MEhoMnQ2LWlhR0k2YUprTGJvR0NIRm9fR2VyRnQwZ1hlWnZrTEhUV0NWN1pVb1QyWE1hNm9zLQ?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1796515243000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
    ],
    "method": "title_similarity"
   },
@@ -3889,6 +4817,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-fkw7vz",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "강남 아파트 배달 오토바이 출입 금지 갈등 평행선",
+   "representative": {
+    "id": "058efd635af2c8a21c98823b12f9d3bb038be6177a67912f19520ba188ce05ee",
+    "title": "강남 아파트 배달 오토바이 출입 금지 갈등 평행선",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ROGJza1NnQU14c09qcGVIRkhxZFZ1LU80NE04MVY2V3RJU2Vta3NxYkRDQmlnQlpEcmVjM3RFWFRCRUVnc3g2ZWtoZ0ZZcG5vMm5fTUpCQ3NSMkdpdjRPUVB1eGJ2bUxqcXdDTWtR?oc=5",
+    "source": "동아일보",
+    "domain": "기업·주가",
+    "published": 1796508001000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "058efd635af2c8a21c98823b12f9d3bb038be6177a67912f19520ba188ce05ee"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-15dao7p",
    "domain": "정치·정책",
    "domains": [
@@ -3955,9 +4911,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "cbdbed0f6dad2e1f9e8b08af3708bb4ff92b2e0c3271975a1e177c6e9b25fc21",
+     "title": "[단독] “집값 상승, 정부 탓? 서울시 탓?”…‘역대 정부 영향’ 분석한다 [서울N]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOVh3RlhkZGpFZXZ6cUw2Qm5ROW9DYXFiR2xTUV9YZVh0cGt2bGxtMkF6UEZLekZMaW56dld1TUNQUV9uaTN6MF94ek9tRU1kUTVZSDhn?oc=5",
+     "source": "헤럴드경제",
+     "domain": "정치·정책",
+     "published": 1796507100000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796568731038,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "b5aaeb718fa44363b058575c5d2c1f7cbf23a6bcabc8c54c3ce99e6e290bc3b5"
+    "b5aaeb718fa44363b058575c5d2c1f7cbf23a6bcabc8c54c3ce99e6e290bc3b5",
+    "cbdbed0f6dad2e1f9e8b08af3708bb4ff92b2e0c3271975a1e177c6e9b25fc21"
    ],
    "method": "title_similarity"
   },
@@ -4169,6 +5142,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1psibhp",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "서학개미는 팔지 않아도 세금...테슬라 주식교환 땐 양도세 22% 가능성",
+   "representative": {
+    "id": "7f1c1448b832d96f43a2da2c3035235dfd5e3acee1cd365f2a4564294d763efe",
+    "title": "서학개미는 팔지 않아도 세금...테슬라 주식교환 땐 양도세 22% 가능성",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45c01UbW90S2JLZzNMd2E3VmZJdWhkaUFRc1ZNSGtPaVZkMnR5UURDcjVqQWdJXzJ3STZfell3UmdZRlhITlpDZW9jT3NTMllNMGZSZGo1cG1JWVpJZmlCcDZpV0xrZzdI0gFuQVVfeXFMTzI5dWxjeEF4b1hpRjlzN1RFeFEzSUtCMlczQnJyOE1BNGdTWlVBZFFnaEg0aXNPM1dOdjctb2RKcWxDbXdKQ205cTlUVlhqXzZKWUhJQkNVOGFGQnI0cElCTkdVb0xIVFFLUGxCb2c?oc=5",
+    "source": "머니투데이",
+    "domain": "기업·주가",
+    "published": 1796504400000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "7f1c1448b832d96f43a2da2c3035235dfd5e3acee1cd365f2a4564294d763efe"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-lujw8r",
    "domain": "기업·주가",
    "domains": [
@@ -4193,6 +5194,34 @@
    "related": [],
    "item_ids": [
     "ca53802407315653a85abac1645fcbe9734af351b9770f65440bdfc69267501b"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1xyz655",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "삼전닉스 개미들 비명…'오픈AI 악재'에 다시 급락",
+   "representative": {
+    "id": "e8b67f1d036ccb7fe4daeb7cf9891dfa178758b5fa0933af7af57ccdaedfcd78",
+    "title": "삼전닉스 개미들 비명…'오픈AI 악재'에 다시 급락",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbVBrbnRSRDZ3dXJHb3B3TWNDalp0SW9ueEN3Q0pBb29CeDNqTDdzSENHcVNua0xrM1ZuOExocG8xUHVzZHBYbzBDMGV2ZGZnYmtWcFFLemVVQQ?oc=5",
+    "source": "파이낸셜뉴스",
+    "domain": "기업·주가",
+    "published": 1796486521000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "e8b67f1d036ccb7fe4daeb7cf9891dfa178758b5fa0933af7af57ccdaedfcd78"
    ],
    "method": "title_similarity"
   },
@@ -5161,6 +6190,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1p0r4pa",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "\"AI 거품, 꺼지는 중\" 나스닥 2.4%↓…산타랠리 기대 '흔들'[월스트리트in]",
+   "representative": {
+    "id": "4dc26349b5eaf9c858194ec4ecc1256a3c4526d583e1c546ad5df93bcf352bb6",
+    "title": "\"AI 거품, 꺼지는 중\" 나스닥 2.4%↓…산타랠리 기대 '흔들'[월스트리트in]",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN1JKWVR5aHBScUo5UUFCTFhtVUVnWjREaWIxSExORFZlMXBGZnBpd21CdHlTZG5XT3dOOGtzU2RhZlVvVEcxczRRZ2tlYjFKY0dqWXljQ09HQTZaaDBWcjB0NkRRVjlGaFp6b1JIWkFhZFVxbThEREYwM2Z3TVZ6LQ?oc=5",
+    "source": "이데일리",
+    "domain": "거시",
+    "published": 1796421756000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796568731038,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4dc26349b5eaf9c858194ec4ecc1256a3c4526d583e1c546ad5df93bcf352bb6"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-4fdo2",
    "domain": "정치·정책",
    "domains": [
@@ -5531,6 +6588,8 @@
    "actor": "연준·파월",
    "statement": "[글로벌 경제지표] FOMC 결과에 모든 시선…금리인상 가능성·점도표·워시 발언 주목",
    "interpretation": "",
+   "direct_quote": false,
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "d5bcaad3d2c8589497e951719d3677096ee72db19595ac6a6cdbd113c90da861",
@@ -5540,15 +6599,15 @@
      "domain": "거시",
      "published": 1796508000000
     }
-   ],
-   "direct_quote": false,
-   "analysis_kind": "rule"
+   ]
   },
   {
    "id": "statement-0495f0b49e2fd73080c88d87adab2244a0042e4de2f84afe83760b8a2d63e950",
    "actor": "미국 행정부·트럼프",
    "statement": "트럼프, 美 공장 안 지으면 '300% 관세' 경고…한국도 거론",
    "interpretation": "",
+   "direct_quote": false,
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "0495f0b49e2fd73080c88d87adab2244a0042e4de2f84afe83760b8a2d63e950",
@@ -5558,16 +6617,14 @@
      "domain": "정치·정책",
      "published": 1796465820000
     }
-   ],
-   "direct_quote": false,
-   "analysis_kind": "rule"
+   ]
   }
  ],
  "stock_insights": [
   {
    "symbol": "005930.KS",
-   "driver_tag": "",
-   "summary": "삼성전자 전삼노, 반도체 특별성과급 합의 거부…DX 위주로 전환",
+   "driver_tag": "노조 성과급갈등",
+   "summary": "엔비디아발 반도체 투심 악화와 더불어 전삼노의 특별성과급 합의 거부 등 내부 노사 갈등이 부각되었습니다.",
    "sources": [
     {
      "id": "be09cb72dd2704f98c61b40d2fc39a44e55e8550e60cd445e52e1b898bf6b3aa",
@@ -5584,16 +6641,48 @@
      "source": "중앙일보",
      "domain": "기업·주가",
      "published": 1796535173000
+    },
+    {
+     "id": "ca74f838c2a94b2424bc96b581b9747a577ca331bd72d5ff78bc81c8bf8cc43e",
+     "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkgtbHFBVVdaYjFRMDFVWE9qVFdiSEVNNmRabVgtbkZIVXlOT1BINjQtWElnT25EeGhmS0VQLUhRMnBYcEpXSkZNUDBmYWZxTGM2OXc2Y3RUSzhjQV9rS1AxMTlJWENsWExEc1J4TC03Z3lVeDg0Q2RwQVhOREZmZW5VcGtVT3BDWmpkOHdsVGFMRExVckk0cFdtdjdrQ0MxYk1sbDBYQTY2UdIBX0FVX3lxTE4zaUpwQmxJR3FMMHZHOTRULWswTTdLVVFwTlkyaS14RHhGUk9uMUVOVi0zZXFHangwcUpWS2VTQWhNd1VxUEt2enMyb3RMekFsZTMzY2IzVFcwaHgtbEow?oc=5",
+     "source": "경향신문",
+     "domain": "기업·주가",
+     "published": 1796533440000
+    },
+    {
+     "id": "21c5b0dc4ff026fb1ee8ec1cfa0b42d819e2cecc7f6abe185f026b284498e7c1",
+     "title": "삼성전자 노조, 반도체·완제품로 쪼개져…임단협 앞두고 성과급 갈등 확산",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11S01acVBVR3RXcFZScEFrMXZiVjZrZTNWR0kwOTg4dzJBV0VMV2tGSzRUNzZzaVR5dVlCR0FZOVM1SnJtNDBuYkhIZ2dNZzA4eDBWZGowdTFHWnVyaHJRb9IBeEFVX3lxTE1HSnVYd29vdlVlYjhzeDFCUXA0WUgtVUx4Q2RrSXR1eFM4eTVjdlJNTnlac01pZk5fR0ViTEJ0R1NFUFlCSVRDRm5rdVRZVWhRTTgyS0g2NDdaTU5tUGJnRmIxZWJuZGp3UXZrT2JySW9QUGdURUhwRg?oc=5",
+     "source": "뉴시스",
+     "domain": "기업·주가",
+     "published": 1796531937000
+    },
+    {
+     "id": "31186b3f982f5636141f39c7c4e19bc1dc63fb6a3bac4d2c7998559049db9160",
+     "title": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQ3ZpTHF2aUQzeEVNTGVUYXl5ZHYtbk04d0FDOFA5VXhOdEhSY1I4OFB3Zm93OWJoc2I1dzRIS0JzTVd6WW5iVDdDcW1yZHNmbHFBalVsX1IwaC02UUktbHdLaU1RTzQ?oc=5",
+     "source": "연합뉴스TV",
+     "domain": "기업·주가",
+     "published": 1796516400000
     }
    ],
-   "analysis_kind": "rule",
+   "analysis_kind": "gemini",
    "note": ""
   },
   {
    "symbol": "000660.KS",
-   "driver_tag": "",
-   "summary": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단",
+   "driver_tag": "AI투심 악화",
+   "summary": "엔비디아 회계 스캔들에 따른 의존도 분산 모색 및 AI 반도체 투자심리 급랭 영향으로 주가가 하락했습니다.",
    "sources": [
+    {
+     "id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29",
+     "title": "SK하이닉스, 日·대만 AI 동맹… 美선 낸드 생산 다각화 ‘승부수’",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55R3dXemdUMThUb18zazZsaE4wYkZqTmVjVVpXMkx5bk5rYVhHOW1TUDAwWWJkVk9YZDVpS1R2SGxHWXI1ZHBJSWh5VnR2b0YyTnk5MlptX3pmc2o5dnJYUmZfNk1YNE40Rk1Tb3cwak1oX3o4dzNFR0NHOA?oc=5",
+     "source": "서울신문",
+     "domain": "기업·주가",
+     "published": 1796566833000
+    },
     {
      "id": "729937f68a2c5af6f2b6e04d931399794bb918ee6447c8f83d678fce3a5d435c",
      "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단",
@@ -5609,24 +6698,24 @@
      "source": "이데일리",
      "domain": "기업·주가",
      "published": 1796540356000
+    },
+    {
+     "id": "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39",
+     "title": "\"오전에 1억 넣었는데 오후에 8750만원\"…삼전·하이닉스 무너뜨린 챗GPT의 쇼크 [머니 시그널]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcWU4VF9kOGNXYWk0U3g1SFlnRVBHWk5Rc0RIV2FZOFMwaUU4T2gtUk1hVVpPVnd2X1Vabk5NM0VlN0tHM3k0RkplbkF3ZTR5Uk1NT2gxTDdqdw?oc=5",
+     "source": "파이낸셜뉴스",
+     "domain": "기업·주가",
+     "published": 1796533240000
     }
    ],
-   "analysis_kind": "rule",
+   "analysis_kind": "gemini",
    "note": ""
   },
   {
    "symbol": "005380.KS",
-   "driver_tag": "",
-   "summary": "현대차, ‘수소 굴기’ 중국서 승부수…수소차 넘어 AI 전력까지",
+   "driver_tag": "美 관세압박",
+   "summary": "미국 내 싼타페 하이브리드 판매 호조에도 불구하고 트럼프의 관세 압박 발언과 노조 이슈가 부담으로 작용했습니다.",
    "sources": [
-    {
-     "id": "f004aae27e60f7c292838fadb42d290df7145565c1090eeb4fc5555d5b593b48",
-     "title": "현대차, ‘수소 굴기’ 중국서 승부수…수소차 넘어 AI 전력까지",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAybklxSnI0QWU2LUEwZ01FY0R4alNxd2J5TTlrdTQ5RldMRHJicWV6WmJQYjBkTGV0aHVYOHlyMXVhbDBsb1pBVXkzU3pMRnJaaGdKZ0lGd0lyWEZKVEd2OFRNRHEtM20zNlhYT3MxUnRWQQ?oc=5",
-     "source": "한겨레",
-     "domain": "기업·주가",
-     "published": 1796548740000
-    },
     {
      "id": "ea70a20350c10bb95cc60b5258ef768fbf3d675d7e80af633f3917028b895eb0",
      "title": "현대차 싼타페 하이브리드 美 판매 ‘날개’...연간 7만대 돌파 예상",
@@ -5634,9 +6723,33 @@
      "source": "이투데이",
      "domain": "기업·주가",
      "published": 1796542320000
+    },
+    {
+     "id": "e39b758d8edba5f029c94227cda513a2ecce069fad359a735e0dd59d07f8d18b",
+     "title": "中 공세에 흔들리는 독일 車노조 협상력…현대차 노조 요구 언제까지 통할까",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjTER2VXpZYWFJdEVzUW9YNHRGdk9LTVZuX0xzY0RvRWpJODNfaEpkUEp3T3ZXVTlka244M25nbjcwZmsxdXI2OElJUWdZN2ZIaWE1UmFnMGV3T2Zvc2pRRjhkQUtaUzdvdUJpNNIBckFVX3lxTE5WRVhmRTRqSjc1YWp2WWRNUVBvTGM5cFF0MnpWbWxqVS1SQWRNbW9SWE1Qdi1nX3ZOR005QzJsWUlULTItQm96Z0thQm4wWml4UXBGM1ZTZ2tqb29BZkw0RkIyTmljZjB6elJRYmFSTTNpZw?oc=5",
+     "source": "머니투데이",
+     "domain": "기업·주가",
+     "published": 1796541435000
+    },
+    {
+     "id": "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b",
+     "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNG5xcUZOQ3pEdmlOeWQ2VWNJbU5UM212X2lWT1VLV29VVTFPWWxRamx5RXp0cTAwNlI0LVpKMDZtLXFUMDRsZ3lvRUd0SnZwZWc?oc=5",
+     "source": "JTBC",
+     "domain": "정치·정책",
+     "published": 1796532034000
+    },
+    {
+     "id": "de04e2590550c7ff49c99057764b1e0bfa29f198630ceebdc382505b6dbf70cc",
+     "title": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXN2hLdkFibkpIT2VBVlhRek1SbFVfQU9xZk9nenlqZkVOTHlFMEttZU80MGtiTmlfU21yZVRMb21TQmRucHpLZ1QzbGgydw?oc=5",
+     "source": "전자신문",
+     "domain": "기업·주가",
+     "published": 1796522079000
     }
    ],
-   "analysis_kind": "rule",
+   "analysis_kind": "gemini",
    "note": ""
   },
   {
@@ -5649,8 +6762,8 @@
   },
   {
    "symbol": "NVDA",
-   "driver_tag": "",
-   "summary": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
+   "driver_tag": "10-Q 공시지연",
+   "summary": "재무보고 체계 결함 및 CEO 증언 관련 회계 불일치 우려로 3분기 분기보고서 제출이 연기되며 급락했습니다.",
    "sources": [
     {
      "id": "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87",
@@ -5667,9 +6780,33 @@
      "source": "한국경제",
      "domain": "기업·주가",
      "published": 1796544015000
+    },
+    {
+     "id": "ced6c28f8d25aa9eddebbfdc898b9d2fa60de6c98d0324279019ff73e7362666",
+     "title": "분기보고서 미제출 엔비디아…\"젠슨황 의회 증언과 회계 불일치 우려\"",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNG0zN2gxWjRmd2hxRHRwZkt5WU9NRk0tY3c2UjZlVWtfWmR1LU93ZVU2UWEyNUlLNFRvNWt6UHVvTDJPLXFHOFMxSzhXaFFKVmsxUG03dUI?oc=5",
+     "source": "뉴스1",
+     "domain": "기업·주가",
+     "published": 1796541913000
+    },
+    {
+     "id": "334b14d7b11905f9b6e0e889bcbfe66e298bede0f906de2259a774fecf20d89c",
+     "title": "엔비디아, 20년만에 분기보고서 제출 연기…젠슨 황 스캔들 영향",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0hnbjJxcVpkNmUxbEVmUlpPNWhTOHVjNDROZUZybnREOFpBNGVhajNPZWY5d01od3ROSUR0S1lmUVd3RnhzOXdoQkxRb01VQ0hic0JRRVk3UXRtNWcyb1h3R0dtUUF4SU4xc3hrN1ZiZXRsSTczRFVuMzc3OUJVYjFmYw?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1796531520000
+    },
+    {
+     "id": "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124",
+     "title": "엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 “젠슨 황 청문회는 노다지”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DYzZXcDNnLS02VERWV0FjTlo5ZFVjQk1ORTNJUWpVYlZGTmpqTDJyeU5abFNVajlFV3JHSXBKVjVNbkRXNUhnb3VBQ1FBV0JOb1JYZ1d3?oc=5",
+     "source": "중앙일보",
+     "domain": "기업·주가",
+     "published": 1796517684000
     }
    ],
-   "analysis_kind": "rule",
+   "analysis_kind": "gemini",
    "note": ""
   },
   {
@@ -5690,8 +6827,8 @@
   },
   {
    "symbol": "TSLA",
-   "driver_tag": "",
-   "summary": "스페이스X·테슬라 합병설에 동반 강세…추가 상승 여지는 [주末머니]",
+   "driver_tag": "주총 안건가결",
+   "summary": "스페이스X 합병설이 제기된 가운데 연례 주주총회에서 일론 머스크 이사 선임 및 임원 보수 안건이 가결되었습니다.",
    "sources": [
     {
      "id": "7cb3e9d6e37463d26717154e5c45961b4fb8b90a7e84359061e3e7a260fadc79",
@@ -5700,9 +6837,17 @@
      "source": "아시아경제",
      "domain": "기업·주가",
      "published": 1796554320000
+    },
+    {
+     "id": "3d224f416c7f694f2d92a5cc9584cb4ef5c4bd7bc6d03405b423b36a2601558e",
+     "title": "테슬라 8-K · 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+     "source": "SEC EDGAR",
+     "domain": "기업·주가",
+     "published": 1796342400000
     }
    ],
-   "analysis_kind": "rule",
+   "analysis_kind": "gemini",
    "note": ""
   }
  ],
@@ -5710,10 +6855,10 @@
   {
    "item_id": "3d224f416c7f694f2d92a5cc9584cb4ef5c4bd7bc6d03405b423b36a2601558e",
    "ticker": "TSLA",
-   "summary": "테슬라 8-K · 8-K",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "테슬라 연례 주주총회에서 일론 머스크를 포함한 이사 재선임과 경영진 보수 안건이 주주 투표로 최종 승인되었습니다.",
+   "sentiment": "positive",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "3d224f416c7f694f2d92a5cc9584cb4ef5c4bd7bc6d03405b423b36a2601558e",
@@ -5728,10 +6873,10 @@
   {
    "item_id": "7cfc5e2b5482ada1c30c6267ca122bca70242dd95c4d5ffbcfcfdff539e5a4cd",
    "ticker": "NVDA",
-   "summary": "엔비디아 수시공시 (8-K)",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "엔비디아 이사회가 젠슨 황을 사장 및 최고경영자(CEO), 이사회 이사로 즉시 복귀시키기로 결정했습니다.",
+   "sentiment": "positive",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "7cfc5e2b5482ada1c30c6267ca122bca70242dd95c4d5ffbcfcfdff539e5a4cd",
@@ -5746,10 +6891,10 @@
   {
    "item_id": "b06471bb76458a2c63c09118ca1415c864351e79ad4326f37ea3770ac3407456",
    "ticker": "NVDA",
-   "summary": "엔비디아 수시공시 (8-K)",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "엔비디아가 2026년 10월 25일로 종료된 분기 실적 발표 자료 및 CFO 논평을 공시했습니다.",
+   "sentiment": "neutral",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "b06471bb76458a2c63c09118ca1415c864351e79ad4326f37ea3770ac3407456",
@@ -5764,10 +6909,10 @@
   {
    "item_id": "e46e223f505c7fec781cddd8e4de9afcc2a3493a596fc43b49d078119cb58f73",
    "ticker": "NVDA",
-   "summary": "엔비디아 수시공시 (8-K)",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "엔비디아 이사회가 젠슨 황 CEO의 사임을 수락하고 콜레트 크레스 CFO를 임시 CEO로 선임했습니다.",
+   "sentiment": "negative",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "e46e223f505c7fec781cddd8e4de9afcc2a3493a596fc43b49d078119cb58f73",
@@ -5782,10 +6927,10 @@
   {
    "item_id": "bfc22d56245c2f933d5cdd267de4e49f7327ba4bcad91e3117d9f6c3cc202225",
    "ticker": "AAPL",
-   "summary": "애플 수시공시 (8-K)",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "애플이 총 80억 달러 규모의 고정금리 및 변동금리 선순위 무담보 채권 발행을 완료했습니다.",
+   "sentiment": "neutral",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "bfc22d56245c2f933d5cdd267de4e49f7327ba4bcad91e3117d9f6c3cc202225",
@@ -5800,10 +6945,10 @@
   {
    "item_id": "689311fbb3c520d335545caa5a8a3bb5e1fe9d79d7c07433ff3a0423a757468f",
    "ticker": "MSFT",
-   "summary": "마이크로소프트 수시공시 (8-K)",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "마이크로소프트의 엠마 웜슬리 이사가 연례 주주총회에서 이사직 재선임에 나서지 않기로 결정했습니다.",
+   "sentiment": "neutral",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "689311fbb3c520d335545caa5a8a3bb5e1fe9d79d7c07433ff3a0423a757468f",
@@ -5818,10 +6963,10 @@
   {
    "item_id": "8fc6eca334daaff1cc14b5e4504e1b5d6d23fa28cff2ddd87aa3740d8df330d5",
    "ticker": "MSFT",
-   "summary": "마이크로소프트 수시공시 (8-K)",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "마이크로소프트가 최대 2066년 만기 채권을 포함한 대규모 고정 및 변동금리 선순위 사채 인수 계약을 체결했습니다.",
+   "sentiment": "neutral",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "8fc6eca334daaff1cc14b5e4504e1b5d6d23fa28cff2ddd87aa3740d8df330d5",
@@ -5836,10 +6981,10 @@
   {
    "item_id": "58614811a639dc08fd39fcf3cc99d3654865d71afb5e491acee329efe4d791af",
    "ticker": "AAPL",
-   "summary": "애플 연차보고서 (10-K)",
-   "content_basis": "title_only",
-   "sentiment": "unknown",
-   "analysis_kind": "rule",
+   "summary": "애플이 2026년 9월 26일 종료된 회계연도에 대한 정기 연차보고서(10-K)를 제출했습니다.",
+   "sentiment": "neutral",
+   "content_basis": "excerpt",
+   "analysis_kind": "gemini",
    "sources": [
     {
      "id": "58614811a639dc08fd39fcf3cc99d3654865d71afb5e491acee329efe4d791af",
@@ -5855,8 +7000,8 @@
    "item_id": "633158a863d5d5777569d900b3010df11ffa353d094285f2ae84c48421c7755e",
    "ticker": "AAPL",
    "summary": "애플 수시공시 (8-K)",
-   "content_basis": "title_only",
    "sentiment": "unknown",
+   "content_basis": "title_only",
    "analysis_kind": "rule",
    "sources": [
     {
@@ -5873,8 +7018,8 @@
    "item_id": "4b0a3d9e5460052b73faa160e5a8ff5630570f3f5f21cbb2c84a4a838dc83520",
    "ticker": "MSFT",
    "summary": "마이크로소프트 수시공시 (8-K)",
-   "content_basis": "title_only",
    "sentiment": "unknown",
+   "content_basis": "title_only",
    "analysis_kind": "rule",
    "sources": [
     {
@@ -5891,8 +7036,8 @@
    "item_id": "049d1a9065596b53d97f2b5ac0b7497276b0d39a4832a0023cdcf8cec42fb517",
    "ticker": "MSFT",
    "summary": "마이크로소프트 분기보고서 (10-Q)",
-   "content_basis": "title_only",
    "sentiment": "unknown",
+   "content_basis": "title_only",
    "analysis_kind": "rule",
    "sources": [
     {
@@ -5909,8 +7054,8 @@
    "item_id": "48d5d954a0ecb9785c528908c71784dbe5a91431fc310ce526ee684fb6bff699",
    "ticker": "MSFT",
    "summary": "마이크로소프트 수시공시 (8-K)",
-   "content_basis": "title_only",
    "sentiment": "unknown",
+   "content_basis": "title_only",
    "analysis_kind": "rule",
    "sources": [
     {
@@ -5924,5 +7069,9 @@
    ]
   }
  ],
+ "analysis_status": {
+  "accepted_sections": 13,
+  "reason": "validated"
+ },
  "content_policy_version": 3
 }
