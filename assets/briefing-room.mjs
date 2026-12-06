@@ -214,6 +214,8 @@ export function applyTopicAnalysis(base, response, model = "Gemini") {
     const numbers =
       note.match(/\d+(?:\.\d+)?\s*(?:%|원|달러|명|조|억|배|년|월|일|bp)/g) || [];
     if (numbers.some((n) => !evidence.includes(n))) return t;
+    // 숫자를 한글로 풀어 써서 숫자 검증을 피한 문장은 받지 않는다.
+    if (/퍼센트|[일이삼사오육칠팔구십백천만]+\s*(?:프로|달러|배|bp)/.test(note)) return t;
     accepted++;
     return {
       ...t,
