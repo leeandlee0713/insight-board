@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:33:44.158Z",
-  "evidence_signature": "rxr16d",
+  "generated_at": "2026-12-06T20:53:01.310Z",
+  "evidence_signature": "1kbhwwn",
   "mode": "mixed",
   "topics": [
     {
@@ -174,10 +174,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 오픈AI발 악재로 코스피가 영향을 받았다고 전했다.",
+      "today_note": "파이낸셜뉴스는 오전에 1억 넣었는데 오후에 8750만원 삼전 하이닉스 무너뜨린 챗GPT의 쇼크 머니 시그널이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "da835b8ad616d9a2736b684badfbc15eb801ddd4a939dee4639d6142ef3e3325"
+        "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39"
       ]
     },
     {
@@ -351,10 +351,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 엔비디아가 3분기 보고서 제출을 연기했다고 전했다.",
+      "today_note": "조선일보는 엔비디아 20년 만에 분기보고서 제출 연기라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87"
+        "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d"
       ]
     },
     {
@@ -525,10 +525,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스에 따르면 트럼프는 미국 금리가 높은 것은 연준 잘못이며 대폭 인하가 필요하다고 전했다.",
+      "today_note": "연합뉴스TV는 트럼프가 미국 금리가 높은 것은 연준 잘못이며 대폭 인하해야 한다고 말했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "b57b2739ea3b0f05c017dbf99498010154c5a966d562d7e6efd80cb692285629"
+        "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644"
       ]
     },
     {
@@ -699,7 +699,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "비즈워치에 따르면 미 연준 빅스텝과 함께 한은 긴축 시계가 빨라질지 살펴본다고 전했다.",
+      "today_note": "비즈워치는 미 연준 빅스텝 가능성에 한은 긴축 시계가 빨라질지 살펴봤다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "52190d5b2b4fa38005e9eba7a7f0b9db65da8ea2ccfd6e55440291e3bc4e5d26"
@@ -875,7 +875,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울신문은 SK하이닉스가 일본과 대만과 AI 동맹을 맺고 미국에서 낸드 생산 다각화에 나선다고 전했다.",
+      "today_note": "서울신문은 SK하이닉스가 일본 및 대만과 AI 동맹을 맺고 미국에서 낸드 생산 다각화에 나섰다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
@@ -981,8 +981,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "이데일리는 유가가 19% 빠져도 금리를 올린다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
+      ]
     },
     {
       "id": "tariff-law",
@@ -1149,13 +1154,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "JTBC는 트럼프가 미국에 공장을 안 지으면 최대 300% 관세를 매긴다고 보도했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-congress",
@@ -1326,7 +1326,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 미국 주주 집단소송 변호인단이 젠슨 황 청문회를 반겼다고 전했다.",
+      "today_note": "연합뉴스는 엔비디아 시가총액 증발에 따른 미국 주주 집단소송 변호인단이 젠슨 황 청문회를 언급했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
@@ -1485,7 +1485,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 장동혁 의원이 충남을 찾아 민생을 챙기며 국회 행사는 거리를 두었다고 전했다.",
+      "today_note": "연합뉴스는 장동혁 의원이 충남을 찾아 민생을 챙겼다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8"
@@ -1667,19 +1667,14 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "아시아경제는 원·엔 환율이 19년래 최저치를 기록했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     }
   ],
   "coverage": {
     "from": "2026-11-29T23:07:59.000Z",
     "to": "2026-12-06T20:15:00.000Z",
-    "news_count": 422,
+    "news_count": 424,
     "filing_count": 1,
     "quote_count": 23,
     "window_days": 7
@@ -1724,7 +1719,7 @@
       "complete": true
     }
   ],
-  "accepted_topics": 9,
+  "accepted_topics": 8,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
