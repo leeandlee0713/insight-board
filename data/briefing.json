@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612062023",
- "generated_at": "2026-12-06T20:23:42.020Z",
+ "briefing_id": "brf-202612062028",
+ "generated_at": "2026-12-06T20:28:52.698Z",
  "mode": "rule",
- "item_count": 182,
+ "item_count": 183,
  "market_snapshot": [
   {
    "symbol": "^KS11",
@@ -164,20 +164,20 @@
    "sentiment": "negative",
    "sources": [
     {
+     "id": "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
+     "title": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNm1PYVgwbnpJZ0NkcDFOVjd3TGhXMzROSDhtRTRWblBsUU9jVE1mYUdRWDc3dzJGeFVLeUx0R3l0Ri1NVTZDbDRDdVJheWNUV3pZR1p2cHp6V0Z6?oc=5",
+     "source": "뉴스핌",
+     "domain": "거시",
+     "published": 1796588100000
+    },
+    {
      "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
      "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
      "source": "연합뉴스TV",
      "domain": "거시",
      "published": 1796575440000
-    },
-    {
-     "id": "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
-     "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWHlubE9VRHVDU3MtdWNwMVVmVWtJNmlJeVM1MDQ2ZXBvZTFBNGNJNm1RdnFxcFRlTFc5djJBU2ZoN0lBeS02WUwxMWpPVWxGbUE?oc=5",
-     "source": "매일경제",
-     "domain": "거시",
-     "published": 1796575123000
     }
    ],
    "analysis_kind": "rule"
@@ -277,28 +277,43 @@
  "policy_issues": [],
  "clustered_signals": [
   {
-   "id": "cluster-18jefdw",
+   "id": "cluster-1q2qllk",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+   "title": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
    "representative": {
-    "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
-    "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
-    "source": "연합뉴스TV",
+    "id": "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
+    "title": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNm1PYVgwbnpJZ0NkcDFOVjd3TGhXMzROSDhtRTRWblBsUU9jVE1mYUdRWDc3dzJGeFVLeUx0R3l0Ri1NVTZDbDRDdVJheWNUV3pZR1p2cHp6V0Z6?oc=5",
+    "source": "뉴스핌",
     "domain": "거시",
-    "published": 1796575440000,
+    "published": 1796588100000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796575755360,
+    "firstSeen": 1796588932698,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
+     "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
+     "source": "연합뉴스TV",
+     "domain": "거시",
+     "published": 1796575440000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796575755360,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
      "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
@@ -541,6 +556,7 @@
     }
    ],
    "item_ids": [
+    "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
     "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
     "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
     "b57b2739ea3b0f05c017dbf99498010154c5a966d562d7e6efd80cb692285629",
@@ -9253,6 +9269,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-c2t9ww",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "정부, '정년연장 추진단' 출범…65세 연장 후속과제 본격 논의",
+   "representative": {
+    "id": "6eb5cc56201e2b098ef5d1fc9b879be59284c8ebb3f9b1e21f0c2a0ad6fd561a",
+    "title": "정부, '정년연장 추진단' 출범…65세 연장 후속과제 본격 논의",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdldkek1xR2ZpMTVUSjVkUklJZEJseFZ0eVZoa1FaWFk1dFBfTy1pRHZYRGJtUWkweUZOSkpON1pEZFN6djZXQXpySlFGdy1MVUdzZVpScWJsUklHZlBGcnlKTWxZdTBZVW5aS2pNQ2Y4XzBmRXNJbDJ0dVFtU1V4Yw?oc=5",
+    "source": "이데일리",
+    "domain": "정치·정책",
+    "published": 1796194025000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796588932698,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "6eb5cc56201e2b098ef5d1fc9b879be59284c8ebb3f9b1e21f0c2a0ad6fd561a"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1mm6lc6",
    "domain": "정치·정책",
    "domains": [
@@ -9959,6 +10003,34 @@
    "related": [],
    "item_ids": [
     "20302f5bfefc186eafd3560c435a0bb49a352f3409bb5cc050ed867f274d7adb"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1yl1lcl",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "수출 1조달러 넘어 더 간다? 기업 82% “내년 수출 증가”...수익성은 ‘글쎄’",
+   "representative": {
+    "id": "bc0bd08c1fc6e21c2bea1ec8f8a82e880cd5acf3a2a3e9b5ff22e2c89947e398",
+    "title": "수출 1조달러 넘어 더 간다? 기업 82% “내년 수출 증가”...수익성은 ‘글쎄’",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmUzWE55VFFsX2ZrVUUwdll4Q2pmVlU5dDZFdUlXMnVVNFNTZGswaTVqNG4yUzhLQ18yN1JMcE1aX2YyaVNqLWl0UzNRby12ZHJIM2tiMVpfVzE0TjlER25kOGFZRklpOXJ1R1Z4dlRybGRwM1VwRkxJMUFlY0JRSGtkZWdhQlVHUExsSENWdw?oc=5",
+    "source": "조선일보",
+    "domain": "정치·정책",
+    "published": 1796086438000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796588932698,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "bc0bd08c1fc6e21c2bea1ec8f8a82e880cd5acf3a2a3e9b5ff22e2c89947e398"
    ],
    "method": "title_similarity"
   },
