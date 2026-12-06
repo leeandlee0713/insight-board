@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612062051",
- "generated_at": "2026-12-06T20:51:00.383Z",
+ "briefing_id": "brf-202612062150",
+ "generated_at": "2026-12-06T21:50:12.772Z",
  "mode": "rule",
- "item_count": 182,
+ "item_count": 180,
  "market_snapshot": [
   {
    "symbol": "^KS11",
@@ -164,20 +164,20 @@
    "sentiment": "negative",
    "sources": [
     {
+     "id": "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7",
+     "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5",
+     "source": "한국경제",
+     "domain": "거시",
+     "published": 1796592853000
+    },
+    {
      "id": "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
      "title": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNm1PYVgwbnpJZ0NkcDFOVjd3TGhXMzROSDhtRTRWblBsUU9jVE1mYUdRWDc3dzJGeFVLeUx0R3l0Ri1NVTZDbDRDdVJheWNUV3pZR1p2cHp6V0Z6?oc=5",
      "source": "뉴스핌",
      "domain": "거시",
      "published": 1796588100000
-    },
-    {
-     "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
-     "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UFU1WF80NFkyb3JvU1hZcnlQd2RXV3F5Um03MjM0akhLc2ZJZ1Rwd0lCTWszLWsyWGZSX3hDOE1Ba25VT0tjd2pfbXRqNHRwa3pDTWd1M0pwNk5wNy1RcnpKUi1aVjA?oc=5",
-     "source": "연합뉴스TV",
-     "domain": "거시",
-     "published": 1796575440000
     }
    ],
    "analysis_kind": "rule"
@@ -277,28 +277,43 @@
  "policy_issues": [],
  "clustered_signals": [
   {
-   "id": "cluster-1q2qllk",
+   "id": "cluster-drohww",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
+   "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
    "representative": {
-    "id": "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
-    "title": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNm1PYVgwbnpJZ0NkcDFOVjd3TGhXMzROSDhtRTRWblBsUU9jVE1mYUdRWDc3dzJGeFVLeUx0R3l0Ri1NVTZDbDRDdVJheWNUV3pZR1p2cHp6V0Z6?oc=5",
-    "source": "뉴스핌",
+    "id": "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7",
+    "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SS3pqZnh3X3d6LWMxUjhKSW9oMWxJSF94SmtILXpSZ2ZQcGl6Z092aWpEVDBGR1E0YXRaSEM1VHFzeklNd3ZDYnN1UXk5eDNwT1ByMjZqN19yZw?oc=5",
+    "source": "한국경제",
     "domain": "거시",
-    "published": 1796588100000,
+    "published": 1796592853000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796588932698,
+    "firstSeen": 1796593812772,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
+     "title": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNm1PYVgwbnpJZ0NkcDFOVjd3TGhXMzROSDhtRTRWblBsUU9jVE1mYUdRWDc3dzJGeFVLeUx0R3l0Ri1NVTZDbDRDdVJheWNUV3pZR1p2cHp6V0Z6?oc=5",
+     "source": "뉴스핌",
+     "domain": "거시",
+     "published": 1796588100000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796588932698,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
      "title": "트럼프 \"미국 금리 높은 건 연준 잘못…대폭 인하해야\"",
@@ -523,39 +538,10 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
-    },
-    {
-     "id": "c747006f998920af3188b55b87756d76a6e641a73bfddd9d39b6f054ea374d49",
-     "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3S0dxckVkbkZQRnMtU0NOcklfYm1vRk1JSVJwcUNzT1dWYUkzaWxtSEVWVnJHSkFSRnAyaEJnSnd6cnlHTmNZNnd6SHdVek5NQzlHTHQ0ajA4dVHSAWBBVV95cUxQa3BFYzEwYzkxM2hReWUtRkI5ZkZHekVtLVZBN2QwTFNuMWdyN2tLdXFsdjNvSklaSlBpRUdrdDdreWR3ZUFBRnByWEw2RTN1UXk3YVdDNFV3ZlNicVl5a3k?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796418379000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796491254289,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "425df23b7778ba142493a443b9dfcd77060bbeb468fd5d90cfa1bb91cb428564",
-     "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcEVjMTBjOTEzaFF5ZS1GQjlmRkd6RW0tVkE3ZDBMU24xZ3I3a0t1cWx2M29KSVpKUGlFR2t0N2t5ZHdlQUFGcHJYTDZFM3VReTdhV0M0VXdmU2JxWXlredIBYEFVX3lxTFBrcEVjMTBjOTEzaFF5ZS1GQjlmRkd6RW0tVkE3ZDBMU24xZ3I3a0t1cWx2M29KSVpKUGlFR2t0N2t5ZHdlQUFGcHJYTDZFM3VReTdhV0M0VXdmU2JxWXlreQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796418379000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796494778282,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
     }
    ],
    "item_ids": [
+    "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7",
     "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0",
     "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644",
     "2afb98224e06d7ad0acea849e557063149430817341df863b9cb78f684b082d6",
@@ -571,9 +557,7 @@
     "4d95cb683738d588e4f46a99db39ab26d85e1e01bd7fd697b21eff6edc39922d",
     "7d6f93af02cf062ef1e54c0f35efaf8557e2c7c29b7c92c7d21b1413c9e0ee7e",
     "07655a9bcb3d7cc23a65406cce8654905d3832e08c647963251a4086adf8a02c",
-    "7d4bb9a605fbd4f16500242b00c8f01d5b5cc8a43ac857bf4b2a3670b5ed2c84",
-    "c747006f998920af3188b55b87756d76a6e641a73bfddd9d39b6f054ea374d49",
-    "425df23b7778ba142493a443b9dfcd77060bbeb468fd5d90cfa1bb91cb428564"
+    "7d4bb9a605fbd4f16500242b00c8f01d5b5cc8a43ac857bf4b2a3670b5ed2c84"
    ],
    "method": "title_similarity"
   },
@@ -2295,91 +2279,50 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-4y1u12",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "[주간증시전망] AI 수익성 우려에 급제동 걸린 코스피…FOMC 앞두고 변동성 경계",
-   "representative": {
-    "id": "7d47b00d705b6a343a8697a1569b8c18ba5a164ccb854b8112fb0ffa36f28336",
-    "title": "[주간증시전망] AI 수익성 우려에 급제동 걸린 코스피…FOMC 앞두고 변동성 경계",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YN0lJa2lpcURuNVpBdWR1TUVtUk80Z3ZUYkZoZU45MUlvLWZsMkR3WlpENDRmdXlFQnVDU3pra0xfT1BaTEp0XzhzX05LX1ViNTZFc0FaU2kxQdIBWEFVX3lxTE53ejl6UlVaU09veTZMZE1IVnQ2QnFVQ3V1VHFYb1pjbml4VW00UVJjbldaVHloNExmc0dzcS1LOXNjYi1xUm0tVWp4RHhhQmVQM3BtRjA2bkI?oc=5",
-    "source": "아주경제",
-    "domain": "기업·주가",
-    "published": 1796418000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796491254289,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "7d47b00d705b6a343a8697a1569b8c18ba5a164ccb854b8112fb0ffa36f28336"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-imvjl9",
+   "id": "cluster-1yzeytu",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+   "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
    "representative": {
-    "id": "0edbc4e33d8bb6e73db53758cdc881a5b8bffd6ec429d0dd96e9de2cbb6b4ea1",
-    "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb1Z1RFo2b2k4eDZnV0ItTmtiMXZmcXFOSl8zX2ZGYjlTT3N5dU92LUp6Q2VZZXFGanJ3ZmQ5R1JQOElZOGRfNHotcWtFR2hvVHY5b2FJaFFPUQ?oc=5",
-    "source": "한국경제",
+    "id": "c747006f998920af3188b55b87756d76a6e641a73bfddd9d39b6f054ea374d49",
+    "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3S0dxckVkbkZQRnMtU0NOcklfYm1vRk1JSVJwcUNzT1dWYUkzaWxtSEVWVnJHSkFSRnAyaEJnSnd6cnlHTmNZNnd6SHdVek5NQzlHTHQ0ajA4dVHSAWBBVV95cUxQa3BFYzEwYzkxM2hReWUtRkI5ZkZHekVtLVZBN2QwTFNuMWdyN2tLdXFsdjNvSklaSlBpRUdrdDdreWR3ZUFBRnByWEw2RTN1UXk3YVdDNFV3ZlNicVl5a3k?oc=5",
+    "source": "연합뉴스",
     "domain": "거시",
-    "published": 1796403839000,
+    "published": 1796418379000,
     "kind": "news",
     "ticker": "",
     "label": "",
     "firstSeen": 1796491254289,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "0edbc4e33d8bb6e73db53758cdc881a5b8bffd6ec429d0dd96e9de2cbb6b4ea1"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-vnxw5v",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
-   "representative": {
-    "id": "26b29f0425e2ce1b1bcdcc0b1a0c726bc26925351108673552297b72f76f06f4",
-    "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DZ095UTlfNmQxQ2dXQkloSDduYWtWUmktcFZZbEZyNG1idHUxTklxMnVVcWlEMTZIaG5wYl8yTzNyeTRlVl81NHROV3NZdVloNzF5RnlzM3Q?oc=5",
-    "source": "뉴스1",
-    "domain": "거시",
-    "published": 1796402035000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
     {
-     "id": "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912",
-     "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc0l2RkEwLVN2bGRYQUVzaC1RMWVRVzM2TFREWUdVbG93elVaa21HQXVpMWxKN2JXVU9zUXdtRFdWMTNlaVBKU3BuSHluS25aVzVGZ19VM0M5LTVFeFE?oc=5",
-     "source": "YTN",
+     "id": "425df23b7778ba142493a443b9dfcd77060bbeb468fd5d90cfa1bb91cb428564",
+     "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcEVjMTBjOTEzaFF5ZS1GQjlmRkd6RW0tVkE3ZDBMU24xZ3I3a0t1cWx2M29KSVpKUGlFR2t0N2t5ZHdlQUFGcHJYTDZFM3VReTdhV0M0VXdmU2JxWXlredIBYEFVX3lxTFBrcEVjMTBjOTEzaFF5ZS1GQjlmRkd6RW0tVkE3ZDBMU24xZ3I3a0t1cWx2M29KSVpKUGlFR2t0N2t5ZHdlQUFGcHJYTDZFM3VReTdhV0M0VXdmU2JxWXlreQ?oc=5",
+     "source": "연합뉴스",
      "domain": "거시",
-     "published": 1796398620000,
+     "published": 1796418379000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796494778282,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "26b29f0425e2ce1b1bcdcc0b1a0c726bc26925351108673552297b72f76f06f4",
+     "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DZ095UTlfNmQxQ2dXQkloSDduYWtWUmktcFZZbEZyNG1idHUxTklxMnVVcWlEMTZIaG5wYl8yTzNyeTRlVl81NHROV3NZdVloNzF5RnlzM3Q?oc=5",
+     "source": "뉴스1",
+     "domain": "거시",
+     "published": 1796402035000,
      "kind": "news",
      "ticker": "",
      "label": "",
@@ -2480,14 +2423,71 @@
     }
    ],
    "item_ids": [
+    "c747006f998920af3188b55b87756d76a6e641a73bfddd9d39b6f054ea374d49",
+    "425df23b7778ba142493a443b9dfcd77060bbeb468fd5d90cfa1bb91cb428564",
     "26b29f0425e2ce1b1bcdcc0b1a0c726bc26925351108673552297b72f76f06f4",
-    "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912",
     "c0f3521206127f0e9ff6bef596b1a5b5f99dd65f6f8f27b311c71883e478b399",
     "b05e9a96dfa3a1c9d83f0ac1da9279590086749e19ad9304d1caf06f083c0aff",
     "4c69ab3f19fedd58ac8fbd04552ff8f318528ab65195dba7dbf2a89ea7e6b0bc",
     "91dadcb2654777d5344701606fbd6dab8a9da541b343db6957a16e5f7b858c07",
     "56afe3763ae6944af8c00e52b6dac3081fe5f35d16af8a566291507e67c33210",
     "435e32dfa0b8d1c43b0b58ccd08613a813c7bb4737f635a8b85c2378554050cc"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-4y1u12",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[주간증시전망] AI 수익성 우려에 급제동 걸린 코스피…FOMC 앞두고 변동성 경계",
+   "representative": {
+    "id": "7d47b00d705b6a343a8697a1569b8c18ba5a164ccb854b8112fb0ffa36f28336",
+    "title": "[주간증시전망] AI 수익성 우려에 급제동 걸린 코스피…FOMC 앞두고 변동성 경계",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YN0lJa2lpcURuNVpBdWR1TUVtUk80Z3ZUYkZoZU45MUlvLWZsMkR3WlpENDRmdXlFQnVDU3pra0xfT1BaTEp0XzhzX05LX1ViNTZFc0FaU2kxQdIBWEFVX3lxTE53ejl6UlVaU09veTZMZE1IVnQ2QnFVQ3V1VHFYb1pjbml4VW00UVJjbldaVHloNExmc0dzcS1LOXNjYi1xUm0tVWp4RHhhQmVQM3BtRjA2bkI?oc=5",
+    "source": "아주경제",
+    "domain": "기업·주가",
+    "published": 1796418000000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796491254289,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "7d47b00d705b6a343a8697a1569b8c18ba5a164ccb854b8112fb0ffa36f28336"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-imvjl9",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+   "representative": {
+    "id": "0edbc4e33d8bb6e73db53758cdc881a5b8bffd6ec429d0dd96e9de2cbb6b4ea1",
+    "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvb1Z1RFo2b2k4eDZnV0ItTmtiMXZmcXFOSl8zX2ZGYjlTT3N5dU92LUp6Q2VZZXFGanJ3ZmQ5R1JQOElZOGRfNHotcWtFR2hvVHY5b2FJaFFPUQ?oc=5",
+    "source": "한국경제",
+    "domain": "거시",
+    "published": 1796403839000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796491254289,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "0edbc4e33d8bb6e73db53758cdc881a5b8bffd6ec429d0dd96e9de2cbb6b4ea1"
    ],
    "method": "title_similarity"
   },
@@ -2516,6 +2516,34 @@
    "related": [],
    "item_ids": [
     "334ee9b5bc6e823b2a9cdeeec6d04d6838e74d1ed410fef12c025a865fb03f8d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-15cdtgv",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
+   "representative": {
+    "id": "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912",
+    "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tc0l2RkEwLVN2bGRYQUVzaC1RMWVRVzM2TFREWUdVbG93elVaa21HQXVpMWxKN2JXVU9zUXdtRFdWMTNlaVBKU3BuSHluS25aVzVGZ19VM0M5LTVFeFE?oc=5",
+    "source": "YTN",
+    "domain": "거시",
+    "published": 1796398620000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796574653521,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "6a0509466954313c3397f7e95932c30629fccc010da0d46c5c12cf619c858912"
    ],
    "method": "title_similarity"
   },
@@ -4916,9 +4944,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "32a36c9d7f8deca6b196b5fdf01dfab5d1cecb32c5e413374c83affec4d89da1",
+     "title": "무역협회 \"내년 수출 1조4000억 달러 전망… IT 호조 계속\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oS2NQVkh3OG9jMUVwdGFfN0RndnYyamtwRmktbnlsRGxjQ3NJMmZSRzY5XzR4X25KMjNIZl9ublZVaWFPTzZ6VUw3dDNOQ1MwZDE2ZUZDNjl5M29GNmRrZUk4YkJ2ZWNqd09lLXZR0gFzQVVfeXFMTlBmLTE2LUxHaVZGemFmcTIydzNUUjZENmpqbUo2N1VwanZvZldUV3VGNVhhcmQ4R0ZHdmd3ei1LdW80LW93c1haWTVNQmpHX0N5Mm9FQ3Fjc3VUWnpoLTJ6QjkycFlVeE5KN25IT2NtYUlmRQ?oc=5",
+     "source": "한국일보",
+     "domain": "정치·정책",
+     "published": 1796532900000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796593812772,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "1fb8b2dfd637a4362c3910971a809bd87c327111b09d9c7c9222129fec12ca01"
+    "1fb8b2dfd637a4362c3910971a809bd87c327111b09d9c7c9222129fec12ca01",
+    "32a36c9d7f8deca6b196b5fdf01dfab5d1cecb32c5e413374c83affec4d89da1"
    ],
    "method": "title_similarity"
   },
@@ -8537,6 +8582,34 @@
    "related": [],
    "item_ids": [
     "362caced6fdbe61981f29b8a369cac31208ba8fe8689b18ab4e924371f70b3ac"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-11jka8",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
+   "representative": {
+    "id": "606276157dd65f8eeabba37fb595757b5124a80d3e900c22cdb8b74524d0e2d5",
+    "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUUk4Z2pQRk84NFc0MTZrRER0eVBUY3R3S3J2TlVTMlZYQ3NDWnBZUlJDb3hzdmtGMWxHVmZ2aTdXRG0xWUgtQUhpc1pfZEd6RTZsX182OU9Ucy1ubWx5UURMU09mZkxjMEE?oc=5",
+    "source": "한겨레",
+    "domain": "기업·주가",
+    "published": 1796313300000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796593812772,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "606276157dd65f8eeabba37fb595757b5124a80d3e900c22cdb8b74524d0e2d5"
    ],
    "method": "title_similarity"
   },
