@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T21:50:24.959Z",
-  "evidence_signature": "1cmq736",
-  "mode": "gemini",
+  "generated_at": "2026-12-06T22:48:36.349Z",
+  "evidence_signature": "10l04rs",
+  "mode": "mixed",
   "topics": [
     {
       "id": "ai-payback",
@@ -174,10 +174,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "파이낸셜뉴스는 오픈AI의 연 환산 매출이 내부 목표보다 낮다고 전했다.",
+      "today_note": "연합뉴스는 오픈AI발 악재에 코스피 향배가 흔들린다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4b36bf1213be8ca9a7658fc376435c06ca065dabf4f815fcae1b644d48111d39"
+        "da835b8ad616d9a2736b684badfbc15eb801ddd4a939dee4639d6142ef3e3325"
       ]
     },
     {
@@ -351,10 +351,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 엔비디아가 3분기 보고서 제출을 연기했다고 전했다.",
+      "today_note": "조선일보는 엔비디아가 20년 만에 분기보고서 제출을 연기했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87"
+        "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d"
       ]
     },
     {
@@ -400,14 +400,14 @@
       ],
       "facts": [
         {
+          "text": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\"",
+          "type": "보도 제목",
+          "source_id": "c6d6d42c6732a79ad76bdaeb27ccd2bda9a2db8e2446488aeebb3d2c650c2707"
+        },
+        {
           "text": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
           "type": "보도 제목",
           "source_id": "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7"
-        },
-        {
-          "text": "트럼프 \"연준, 기준금리 대폭 인하해야…시간이 없다\"",
-          "type": "보도 제목",
-          "source_id": "00a0ae75cde006cf7fde06dd3ddf4fa5b6ad4bc48633c79dd48917dfc22373d0"
         },
         {
           "text": "미 국채 10년 5.022 % · 전일 대비 -5.40bp",
@@ -421,6 +421,21 @@
         }
       ],
       "sources": [
+        {
+          "id": "c6d6d42c6732a79ad76bdaeb27ccd2bda9a2db8e2446488aeebb3d2c650c2707",
+          "title": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\"",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa1Mwc1NVVEFXTXpRVnFSLV91RWhKakJyUldiMGFDcHpWWS1vUklXaG1NUjV0REhkVzZVQmlWVG1mT1dNSVNZQXc2Y2JwcDZaNDJmLQ?oc=5",
+          "source": "JTBC",
+          "domain": "거시",
+          "published": 1796594520000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796597315408,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7",
           "title": "트럼프 \"금리 대폭 내려야\"…인상 전망 속 연준 압박",
@@ -482,21 +497,6 @@
           "form": ""
         },
         {
-          "id": "b57b2739ea3b0f05c017dbf99498010154c5a966d562d7e6efd80cb692285629",
-          "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XMnotQTFGM1k1QldwMVlsQXRRQWNNUDNOU3FGT1RUWE9rY1BzRlVVTlJNRmV6WlFZUU1BRUFsdHNGWG9HS3UzTDVXOGNsdWR5RHAtRldhQVlLNGfSAWBBVV95cUxNWG1DclF0ZlRUZ0hmSmdRb3dRN1lONFItdWhKNTktMXp1VkxLaDIxYWJVRWZiSU93aW5IMnZPcTNFNUhDR3RzcFctdHF0bUdBYWZ3ak9scHJqLUF2eUZtU3A?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1796575123000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796579274000,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^TNX",
           "title": "미 국채 10년 5.022 % · 전일 대비 -5.40bp",
           "url": "https://finance.yahoo.com/quote/%5ETNX/",
@@ -525,7 +525,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 트럼프가 금리를 대폭 내려야 한다며 인상 전망 속 연준을 압박했다고 전했다.",
+      "today_note": "한국경제는 트럼프가 금리를 대폭 내려야 한다며 인상 전망 속 연준을 압박했다고 전했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "6dafd131902e0b8f51e40c3aa785fa109b66e15480c3121c0033d82d9e8553a7"
@@ -584,7 +584,7 @@
           "source_id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400"
         },
         {
-          "text": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "text": "원/달러 1,316.59 원 · 전일 대비 0.02%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
@@ -672,10 +672,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "title": "원/달러 1,316.59 원 · 전일 대비 0.02%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796592371000,
+          "published": 1796597054000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -699,7 +699,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "비즈워치는 미 연준 빅스텝에 한은 긴축 시계가 빨라질지 보도했다.",
+      "today_note": "비즈워치는 미 연준 빅스텝 가능성에 한은 긴축 시계가 빨라질지 살펴봤다고 전했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "52190d5b2b4fa38005e9eba7a7f0b9db65da8ea2ccfd6e55440291e3bc4e5d26"
@@ -875,7 +875,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울신문은 SK하이닉스가 日·대만 AI 동맹과 美선 낸드 생산 다각화 승부수를 띄웠다고 전했다.",
+      "today_note": "서울신문은 SK하이닉스가 日·대만 AI 동맹을 맺고 美선 낸드 생산 다각화에 나선다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
@@ -981,13 +981,8 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "이데일리는 유가가 19% 빠져도 금리를 올린다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "tariff-law",
@@ -1046,7 +1041,7 @@
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "text": "원/달러 1,316.59 원 · 전일 대비 0.02%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1138,10 +1133,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "title": "원/달러 1,316.59 원 · 전일 대비 0.02%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796592371000,
+          "published": 1796597054000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1156,7 +1151,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "JTBC는 트럼프 입에서 또 나온 한국…이번엔 300% 관세 압박이라고 전했다.",
+      "today_note": "JTBC는 트럼프 입에서 또 나온 한국…이번엔 300% 관세 압박라고 전했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b"
@@ -1221,7 +1216,7 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러지수 104.945 pt · 전일 대비 -0.09%",
+          "text": "달러지수 104.945 pt · 전일 대비 0.04%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
@@ -1313,10 +1308,10 @@
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러지수 104.945 pt · 전일 대비 -0.09%",
+          "title": "달러지수 104.945 pt · 전일 대비 0.04%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796421599000,
+          "published": 1796594661000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1331,7 +1326,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 젠슨 황 청문회는 노다지…美 주주 집단소송 변호인단 쾌재라고 전했다.",
+      "today_note": "연합뉴스는 젠슨 황 청문회는 노다지…美 주주 집단소송 변호인단 쾌재라고 전했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
@@ -1555,7 +1550,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "text": "원/달러 1,316.59 원 · 전일 대비 0.02%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1647,10 +1642,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.08 원 · 전일 대비 0.13%",
+          "title": "원/달러 1,316.59 원 · 전일 대비 0.02%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796592371000,
+          "published": 1796597054000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1674,7 +1669,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "아시아경우는 19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]라고 전했다.",
+      "today_note": "아시아경제는 19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
@@ -1683,8 +1678,8 @@
   ],
   "coverage": {
     "from": "2026-11-29T23:07:59.000Z",
-    "to": "2026-12-06T21:34:13.000Z",
-    "news_count": 427,
+    "to": "2026-12-06T22:02:00.000Z",
+    "news_count": 432,
     "filing_count": 1,
     "quote_count": 23,
     "window_days": 7
@@ -1698,7 +1693,7 @@
         "^VIX",
         "DX-Y.NYB"
       ],
-      "observed": false,
+      "observed": true,
       "plain": "주식이 내리고 달러와 변동성이 오르면 투자자가 위험을 줄이는지 살펴볼 이유가 생긴다. 서로 다른 거래 시점의 수치일 수 있다.",
       "action": "같은 시간대의 움직임인지 먼저 확인하고, 감당할 손실과 빚을 이용한 투자 규모를 다시 점검한다.",
       "complete": true
@@ -1729,7 +1724,7 @@
       "complete": true
     }
   ],
-  "accepted_topics": 10,
+  "accepted_topics": 9,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
