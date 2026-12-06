@@ -1,0 +1,601 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-07",
+  "glossary": [
+    {
+      "id": "equities",
+      "term": "주가지수",
+      "definition": "여러 회사의 주가를 한 숫자로 모아 시장 흐름을 보는 도구입니다.",
+      "example": "학급 평균처럼, 평균이 올라도 모든 학생의 점수가 오른 것은 아닙니다.",
+      "watch": "일부 큰 기업이 전체 지수를 움직일 수 있습니다.",
+      "symbols": [
+        "^KS11",
+        "^KQ11",
+        "^GSPC",
+        "^IXIC",
+        "^DJI"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics"
+        }
+      ]
+    },
+    {
+      "id": "rates",
+      "term": "금리",
+      "definition": "돈을 빌리는 대가입니다. 국채 수익률은 정부 채권을 시장 가격으로 샀을 때 기대하는 수익률입니다.",
+      "example": "같은 이자를 주는 기존 채권은 시장 금리가 오르면 상대적으로 덜 매력적일 수 있습니다.",
+      "watch": "국채 수익률과 중앙은행 기준금리는 다른 숫자입니다.",
+      "symbols": [
+        "^TNX",
+        "^IRX",
+        "^FVX",
+        "^TYX"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.federalreserve.gov/monetarypolicy.htm"
+        }
+      ]
+    },
+    {
+      "id": "bp",
+      "term": "bp",
+      "definition": "금리 차이를 표시하는 단위입니다. 100bp는 1%포인트입니다.",
+      "example": "금리가 4%에서 4.1%가 되면 10bp 상승입니다.",
+      "watch": "금리 변화율 2.5%와 금리 차이 0.1%포인트를 혼동하지 않습니다.",
+      "symbols": [],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics"
+        }
+      ]
+    },
+    {
+      "id": "fx",
+      "term": "환율",
+      "definition": "서로 다른 나라 돈을 바꾸는 가격입니다. 원/달러는 1달러를 사는 데 필요한 원화입니다.",
+      "example": "원/달러 숫자가 커지면 같은 달러를 사기 위해 더 많은 원화가 필요합니다.",
+      "watch": "수출 대금과 수입 비용, 달러 빚을 함께 봅니다.",
+      "symbols": [
+        "KRW=X"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.bok.or.kr/portal/main/main.do"
+        }
+      ]
+    },
+    {
+      "id": "dollar",
+      "term": "달러지수",
+      "definition": "여러 통화와 비교한 미국 달러의 상대적인 강도를 나타냅니다.",
+      "example": "원/달러가 움직여도 달러지수는 다르게 움직일 수 있습니다.",
+      "watch": "원화가 직접 포함된 지수가 아니며 통화별 비중도 다릅니다.",
+      "symbols": [
+        "DX-Y.NYB"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.ice.com/futures-us/us-dollar-index"
+        }
+      ]
+    },
+    {
+      "id": "vix",
+      "term": "VIX",
+      "definition": "S&P 500 옵션 가격에 담긴 앞으로 약 한 달의 예상 변동성을 읽는 지표입니다.",
+      "example": "높은 숫자는 큰 흔들림을 예상한다는 뜻이지 내일 반드시 하락한다는 뜻은 아닙니다.",
+      "watch": "방향 예측 지표로 단정하지 않습니다.",
+      "symbols": [
+        "^VIX"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.cboe.com/tradable_products/vix/"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "term": "WTI",
+      "definition": "미국산 원유의 대표 가격 기준입니다. 이 화면은 선물 시세를 사용합니다.",
+      "example": "유가 상승은 운송비에 부담을 줄 수 있지만 실제 가격 전가에는 시간이 걸립니다.",
+      "watch": "선물 계약 교체와 공급·수요 요인을 구분합니다.",
+      "symbols": [
+        "CL=F"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.html"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "term": "금",
+      "definition": "산업·장신구·투자에 쓰이는 귀금속입니다. 이 화면은 금 선물 가격입니다.",
+      "example": "이자를 주지 않기 때문에 다른 자산의 금리가 매력에 영향을 줄 수 있습니다.",
+      "watch": "항상 주식과 반대로 움직이는 것은 아닙니다.",
+      "symbols": [
+        "GC=F"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.cmegroup.com/markets/metals/precious/gold.html"
+        }
+      ]
+    },
+    {
+      "id": "copper",
+      "term": "구리",
+      "definition": "전선과 건설·기계에 많이 쓰이는 금속입니다.",
+      "example": "공장 주문이 줄면 구리 수요도 약해질 수 있습니다.",
+      "watch": "수요 외에 광산 공급과 재고 변화도 가격에 영향을 줍니다.",
+      "symbols": [
+        "HG=F"
+      ],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.cmegroup.com/markets/metals/base/copper.html"
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "term": "관세",
+      "definition": "수입품에 붙는 세금입니다.",
+      "example": "수입 회사가 낸 세금이 판매 가격에 반영되면 소비자도 일부 부담할 수 있습니다.",
+      "watch": "발언·법안·시행을 구분하고 품목과 예외를 확인합니다.",
+      "symbols": [],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.wto.org/english/tratop_e/tariffs_e/tariffs_e.htm"
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "term": "정책 단계",
+      "definition": "말로 제안한 일과 법으로 통과해 실제 시행하는 일은 다릅니다.",
+      "example": "세금 지원을 검토한다는 발표만으로 기업에 돈이 지급되지는 않습니다.",
+      "watch": "법령 원문, 예산, 시행일과 적용 대상을 확인합니다.",
+      "symbols": [],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://likms.assembly.go.kr/bill/main.do"
+        }
+      ]
+    },
+    {
+      "id": "catalysts",
+      "term": "주요 일정",
+      "definition": "새 정보가 나와 기존 생각을 점검하게 되는 날짜입니다.",
+      "example": "물가 발표는 시장 예상과 실제 결과의 차이가 중요합니다.",
+      "watch": "일정은 공식 기관에서 확인하고 나라별 시간대를 구분합니다.",
+      "symbols": [],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "drawdown",
+      "term": "52주 고점 대비",
+      "definition": "최근 가격이 지난 1년 중 가장 높았던 가격에서 얼마나 내려왔는지 나타냅니다.",
+      "example": "고점에서 20% 내려왔다고 회사가 반드시 싼 것은 아닙니다.",
+      "watch": "이익 전망과 주식 분할 등 가격 조정 기준도 확인합니다.",
+      "symbols": [],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics"
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "term": "시장 국면",
+      "definition": "여러 시장 신호를 묶어 현재의 분위기를 요약한 말입니다.",
+      "example": "주식은 약하고 달러는 강해도 모든 자산이 같은 이유로 움직이지 않을 수 있습니다.",
+      "watch": "국면 이름은 결론이 아닌 질문의 출발점입니다.",
+      "symbols": [],
+      "sources": [
+        {
+          "label": "배경 자료",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-0",
+      "term": "팹리스",
+      "definition": "제조 공장을 직접 운영하지 않고 칩 설계에 집중하는 사업 모델.",
+      "example": "제품 경쟁력·설계 채택·파운드리 공급능력을 함께 봅니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-1",
+      "term": "파운드리 · IDM",
+      "definition": "파운드리는 외부 고객의 설계를 위탁생산하고, IDM은 자체 칩 설계와 제조를 함께 수행합니다.",
+      "example": "한 기업이 여러 사업 모델을 병행할 수 있습니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-2",
+      "term": "IP · EDA",
+      "definition": "IP는 재사용 가능한 설계 자산, EDA는 설계·배치·검증을 자동화하는 소프트웨어입니다.",
+      "example": "IP 로열티와 EDA 라이선스 매출은 수익 인식 구조가 다릅니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-3",
+      "term": "EUV",
+      "definition": "극자외선을 이용해 미세 회로 패턴을 만드는 노광 기술.",
+      "example": "장비 출하만으로 고객의 양산 수율을 판단할 수 없습니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-4",
+      "term": "공정 노드 (nm)",
+      "definition": "제조 세대를 구분하는 공정 명칭.",
+      "example": "서로 다른 회사의 같은 숫자가 동일한 물리 길이·성능을 뜻하지 않습니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-5",
+      "term": "수율",
+      "definition": "투입한 칩 가운데 요구 성능과 품질 기준을 충족한 비율.",
+      "example": "공정·제품·측정 기준이 달라 회사 간 단순 비교에 주의합니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-6",
+      "term": "HBM",
+      "definition": "여러 DRAM 다이를 적층해 넓은 대역폭을 제공하는 메모리.",
+      "example": "DRAM 공정뿐 아니라 적층·접합·패키징 능력과 고객 인증을 봅니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-7",
+      "term": "첨단 패키징 · 칩렛",
+      "definition": "여러 칩이나 메모리를 가깝게 연결해 시스템 성능을 높이는 통합 방식.",
+      "example": "전공정 축소를 대체하는 단일 기술이 아니라 보완하는 여러 방식의 집합입니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-8",
+      "term": "OSAT",
+      "definition": "다른 반도체 기업을 위해 패키징과 테스트를 제공하는 외주 사업.",
+      "example": "파운드리와 IDM도 일부 첨단 패키징을 자체 수행합니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-9",
+      "term": "설비투자 (CAPEX) · 가동률",
+      "definition": "CAPEX는 미래 생산능력에 대한 지출, 가동률은 현재 설비를 사용하는 정도.",
+      "example": "투자 발표와 실제 생산·매출 사이에는 긴 시차가 생길 수 있습니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-10",
+      "term": "ASP · 메모리 사이클",
+      "definition": "ASP는 평균판매가격. 수요·재고·공급 증감에 따라 메모리 가격과 이익이 순환합니다.",
+      "example": "제품 구성 변화도 ASP에 영향을 주므로 단가 상승을 수요 증가로만 해석하지 않습니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "semiconductors-11",
+      "term": "52주 고점 대비 낙폭",
+      "definition": "(최근 가격 ÷ 52주 고가 − 1) × 100으로 계산한 가격 거리.",
+      "example": "밸류에이션이나 저평가 판단 지표가 아니며, 가격·고가의 조정 기준도 확인해야 합니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "TSMC 사업·기술 소개",
+          "url": "https://www.tsmc.com/english/aboutTSMC"
+        },
+        {
+          "label": "ASML 노광 기술",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "label": "SEMI 산업 자료",
+          "url": "https://www.semi.org/"
+        }
+      ]
+    },
+    {
+      "id": "ai-infrastructure-0",
+      "term": "학습과 추론",
+      "definition": "학습은 규칙을 배우는 과정, 추론은 배운 모델로 답을 만드는 과정입니다.",
+      "example": "사용량이 늘수록 답 한 번당 비용도 중요합니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "IEA · AI와 전력망",
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "ai-infrastructure-1",
+      "term": "설비투자",
+      "definition": "미래에 쓸 건물·컴퓨터·장비를 마련하는 돈입니다.",
+      "example": "투자액, 실제 사용률, 매출 증가를 따로 봅니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "IEA · AI와 전력망",
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "ai-infrastructure-2",
+      "term": "병목",
+      "definition": "다른 부분이 빨라도 전체 속도를 늦추는 좁은 구간입니다.",
+      "example": "칩뿐 아니라 전기 연결, 냉각, 네트워크도 병목이 됩니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "IEA · AI와 전력망",
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "climate-tech-0",
+      "term": "ESS",
+      "definition": "전기를 저장하는 장치입니다. 큰 충전식 배터리를 떠올리면 됩니다.",
+      "example": "전기 가격 차이, 수명, 안전 비용을 함께 봅니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "IEA · 에너지와 AI",
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        }
+      ]
+    },
+    {
+      "id": "climate-tech-1",
+      "term": "전력망 연결",
+      "definition": "발전소나 데이터센터를 전선과 변전소에 연결하는 일입니다.",
+      "example": "장비 주문과 연결 허가가 끝나는 시점은 다릅니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "IEA · 에너지와 AI",
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        }
+      ]
+    },
+    {
+      "id": "climate-tech-2",
+      "term": "기후테크",
+      "definition": "온실가스를 줄이거나 기후 변화에 대응하는 기술·사업입니다.",
+      "example": "탄소 감축 효과와 회사의 수익성을 각각 검토합니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "IEA · 에너지와 AI",
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        }
+      ]
+    },
+    {
+      "id": "finance-0",
+      "term": "순이자마진",
+      "definition": "은행이 빌려준 돈에서 받는 이자와 조달 비용의 차이를 자산 규모에 견준 비율입니다.",
+      "example": "금리가 오르더라도 예금 이자가 더 빨리 오르면 마진은 줄 수 있습니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "BIS · 금융 시스템과 토큰화",
+          "url": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+        }
+      ]
+    },
+    {
+      "id": "finance-1",
+      "term": "대손충당금",
+      "definition": "빌려준 돈을 못 받을 가능성에 대비해 비용으로 잡는 금액입니다.",
+      "example": "대출 성장과 함께 부실·충당금도 확인합니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "BIS · 금융 시스템과 토큰화",
+          "url": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+        }
+      ]
+    },
+    {
+      "id": "finance-2",
+      "term": "토큰화",
+      "definition": "자산의 권리를 디지털 장부에서 다루도록 표시하는 방식입니다.",
+      "example": "기술 이름보다 권리, 상환 방법, 책임 주체를 확인합니다.",
+      "watch": "기업별 사업과 발표 시점을 함께 확인하세요.",
+      "sources": [
+        {
+          "label": "BIS · 금융 시스템과 토큰화",
+          "url": "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+        }
+      ]
+    }
+  ],
+  "report_questions": [
+    "무엇이 실제로 바뀌었나? 발언과 시행을 구분한다.",
+    "누가 비용을 내고 누가 혜택을 받나?",
+    "국내 산업·가계·지역 예산에 어떤 경로로 닿나?",
+    "반대 근거와 실행 제약은 무엇인가?",
+    "다음 확인 날짜와 담당 기관은 어디인가?"
+  ]
+}

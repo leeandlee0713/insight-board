@@ -1,0 +1,33 @@
+name: Verify Gemini briefing desk
+on:
+  push:
+    branches: [codex/role-based-briefing]
+    paths:
+      [
+        scripts/build-desk.mjs,
+        assets/briefing-room.mjs,
+        data/editorial.json,
+        .github/workflows/desk-preview.yml,
+      ]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: desk-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build-desk.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-desk
+          path: data/desk.json

@@ -41,10 +41,11 @@ for (const category of wiki.categories) {
     assert.equal(c.strengths.length, 2);
     assert.equal(c.risks.length, 2);
     assert.ok(c.sources.length && c.sources.every((s) => safeURL(s.url)));
-    assert.ok(
-      safeURL(c.market_cap.url) &&
-        /^\d{4}-\d{2}-\d{2}$/.test(c.market_cap.as_of),
-    );
+    if (c.market_cap)
+      assert.ok(
+        safeURL(c.market_cap.url) &&
+          /^\d{4}-\d{2}-\d{2}$/.test(c.market_cap.as_of),
+      );
   }
 }
 for (const event of events.events) {
@@ -53,4 +54,42 @@ for (const event of events.events) {
 }
 console.log(
   `Data contract valid: briefing v2 fallback, ${wiki.categories.length} wiki categories, ${wiki.categories.flatMap((c) => c.companies || []).length} companies, ${events.events.length} sourced events.`,
+);
+const [editorial, desk, learning] = await Promise.all(
+  ["data/editorial.json", "data/desk.json", "data/learning.json"].map(read),
+);
+assert.equal(editorial.topics.length, 10);
+assert.equal(new Set(editorial.topics.map((t) => t.id)).size, 10);
+assert.equal(desk.schema_version, 1);
+assert.equal(desk.topics.length, 10);
+for (const topic of desk.topics) {
+  assert.ok(topic.sources.length && topic.sources.every((s) => safeURL(s.url)));
+  const refs = new Set(topic.sources.map((s) => s.id));
+  assert.ok(topic.facts.every((f) => refs.has(f.source_id)));
+  assert.ok(
+    topic.think_about.length >= 2 &&
+      topic.judgment &&
+      topic.action &&
+      topic.change_mind,
+  );
+  if (topic.analysis_kind === "gemini")
+    assert.ok(
+      topic.analysis_source_ids.length &&
+        topic.analysis_source_ids.every((id) => refs.has(id)),
+    );
+}
+assert.equal(
+  new Set(learning.glossary.map((g) => g.id)).size,
+  learning.glossary.length,
+);
+assert.ok(
+  learning.glossary.every(
+    (g) =>
+      g.definition &&
+      g.sources.length &&
+      g.sources.every((s) => safeURL(s.url)),
+  ),
+);
+console.log(
+  `Desk contract valid: ${desk.topics.length} topics, ${learning.glossary.length} explanations.`,
 );

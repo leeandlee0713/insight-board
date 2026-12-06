@@ -81,7 +81,8 @@ try {
             .evaluate((e) => e.getBoundingClientRect().bottom < innerHeight),
         );
       }
-      if (tab === "stocks")
+      if (tab === "stocks") {
+        await p.locator(".watchlist-drawer > summary").click();
         assert.equal(
           await p
             .locator(".heat-tile b")
@@ -94,6 +95,7 @@ try {
             ),
           true,
         );
+      }
       assert.equal(
         await p.locator("[role=tabpanel].view-panel:visible").count(),
         1,
@@ -136,6 +138,7 @@ try {
   await p.waitForURL("**/#current");
   checks++;
   await p.locator("#tab-stocks").click();
+  await p.locator(".watchlist-drawer > summary").click();
   await p.locator(".heat-tile[data-symbol=NVDA]").click();
   await p.waitForSelector("#stock-detail");
   assert.ok(
@@ -178,7 +181,7 @@ try {
   await p.waitForSelector(".term-grid");
   assert.equal(
     await p.locator("[data-wiki-category=ai-infrastructure]").count(),
-    0,
+    1,
   );
   checks++;
   await p.emulateMedia({ reducedMotion: "reduce" });
@@ -355,6 +358,7 @@ try {
   );
   checks++;
   await q.locator("#tab-stocks").click();
+  await q.locator(".watchlist-drawer > summary").click();
   await q.waitForSelector(".heatmap");
   assert.ok(
     (await q.locator("[data-row-symbol=NVDA]").innerText()).includes("-20.00%"),
@@ -450,6 +454,7 @@ try {
   assert.equal(await quality.locator("[data-more-news]").count(), 0);
   checks++;
   await quality.locator("#tab-stocks").click();
+  await quality.locator(".watchlist-drawer > summary").click();
   await quality.waitForSelector(".stock-table");
   assert.equal(await quality.locator(".stock-table th").count(), 5);
   assert.equal(
@@ -481,69 +486,92 @@ try {
   );
   checks++;
   await quality.locator("#tab-wiki").click();
-  await quality.waitForFunction(
-    () => document.querySelector("[data-supply-image]")?.naturalWidth > 0,
-  );
-  assert.equal(await quality.locator("[data-wiki-category]").count(), 1);
-  assert.ok((await quality.locator(".company-change").count()) > 0);
-  await quality.locator("[data-open-lightbox]").click();
-  await quality.locator("[data-zoom=in]").click();
-  assert.equal(await quality.locator("#zoom-value").textContent(), "150%");
+  await quality.waitForSelector(".conventional-flow");
+  assert.equal(await quality.locator("[data-wiki-category]").count(), 4);
   assert.equal(
     await quality
-      .locator(".lightbox-viewport")
-      .evaluate((e) => e.scrollWidth > e.clientWidth),
-    true,
+      .locator(".supply-figure,img[data-supply-image],#supply-lightbox")
+      .count(),
+    0,
   );
-  await quality.locator("[data-zoom=fit]").click();
-  const box = await quality.locator(".lightbox-viewport").boundingBox();
-  const session = await quality.context().newCDPSession(quality);
-  const y = box.y + 100;
-  await session.send("Input.dispatchTouchEvent", {
-    type: "touchStart",
-    touchPoints: [
-      { x: 140, y, id: 1 },
-      { x: 240, y, id: 2 },
-    ],
-  });
-  await session.send("Input.dispatchTouchEvent", {
-    type: "touchMove",
-    touchPoints: [
-      { x: 90, y, id: 1 },
-      { x: 290, y, id: 2 },
-    ],
-  });
-  await session.send("Input.dispatchTouchEvent", {
-    type: "touchEnd",
-    touchPoints: [],
-  });
-  assert.ok(parseInt(await quality.locator("#zoom-value").textContent()) > 150);
-  await quality
-    .locator(".lightbox-viewport")
-    .evaluate((e) => (e.scrollLeft = 100));
-  assert.ok(
-    (await quality
-      .locator(".lightbox-viewport")
-      .evaluate((e) => e.scrollLeft)) > 0,
+  assert.ok((await quality.locator(".company-change").count()) > 0);
+  await quality.locator('[data-explain="stage:semiconductors:design"]').click();
+  await quality.waitForSelector("#explanation-dialog[open]");
+  assert.match(
+    await quality.locator("#explanation-content").innerText(),
+    /설계/,
   );
   await quality.keyboard.press("Escape");
-  assert.equal(await quality.locator("#supply-lightbox").isVisible(), false);
   assert.equal(
     await quality
-      .locator("[data-open-lightbox]")
+      .locator('[data-explain="stage:semiconductors:design"]')
       .evaluate((e) => e === document.activeElement),
     true,
   );
   checks++;
-  await quality.route("**/assets/semiconductor-supply-chain.png", (r) =>
-    r.fulfill({ status: 404, body: "" }),
-  );
+  for (const category of ["ai-infrastructure", "climate-tech", "finance"]) {
+    await quality.locator(`[data-wiki-category="${category}"]`).click();
+    await quality.waitForSelector(
+      `#wiki-category-${category}[aria-selected=true]`,
+    );
+    await noOverflow(quality);
+    await quality.locator(".company-node").first().click();
+    assert.equal(await quality.locator("#company-popover").isVisible(), true);
+    assert.doesNotMatch(
+      await quality.locator("#company-content").innerText(),
+      /미확인|기준일 미확인/,
+    );
+    await quality.keyboard.press("Escape");
+  }
+  await quality.locator("#wiki-section-study").click();
+  await quality.locator("[data-learned]").first().check();
   await quality.reload();
-  await quality.waitForSelector(".supply-figure[hidden]", {
-    state: "attached",
-  });
-  assert.equal(await quality.locator(".supply-figure").isVisible(), false);
-  assert.ok((await quality.locator(".company-node").count()) >= 10);
+  await quality.waitForSelector(".study-room");
+  assert.equal(
+    await quality.locator("[data-learned]").first().isChecked(),
+    true,
+  );
+  await quality.locator(".lesson summary").first().click();
+  assert.ok(
+    (await quality.locator(".lesson details[open] p").innerText()).length > 10,
+  );
+  checks++;
+  await visit(quality, "#overview");
+  assert.equal(await quality.locator(".conversation-topic").count(), 10);
+  await quality.locator(".conversation-topic summary").first().click();
+  await quality
+    .locator(".conversation-topic[open] .inline-term")
+    .first()
+    .click();
+  assert.equal(await quality.locator("#explanation-dialog").isVisible(), true);
+  await quality.keyboard.press("Escape");
+  await quality.locator("[data-route-value=trader]").click();
+  await quality.waitForURL("**/*lens=trader");
+  await quality.waitForSelector("[data-route-value=trader][aria-pressed=true]");
+  assert.ok((await quality.locator(".conversation-topic").count()) < 10);
+  await quality.reload();
+  await quality.waitForSelector("[data-route-value=trader][aria-pressed=true]");
+  await quality.goBack();
+  await quality.waitForSelector("[data-route-value=all][aria-pressed=true]");
+  checks++;
+  await visit(quality, "#stocks?period=week");
+  assert.equal(
+    await quality.locator(".watchlist-drawer").getAttribute("open"),
+    null,
+  );
+  assert.equal(
+    await quality.locator('.asset-quote[data-explain^="quote:"]').count(),
+    15,
+  );
+  await quality.locator('.asset-quote[data-explain="quote:^TNX"]').click();
+  assert.match(
+    await quality.locator("#explanation-content").innerText(),
+    /국채|금리/,
+  );
+  await quality.keyboard.press("Escape");
+  await quality.locator("[data-route-value=month]").click();
+  await quality.waitForURL("**/*period=month");
+  await noOverflow(quality);
   checks++;
   await quality.close();
 

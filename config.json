@@ -3,41 +3,94 @@
     {
       "symbol": "^KS11",
       "label": "코스피",
-      "unit": "pt"
+      "unit": "pt",
+      "group": "equities"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "unit": "pt"
+      "unit": "pt",
+      "group": "equities"
     },
     {
       "symbol": "KRW=X",
       "label": "원/달러",
-      "unit": "원"
+      "unit": "원",
+      "group": "fx"
     },
     {
       "symbol": "^TNX",
       "label": "미 국채 10년",
-      "unit": "%"
+      "unit": "%",
+      "group": "rates"
     },
     {
       "symbol": "CL=F",
       "label": "WTI 유가",
-      "unit": "$"
+      "unit": "$",
+      "group": "commodities"
     }
   ],
   "extra": [
     {
       "symbol": "^KQ11",
-      "label": "코스닥"
+      "label": "코스닥",
+      "group": "equities",
+      "unit": "pt"
     },
     {
       "symbol": "^IXIC",
-      "label": "나스닥"
+      "label": "나스닥",
+      "group": "equities",
+      "unit": "pt"
     },
     {
       "symbol": "GC=F",
-      "label": "금"
+      "label": "금",
+      "group": "commodities",
+      "unit": "$ / oz"
+    },
+    {
+      "symbol": "^DJI",
+      "label": "다우",
+      "unit": "pt",
+      "group": "equities"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "label": "달러지수",
+      "unit": "pt",
+      "group": "fx"
+    },
+    {
+      "symbol": "^VIX",
+      "label": "VIX 변동성",
+      "unit": "pt",
+      "group": "risk"
+    },
+    {
+      "symbol": "^IRX",
+      "label": "미 국채 13주",
+      "unit": "%",
+      "group": "rates"
+    },
+    {
+      "symbol": "^FVX",
+      "label": "미 국채 5년",
+      "unit": "%",
+      "group": "rates"
+    },
+    {
+      "symbol": "^TYX",
+      "label": "미 국채 30년",
+      "unit": "%",
+      "group": "rates"
+    },
+    {
+      "symbol": "HG=F",
+      "label": "구리 선물",
+      "unit": "$ / lb",
+      "group": "commodities"
     }
   ],
   "watchlist": [
@@ -93,47 +146,67 @@
   "news": [
     {
       "domain": "정치·정책",
-      "q": "정부 경제정책 when:1d"
+      "q": "정부 경제정책 when:7d"
     },
     {
       "domain": "정치·정책",
-      "q": "국회 법안 기업 when:1d"
+      "q": "국회 법안 기업 when:7d"
     },
     {
       "domain": "정치·정책",
-      "q": "관세 무역 정책 when:1d"
+      "q": "관세 무역 정책 when:7d"
     },
     {
       "domain": "거시",
-      "q": "한국은행 기준금리 when:2d"
+      "q": "한국은행 기준금리 when:7d"
     },
     {
       "domain": "거시",
-      "q": "소비자물가 고용 지표 when:2d"
+      "q": "소비자물가 고용 지표 when:7d"
     },
     {
       "domain": "거시",
-      "q": "원달러 환율 when:1d"
+      "q": "원달러 환율 when:7d"
     },
     {
       "domain": "거시",
-      "q": "미국 연준 금리 when:1d"
+      "q": "미국 연준 금리 when:7d"
     },
     {
       "domain": "기업·주가",
-      "q": "코스피 마감 when:1d"
+      "q": "코스피 마감 when:7d"
     },
     {
       "domain": "기업·주가",
-      "q": "반도체 실적 when:2d"
+      "q": "반도체 실적 when:7d"
     },
     {
       "domain": "기업·주가",
-      "q": "삼성전자 OR SK하이닉스 OR 현대차 when:1d"
+      "q": "삼성전자 OR SK하이닉스 OR 현대차 when:7d"
     },
     {
       "domain": "기업·주가",
-      "q": "엔비디아 OR 애플 OR 테슬라 주가 when:1d"
+      "q": "엔비디아 OR 애플 OR 테슬라 주가 when:7d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "미국 유럽 중국 통상 지정학 정책 when:7d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "국회 예산 세법 전력 정책 when:7d"
+    },
+    {
+      "domain": "기업·주가",
+      "q": "AI 데이터센터 전력 클라우드 투자 when:7d"
+    },
+    {
+      "domain": "기업·주가",
+      "q": "기후테크 전력망 배터리 신재생 when:7d"
+    },
+    {
+      "domain": "거시",
+      "q": "은행 예금 대출 유동성 금융 when:7d"
     }
   ],
   "rss": [

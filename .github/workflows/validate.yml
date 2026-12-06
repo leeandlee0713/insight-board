@@ -11,6 +11,11 @@ on:
       - "package*.json"
       - "data/wiki.json"
       - "data/events.json"
+      - "data/editorial.json"
+      - "data/learning.json"
+      - "data/desk.json"
+      - ".agents/**"
+      - "AGENTS.md"
       - ".github/workflows/**"
   push:
     branches: [main]
@@ -24,6 +29,11 @@ on:
       - "package*.json"
       - "data/wiki.json"
       - "data/events.json"
+      - "data/editorial.json"
+      - "data/learning.json"
+      - "data/desk.json"
+      - ".agents/**"
+      - "AGENTS.md"
       - ".github/workflows/**"
 permissions:
   contents: read
