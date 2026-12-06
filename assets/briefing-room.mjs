@@ -191,7 +191,7 @@ export function deriveDesk({
   };
 }
 // 편집자가 쓴 화두 본문(plain·judgment 등)은 그대로 두고,
-// 수집 봇의 Gemini는 '오늘 새로 들어온 근거'를 1~2문장(today_note)으로만 덧붙인다.
+// 수집 봇의 Gemini는 '오늘 새로 들어온 근거'를 한 문장(today_note)으로만 덧붙인다.
 export function applyTopicAnalysis(base, response, model = "Gemini") {
   const updates = new Map(array(response?.topics).map((t) => [t?.id, t]));
   let accepted = 0;
@@ -215,7 +215,7 @@ export function applyTopicAnalysis(base, response, model = "Gemini") {
       note.match(/\d+(?:\.\d+)?\s*(?:%|원|달러|명|조|억|배|년|월|일|bp)/g) || [];
     if (numbers.some((n) => !evidence.includes(n))) return t;
     // 숫자를 한글로 풀어 써서 숫자 검증을 피한 문장은 받지 않는다.
-    if (/퍼센트|[일이삼사오육칠팔구십백천만]+\s*(?:프로|달러|배|bp)/.test(note)) return t;
+    if (/퍼센트|[일이삼사오육칠팔구십백천만]+\s*(?:프로|달러|배|bp)|(?:[일이삼사오육칠팔구]?[십백천])[일이삼사오육칠팔구]?\s*(?:년|개월|월|일|명|원|조|억|만)/.test(note)) return t;
     accepted++;
     return {
       ...t,
