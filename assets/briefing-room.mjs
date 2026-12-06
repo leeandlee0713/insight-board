@@ -214,7 +214,12 @@ export function applyTopicAnalysis(base, response, model = "Gemini") {
       .map((v) => cleanAnalysisText(v, 300))
       .filter(Boolean)
       .slice(0, 3);
-    if (!refs.length || fields.some((k) => !cleaned[k]) || think.length < 2)
+    if (
+      !refs.length ||
+      refs.length !== new Set(array(x.source_ids)).size ||
+      fields.some((k) => !cleaned[k]) ||
+      think.length < 2
+    )
       return t;
     // Facts, dates and prices remain source-rendered, never taken from generated prose.
     const evidence =
@@ -222,7 +227,7 @@ export function applyTopicAnalysis(base, response, model = "Gemini") {
       " " +
       fields.map((k) => t[k]).join(" ");
     const numbers =
-      Object.values(cleaned)
+      [...Object.values(cleaned), ...think]
         .join(" ")
         .match(/\d+(?:\.\d+)?\s*(?:%|원|달러|명|조|억|배|년|월|일)/g) || [];
     if (numbers.some((n) => !evidence.includes(n))) return t;

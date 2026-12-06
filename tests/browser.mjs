@@ -547,6 +547,7 @@ try {
   await quality.keyboard.press("Escape");
   await quality.locator("[data-route-value=trader]").click();
   await quality.waitForURL("**/*lens=trader");
+  await quality.waitForSelector("[data-route-value=trader][aria-pressed=true]");
   assert.ok((await quality.locator(".conversation-topic").count()) < 10);
   await quality.reload();
   await quality.waitForSelector("[data-route-value=trader][aria-pressed=true]");
@@ -558,8 +559,11 @@ try {
     await quality.locator(".watchlist-drawer").getAttribute("open"),
     null,
   );
-  assert.equal(await quality.locator('[data-explain^="quote:"]').count(), 15);
-  await quality.locator('[data-explain="quote:^TNX"]').click();
+  assert.equal(
+    await quality.locator('.asset-quote[data-explain^="quote:"]').count(),
+    15,
+  );
+  await quality.locator('.asset-quote[data-explain="quote:^TNX"]').click();
   assert.match(
     await quality.locator("#explanation-content").innerText(),
     /국채|금리/,
