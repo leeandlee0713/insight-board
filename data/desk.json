@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:28:53.838Z",
+  "generated_at": "2026-12-06T20:33:44.158Z",
   "evidence_signature": "rxr16d",
   "mode": "mixed",
   "topics": [
@@ -174,7 +174,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 오픈아이발 악재가 코스피에 충격을 주었다고 전했다. 이 소식은 인공지능 분야의 투자 수익성에 대한 의구심을 키운다.",
+      "today_note": "연합뉴스는 오픈AI발 악재로 코스피가 영향을 받았다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "da835b8ad616d9a2736b684badfbc15eb801ddd4a939dee4639d6142ef3e3325"
@@ -351,10 +351,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "조선일보는 엔비디아가 이십 년 만에 분기보고서 제출을 연기했다고 전했다. 이 소식은 회사의 재무 보고 체계에 대한 우려를 높인다.",
+      "today_note": "한국경제는 엔비디아가 3분기 보고서 제출을 연기했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d"
+        "b18325c191afec4788c7715548de2122ac88581bf66cb236557bf1be535dcd87"
       ]
     },
     {
@@ -525,10 +525,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스TV는 트럼프가 미국 금리가 높은 것은 연준 잘못이라며 대폭 인하해야 한다고 전했다. 이 주장은 기준금리 방향을 두고 연준의 판단에 정치적 압박을 더하는 조건이다.",
+      "today_note": "연합뉴스에 따르면 트럼프는 미국 금리가 높은 것은 연준 잘못이며 대폭 인하가 필요하다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4ac762972906bb15401992fc9f4f81ed832bf7cfb1d117fb5f98bb2b7cc27644"
+        "b57b2739ea3b0f05c017dbf99498010154c5a966d562d7e6efd80cb692285629"
       ]
     },
     {
@@ -699,7 +699,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "비즈워치는 미 연준 빅스텝 가능성을 언급하며 한은의 긴축 시계가 빨라질지 살폈다. 이 보도는 대출 이자 부담을 둔 가계의 셈법을 더 복잡하게 만드는 조건이다.",
+      "today_note": "비즈워치에 따르면 미 연준 빅스텝과 함께 한은 긴축 시계가 빨라질지 살펴본다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "52190d5b2b4fa38005e9eba7a7f0b9db65da8ea2ccfd6e55440291e3bc4e5d26"
@@ -875,7 +875,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울신문은 SK하이닉스가 일본 및 대만과의 동맹과 미국 낸드 생산 다각화를 추진한다고 전했다. 이는 반도체 수출 쏠림 속에서 기업들이 새로운 활로를 모색하는지 살피게 만든다.",
+      "today_note": "서울신문은 SK하이닉스가 일본과 대만과 AI 동맹을 맺고 미국에서 낸드 생산 다각화에 나선다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
@@ -1149,8 +1149,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "JTBC는 트럼프가 미국에 공장을 안 지으면 최대 300% 관세를 매긴다고 보도했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b"
+      ]
     },
     {
       "id": "us-congress",
@@ -1319,8 +1324,13 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 미국 주주 집단소송 변호인단이 젠슨 황 청문회를 반겼다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
+      ]
     },
     {
       "id": "korea-budget",
@@ -1475,11 +1485,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 장동혁 의원의 행보를 전했다. 이 소식은 여야가 국회 행사와 예산 통과 이후에도 팽팽하게 맞서는 흐름을 이어간다.",
+      "today_note": "연합뉴스는 장동혁 의원이 충남을 찾아 민생을 챙기며 국회 행사는 거리를 두었다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8",
-        "1dd913341fc3f32a1ae58f80c5e0e7b2202a054618fb62ce85380d111642a115"
+        "e9cb93311c688683eba7242acc37875a566daa1f81cc67d0fecb64c45c92b2e8"
       ]
     },
     {
@@ -1660,11 +1669,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "아시아경제는 환율 변동에 따른 달러 매수 현상을 전했다. 이 소식은 환율 하락과 맞물려 시장 참여자들의 대응이 분주해지는 조건을 더한다.",
+      "today_note": "아시아경제는 원·엔 환율이 19년래 최저치를 기록했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e",
-        "09561028f09e3ed9b94c3f68fef95a5be65e7fc0a9b9f7f660eb2b45098e2ea8"
+        "bddd7478fa9ffebc7d541d639f73501f9002fd1ad079a26aa4fde357f6655d6e"
       ]
     }
   ],
@@ -1716,7 +1724,7 @@
       "complete": true
     }
   ],
-  "accepted_topics": 7,
+  "accepted_topics": 9,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
