@@ -1,7 +1,7 @@
 {
- "briefing_id": "brf-202612061052",
- "generated_at": "2026-12-06T01:52:56.824Z",
- "mode": "gemini",
+ "briefing_id": "brf-202612061153",
+ "generated_at": "2026-12-06T02:53:26.668Z",
+ "mode": "rule",
  "market_snapshot": [
   {
    "symbol": "^KS11",
@@ -102,108 +102,208 @@
  ],
  "top_insights": [
   {
-   "title": "글로벌 긴축 연장과 AI 수익성 충격",
+   "title": "'코스피' 이슈, 거시 × 기업·주가 동시 보도",
    "domains": [
     "거시",
     "기업·주가"
    ],
-   "summary": "미국 연준의 추가 금리 인상 가능성과 긴축 장기화 우려 속에 인공지능 투자에 대한 수익성 의구심이 번지고 있습니다. 빅테크의 대규모 설비투자 대비 실현 수익 논란으로 엔비디아가 급락세를 보이며 국내외 반도체 대형주의 주가 조정을 이끄는 흐름입니다.",
-   "affected_tickers": [
-    "NVDA",
-    "005930.KS",
-    "000660.KS"
-   ],
-   "sentiment": "negative",
+   "summary": "최근 36시간 '코스피'를 다룬 13건이 거시, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [],
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4waENET1JjcEZLajVjTmRyN1lZc19Qdzd2V3VYVXpMdjZIdVhnay1nWVlLdHF1bU9pcWtTNjZLWWhlVzd5RllqRHBqZkRtdUlmU09zZWhXaDFZRGtTV1hPVmdCeG5EQmc?oc=5",
-     "source": "뉴스1",
+     "title": "코스피 출렁이는 사이 개미 돈 33조 원 미국으로…“반기 최대”",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TbHpMVk50cGw4N2VNYU16a1NKd2NTb1FCZ0pJZVpjT1g0cm1uLU1Sb3B5TmpRRThYNVJPTWpZTUxJekYxZl9ET2ZneGhfb0Z4NC15eUlPaDFoeVE?oc=5",
+     "source": "KBS 뉴스",
      "domain": "거시"
+    },
+    {
+     "title": "코스피 주간 6.63% 반등에도 불안감 여전…美 FOMC·AI 실적 변수",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05bnc3TlA0TXZnMWZNVC03ZjVrd2FkWTc5aEJQdWZlM2VRaGVTSUp5Yml0Q21nTVRQT1NRREhmdkVqb1ZGeWhZZzRPOE9RMnM0Qm56aVFHZkpMMVN0MGJRMHBQYVVESm1wM2cwZGEyZG3SAXRBVV95cUxPSGs0Y3IydExxMHVTSVhHaXVvR1JnR3ItM1dJaTVtdUp4TENOcVhEek9TT19YazR1WG5hM1VVLXZKYzNFMm5mM1pRVnBOLUZTRmlTN2hMVDZvdlVsUDB4amk3aVJxTExTVTBia1UyZHVWZTdRWA?oc=5",
+     "source": "산경투데이",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "[주간증시전망] AI 수익성 우려에 흔들린 코스피⋯FOMC·증안펀드 시험대",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CTmZIOXBpVHpidG9reWwwejB1RUxTQ0M0eHduNzVFUGRJLTRjWEg2bkZJaG9yRFM2RS1GbUM5aGRlQ3dxN1NjcE5FTEJmY2xpR2tmNzdSb1pPdw?oc=5",
+     "source": "브릿지경제",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "코스피 5% 급락 뒤 美 반도체 6.4%↓… 월요일 시험대",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2REhtUUVNNXVLandqNmpwY1FkRDBiMkdkQlYtSEtpTUx5SGZ6ejNkSVFtbHhHZUpnSTVpcE9CUjN0em1Jay1fa19WTEtZVW91S0pvYVIwY1V4TFhydlhQQ19zT3dhaUxtU1lyVG5JSC1xdw?oc=5",
+     "source": "https://www.newscenterkorea.com/",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "코스피 급락에 美 자산으로…개인투자자 33조원 순매수",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSHczNDR6dTR0VTJNZS0wUDlmdHV0SUpaRnM0ZHk3R2dIckhDMmdaRWtjdzhDbFg3VDB4NHhJSGd6WVIzYlJ2YklTWkwxbTV4N3VlZEZ2VWJXcXpwUXhacUV6RlM?oc=5",
+     "source": "서울경제TV",
+     "domain": "거시"
+    },
+    {
+     "title": "[증시전망] 코스피 다시 '풀썩'...美 FOMC·브로드컴 실적 변수",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5obzYzWWJ0akc0bXV3Tm5KSTZwcUhrNkJoQ0VnRWU1V29KQ1FXX0I3dDAxOGFKRmNMbVBZcDJfZmUySnBzZzkyLVg5UnVIbEFfdjNOeEJpdlRQSFE1OTJSUk5xUVJTZ19uZ05iZS1kUjNyaGs?oc=5",
+     "source": "디지털투데이",
+     "domain": "기업·주가"
+    }
+   ]
+  },
+  {
+   "title": "'주간' 이슈, 거시 × 기업·주가 × 정치·정책 동시 보도",
+   "domains": [
+    "거시",
+    "기업·주가",
+    "정치·정책"
+   ],
+   "summary": "최근 36시간 '주간'를 다룬 6건이 거시, 기업·주가, 정치·정책 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [
+    "NVDA"
+   ],
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "title": "[뉴욕환시-주간] 日 개입 경계감 지속…FOMC·CPI 소화 후 촉각",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vR21mLU9uZDZ1SmEwV1lRN29YYnRxR2hCUmZPWTcxRFI2MHc3Z3dVeXhabDVRS29GRVE4Vks3MXB4Ykdrallub080ZUlRa1ZtYzMxdGs5Ylg3NWtkY1NWOUJtdnlzZm1Rb1JZWEI4Ti1BQQ?oc=5",
+     "source": "KB Think",
+     "domain": "거시"
+    },
+    {
+     "title": "[뉴욕채권-주간] 매파적 구석 있었던 고용보고서…FOMC의 선택은",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14aXNTSTU3cFdHS3lCeTNoMHZVUzhZSDJ4WUtUZDBHVERpSXRMZEpmWVFYVnlYbTVUckFVazBKOVVaN19nT3pqUzQwY0VwNmxJSnNDUXBadG0tQnBxbUo0STNSaXhiaF9tcDBjbUU3OHh6QQ?oc=5",
+     "source": "KB Think",
+     "domain": "거시"
+    },
+    {
+     "title": "코스피 주간 6.63% 반등에도 불안감 여전…美 FOMC·AI 실적 변수",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05bnc3TlA0TXZnMWZNVC03ZjVrd2FkWTc5aEJQdWZlM2VRaGVTSUp5Yml0Q21nTVRQT1NRREhmdkVqb1ZGeWhZZzRPOE9RMnM0Qm56aVFHZkpMMVN0MGJRMHBQYVVESm1wM2cwZGEyZG3SAXRBVV95cUxPSGs0Y3IydExxMHVTSVhHaXVvR1JnR3ItM1dJaTVtdUp4TENOcVhEek9TT19YazR1WG5hM1VVLXZKYzNFMm5mM1pRVnBOLUZTRmlTN2hMVDZvdlVsUDB4amk3aVJxTExTVTBia1UyZHVWZTdRWA?oc=5",
+     "source": "산경투데이",
+     "domain": "기업·주가"
+    },
+    {
+     "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 7일 ~ 12월 11일)",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZE5BQ2pfZFlsTWpHTTFkQWI0cFlVZ1VCUnMxb0lsajFCWUl6Y01FRXBxUVJTVDlrcF8yNzZBSk9jNmJjSXFZRkd4SHR3TnRWNkdEUA?oc=5",
+     "source": "이투데이",
+     "domain": "정치·정책"
     },
     {
      "title": "[글로벌 주간 브리핑] AI에 쏟아부은 돈, 수익은 어디에…엔비디아 급락에 세계 증시 출렁",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYUnIzVlFnblZ3OE1nZEtUZUU2aks5NmRucEpRNk1tbVVqQkNRQXRJc2QtZ0xPc0xxTkJUUWhpaEZCQU8xeExEOTNQNnRSdjdUWk0tQ2QzX0NJbGN2SVE1NWRxYnhHSnZ3QlE?oc=5",
      "source": "월요신문",
      "domain": "기업·주가"
+    },
+    {
+     "title": "코스피 5% 급락에도 주간 6.6%↑…이번 주 FOMC 촉각",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ZC1jbTZSVzBLUHZWbUx2eWg5bk91Nkp5Xy05dVliejhJemFjaXp5dmxYLXc0SmhmQTV1V0hNbGJBTnU1TTVkU09mMHdYdWdaZElNMDNqdE43QQ?oc=5",
+     "source": "경북매일",
+     "domain": "기업·주가"
     }
    ]
   },
   {
-   "title": "주주환원 입법 기조와 반도체 자사주 대응",
+   "title": "'확대' 이슈, 정치·정책 × 거시 × 기업·주가 동시 보도",
    "domains": [
-    "기업·주가",
-    "정치·정책"
+    "정치·정책",
+    "거시",
+    "기업·주가"
    ],
-   "summary": "국회의 배당 및 자사주 소각 유도 등 주주환원 확대 정책 논의가 구체화되는 시점에 AI 업황 우려에 직면한 SK하이닉스의 대응이 맞물립니다. 시장의 실적 의구심으로 인한 주가 변동성을 방어하기 위해 정책 기조에 부합하는 자사주 매입 카드가 주요한 하방 지지 경로로 거론됩니다.",
+   "summary": "최근 36시간 '확대'를 다룬 5건이 정치·정책, 거시, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
    "affected_tickers": [
     "000660.KS"
    ],
-   "sentiment": "mixed",
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JdXdOQm5mSVRwTDR6b3pjZFZiQjVENTl0cXF1bjNBeVBrdXNXcmVzMjVaUFZORU9BQU1Yamh0RW54Mmk4M0NHaHYxRXBleVBPQVpRSW01NXh2WUE5ZXRzMFZGcERyVzRNMlI0a1lVU08?oc=5",
-     "source": "연합인포맥스",
-     "domain": "기업·주가"
-    },
-    {
-     "title": "배당에 자사주 소각까지…'주주환원 빅뱅' 오나[갈림길 선 코스피②]",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jQnhiWkF2LVA2VE12WXlVRHBGY09JbjhuRFhrZUJCbVp3UV80M0Y3V1FtOVFMcDNmYlk2VUdDNUtVcXhfU0JjY0c3eWJJR0U2V2JaQ1JNWllMMU1UMUd5NdIBeEFVX3lxTFBDUkxrVWpWM3VXRVh5akdmYU92QnJqRl9QRmExVEhFWFhoa1czRHZkQk1mZW5rOWhFbHFsSUs0RzVuSjI0OEhrN0NaYTRZejhWc2VoQmJuYVNDRWE5aFpjRmYzeFlKZTRDT0c5aFhLeW92VU4xcVVjUw?oc=5",
-     "source": "뉴시스",
+     "title": "추미애 등 3개 시도지사, 평화경제특구 지정 확대 공동 건의",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdC1STFZENk1vemctRFFHS1lkMHRMQk9NcTluam5NWm95cTkxblkwbllaMlF4MTNBbmdxTTZGb3c5NzZ3d3V0emlFRnZnVXQxSVRsbGs4dl9VVi1IZEwzR0x3bDY?oc=5",
+     "source": "매일일보",
      "domain": "정치·정책"
+    },
+    {
+     "title": "금리 인상 기조 속 재정 확대 거론…'국민배당' 신중론 확산",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tNWtMWl9HMGpSRFBlSC0zSU9pNUdaQ0Z6SkR5RV9QN1NkQ1N6bC1kWDMwSVJUTlUzZWhKRTI4Y2lSSEVqejY0ZzZZZ1NId2xIZVdwQ2syNFJEYlpxNF8xQlpkWmVEMVNyNV9YY1NhVFE?oc=5",
+     "source": "위키리크스한국",
+     "domain": "거시"
+    },
+    {
+     "title": "정부 200개 바이오기업 육성…민간도 성장 지원 확대",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HQXpWNUZRNkNNRTZnc3F6ZTZtMS0yUEJNVkI3WGM4eFRUdm9WbDQ2b1FMNGllcmRmZnFnTVRzcE5jMGJ0TkpkemhoNFpLalhjTEZtRnpSVTRBQ0Q4OE9TMVVESDBvbURkaFl4VQ?oc=5",
+     "source": "스페셜경제",
+     "domain": "정치·정책"
+    },
+    {
+     "title": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠린 눈",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Del8zZ3JjdmVFQUlyb21oMUloZloyb0d6MjdDWVA4SWd2VGJwalJyWTVZcU5KelVzcUxBcWF0TEM3Zi1QTmN1NUxuZDh2NXQtQTY5TGhNVV8xWmVyVy1LT3ZwZVpvQQ?oc=5",
+     "source": "제민일보",
+     "domain": "거시"
+    },
+    {
+     "title": "SK하이닉스, 일본 조직 격상…AI 메모리 협력 확대",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1ZXVaVkR5UWlULXpwQWNpTTFRR2MxdmVQVERkNHUyMHJQdHotZzdHYXhvbUU3d3ZTREQtSmFVVkVwRTk3SUdnTWdFZkM2OV9OQ2laZEpiYXNHQQ?oc=5",
+     "source": "경북매일",
+     "domain": "기업·주가"
     }
    ]
   },
   {
-   "title": "긴축 불확실성 속 현대차 북미 HEV 질주",
+   "title": "'분수령' 이슈, 정치·정책 × 거시 × 기업·주가 동시 보도",
    "domains": [
-    "기업·주가",
-    "거시"
+    "정치·정책",
+    "거시",
+    "기업·주가"
    ],
-   "summary": "미국의 추가 금리 인상 우려와 환율 변동성으로 인해 글로벌 거시 환경의 불확실성이 지속되고 있습니다. 반면 현대차는 싼타페 하이브리드를 필두로 미국 시장 판매 신기록을 경신하며 고수익 차종 중심의 견조한 실적을 통해 거시 환경 악화 충격을 능동적으로 완충하고 있습니다.",
-   "affected_tickers": [
-    "005380.KS"
-   ],
-   "sentiment": "positive",
+   "summary": "최근 36시간 '분수령'를 다룬 3건이 정치·정책, 거시, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [],
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "현대차 싼타페 하이브리드, 美 판매 신기록…연간 7만대 돌파하나",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EakNxV0piUjdIa1RLTVBJbmNrbXRyRzVOWHBSa0lIY2FFUjVwZGRwek42V1N2WUJJemN4NVYtTE01eG9FTjRlakFyUEJQWHMzblBmR0tZSnQwb0lDVFluUEdWeTc?oc=5",
-     "source": "서울경제TV",
-     "domain": "기업·주가"
+     "title": "국회 금융입법 본격화...금융사 보안 책임·ESG 공시·디지털자산 규제 분수령",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3VDhvZFhpMVlOZHJMSTJIYm9mM09SMk1OcTY4MnZnZFlVN2dsaksyem45X0Vza2ZHcFo3ZEZJd3VKamUzcS1mc1EyM1cwcFpIT1dsanZ3eDlpWGZfU0E?oc=5",
+     "source": "뉴스투데이",
+     "domain": "정치·정책"
     },
     {
-     "title": "美금리인상에 물가까지…원화 강세 시험대[주간외환전망]",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0JCcXl6X0lsaFFzai1za3VCQWtSczZXYnNnaG1UMlpPNWlZLTJVMllYWXBhNW5qdlNrRGJVZWNKX1YzN3l4d2Q4bEdzdm1OZU00Wjh5SV9yeTE2eTZuOTMzLW9FY1dwNmV1SnJGNWxwRFJ4RVFQUkxJR1dTSVh6ZA?oc=5",
-     "source": "이데일리",
+     "title": "美 올해 마지막 FOMC에 브로드컴 실적까지…연말 증시 분수령 [한동훈의 위클리 전망대]",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41VXF3VmJETWw2RTlteElmMFlaalFIRWNUUUI5aW1iR2M2dVdNNy13djBONHl5ZUMyZHVMNVlhbFFCZ2ZnS1BNTUFpVEtHODZCUlHSAVNBVV95cUxQbFo1V0NsOTRjOXpqVTdvZDF5d282T053WkdpaE81Q3I5d3h3UHpRc3hoM3g3S2IzdUxneGFWbExYWEJhbEpDQlUwSWM4QzB4bXZrNA?oc=5",
+     "source": "서울경제",
      "domain": "거시"
+    },
+    {
+     "title": "외국인이 끌고 오픈AI가 꺾었다…FOMC가 분수령 [주간증시]",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HY0ZtN202eGFFcWlkUndEbkNBaDQ0OU41SVJwdFJIZnR5MWg5NHhidjV1QVpIVkFqUjhxaU54b2g2ZElpTmFtWkpObTFJQThUeGIwdklnUWFIUElRTGxydGZrMA?oc=5",
+     "source": "에너지경제신문",
+     "domain": "기업·주가"
     }
    ]
   },
   {
-   "title": "반도체 노사 마찰과 내수 경기 파급 우려",
+   "title": "'위클리' 이슈, 정치·정책 × 거시 × 기업·주가 동시 보도",
    "domains": [
-    "기업·주가",
-    "거시"
+    "정치·정책",
+    "거시",
+    "기업·주가"
    ],
-   "summary": "내년 한국 경제 성장률 전망이 반도체 호황의 내수 파급 효과에 따라 엇갈리는 가운데 삼성전자 노사 간 성과급 갈등이 법적 대응으로 비화하고 있습니다. 핵심 산업의 이익 분배를 둘러싼 내부 마찰은 사업 경쟁력과 심리에 부담을 주며 반도체 중심의 경기 회복 경로에 불확실성을 더합니다.",
-   "affected_tickers": [
-    "005930.KS"
-   ],
-   "sentiment": "negative",
+   "summary": "최근 36시간 '위클리'를 다룬 3건이 정치·정책, 거시, 기업·주가 영역에서 함께 나왔다. 근거 기사를 직접 확인할 것(자동 분석 키 미설정, 규칙 기반 묶음).",
+   "affected_tickers": [],
+   "sentiment": "neutral",
    "sources": [
     {
-     "title": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQ3ZpTHF2aUQzeEVNTGVUYXl5ZHYtbk04d0FDOFA5VXhOdEhSY1I4OFB3Zm93OWJoc2I1dzRIS0JzTVd6WW5iVDdDcW1yZHNmbHFBalVsX1IwaC02UUktbHdLaU1RTzQ?oc=5",
-     "source": "연합뉴스TV",
-     "domain": "기업·주가"
+     "title": "[위클리 키워드] 돈 잔치와 빚잔치",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOcTc3bDB1X2FLSERsbVJWdU56Nm12a2VFNjVNb3hfT3UzUDZiN2FQc2M5ZGxzRkFTaUxuVVRWNl9Ec0ZZalVCZ1VOejg?oc=5",
+     "source": "대구MBC",
+     "domain": "정치·정책"
     },
     {
-     "title": "내년 韓 성장률 전망 엇갈려…반도체 호황 내수 효과가 변수",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwcXg2cDdfSFo3Vm9EaWVOeWZCZnRTRmxYZ08xSVFkaUJ2VmNUb19rVGpfakw1ektjNTlYd1I4alp3U29XVlZOT0RoMkdXQ1dvQ3dUZGw1Vmt3bENFR05NNi1CYWQ?oc=5",
-     "source": "서울경제TV",
+     "title": "美 올해 마지막 FOMC에 브로드컴 실적까지…연말 증시 분수령 [한동훈의 위클리 전망대]",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41VXF3VmJETWw2RTlteElmMFlaalFIRWNUUUI5aW1iR2M2dVdNNy13djBONHl5ZUMyZHVMNVlhbFFCZ2ZnS1BNTUFpVEtHODZCUlHSAVNBVV95cUxQbFo1V0NsOTRjOXpqVTdvZDF5d282T053WkdpaE81Q3I5d3h3UHpRc3hoM3g3S2IzdUxneGFWbExYWEJhbEpDQlUwSWM4QzB4bXZrNA?oc=5",
+     "source": "서울경제",
      "domain": "거시"
+    },
+    {
+     "title": "[위클리 재테크 레터] 서울 아파트 95주 만에 하락, 코스피는 하루 5% 급락…AI주·빚투·대출 점검",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5paUhOdXJQV2pJNDc1aDltSkRPWktRaXdHNFZqSTRqTTRFdS1UY014ZnhKM2dJWElHUUxJbHVLZnBaS2lVN1N5S1BERnVJSzdjMzBQaUdlZlFCZW53TXlNYg?oc=5",
+     "source": "www.theconnectmoney.com",
+     "domain": "기업·주가"
     }
    ]
   }
