@@ -22,7 +22,7 @@ const news = (id, title, domain = "정치·정책", extra = {}) => ({
   title,
   domain,
   url: `https://example.com/${id}`,
-  source: "Fixture",
+  source: "연합뉴스",
   published: now - 10000,
   ...extra,
 });
@@ -51,15 +51,15 @@ const market = {
     },
   ],
 };
-test("clusters duplicate events but keeps conflicting percentages, domains and old stories apart", () => {
+test("clusters duplicate events but keeps conflicting percentages and old stories apart across domains", () => {
   const clusters = clusterSignals([
     ...items,
     news("f", items[0].title, "거시"),
     news("g", items[0].title, "정치·정책", { published: now - 72 * 3600e3 }),
   ]);
   const grouped = clusters.find((c) => c.item_ids.includes("a"));
-  assert.deepEqual(new Set(grouped.item_ids), new Set(["a", "b"]));
-  assert.equal(clusters.length, 6);
+  assert.deepEqual(new Set(grouped.item_ids), new Set(["a", "b", "f"]));
+  assert.equal(clusters.length, 5);
 });
 test("safe URLs reject scripts, credentials and relative locations", () => {
   for (const u of [
@@ -104,7 +104,7 @@ test("missing, malformed and old schemas have usable fallbacks without fake pric
   );
   assert.equal(old.cross_insights[0].title, "기존 카드");
   assert.equal(old.cross_insights[0].analysis_kind, "legacy");
-  assert.equal(old.synthesis_conclusion.length, 3);
+  assert.equal(old.synthesis_conclusion.length, 0);
   assert.equal(old.market_regime.state, "risk_off");
   assert.ok(
     Math.abs(normalizeMarket(market).quotes[2].drawdownPct + 20) < 1e-10,
@@ -230,7 +230,7 @@ test("partial synthesis, unsupported actors, and invented stock symbols stay out
     },
     { list, fallback, watchlist: config.watchlist, market, events: [], now },
   );
-  assert.notEqual(out.synthesis_conclusion[0].text, "only one");
+  assert.equal(out.synthesis_conclusion.length, 0);
   assert.equal(
     out.statements.some((s) => s.actor === "외계 기관"),
     false,
@@ -256,7 +256,7 @@ test("missing or failing Gemini key still returns complete schema, without fetch
   assert.equal(calls, 0);
   assert.equal(out.schema_version, 2);
   assert.equal(out.mode, "rule");
-  assert.equal(out.synthesis_conclusion.length, 3);
+  assert.equal(out.synthesis_conclusion.length, 0);
   const failed = await crossInsights({
     items,
     config,

@@ -189,3 +189,22 @@ export function filingExcerpt(html) {
       : body.slice(0, 12000);
   return excerpt.length >= 120 ? excerpt : "";
 }
+
+export async function fetchYahooQuote(symbol, now = Date.now()) {
+  let error;
+  for (const server of ["query1", "query2"]) {
+    try {
+      const body = await fetchBytes(
+        `https://${server}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=1y&interval=1d`,
+        {
+          headers: { "user-agent": "Mozilla/5.0 insight-board" },
+          timeout: 15000,
+        },
+      );
+      return parseQuote(JSON.parse(body.toString("utf8")), symbol, now);
+    } catch (e) {
+      error = e;
+    }
+  }
+  throw error;
+}
