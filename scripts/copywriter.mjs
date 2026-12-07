@@ -39,7 +39,7 @@ async function call(task, model) {
     body: JSON.stringify(body),
   });
   const j = await r.json();
-  if (!r.ok) throw new Error(`${r.status} ${(j.error?.message || "").slice(0, 200)}`);
+  if (!r.ok) throw new Error(`${r.status} ${(j.error?.message || "").slice(0, 600)} ${JSON.stringify(j.error?.details || []).slice(0, 900)}`);
   const c = j.candidates?.[0];
   const text = (c?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || "").join("");
   if (c?.finishReason && c.finishReason !== "STOP") throw new Error("finish " + c.finishReason + " len " + text.length);
