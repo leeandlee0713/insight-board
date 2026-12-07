@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-07",
- "model": "gemini-3.5-flash(초안)+편집",
+ "reviewed_at": "2026-12-08",
+ "model": "gemini-3.5-flash",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -70,25 +70,37 @@
    ]
   },
   {
-   "id": "semicon_complex",
-   "title": "호남권 반도체 단지 역차별 논쟁",
-   "what": "호남권 반도체 산업단지 부지 선정 이후 지역 대립이 이어졌다. 전남광주통합특별시가 첫 추진 보고회를 열었다.",
+   "id": "trump_tariff_threat",
+   "title": "트럼프 관세 압박 경고",
+   "what": "트럼프가 미국에 공장을 안 지으면 관세를 부과하겠다고 경고했다. 박정성 통상본부장은 크게 우려하지 않는다고 밝혔다.",
    "sides": [
     {
-     "who": "호남권",
-     "says": "지역 균형발전을 위해 반도체 산단을 추진해야 한다."
+     "who": "트럼프",
+     "says": "미국에 공장을 지어야 한다고 주장한다."
     },
     {
-     "who": "영남권",
-     "says": "특정 지역 특혜이며 영남 역차별에 해당한다."
+     "who": "박정성 통상본부장",
+     "says": "관세 인상을 크게 우려하지는 않는다고 말한다."
     }
    ],
-   "why": "지역 균형발전과 첨단산업 배치를 둘러싼 대립이다.",
-   "next": "전력과 용수 공급 같은 후속 대책 추진을 봐야 한다.",
+   "why": "미국의 관세 정책이 우리 경제에 영향을 미치기 때문이다.",
+   "next": "미국의 관세 정책 발표를 지켜본다.",
    "heat": 2,
-   "fact_ids": [
-    "G5"
-   ]
+   "sources": [
+    {
+     "title": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
+     "source": "JTBC",
+     "published": 1796456820000
+    },
+    {
+     "title": "박정성 통상본부장 \"美301조 관세 25% 인상 크게 우려 안 해…15% 합의 유지될 것\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CMUlQbkRKeE5QLXBSN0Q3YUlyN3EtM3NWV1FMZ1htanREYjN3alNDY200ZVhIRDM5anhCRldwT0ZSYUhUWlA5TWNhcy1MQW1PdF9jQS1reDlBWlVqN3Zkeg?oc=5",
+     "source": "아시아경제",
+     "published": 1796626825000
+    }
+   ],
+   "added_on": "2026-12-08"
   },
   {
    "id": "house_media_bills",
@@ -155,25 +167,37 @@
    ]
   },
   {
-   "id": "competence_dispute",
-   "title": "야당의 권한쟁의 심판 청구",
-   "what": "국민의힘이 특검법 등을 문제 삼아 헌법재판소에 권한쟁의를 냈다. 올해 권한쟁의 청구는 11건에 달한다.",
+   "id": "retirement_age_extension",
+   "title": "65세 정년 연장 법안 논쟁",
+   "what": "여당이 65세 정년 연장 법안을 발의한다고 밝혔다. 정부는 범정부 추진단을 구성하기로 했다.",
    "sides": [
     {
-     "who": "야당",
-     "says": "여당의 입법 진행으로 의원 권한이 침해됐다."
+     "who": "여당",
+     "says": "65세 정년 연장 법안을 발의한다."
     },
     {
-     "who": "여당",
-     "says": "정당한 국회 절차를 거친 입법 활동이다."
+     "who": "정부",
+     "says": "여당 법안을 존중하며 추진단을 만든다."
     }
    ],
-   "why": "국회 내부 갈등이 사법적 판단으로 넘어가고 있다.",
-   "next": "헌법재판소가 어떤 결정을 내릴지 봐야 한다.",
+   "why": "정년 연장이 사회적 논의 과제이기 때문이다.",
+   "next": "국회 입법 절차를 살펴본다.",
    "heat": 2,
-   "fact_ids": [
-    "G10"
-   ]
+   "sources": [
+    {
+     "title": "여당, ‘65살 정년 연장+퇴직자 재고용 병행’ 법안 내일 발의",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1M25GTUhINy1PdEFqTUtNNUtvTjltTWJKNFotUjFHUjRjZVB5MFVYcWxsalVScEJOWUg5OV9YVk9pd1BwYzh6VXNueklQYXZ5UzlHWVoyakhhem1SWU9rYXBIVXg?oc=5",
+     "source": "한겨레",
+     "published": 1796270880000
+    },
+    {
+     "title": "정부, 與 '65세 정년' 법안 \"존중\"…부총리 단장 범정부 추진단 구성키로",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WLTRfMTQycllKaWZNQmpudWxRWFBiRl9hX05ubUMyb1hWcmk1dWJkZnNSMllJWUwyc1RhUlFWMjlLcDBNX05vV0doMFdsZll2Z0tVUVYtTGVjZw?oc=5",
+     "source": "한국경제",
+     "published": 1796203266000
+    }
+   ],
+   "added_on": "2026-12-08"
   },
   {
    "id": "budget_tax_pass",
@@ -435,6 +459,33 @@
    ]
   }
  ],
- "changes": [],
- "history": []
+ "changes": [
+  {
+   "side": "domestic",
+   "removed": "호남권 반도체 단지 역차별 논쟁",
+   "added": "트럼프 관세 압박 경고"
+  },
+  {
+   "side": "domestic",
+   "removed": "야당의 권한쟁의 심판 청구",
+   "added": "65세 정년 연장 법안 논쟁"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-08",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "호남권 반도체 단지 역차별 논쟁",
+     "added": "트럼프 관세 압박 경고"
+    },
+    {
+     "side": "domestic",
+     "removed": "야당의 권한쟁의 심판 청구",
+     "added": "65세 정년 연장 법안 논쟁"
+    }
+   ]
+  }
+ ]
 }

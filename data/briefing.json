@@ -1,21 +1,21 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612071804",
- "generated_at": "2026-12-07T18:04:18.792Z",
+ "briefing_id": "brf-202612071937",
+ "generated_at": "2026-12-07T19:37:16.044Z",
  "mode": "rule",
- "item_count": 158,
+ "item_count": 146,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
    "label": "S&P 500",
-   "price": 7206.04,
-   "changePct": -1.2474846261800177
+   "price": 7203.13,
+   "changePct": -1.2873636470760674
   },
   {
    "symbol": "^IXIC",
    "label": "나스닥",
-   "price": 23739.082,
-   "changePct": -1.8510000499853407
+   "price": 23745.959,
+   "changePct": -1.8225671614407801
   },
   {
    "symbol": "^KS11",
@@ -26,14 +26,14 @@
   {
    "symbol": "^TNX",
    "label": "미 국채 10년",
-   "price": 5.0099998,
-   "changePct": -0.23894935005915885
+   "price": 5.02,
+   "changePct": -0.039821506040182975
   },
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 104.645,
-   "changePct": -0.24309010693007727
+   "price": 104.669,
+   "changePct": -0.2202111749463831
   },
   {
    "symbol": "KRW=X",
@@ -44,26 +44,26 @@
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 81.99,
-   "changePct": -1.395070961625755
+   "price": 81.79,
+   "changePct": -1.635600121372971
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3774.8,
-   "changePct": -0.22467287073246744
+   "price": 3787.8,
+   "changePct": 0.11894248708264055
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.552,
-   "changePct": -0.46611811302426087
+   "price": 5.5605,
+   "changePct": -0.31373374774339435
   },
   {
    "symbol": "^VIX",
    "label": "VIX 공포지수",
-   "price": 24.53,
-   "changePct": 13.197969144609157
+   "price": 23.73,
+   "changePct": 9.50622942525785
   },
   {
    "symbol": "^KQ11",
@@ -74,38 +74,38 @@
   {
    "symbol": "^DJI",
    "label": "다우",
-   "price": 50383.67,
-   "changePct": -0.7429338067138191
+   "price": 50325.14,
+   "changePct": -0.8582393428983148
   },
   {
    "symbol": "^IRX",
    "label": "미 국채 13주",
-   "price": 4.237,
-   "changePct": 0.4504519948309804
+   "price": 4.235,
+   "changePct": 0.40303615721246633
   },
   {
    "symbol": "^FVX",
    "label": "미 국채 5년",
-   "price": 4.841,
-   "changePct": -0.37045081766921006
+   "price": 4.853,
+   "changePct": -0.12348643217283684
   },
   {
    "symbol": "^TYX",
    "label": "미 국채 30년",
-   "price": 5.373,
-   "changePct": -0.09296732548161879
+   "price": 5.379,
+   "changePct": 0.018598316812634685
   },
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 90.45,
-   "changePct": -1.287784883540366
+   "price": 90.06,
+   "changePct": -1.7134096916710306
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 47367.16,
-   "changePct": 2.0647112192380135
+   "price": 47528.44,
+   "changePct": 2.412230399730131
   },
   {
    "symbol": "005930.KS",
@@ -134,32 +134,32 @@
   {
    "symbol": "NVDA",
    "label": "엔비디아",
-   "price": 129.75,
-   "changePct": -6.5269056393214
+   "price": 129.31,
+   "changePct": -6.843885689561846
   },
   {
    "symbol": "AAPL",
    "label": "애플",
-   "price": 346.18,
-   "changePct": 0.08963046439094402
+   "price": 348.06,
+   "changePct": 0.6331872997744403
   },
   {
    "symbol": "MSFT",
    "label": "마이크로소프트",
-   "price": 451.15,
-   "changePct": 0.2555555555555422
+   "price": 451.19,
+   "changePct": 0.2644444444444449
   },
   {
    "symbol": "TSLA",
    "label": "테슬라",
-   "price": 365.635,
-   "changePct": -10.961888363702654
+   "price": 366.52,
+   "changePct": -10.746376367317945
   },
   {
    "symbol": "^RUT",
    "label": "러셀2000(중소형주)",
-   "price": 2729.4353,
-   "changePct": -1.5678335570701418
+   "price": 2727.7844,
+   "changePct": -1.627370291126684
   },
   {
    "symbol": "^N225",
@@ -170,8 +170,8 @@
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 160.247,
-   "changePct": -0.4275002759068891
+   "price": 160.345,
+   "changePct": -0.36660612517108726
   },
   {
    "symbol": "000001.SS",
@@ -188,8 +188,8 @@
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6558,
-   "changePct": -0.06306077339838234
+   "price": 6.6656,
+   "changePct": 0.08408637712007394
   },
   {
    "symbol": "^TWII",
@@ -207,7 +207,7 @@
    "symbol": "^NSEI",
    "label": "니프티50",
    "price": 25921.2,
-   "changePct": 0.865016035690358
+   "changePct": 1.0632200713492024
   },
   {
    "symbol": "INR=X",
@@ -236,8 +236,8 @@
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0874,
-   "changePct": 0.5627480487506498
+   "price": 1.087,
+   "changePct": 0.5257560502041292
   },
   {
    "symbol": "^FTSE",
@@ -248,26 +248,26 @@
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.2998,
-   "changePct": 0.24837662269603378
+   "price": 1.2994,
+   "changePct": 0.21752622213511152
   },
   {
    "symbol": "^GSPTSE",
    "label": "S&P/TSX",
-   "price": 35299.77,
-   "changePct": -0.44849452814573754
+   "price": 35249.45,
+   "changePct": -0.5904057008061736
   },
   {
    "symbol": "^BVSP",
    "label": "보베스파",
-   "price": 170437.27,
-   "changePct": 0.08942067710016044
+   "price": 169255.16,
+   "changePct": -0.6047743488856949
   },
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.6563,
-   "changePct": -0.0388829985670025
+   "price": 5.6942,
+   "changePct": 0.6309057916941807
   },
   {
    "symbol": "^AXJO",
@@ -278,62 +278,62 @@
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6589,
-   "changePct": -0.4742729400587953
+   "price": 0.6585,
+   "changePct": -0.5346922613882588
   },
   {
    "symbol": "IGV",
    "label": "소프트웨어 ETF(IGV)",
-   "price": 98.78,
-   "changePct": -2.1204897025095537
+   "price": 98.32,
+   "changePct": -2.5762962902484254
   },
   {
    "symbol": "GOOGL",
    "label": "알파벳",
-   "price": 288.61,
-   "changePct": 1.1282754077885704
+   "price": 288.5,
+   "changePct": 1.089731662613902
   },
   {
    "symbol": "AMZN",
    "label": "아마존",
-   "price": 254.87,
-   "changePct": 0.1375120704321553
+   "price": 254.355,
+   "changePct": -0.06482958890897672
   },
   {
    "symbol": "META",
    "label": "메타",
-   "price": 650.605,
-   "changePct": 3.980339988347037
+   "price": 650.655,
+   "changePct": 3.9883310382150983
   },
   {
    "symbol": "SOXX",
    "label": "반도체 ETF(SOXX)",
-   "price": 131.195,
-   "changePct": -4.654800740849662
+   "price": 131.435,
+   "changePct": -4.480382143935168
   },
   {
    "symbol": "TSM",
    "label": "TSMC(ADR)",
-   "price": 341.105,
-   "changePct": -4.828270272953549
+   "price": 340.6,
+   "changePct": -4.969170358007002
   },
   {
    "symbol": "AVGO",
    "label": "브로드컴",
-   "price": 308.26,
-   "changePct": -2.8122810018787026
+   "price": 308.995,
+   "changePct": -2.580551379275642
   },
   {
    "symbol": "ASML",
    "label": "ASML",
-   "price": 1323.94,
-   "changePct": 0.04458566705314304
+   "price": 1328.07,
+   "changePct": 0.3566724223478701
   },
   {
    "symbol": "LIT",
    "label": "리튬·배터리 ETF(LIT)",
-   "price": 54.315,
-   "changePct": -2.5565153131620666
+   "price": 54.45,
+   "changePct": -2.3143194108749765
   },
   {
    "symbol": "373220.KS",
@@ -362,14 +362,14 @@
   {
    "symbol": "TM",
    "label": "도요타(ADR)",
-   "price": 217.04,
-   "changePct": -0.08286585935529667
+   "price": 216.85,
+   "changePct": -0.1703347843770575
   },
   {
    "symbol": "GM",
    "label": "GM",
-   "price": 84.43,
-   "changePct": 0.04739970451579367
+   "price": 84.247,
+   "changePct": -0.1694506347703295
   },
   {
    "symbol": "009540.KS",
@@ -398,8 +398,8 @@
   {
    "symbol": "ITA",
    "label": "방산 ETF(ITA)",
-   "price": 71.505,
-   "changePct": -2.275520309705259
+   "price": 71.86,
+   "changePct": -1.7903487791821493
   },
   {
    "symbol": "012450.KS",
@@ -410,14 +410,14 @@
   {
    "symbol": "LMT",
    "label": "록히드마틴",
-   "price": 614.92,
-   "changePct": -1.9438353137892994
+   "price": 617.56,
+   "changePct": -1.5228565283024076
   },
   {
    "symbol": "RTX",
    "label": "RTX",
-   "price": 202.16,
-   "changePct": -1.9877798002656544
+   "price": 203.495,
+   "changePct": -1.3405384371540374
   },
   {
    "symbol": "RHM.DE",
@@ -428,20 +428,20 @@
   {
    "symbol": "PAVE",
    "label": "인프라 ETF(PAVE)",
-   "price": 52.875,
-   "changePct": -2.3906188161691877
+   "price": 52.895,
+   "changePct": -2.3536980100476446
   },
   {
    "symbol": "CAT",
    "label": "캐터필러",
-   "price": 558.91,
-   "changePct": -4.694427789167898
+   "price": 560.23,
+   "changePct": -4.469340824686496
   },
   {
    "symbol": "VMC",
    "label": "벌컨머티리얼즈",
-   "price": 285.515,
-   "changePct": -2.2710915745681404
+   "price": 283.745,
+   "changePct": -2.876944744849952
   },
   {
    "symbol": "000720.KS",
@@ -452,20 +452,20 @@
   {
    "symbol": "XLE",
    "label": "에너지 ETF(XLE)",
-   "price": 62.79,
-   "changePct": -0.19074844651593148
+   "price": 62.692,
+   "changePct": -0.3465265425860231
   },
   {
    "symbol": "XOM",
    "label": "엑슨모빌",
-   "price": 162.848,
-   "changePct": 0.33764444728163756
+   "price": 162.63,
+   "changePct": 0.2033252877616576
   },
   {
    "symbol": "CVX",
    "label": "셰브론",
-   "price": 213.17,
-   "changePct": 0.40506921543761454
+   "price": 212.77,
+   "changePct": 0.216665464036514
   },
   {
    "symbol": "096770.KS",
@@ -482,20 +482,20 @@
   {
    "symbol": "XLB",
    "label": "소재 ETF(XLB)",
-   "price": 51.795,
-   "changePct": -1.5116945242084512
+   "price": 51.765,
+   "changePct": -1.5687395896447631
   },
   {
    "symbol": "FCX",
    "label": "프리포트맥모란(구리)",
-   "price": 52.44,
-   "changePct": -2.996672830443914
+   "price": 52.47,
+   "changePct": -2.941178936182154
   },
   {
    "symbol": "BHP",
    "label": "BHP",
-   "price": 75.915,
-   "changePct": -0.32169596944394696
+   "price": 75.88,
+   "changePct": -0.36765184958713615
   },
   {
    "symbol": "005490.KS",
@@ -506,20 +506,20 @@
   {
    "symbol": "XLF",
    "label": "금융 ETF(XLF)",
-   "price": 56.305,
-   "changePct": -0.2568658299020754
+   "price": 56.22,
+   "changePct": -0.4074415586021618
   },
   {
    "symbol": "JPM",
    "label": "JP모건",
-   "price": 314.61,
-   "changePct": -1.0193506500863259
+   "price": 313.81,
+   "changePct": -1.2710416944902936
   },
   {
    "symbol": "GS",
    "label": "골드만삭스",
-   "price": 801.77,
-   "changePct": -2.1635143380109856
+   "price": 801.27,
+   "changePct": -2.2245271507016495
   },
   {
    "symbol": "105560.KS",
@@ -536,20 +536,20 @@
   {
    "symbol": "XBI",
    "label": "바이오 ETF(XBI)",
-   "price": 160.54,
-   "changePct": -2.401365044229531
+   "price": 160.5,
+   "changePct": -2.4256826311127355
   },
   {
    "symbol": "LLY",
    "label": "일라이릴리",
-   "price": 1427.21,
-   "changePct": 0.22049855901531412
+   "price": 1421.75,
+   "changePct": -0.16290957442841592
   },
   {
    "symbol": "NVO",
    "label": "노보노디스크",
-   "price": 40.895,
-   "changePct": -0.8125140576175527
+   "price": 40.79,
+   "changePct": -1.067182990835569
   },
   {
    "symbol": "207940.KS",
@@ -567,7 +567,7 @@
  "market_regime": {
   "state": "risk_off",
   "label": "Risk-Off · 주요 지수 약세",
-  "summary": "코스피 -5.33% · S&P 500 -1.25%",
+  "summary": "코스피 -5.33% · S&P 500 -1.29%",
   "quote_symbols": [
    "^KS11",
    "^GSPC"
@@ -580,7 +580,7 @@
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "코스피 -5.33% · S&P 500 -1.25%",
+   "summary": "코스피 -5.33% · S&P 500 -1.29%",
    "sentiment": "negative",
    "sources": [
     {
@@ -4983,6 +4983,34 @@
    "related": [],
    "item_ids": [
     "24dea785974e7856590898c95ba402fbb48bac7c3c308660bd9ac7108a1dcf80"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1mnousc",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "GE 버노바, AI 설비투자 정점 도달 전망...투자의견 '하향'-JP모건",
+   "representative": {
+    "id": "8e63802d96206459572eb4fff7705a95142b561d6210704f36d7a05350c4a892",
+    "title": "GE 버노바, AI 설비투자 정점 도달 전망...투자의견 '하향'-JP모건",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzBhd3BfaWlLSWJlMm5MaXN4UTFpNmpFNmJJN2ZWdmRmYnhFQWFPU242S29ydnFUdFJNOU1fSHRRZjF5dW9XSkVZZExaNzZvNUdsNEhzd2ozRTJ3bGZFenEtSTJtcGVHXzhsbVFkWEJwUjdITl9xanBCekdBeFd1Yg?oc=5",
+    "source": "이데일리",
+    "domain": "기업·주가",
+    "published": 1796655885000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796672236044,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8e63802d96206459572eb4fff7705a95142b561d6210704f36d7a05350c4a892"
    ],
    "method": "title_similarity"
   },
@@ -10830,6 +10858,51 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1ub94u2",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "엔비디아, 분기보고서 제출 추가 지연 가능성에 주가 급락",
+   "representative": {
+    "id": "4d61d601b705c7dcef73b451aefffd487cc1008371a67197182cce619209c4c5",
+    "title": "엔비디아, 분기보고서 제출 추가 지연 가능성에 주가 급락",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhdDZiaGNwbmFSOUc4ajk2bHhmSGN1UzJad1lER3BFeFRLRzQ5WF9La2FzQ0x1R0c2RUwwOTRlYTVwVWM1aWpidk11ME1aV3hub2RjLXFLNjhIeTBUbktqMkhKWnBfU21RR0xMU0JlVzlMNnc?oc=5",
+    "source": "이데일리",
+    "domain": "기업·주가",
+    "published": 1796413618000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796672236044,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "0851c78f3a5ed11c4bc1bb167d955072903f0a429b50786df50a5f1d8116eb33",
+     "title": "美 매체 \"엔비디아, 분기보고서 제출 연기 전망\"…주가 7% 급락(상보)",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTaC1ETUE0Y01lQ3ZkdHNHeXBWZkRydzBxbTE2dHVtRVI2WkYtU1R5d1VoTjd5OXBrRENEaXlmVW9vU2RvNGg2ek5qZ3lPbXpEdWZSREVEeE1kLWFZam9WcDJUZU1YQTd0YkN6OWtwNmU?oc=5",
+     "source": "연합인포맥스",
+     "domain": "기업·주가",
+     "published": 1796394000000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "4d61d601b705c7dcef73b451aefffd487cc1008371a67197182cce619209c4c5",
+    "0851c78f3a5ed11c4bc1bb167d955072903f0a429b50786df50a5f1d8116eb33"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-12lucc9",
    "domain": "기업·주가",
    "domains": [
@@ -11015,34 +11088,6 @@
    "related": [],
    "item_ids": [
     "9de761e8a03bcc3ddb134b707fade688d79dea4c536d71a9f5f61c604aaff0d2"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-142rg9k",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "美 매체 \"엔비디아, 분기보고서 제출 연기 전망\"…주가 7% 급락(상보)",
-   "representative": {
-    "id": "0851c78f3a5ed11c4bc1bb167d955072903f0a429b50786df50a5f1d8116eb33",
-    "title": "美 매체 \"엔비디아, 분기보고서 제출 연기 전망\"…주가 7% 급락(상보)",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTaC1ETUE0Y01lQ3ZkdHNHeXBWZkRydzBxbTE2dHVtRVI2WkYtU1R5d1VoTjd5OXBrRENEaXlmVW9vU2RvNGg2ek5qZ3lPbXpEdWZSREVEeE1kLWFZam9WcDJUZU1YQTd0YkN6OWtwNmU?oc=5",
-    "source": "연합인포맥스",
-    "domain": "기업·주가",
-    "published": 1796394000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "0851c78f3a5ed11c4bc1bb167d955072903f0a429b50786df50a5f1d8116eb33"
    ],
    "method": "title_similarity"
   },
@@ -14783,34 +14828,6 @@
    "related": [],
    "item_ids": [
     "31138c51807fba6946a26f68e6d8698f1a28b3dc12fdd6cbfe1fbc29883f019c"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-169ih4m",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "김정은, 오늘부터 국빈 방중 공식 일정 돌입…시진핑과 정상회담",
-   "representative": {
-    "id": "699c45497fa4e4369692c1f4987f55a50bfe6ab372800eea8dbc5690e1f57123",
-    "title": "김정은, 오늘부터 국빈 방중 공식 일정 돌입…시진핑과 정상회담",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1waURTb0lJNXJnSWpTTVlnb19XWEg1cjFacXlwVm5WVEllY2YzdDNxeER1aWszaFJSU0gxMnVWbE1jRzdFVWczZFNlTTBEUzJPSWJ4anRqMmFaS0U5VFRGWkFjZlFfWmFQbThxZlVhNEtoYzNyX2kw0gFmQVVfeXFMUGtiNDBjb2lMR3lOcVUzNzF1WHZISTBGRlBBLW5TMUZ2bWdiNE8zTk9zU0JRVGYyQTY4YjhWaUpkdHhhYXFnbTdUaE9JU2ZiNlZPMmltbkp3NWtKeThDckxoZ2dzMkxn?oc=5",
-    "source": "동아일보",
-    "domain": "정치·정책",
-    "published": 1796066163000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796623134010,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "699c45497fa4e4369692c1f4987f55a50bfe6ab372800eea8dbc5690e1f57123"
    ],
    "method": "title_similarity"
   }
