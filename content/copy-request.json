@@ -1,0 +1,2 @@
+{"model":"gemini-4-hydrogen","system":"너는 한국어 편집자다.","gap_ms":2000,
+ "tasks":[{"id":"probe","prompt":"{\"ok\":true, \"model\":\"이름\"} 형태로 너의 모델 이름을 적어라.","attempts":1,"fallback":["gemini-3.5-flash"]}]}
