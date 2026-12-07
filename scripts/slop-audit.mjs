@@ -28,6 +28,8 @@ bad(
 bad(/backdrop-filter|filter:\s*blur/i.test(css), "글래스모피즘·블러");
 bad(/box-shadow:\s*(?!none)[^;]*\d{2,}px/i.test(css), "강한 그림자");
 bad(/text-transform:\s*uppercase/i.test(css), "대문자 강제");
+// 2026-12-07 전면 재설계: 화면별 색 띠(--c-*) 대신 강조색 하나
+bad(/var\(--c-[a-z]+/.test(css + src["assets/app.js"]), "화면별 색 변수(--c-*) 재사용");
 bad(
   /[\u{1F300}-\u{1FAFF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}]/u.test(
     src["index.html"] + src["assets/app.js"],

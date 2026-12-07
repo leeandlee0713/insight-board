@@ -1,65 +1,73 @@
-/* Insight Board 디자인 토큰 — 고대비 편집 지면 + 화면별 색 띠 (2026-12-07 개편)
-   색은 이 파일의 변수만 고친다. 흰 바탕·진한 잉크, 화면마다 대표 색 하나, 보라·그라데이션 금지.
-   상승은 빨강·▲, 하락은 파랑·▼ (한국 시장 관례). 색만으로 뜻을 전하지 않는다. */
+/* Insight Board 디자인 토큰 — 2026-12-07 전면 재설계 (unslop)
+   방향: 조간신문 지면 + 증권사 시세판. 성격: 단단하고 정확하며 설명은 다정하게.
+   지면은 거의 무채색(종이 쪽으로 아주 살짝 따뜻하게), 강조색은 주홍 하나.
+   색이 풍부한 곳은 두 군데뿐: 오늘 화면의 시세판, 트레이더의 시장 온도 보드.
+   상승 빨강·▲, 하락 파랑·▼ (한국 시장 관례). 색만으로 뜻을 전하지 않는다. 보라·그라데이션 금지. */
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
 @import url("https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css");
 @import url("https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css");
 @import url("https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/600.css");
 
 :root {
-  /* 지면: 흰 바탕 + 진한 잉크로 대비를 높인다 (본문 대비 15:1 이상) */
-  --paper: oklch(0.99 0.004 95);
-  --surface: oklch(1 0 0);
-  --sunk: oklch(0.955 0.01 95);
-  --ink: oklch(0.16 0.02 260);
-  --ink-2: oklch(0.34 0.02 260);
-  --ink-3: oklch(0.5 0.02 260);
-  --line: oklch(0.16 0.02 260 / 0.16);
-  --line-strong: oklch(0.16 0.02 260 / 0.75);
+  /* 지면 램프 (신문 종이 쪽으로 아주 살짝 따뜻한 회색) */
+  --paper: #f7f6f2;
+  --surface: #ffffff;
+  --sunk: #efede7;
+  --ink: #1b1a17;
+  --ink-2: #55524b;
+  --ink-3: #6f6b63;
+  --line: rgba(27, 26, 23, 0.1);
+  --line-strong: rgba(27, 26, 23, 0.22);
 
-  /* 화면별 색 (보라 제외 6색). 진한 색은 굵은 띠·칩, 옅은 색은 배경 */
-  --c-orange: oklch(0.68 0.2 45);
-  --c-orange-t: oklch(0.96 0.04 60);
-  --c-blue: oklch(0.52 0.2 255);
-  --c-blue-t: oklch(0.95 0.035 245);
-  --c-green: oklch(0.58 0.16 150);
-  --c-green-t: oklch(0.955 0.04 150);
-  --c-pink: oklch(0.62 0.22 5);
-  --c-pink-t: oklch(0.955 0.035 5);
-  --c-teal: oklch(0.6 0.12 195);
-  --c-teal-t: oklch(0.955 0.03 195);
-  --c-red: oklch(0.56 0.22 27);
-  --c-red-t: oklch(0.955 0.035 27);
-  --c-yellow: oklch(0.88 0.18 98);
-
-  /* 형광 강조 — 병목·지금·선택 */
-  --mark: var(--c-yellow);
-  --mark-ink: oklch(0.38 0.08 90);
+  /* 강조색 하나: 신문 교정 주홍. 선택·지금·주요 버튼에만 */
+  --accent: #b4500f;
+  --accent-ink: #8f3f0b;
+  --accent-tint: #fbeadb;
 
   /* 데이터 방향 (한국 관례) */
-  --up: oklch(0.55 0.22 27);
-  --down: oklch(0.5 0.2 255);
+  --up: #c22f25;
+  --down: #1d5fc4;
   --flat: var(--ink-3);
 
-  /* 단계 막대 */
-  --level-1: oklch(0.72 0.14 150);
-  --level-2: oklch(0.85 0.17 98);
-  --level-3: oklch(0.7 0.19 50);
-  --level-4: oklch(0.56 0.22 27);
+  /* 시세판 (어두운 판 하나) */
+  --board: #1c1b19;
+  --board-2: #26251f;
+  --board-ink: #f2efe8;
+  --board-ink-2: #aaa59b;
+  --board-line: rgba(242, 239, 232, 0.12);
+  --board-up: #ff8a7d;
+  --board-down: #84b6ff;
 
-  /* 글자 */
+  /* 단계(평온 → 위기): 회색에서 주홍, 빨강으로 */
+  --level-1: #cfcac0;
+  --level-2: #e2b65a;
+  --level-3: #d9822b;
+  --level-4: #c22f25;
+
+  /* 여러 계열을 구분해야 하는 도표에만 (Okabe-Ito 계열, 채도를 지면에 맞춤) */
+  --viz-1: #1d5fc4;
+  --viz-2: #e69f00;
+  --viz-3: #009e73;
+  --viz-4: #d55e00;
+  --viz-5: #56b4e9;
+  --viz-6: #cc79a7;
+  --viz-7: #8a8478;
+  --viz-8: #b8a03a;
+
+  /* 글자: 본문 Pretendard, 큰 제목만 MaruBuri, 숫자 JetBrains Mono */
   --serif: "MaruBuri", "Noto Serif KR", "AppleMyungjo", serif;
   --sans: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
   --fs-xs: 12px;
-  --fs-sm: 13.5px;
-  --fs-md: 15.5px;
-  --fs-lg: clamp(17px, 1.5vw, 19px);
-  --fs-xl: clamp(21px, 2.2vw, 26px);
-  --fs-2xl: clamp(28px, 3.6vw, 40px);
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+  --fs-hero: clamp(28px, 3.2vw, 40px);
 
-  /* 간격 (8px 단위) */
+  /* 간격 (4px 격자) */
   --s1: 4px;
   --s2: 8px;
   --s3: 12px;
@@ -67,16 +75,25 @@
   --s5: 24px;
   --s6: 32px;
   --s7: 48px;
-  --s8: clamp(48px, 6vw, 80px);
+  --s8: 64px;
 
   --measure: 66ch;
   --wrap: 1240px;
-  --radius: 6px;
-  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* 반경: 태그 4, 버튼·입력 8, 카드 12, 시트 16 */
+  --r-tag: 4px;
+  --r-ctl: 8px;
+  --r-card: 12px;
+  --r-sheet: 16px;
+  --radius: var(--r-card);
+
+
+  /* 움직임: 곡선 하나 */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: var(--ease);
   --dur-fast: 150ms;
-  --dur-normal: 220ms;
-  --dur-panel: 260ms;
+  --dur-normal: 200ms;
+  --dur-panel: 320ms;
 
   /* 모바일 아래 탭 막대 높이 (안전 영역 제외) */
   --dock: 60px;

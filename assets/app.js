@@ -161,17 +161,19 @@ function renderToday() {
   const kpis = cfg.indices;
   const latest = Math.max(0, ...kpis.map((k) => state.data.quotes.get(k.symbol)?.marketTime || 0));
   return `
-  <div class="hero c-orange">
-    <p class="kicker">${X("regime", "오늘의 장세 한 문장")}</p>
-    <h2>${esc(t.headline || "시장 자료를 확인하고 있습니다")}</h2>
-    <p class="lede">${rich(t.summary || "")}</p>
-    ${factLinks(t.fact_ids)}
-  </div>
-  <section class="section" aria-labelledby="kpi-h">
-    ${head(`<span id="kpi-h">${X("kpi", "세계 핵심 지표 10개")}</span>`, `${X("change", "전일 대비")} · ${X("market_time", "기준")} ${esc(KST(latest))} · 이름을 누르면 설명`, "c-blue")}
-    <ul class="kpis">${kpis.map((k) => kpiRow(k.symbol)).join("")}</ul>
+  <section class="front" aria-labelledby="kpi-h">
+    <div class="hero">
+      <p class="kicker">${X("regime", "오늘의 장세 한 문장")}</p>
+      <h2>${esc(t.headline || "시장 자료를 확인하고 있습니다")}</h2>
+      <p class="lede">${rich(t.summary || "")}</p>
+      ${factLinks(t.fact_ids)}
+    </div>
+    <div class="ticker">
+      <div class="ticker-head"><h2 id="kpi-h">${X("kpi", "세계 핵심 지표 10개")}</h2><p>${X("change", "전일 대비")} · ${X("market_time", "기준")} ${esc(KST(latest))}</p></div>
+      <ul class="kpis">${kpis.map((k) => kpiRow(k.symbol)).join("")}</ul>
+    </div>
     <div class="region">
-      <button type="button" class="toggle" data-toggle="regions" aria-expanded="false">${esc("국가·권역별 지표")} <span aria-hidden="true">＋</span></button>
+      <button type="button" class="toggle" data-toggle="regions" aria-expanded="false">국가·권역별 지표 <span aria-hidden="true">＋</span></button>
       ${X("region", "이게 뭔가요")}
       <div class="panel" data-panel="regions" hidden>
         <div class="chips" role="group" aria-label="권역">${cfg.regions.map((r) => `<button type="button" class="chip" data-region="${esc(r.id)}" aria-pressed="false"><span class="flag">${esc(r.flag || "")}</span>${esc(r.name)}</button>`).join("")}</div>
@@ -182,17 +184,17 @@ function renderToday() {
   </section>
   <div class="today-grid">
     <section aria-labelledby="topics-h">
-      ${head(`<span id="topics-h">${X("topics", "오늘 꺼낼 화두 10개")}</span>`, "하나를 열면 다른 것은 닫힙니다", "c-orange")}
+      ${head(`<span id="topics-h">${X("topics", "오늘 꺼낼 화두 10개")}</span>`, "대화 전에 하나씩 펼쳐 읽기")}
       <ol class="topics">${desk.topics.map((tp, i) => topicHTML(tp, i)).join("")}</ol>
     </section>
     <aside class="rail" aria-label="대화 도구">
-      <div class="card c-green">
+      <div class="card">
         <h3>${X("talk", "누구와 이야기하나요")}</h3>
         <p class="small muted">주제를 누르면 흥미를 끄는 질문 3개가 나옵니다.</p>
         <div class="chips">${THEMES.map((th) => `<button type="button" class="chip" data-toggle="talk-${th}" aria-expanded="false">${th}</button>`).join("")}</div>
         ${THEMES.map((th) => `<div class="panel talk" data-panel="talk-${th}" hidden><ol>${array(t.questions?.[th]).map((q) => `<li><p class="say">${esc(q.q)}</p><p class="small muted">${esc(q.hint || "")}</p>${factLinks(q.fact_ids)}</li>`).join("") || `<li class="muted">준비 중입니다.</li>`}</ol></div>`).join("")}
       </div>
-      <div class="card c-blue"><h3>${X("catalysts", "다가오는 일정")}</h3>${calendarHTML(4)}</div>
+      <div class="card"><h3>${X("catalysts", "다가오는 일정")}</h3>${calendarHTML(4)}</div>
     </aside>
   </div>`;
 }
@@ -235,7 +237,7 @@ function calendarHTML(limit = 7) {
       const days = Math.ceil((timestamp(e.date) - now) / 864e5);
       const n = notes.get(e.id);
       const when = e.display_date || (/T\d/.test(e.date) ? KST(e.date) + " (한국 시간)" : e.date + (e.end_date ? `~${e.end_date.slice(5)}` : "") + (e.time_zone === "America/New_York" ? " (미 동부)" : ""));
-      return `<li><span class="dday">${days <= 0 ? "D-day" : "D-" + days}</span><div><p>${link(e.url, e.title)}</p><small>${esc(when)}</small>${n ? `<p class="small" style="margin-top:4px">${esc(n.plain)}</p><p class="small muted">볼 것 · ${esc(n.watch)}</p>` : ""}</div></li>`;
+      return `<li><span class="dday">${days <= 0 ? "D-day" : "D-" + days}</span><div><p>${link(e.url, e.title)}</p><small>${esc(when)}</small>${n ? `<p class="small">${esc(n.plain)}</p><p class="small muted">볼 것 · ${esc(n.watch)}</p>` : ""}</div></li>`;
     })
     .join("")}</ul>`;
 }
@@ -284,14 +286,14 @@ function renderTrader() {
   const sText = new Map(array(tr.sectors).map((s) => [s.id, s]));
   const now = tr.now || {};
   return `
-  ${head(X("boards", "시장 온도 보드"), "지금 구간에 색이 칠해집니다 · 이름을 누르면 구간별 읽는 법", "c-blue")}
+  ${head(X("boards", "시장 온도 보드"), "지금 속한 구간을 표시합니다")}
   ${boardsHTML()}
   <section class="section">
-    ${head(X("tiles", "자산별 시세"), `${X("change", "전일 대비")} · 이름을 누르면 설명`, "c-teal")}
+    ${head(X("tiles", "자산별 시세"), X("change", "전일 대비"))}
     <div class="tiles">${TILES.map(([g, syms]) => `<div class="tile-group"><h3>${esc(g)}</h3>${syms.filter((s) => state.data.quotes.has(s)).map((s) => { const c = changeOf(s); return `<div class="tile ${dir(c.v)}">${X(`sym:${s}`, label(s))}<span class="num">${price(s)}<small> ${esc(unitShow(s))}</small></span><span class="num">${c.html}</span></div>`; }).join("")}</div>`).join("")}</div>
   </section>
   <section class="section">
-    ${head(X("sectors", "섹터별 동향"), "섹터를 누르면 대표 기업과 ETF가 펼쳐집니다", "c-pink")}
+    ${head(X("sectors", "섹터별 동향"), "섹터를 누르면 대표 기업과 ETF가 펼쳐집니다")}
     <div class="chips sector-chips">${cfg.sectors.map((s) => { const etf = s.items[0]; return `<button type="button" class="chip" data-toggle="sector-${esc(s.id)}" aria-expanded="false">${esc(s.name)} ${state.data.quotes.has(etf.symbol) ? `<span class="small">${chg(etf.symbol)}</span>` : ""}</button>`; }).join("")}</div>
     ${cfg.sectors
       .map((s) => {
@@ -304,7 +306,7 @@ function renderTrader() {
       .join("")}
   </section>
   <section class="section">
-    ${head(X("scenarios", "시나리오"), "전문가들이 흔히 쓰는 국면 구분과 교과서적 대응 · 개인 투자 권유가 아닙니다", "c-orange")}
+    ${head(X("scenarios", "시나리오"), "전문가들이 흔히 쓰는 국면 구분과 교과서적 대응 · 개인 투자 권유가 아닙니다")}
     <div class="now-box">
       <p class="kicker">${X("scenario_now", "지금 판단")}</p>
       <h3>지금은 <mark>${esc(now.match || "판단 대기")}</mark>에 가깝다</h3>
@@ -319,7 +321,7 @@ function renderTrader() {
       .join("")}</div>
   </section>
   <section class="section">
-    ${head(X("catalysts", "다가오는 주요 일정 7개"), "한국 시간 기준", "c-blue")}
+    ${head(X("catalysts", "다가오는 주요 일정 7개"), "한국 시간 기준")}
     ${calendarHTML(7)}
   </section>`;
 }
@@ -348,16 +350,16 @@ function renderAide() {
       .join("");
   return `
   <section aria-labelledby="iss-h">
-    ${head(`<span id="iss-h">${X("issues", "쟁점")}</span>`, `최근 2주 · ${esc(iss.reviewed_at ? `검토 ${iss.reviewed_at}` : "")} · ${X("heat", "점 3개 = 가장 뜨거움")}`, "c-red")}
+    ${head(`<span id="iss-h">${X("issues", "쟁점")}</span>`, `최근 2주 · ${esc(iss.reviewed_at ? `검토 ${iss.reviewed_at}` : "")} · ${X("heat", "점 3개 = 가장 뜨거움")}`)}
     ${changed.length ? `<p class="small changed"><b>오늘 바뀐 쟁점</b> ${changed.map((c) => `${esc(c.removed)} → ${esc(c.added)}`).join(" · ")}</p>` : ""}
     <div class="cols-2">
       <div><h3 class="col-title">국내 사회·정치 ${array(iss.domestic).length}</h3>${issueList(iss.domestic, "iss-d")}</div>
       <div><h3 class="col-title">국제 사회·정치 ${array(iss.international).length}</h3>${issueList(iss.international, "iss-i")}</div>
     </div>
   </section>
-  <section class="section">${head(X("tracker", "국내 정책"), X("stage", "발언 → 발의 → 통과 → 시행"), "c-orange")}${track(a.domestic)}</section>
-  <section class="section">${head(X("tracker", "국제 정책"), "미국·일본의 결정이 한국 산업에 닿는 길", "c-blue")}${track(a.international)}</section>
-  <section class="section">${head(X("geo", `지정학 온도계 ${array(a.geo).length}곳`), X("geo-level", "평온 · 주의 · 경계 · 위기"), "c-red")}
+  <section class="section">${head(X("tracker", "국내 정책"), X("stage", "발언 → 발의 → 통과 → 시행"))}${track(a.domestic)}</section>
+  <section class="section">${head(X("tracker", "국제 정책"), "미국·일본의 결정이 한국 산업에 닿는 길")}${track(a.international)}</section>
+  <section class="section">${head(X("geo", `지정학 온도계 ${array(a.geo).length}곳`), X("geo-level", "평온 · 주의 · 경계 · 위기"))}
     <div class="geo-grid">${array(a.geo)
       .map((g) => {
         const lv = LEVELS.indexOf(g.level) + 1;
@@ -374,7 +376,7 @@ function renderStudent() {
   const fields = array(s.fields);
   const tabs = [...fields.map((f) => f.id), "countries"];
   return `
-  <div class="student-top c-green"><p class="kicker">${X("view-student", "학생 화면")}</p><h2>오늘의 공부 노트</h2><p class="lede">분야를 고르고, 목표 → 개념 → 지금 일어나는 일 → 확인 문제 순서로 읽습니다.</p></div>
+  <div class="student-top"><p class="kicker">${X("view-student", "학생 화면")}</p><h2>오늘의 공부 노트</h2><p class="lede">분야를 고르고, 목표 → 개념 → 지금 일어나는 일 → 확인 문제 순서로 읽습니다.</p></div>
   <div class="seg field-tabs" role="tablist" aria-label="분야">${tabs.map((id, i) => `<button type="button" role="tab" data-field="${esc(id)}" aria-selected="${i === 0}" class="${id === "countries" ? "end" : ""}">${esc(FIELD_LABEL[id] || id)}</button>`).join("")}</div>
   ${fields.map((f, i) => fieldHTML(f, i)).join("")}
   <section class="field" data-field-panel="countries" hidden>${countriesHTML(array(s.countries))}</section>`;
@@ -402,13 +404,13 @@ function playerRow(p, key) {
   return `<li><span class="rank">${p.rank ? p.rank : "–"}</span>${X(key, p.name)}<span class="country">${esc(p.real_country || "")}</span></li>`;
 }
 function chainHTML(f) {
-  return `<div class="section">${head(X("chain", "공급망 지도"), `${X("bottleneck", "노란 윗줄 = 병목")} · ${X("rank", "숫자 = 순위")} · ${X("real_country", "오른쪽 = 실질 국적")}`, "c-green")}
+  return `<div class="section">${head(X("chain", "공급망 지도"), `${X("bottleneck", "굵은 윗줄 = 병목")} · ${X("rank", "숫자 = 순위")} · ${X("real_country", "오른쪽 = 실질 국적")}`)}
     <div class="chain-scroll"><div class="chain">${array(f.chain)
       .map((s, si) => `<div class="stage ${s.bottleneck ? "bottleneck" : ""}"><h3>${esc(s.name)}</h3><p class="small">${esc(s.plain || "")}</p>${s.bottleneck && s.why ? `<p class="small"><span class="mark">병목</span> ${esc(s.why)}</p>` : ""}<ol class="players">${array(s.players).map((p, pi) => playerRow(p, `pl:${f.id}:${si}:${pi}`)).join("")}</ol></div>`)
       .join("")}</div></div>
     <p class="src">순위는 2025년 무렵 널리 쓰이는 점유율·매출 기준을 Gemini가 정리한 참고치입니다. 기업 이름을 누르면 순위 기준과 실질 국적 이유가 나옵니다.</p></div>`;
 }
-const RING = ["var(--c-orange)", "var(--c-blue)", "var(--c-green)", "var(--c-pink)", "var(--c-teal)", "var(--c-yellow)", "var(--c-red)", "var(--ink-2)"];
+const RING = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `var(--viz-${n})`);
 function ringSVG(sectors) {
   const n = sectors.length || 1, R = 120, r = 70, C = 150;
   const pt = (a, rad) => [C + rad * Math.sin(a), C - rad * Math.cos(a)];
@@ -423,7 +425,7 @@ function ringSVG(sectors) {
 }
 function financeHTML(f) {
   const sectors = array(f.sectors);
-  return `<div class="section">${head("금융업 지도", "섹터별로 보거나 순위별로 봅니다", "c-green")}
+  return `<div class="section">${head("금융업 지도", "섹터별로 보거나 순위별로 봅니다")}
     <div class="seg fin-tabs" role="tablist"><button type="button" data-fin="sectors" aria-selected="true">${esc("섹터별로 보기")}</button><button type="button" data-fin="ranking" aria-selected="false">${esc("순위별로 보기")}</button></div>
     <div data-fin-panel="sectors">
       <p class="small muted">${X("fin-sectors", "원형 도표 읽는 법")} · 조각이나 이름을 누르면 그 섹터의 기업이 나옵니다.</p>
@@ -439,7 +441,7 @@ function financeHTML(f) {
 const CONTINENTS = ["아시아", "아메리카", "유럽", "중동·아프리카", "오세아니아"];
 function countriesHTML(list) {
   const groups = CONTINENTS.map((c) => [c, list.filter((x) => String(x.continent || "").includes(c.split("·")[0]) || (c === "중동·아프리카" && /중동|아프리카/.test(x.continent || "")))]).filter(([, l]) => l.length);
-  return `${head(X("countries", "국가분석"), "나라 이름을 누르면 분석이 열립니다", "c-green")}
+  return `${head(X("countries", "국가분석"), "나라 이름을 누르면 분석이 열립니다")}
   <div class="continents">${groups.map(([c, l]) => `<div><h3 class="col-title">${esc(c)}</h3><div class="chips">${l.map((x) => `<button type="button" class="chip" data-toggle="ctry-${esc(x.id)}" aria-expanded="false"><span class="flag">${esc(x.flag || "")}</span>${esc(x.name)}</button>`).join("")}</div></div>`).join("")}</div>
   ${list.map((x) => `<div class="panel country" data-panel="ctry-${esc(x.id)}" hidden>${countryHTML(x)}</div>`).join("")}`;
 }
@@ -449,7 +451,7 @@ function countryHTML(x) {
   return `<div class="country-head"><span class="flag big">${esc(x.flag || "")}</span><div><h3>${esc(x.name)}은(는) 무엇으로 먹고사나</h3><p>${rich(x.summary)}</p></div></div>
   <div class="cols-2">
     <div><h4>${X("exports", "주력 수출품")} <small class="muted">${esc(x.year || "")} 대략치</small></h4>
-      <ul class="bars">${ex.map((e, i) => `<li><span>${esc(e.item)}</span><span class="bar"><i style="width:${Math.min(100, share(e.share)) || 8}%;background:${RING[i % RING.length]}"></i></span><span class="num small">${esc(e.share || "")}</span></li>`).join("")}</ul>
+      <ul class="bars">${ex.map((e, i) => `<li><span>${esc(e.item)}</span><span class="bar"><i style="width:${Math.min(100, share(e.share)) || 8}%;background:${i ? "var(--ink-3)" : "var(--accent)"}"></i></span><span class="num small">${esc(e.share || "")}</span></li>`).join("")}</ul>
       <h4>${X("achilles", "아킬레스건")}</h4><p>${rich(x.achilles)}</p>
       ${x.korea_link ? `<h4>${X("korea_link", "한국과의 연결")}</h4><p>${rich(x.korea_link)}</p>` : ""}
     </div>
@@ -462,7 +464,7 @@ function countryHTML(x) {
 /* ── 사전 ─────────────────────────── */
 function renderGlossary() {
   const g = state.data.glossary;
-  return `${head(X("view-glossary", "용어 사전"), `${g.length}개 · 화면 곳곳의 점선 밑줄 말과 연결됩니다`, "c-teal")}
+  return `${head(X("view-glossary", "용어 사전"), `${g.length}개 · 화면 곳곳의 점선 밑줄 말과 연결됩니다`)}
   <label class="sr-only" for="q">용어 찾기</label><input id="q" class="search" type="search" placeholder="예: 금리, HBM, 병목" autocomplete="off">
   <div class="terms" id="terms">${g.map((t) => `<div class="term" data-term="${esc(t.term + " " + t.definition)}"><h3>${X(`term:${t.id}`, t.term)}</h3><p>${esc(t.definition)}</p></div>`).join("")}</div>`;
 }
