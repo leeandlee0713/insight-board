@@ -6,6 +6,7 @@ const files = [
   "assets/tokens.css",
   "assets/site.css",
   "assets/app.js",
+  "assets/trends.mjs",
 ];
 const src = Object.fromEntries(
   await Promise.all(
@@ -32,7 +33,7 @@ bad(/text-transform:\s*uppercase/i.test(css), "대문자 강제");
 bad(/var\(--c-[a-z]+/.test(css + src["assets/app.js"]), "화면별 색 변수(--c-*) 재사용");
 bad(
   /[\u{1F300}-\u{1FAFF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}]/u.test(
-    src["index.html"] + src["assets/app.js"],
+    src["index.html"] + src["assets/app.js"] + src["assets/trends.mjs"],
   ),
   "장식 이모지 사용(위키 데이터의 국기 표시는 허용)",
 );

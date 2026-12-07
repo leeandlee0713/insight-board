@@ -3,6 +3,7 @@
 // 원칙: 모든 이름표는 .x 버튼 → 설명 창. 열린 창·펼침은 다른 곳을 누르면 저절로 닫힌다.
 import { filterNewsItems } from "./content-quality.mjs";
 import { normalizeDesk, periodChange } from "./briefing-room.mjs";
+import { initTrends } from "./trends.mjs";
 import { array, number, safeURL, timestamp, normalizeItems, normalizeMarket, normalizeConfig, normalizeEvents } from "./data-model.mjs";
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -663,6 +664,7 @@ document.addEventListener("click", (e) => {
 });
 document.addEventListener("keydown", (e) => {
   const typing = e.target.closest?.("input, textarea, select, [contenteditable]");
+  if ($("#trend")?.open) return; // 트렌드 창은 자기 키(Escape)만 받는다
   if (!typing && !e.metaKey && !e.ctrlKey && !e.altKey) {
     if (/^[1-5]$/.test(e.key)) {
       location.hash = `#/${VIEWS[Number(e.key) - 1]}`;
@@ -698,4 +700,5 @@ document.addEventListener("input", (e) => {
   $("#q-count").textContent = q ? `${all.length}개 중 ${shown}개` : "";
   $("#q-empty").hidden = !q || shown > 0;
 });
+initTrends();
 boot();

@@ -182,6 +182,53 @@ try {
   assert.ok(await btn.evaluate((e) => e === document.activeElement), "포커스 복귀");
   checks++;
 
+  // 7) 트렌드: 어느 화면에서나 고정 버튼, 전체 10개·분야별 5개 이하, 소비자 지수, 추천, 자료수집, 닫힌 뒤 포커스 복귀
+  await p.route(/hn\.algolia\.com/, (r) => {
+    const u = r.request().url();
+    const body = u.includes("AI%20model")
+      ? { hits: [{ title: "Test AI model launch", url: "https://example.com/x", points: 321, num_comments: 12, objectID: "9" }] }
+      : { nbHits: u.includes("Claude") ? 250 : 20 };
+    return r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify(body) });
+  });
+  for (const [w, h] of [[1280, 900], [390, 820]]) {
+    await p.setViewportSize({ width: w, height: h });
+    await visit(p, "aide");
+    await p.mouse.wheel(0, 2000);
+    const fab = p.locator("#trend-fab");
+    assert.ok(await fab.isVisible(), `트렌드 버튼 보임 @${w}`);
+    const box = await fab.boundingBox();
+    assert.ok(box.y + box.height <= h && box.x + box.width <= w, `버튼이 화면 안 @${w}`);
+    await fab.click();
+    await p.locator("#trend[open] .trend-table").waitFor();
+    await p.locator('#trend [data-tv="all"]').click();
+    assert.equal(await p.locator("#trend .trend-table tbody tr").count(), 10, "전체 TOP 10");
+    await p.locator('#trend [data-tv="field"]').click();
+    const fields = p.locator("#trend [data-tf]");
+    assert.ok((await fields.count()) >= 10, "분야 10개 이상");
+    for (const id of ["ui", "arch", "video"]) {
+      await p.locator(`#trend [data-tf="${id}"]`).click();
+      const n = await p.locator("#trend .trend-table tbody tr").count();
+      assert.ok(n >= 1 && n <= 5, `${id} 분야 1~5개`);
+    }
+    assert.ok((await p.locator("#trend .trend-score li").count()) >= 3, "소비자 반응 지수");
+    await p.locator('#trend [data-tc="code"]').click();
+    assert.match(await p.locator("#trend .trend-score li").first().innerText(), /\d\.\d/);
+    assert.ok((await p.locator("#trend .trend-picks li").count()) >= 10, "분야별 추천");
+    assert.ok((await p.locator("#trend .trend-combos li").count()) >= 3, "조합 제안");
+    await p.locator("#trend [data-collect]").click();
+    await p.waitForFunction(() => /수집 완료/.test(document.querySelector("#trend .trend-status")?.textContent || ""));
+    assert.ok((await p.locator("#trend .trend-news li").count()) >= 1, "최근 화제 글");
+    assert.match(await p.locator("#trend .trend-score").innerText(), /화제성/);
+    assert.ok(await p.evaluate(() => { const d = document.querySelector("#trend"); return d.scrollWidth <= d.clientWidth + 1; }), `트렌드 가로 넘침 @${w}`);
+    if (shots) await p.screenshot({ path: `${shots}/trend-${w}.png` });
+    await p.keyboard.press("Escape");
+    await p.locator("#trend[open]").waitFor({ state: "detached" }).catch(() => {});
+    assert.equal(await p.locator("#trend[open]").count(), 0, "Escape로 닫힘");
+    assert.ok(await fab.evaluate((e) => e === document.activeElement), "트렌드 닫은 뒤 포커스 복귀");
+    checks++;
+  }
+  await p.evaluate(() => localStorage.clear());
+
   assert.deepEqual(errors, []);
   console.log(`브라우저 점검 통과: ${checks}개 항목`);
 } finally {
