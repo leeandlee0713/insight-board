@@ -49,8 +49,8 @@ bad(
 const kpiCount = (
   JSON.parse(await readFile(new URL("config.json", root), "utf8")).indices || []
 ).length;
-bad(kpiCount < 3 || kpiCount > 5, `KPI 개수 ${kpiCount} (3~5개)`);
-bad(/pie|doughnut|donut/i.test(src["assets/app.js"]), "파이·도넛 차트");
+// 2026-12-07 사용자 요청: 오늘 화면 핵심 지표 10개, 금융 섹터 원형 도표 허용(SVG 호, 그라데이션 금지는 유지)
+bad(kpiCount < 3 || kpiCount > 10, `KPI 개수 ${kpiCount} (3~10개)`);
 bad(
   !/▲/.test(src["assets/app.js"]) || !/▼/.test(src["assets/app.js"]),
   "▲▼ 병기 누락",

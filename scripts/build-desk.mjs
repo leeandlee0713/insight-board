@@ -39,6 +39,7 @@ export async function generateDesk(
     model = "gemini-3.5-flash-lite",
     fetchImpl = fetch,
     timeout = 120000,
+    thinking = null,
   } = {},
 ) {
   const base = deriveDesk(context);
@@ -102,6 +103,7 @@ export async function generateDesk(
                       maxOutputTokens: 2500,
                       responseMimeType: "application/json",
                       responseSchema: schema,
+                      ...(thinking ? { thinkingConfig: { thinkingLevel: thinking } } : {}),
                     },
                   }),
                 },
@@ -163,16 +165,20 @@ if (
       "data/editorial.json",
     ].map(read),
   );
-  const desk = await generateDesk(
-    { items, market, config, events, editorial },
-    {
-      apiKey: process.env.GEMINI_API_KEY,
-      model:
-        process.env.GEMINI_DESK_MODEL ||
-        process.env.GEMINI_MODEL ||
-        "gemini-3.5-flash-lite",
-    },
-  );
+  // 모델 순서: neon(추론 보통) → hydrogen → flash-lite. 앞 모델이 한도·장애로 하나도 못 쓰면 다음 모델로 넘어간다.
+  const chain = (process.env.GEMINI_DESK_MODELS || "gemini-4-neon,gemini-4-hydrogen,gemini-3.5-flash-lite")
+    .split(",")
+    .map((m) => m.trim())
+    .filter(Boolean);
+  let desk;
+  for (const model of chain) {
+    desk = await generateDesk(
+      { items, market, config, events, editorial },
+      { apiKey: process.env.GEMINI_API_KEY, model, thinking: /neon|hydrogen/.test(model) ? "medium" : null },
+    );
+    if (!process.env.GEMINI_API_KEY || desk.analysis_status?.returned_topics > 0) break;
+    console.log(`${model}: 결과 없음 → 다음 모델`, JSON.stringify(desk.analysis_status?.failures?.[0] || {}));
+  }
   await fs.writeFile(
     new URL("data/desk.json", root),
     JSON.stringify(desk, null, 2) + "\n",

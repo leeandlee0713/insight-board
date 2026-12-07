@@ -31,7 +31,7 @@ const browser = await chromium.launch({
 });
 const errors = [];
 let checks = 0;
-const VIEWS = ["today", "trader", "aide", "professor", "glossary"];
+const VIEWS = ["today", "trader", "aide", "student", "glossary"];
 
 async function open(options) {
   const p = await browser.newPage(options);
@@ -65,21 +65,28 @@ try {
     }
   }
 
-  // 2) 오늘 화면: 화두 10개, 펼치기, 상대 고르기
+  // 2) 오늘 화면: 지표 10개, 화두 10개, 하나만 열림, 대화 질문 패널은 다른 곳을 누르면 닫힘
   await p.setViewportSize({ width: 1280, height: 960 });
   await visit(p, "today");
   assert.equal(await p.locator("#view-today .topic").count(), 10);
-  assert.equal(await p.locator("#view-today .kpis [data-x^='sym:']").count(), 5);
-  const first = p.locator("#view-today .topic").first();
-  await first.locator("summary").click();
-  assert.ok(await first.evaluate((d) => d.open));
-  assert.equal(await first.locator(".openers li").count(), 4);
-  const who = p.locator("[data-who]").nth(2);
-  if (await who.count()) {
-    await who.click();
-    const id = await who.getAttribute("data-who");
-    assert.ok(await first.locator(`[data-who-line="${id}"].on`).count(), "상대 선택 강조");
-  }
+  assert.equal(await p.locator("#view-today > section .kpis:not(.sub) [data-x^='sym:']").count(), 10);
+  const sums = p.locator("#view-today .topic summary");
+  await sums.nth(0).click();
+  await sums.nth(1).click();
+  assert.equal(await p.locator("#view-today details.topic[open]").count(), 1, "화두는 하나만 열림");
+  await p.locator('[data-toggle="talk-정치"]').click();
+  assert.ok(await p.locator('[data-panel="talk-정치"]').isVisible());
+  await p.locator('[data-toggle="talk-경제"]').click();
+  assert.ok(!(await p.locator('[data-panel="talk-정치"]').isVisible()), "다른 주제를 누르면 앞 패널 닫힘");
+  await p.locator("#view-today .hero h2").click();
+  assert.ok(!(await p.locator('[data-panel="talk-경제"]').isVisible()), "바깥을 누르면 닫힘");
+  await p.locator('[data-toggle="regions"]').click();
+  await p.locator('[data-region="japan"]').click();
+  assert.ok(await p.locator('[data-region-panel="japan"]').isVisible(), "권역 지표 펼침");
+  await p.locator('[data-region-panel="japan"] .x').first().click();
+  assert.ok(await p.locator('[data-region-panel="japan"]').isVisible(), "설명을 열어도 권역 패널 유지");
+  await p.locator("#view-today .hero h2").click();
+  assert.equal(await p.locator("#drawer[open]").count(), 0, "바깥을 누르면 설명 창 닫힘");
   checks++;
 
   // 3) 모든 점선 밑줄 요소가 설명을 연다 (화면마다 전부)
@@ -106,14 +113,34 @@ try {
     }
   }
 
-  // 4) 교수 화면: 분야 전환과 병목 표시
-  await visit(p, "professor");
+  // 4) 트레이더 섹터, 학생 분야·국가·금융
+  await visit(p, "trader");
+  assert.equal(await p.locator(".sector-chips .chip").count(), 11);
+  await p.locator(".sector-chips .chip").nth(1).click();
+  assert.ok(await p.locator('[data-panel="sector-semis"]').isVisible());
+  await p.locator(".sector-chips .chip").nth(2).click();
+  assert.ok(!(await p.locator('[data-panel="sector-semis"]').isVisible()), "섹터는 하나만");
+  assert.ok((await p.locator("#view-trader .cal li").count()) >= 5, "일정");
+  await visit(p, "student");
   const tabs = p.locator(".field-tabs button");
-  assert.equal(await tabs.count(), 4);
-  for (let i = 0; i < 4; i++) {
+  assert.equal(await tabs.count(), 5);
+  for (let i = 0; i < 5; i++) {
     await tabs.nth(i).click();
-    assert.equal(await tabs.nth(i).getAttribute("aria-pressed"), "true");
-    if (i < 3) assert.ok(await p.locator("#view-professor .stage.bottleneck:visible").count(), `분야 ${i} 병목`);
+    assert.equal(await tabs.nth(i).getAttribute("aria-selected"), "true");
+  }
+  await p.locator('.field-tabs [data-field="countries"]').click();
+  const c = p.locator('[data-field-panel="countries"] [data-toggle^="ctry-"]');
+  assert.ok((await c.count()) >= 20, "나라 20곳 이상");
+  await c.first().click();
+  assert.equal(await p.locator('[data-panel^="ctry-"]:visible').count(), 1);
+  await p.locator('.field-tabs [data-field="finance"]').click();
+  await p.locator('[data-field-panel="finance"] .legend .chip').first().click();
+  assert.equal(await p.locator('[data-panel^="fin-"]:visible').count(), 1);
+  await p.locator('[data-fin="ranking"]').click();
+  assert.equal(await p.locator(".bank-rank li").count(), 20);
+  for (const f of ["ai", "semiconductors", "climate-tech"]) {
+    const counts = await p.locator(`[data-field-panel="${f}"] .stage`).evaluateAll((st) => st.map((x) => x.querySelectorAll("ol.players li").length));
+    assert.ok(counts.length >= 4 && counts.every((n) => n >= 5), `${f} 단계마다 5곳 이상`);
   }
   checks++;
 
@@ -127,7 +154,7 @@ try {
 
   // 6) 키보드: 탭 링크 이동과 설명 창 포커스 복귀
   await visit(p, "today");
-  const btn = p.locator("#view-today .x").first();
+  const btn = p.locator("#view-today .hero .x").first();
   await btn.focus();
   await p.keyboard.press("Enter");
   await p.locator("#drawer[open]").waitFor();

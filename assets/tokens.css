@@ -1,5 +1,5 @@
-/* Insight Board 디자인 토큰 — 신문 지면(Editorial Print) + 데이터 단말기(Data Terminal)
-   색은 이 파일의 변수만 고친다. 중립색 90%, 잉크 8%, 강조 2%.
+/* Insight Board 디자인 토큰 — 고대비 편집 지면 + 화면별 색 띠 (2026-12-07 개편)
+   색은 이 파일의 변수만 고친다. 흰 바탕·진한 잉크, 화면마다 대표 색 하나, 보라·그라데이션 금지.
    상승은 빨강·▲, 하락은 파랑·▼ (한국 시장 관례). 색만으로 뜻을 전하지 않는다. */
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
 @import url("https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css");
@@ -7,30 +7,45 @@
 @import url("https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/600.css");
 
 :root {
-  /* 지면 */
-  --paper: oklch(0.982 0.006 85);
-  --surface: oklch(0.996 0.003 85);
-  --sunk: oklch(0.958 0.008 85);
-  --ink: oklch(0.2 0.012 75);
-  --ink-2: oklch(0.42 0.012 75);
-  --ink-3: oklch(0.58 0.01 75);
-  --line: oklch(0.2 0.012 75 / 0.13);
-  --line-strong: oklch(0.2 0.012 75 / 0.55);
+  /* 지면: 흰 바탕 + 진한 잉크로 대비를 높인다 (본문 대비 15:1 이상) */
+  --paper: oklch(0.99 0.004 95);
+  --surface: oklch(1 0 0);
+  --sunk: oklch(0.955 0.01 95);
+  --ink: oklch(0.16 0.02 260);
+  --ink-2: oklch(0.34 0.02 260);
+  --ink-3: oklch(0.5 0.02 260);
+  --line: oklch(0.16 0.02 260 / 0.16);
+  --line-strong: oklch(0.16 0.02 260 / 0.75);
 
-  /* 강조: 형광펜 한 가지 — 병목·선택·오늘 표시에만 */
-  --mark: oklch(0.93 0.13 98);
+  /* 화면별 색 (보라 제외 6색). 진한 색은 굵은 띠·칩, 옅은 색은 배경 */
+  --c-orange: oklch(0.68 0.2 45);
+  --c-orange-t: oklch(0.96 0.04 60);
+  --c-blue: oklch(0.52 0.2 255);
+  --c-blue-t: oklch(0.95 0.035 245);
+  --c-green: oklch(0.58 0.16 150);
+  --c-green-t: oklch(0.955 0.04 150);
+  --c-pink: oklch(0.62 0.22 5);
+  --c-pink-t: oklch(0.955 0.035 5);
+  --c-teal: oklch(0.6 0.12 195);
+  --c-teal-t: oklch(0.955 0.03 195);
+  --c-red: oklch(0.56 0.22 27);
+  --c-red-t: oklch(0.955 0.035 27);
+  --c-yellow: oklch(0.88 0.18 98);
+
+  /* 형광 강조 — 병목·지금·선택 */
+  --mark: var(--c-yellow);
   --mark-ink: oklch(0.38 0.08 90);
 
-  /* 데이터 방향 */
-  --up: oklch(0.53 0.19 27);
-  --down: oklch(0.48 0.15 255);
+  /* 데이터 방향 (한국 관례) */
+  --up: oklch(0.55 0.22 27);
+  --down: oklch(0.5 0.2 255);
   --flat: var(--ink-3);
 
-  /* 긴장 단계 */
-  --level-1: oklch(0.8 0.02 85);
-  --level-2: oklch(0.72 0.09 85);
-  --level-3: oklch(0.62 0.15 55);
-  --level-4: oklch(0.53 0.19 27);
+  /* 단계 막대 */
+  --level-1: oklch(0.72 0.14 150);
+  --level-2: oklch(0.85 0.17 98);
+  --level-3: oklch(0.7 0.19 50);
+  --level-4: oklch(0.56 0.22 27);
 
   /* 글자 */
   --serif: "MaruBuri", "Noto Serif KR", "AppleMyungjo", serif;
@@ -56,6 +71,6 @@
 
   --measure: 66ch;
   --wrap: 1240px;
-  --radius: 2px;
+  --radius: 6px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
