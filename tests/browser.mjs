@@ -151,6 +151,26 @@ try {
   const shown = await p.locator(".term:visible").count();
   assert.ok(shown >= 1 && shown < total, "사전 검색");
   checks++;
+  assert.match(await p.locator("#q-count").innerText(), new RegExp(`${total}개 중 ${shown}개`), "검색 결과 개수");
+  await p.fill("#q", "없는말없는말");
+  assert.ok(await p.locator("#q-empty").isVisible(), "검색 결과 없음 안내");
+  await p.fill("#q", "");
+  assert.ok(!(await p.locator("#q-empty").isVisible()));
+  checks++;
+
+  // 5-1) 오늘 한눈에: 다른 화면 핵심 줄, 숫자 단축키, / 로 용어 찾기
+  await visit(p, "today");
+  const glance = await p.locator("#view-today .glance > div").count();
+  assert.ok(glance >= 2 && glance <= 4, "오늘 한눈에 2~4줄");
+  await p.locator("body").click({ position: { x: 4, y: 4 } });
+  await p.keyboard.press("2");
+  await p.locator("#view-trader:not([hidden])").waitFor();
+  await p.keyboard.press("/");
+  await p.locator("#view-glossary:not([hidden])").waitFor();
+  await p.waitForFunction(() => document.activeElement?.id === "q");
+  await p.keyboard.type("3");
+  assert.equal(await p.locator("#view-glossary:not([hidden])").count(), 1, "입력 중에는 숫자 단축키가 동작하지 않음");
+  checks++;
 
   // 6) 키보드: 탭 링크 이동과 설명 창 포커스 복귀
   await visit(p, "today");
