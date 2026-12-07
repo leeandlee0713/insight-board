@@ -402,51 +402,75 @@
     }
   },
   "overall": {
-    "basis": "종합 지능 지수 (여러 시험 점수를 묶은 값, 높을수록 좋음)",
+    "basis": "LMArena 글 대화 종합 점수 (블라인드 사용자 투표, 같은 모델의 다른 설정은 하나로 묶음)",
     "unit": "점",
-    "source": "S1",
+    "source": "A1",
     "rows": [
       {
-        "model": "fable52",
-        "value": 65
+        "name": "Gemini 4 Carbon",
+        "company": "Google",
+        "country": "미국",
+        "value": 1538.9
       },
       {
-        "model": "g4neon",
-        "value": 62
+        "name": "Gemini 4 Argon",
+        "company": "Google",
+        "country": "미국",
+        "value": 1527.7
       },
       {
-        "model": "gpt62astra",
-        "value": 62
+        "name": "Gemini 4 Neon",
+        "company": "Google",
+        "country": "미국",
+        "value": 1522.9
       },
       {
-        "model": "g4carbon",
-        "value": 60
+        "name": "Claude Opus 5.5",
+        "company": "Anthropic",
+        "country": "미국",
+        "value": 1514.1
       },
       {
-        "model": "opus55",
-        "value": 59
+        "name": "Claude Fable 5.1",
+        "company": "Anthropic",
+        "country": "미국",
+        "value": 1511.8
       },
       {
-        "model": "gpt62sol",
-        "value": 57
+        "name": "Claude Opus 5",
+        "company": "Anthropic",
+        "country": "미국",
+        "value": 1506.2
       },
       {
-        "model": "gpt6astra",
-        "value": 57
+        "name": "Muse Wonder",
+        "company": "Meta",
+        "country": "미국",
+        "value": 1503.7
       },
       {
-        "model": "minimaxm4",
-        "value": 47
+        "name": "Gemini 4 Hydrogen",
+        "company": "Google",
+        "country": "미국",
+        "value": 1502.1
       },
       {
-        "model": "kimik31",
-        "value": 47
+        "name": "Claude Opus 4.6",
+        "company": "Anthropic",
+        "country": "미국",
+        "value": 1501.5
       },
       {
-        "model": "musewonder",
-        "value": 44
+        "name": "Gemini 3.8 Flash",
+        "company": "Google",
+        "country": "미국",
+        "value": 1500.9
       }
-    ]
+    ],
+    "auto": {
+      "updated_at": "2026-12-07T18:05:41.729Z",
+      "published": "2026-11-22"
+    }
   },
   "groups": [
     {
@@ -467,138 +491,226 @@
       "id": "chat",
       "group": "lang",
       "name": "대화·글쓰기",
-      "basis": "블라인드 투표 점수 (사람들이 이름을 모른 채 더 나은 답을 고른 결과)",
+      "basis": "LMArena 글 대화 블라인드 투표 점수",
       "unit": "점",
-      "source": "S2",
+      "source": "A1",
       "rows": [
         {
-          "model": "g4carbon",
-          "value": 1528
+          "name": "Gemini 4 Carbon",
+          "company": "Google",
+          "country": "미국",
+          "value": 1538.9
         },
         {
-          "model": "g4argon",
-          "value": 1520
+          "name": "Gemini 4 Argon",
+          "company": "Google",
+          "country": "미국",
+          "value": 1527.7
         },
         {
-          "model": "opus55",
-          "value": 1509
+          "name": "Gemini 4 Neon",
+          "company": "Google",
+          "country": "미국",
+          "value": 1522.9
         },
         {
-          "model": "musewonder",
-          "value": 1507
+          "name": "Claude Opus 5.5",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 1514.1
         },
         {
-          "model": "fable5",
-          "value": 1506
+          "name": "Claude Fable 5.1",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 1511.8
         }
-      ]
+      ],
+      "auto": {
+        "updated_at": "2026-12-07T18:05:41.729Z",
+        "published": "2026-11-22"
+      }
     },
     {
       "id": "code",
       "group": "lang",
       "name": "코딩·개발",
-      "basis": "코딩 시험 가중 점수 (실제 버그 고치기 등)",
-      "unit": "%",
-      "source": "S4",
+      "basis": "LMArena 웹·앱 만들기(WebDev) 블라인드 투표 점수",
+      "unit": "점",
+      "source": "A1",
       "rows": [
         {
-          "model": "fable52",
-          "value": 92.3
+          "name": "Claude Opus 5.5",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 1817.9
         },
         {
-          "model": "g4carbon",
-          "value": 91.8
+          "name": "Claude Fable 5.2",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 1817.9
         },
         {
-          "model": "g4neon",
-          "value": 91.6
+          "name": "Claude Sonnet 5.5",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 1772.2
         },
         {
-          "model": "gpt62astra",
-          "value": 88.3
+          "name": "GPT-6.2 Astra",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1771.3
         },
         {
-          "model": "opus55",
-          "value": 88.1
+          "name": "GPT-6 Astra",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1763.2
         }
-      ]
+      ],
+      "auto": {
+        "updated_at": "2026-12-07T18:05:41.729Z",
+        "published": "2026-12-04"
+      }
     },
     {
       "id": "search",
       "group": "lang",
       "name": "검색·리서치",
-      "basis": "검색 답변 블라인드 투표 점수. 3위는 일반 사용자 추천 서비스",
+      "basis": "LMArena 검색 답변 블라인드 투표 점수",
       "unit": "점",
-      "source": "S3",
+      "source": "A1",
       "rows": [
         {
-          "model": "gpt56sol",
-          "value": 1256
+          "name": "Amazon-Web-Search-Agent",
+          "company": "Amazon",
+          "country": "미국",
+          "value": 1266.3
         },
         {
-          "model": "gpt61sol",
-          "value": 1249
+          "name": "Qwen3.8",
+          "company": "Alibaba",
+          "country": "중국",
+          "value": 1260.9
         },
         {
-          "model": "perplexity",
-          "value": null,
-          "note": "출처를 달아 주는 검색 서비스로 추천 (S1)"
+          "name": "GPT-5.6 Sol",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1256.2
+        },
+        {
+          "name": "Claude Opus 4.6",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 1251.6
+        },
+        {
+          "name": "GPT-5.5",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1246.4
         }
-      ]
+      ],
+      "auto": {
+        "updated_at": "2026-12-07T18:05:41.729Z",
+        "published": "2026-11-19"
+      }
     },
     {
       "id": "agent",
       "group": "lang",
       "name": "에이전트·업무 자동화",
-      "basis": "여러 단계 일을 스스로 해내는 능력 점수 (Arena 에이전트판, 점수 척도가 달라 숫자만 비교)",
+      "basis": "LMArena 에이전트(여러 단계 일 해내기) 점수",
       "unit": "점",
-      "source": "S3",
+      "source": "A1",
       "rows": [
         {
-          "model": "fable52",
-          "value": 27.4
+          "name": "Claude Fable 5.2",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 0.3
         },
         {
-          "model": "opus55",
-          "value": 19.1
+          "name": "Claude Opus 5.5",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 0.2
         },
         {
-          "model": "hy4",
-          "value": 6.1,
-          "note": "공개 모델 중 1위 (전체 22위)"
+          "name": "Gemini 4 Neon",
+          "company": "Google",
+          "country": "미국",
+          "value": 0.2
+        },
+        {
+          "name": "Gemini 4 Carbon",
+          "company": "Google",
+          "country": "미국",
+          "value": 0.2
+        },
+        {
+          "name": "GPT-6 Astra",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 0.2
         }
-      ]
+      ],
+      "auto": {
+        "updated_at": "2026-12-07T18:05:41.729Z",
+        "published": "2026-12-04"
+      }
     },
     {
       "id": "open",
       "group": "lang",
       "name": "공개 모델 (직접 설치)",
-      "basis": "공개 가중치 모델 품질 지수 (100점 만점)",
+      "basis": "LMArena 글 대화 점수 중 공개(오픈) 라이선스 모델만",
       "unit": "점",
-      "source": "S8",
+      "source": "A1",
       "rows": [
         {
-          "model": "kimik3",
-          "value": 97
+          "name": "MiMo-V2.6-Pro",
+          "company": "Xiaomi",
+          "country": "중국",
+          "value": 1492.9,
+          "open": true
         },
         {
-          "model": "kimik31",
-          "value": 97
+          "name": "Kimi K3",
+          "company": "Moonshot AI",
+          "country": "중국",
+          "value": 1474.8,
+          "open": true
         },
         {
-          "model": "qwen38",
-          "value": 96
+          "name": "GLM-5.3",
+          "company": "Z.ai (Zhipu)",
+          "country": "중국",
+          "value": 1474.6,
+          "open": true
         },
         {
-          "model": "glm53",
-          "value": 96
+          "name": "GLM-5.3-Flash",
+          "company": "Z.ai (Zhipu)",
+          "country": "중국",
+          "value": 1471.7,
+          "open": true
         },
         {
-          "model": "minimaxm4",
-          "value": null,
-          "note": "종합 지능 지수 47점, 공개 모델 공동 1위 (S1)"
+          "name": "GLM-5.2",
+          "company": "Z.ai (Zhipu)",
+          "country": "중국",
+          "value": 1469.5,
+          "open": true
         }
-      ]
+      ],
+      "auto": {
+        "updated_at": "2026-12-07T18:05:41.729Z",
+        "published": "2026-11-22"
+      }
     },
     {
       "id": "ui",
@@ -639,31 +751,45 @@
       "id": "graphic",
       "group": "design",
       "name": "그래픽·일러스트",
-      "basis": "이미지 생성 블라인드 투표 점수 (1500이 평균)",
+      "basis": "LMArena 글→이미지 블라인드 투표 점수",
       "unit": "점",
-      "source": "S5",
+      "source": "A1",
       "rows": [
         {
-          "model": "gptimg25",
-          "value": 1588
+          "name": "GPT-Image-2.5 Sunburst",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1429.7
         },
         {
-          "model": "maiimg27",
-          "value": 1555
+          "name": "GPT-Image-2.6 Sunburst",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1413.8
         },
         {
-          "model": "seedream55",
-          "value": 1542
+          "name": "GPT-Image-2.5 Flare",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1397.5
         },
         {
-          "model": "nanobanana21",
-          "value": 1542
+          "name": "GPT-Image-2",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1381.8
         },
         {
-          "model": "mj82",
-          "value": 1533
+          "name": "MAI-Image-2.7",
+          "company": "Microsoft",
+          "country": "미국",
+          "value": 1377.9
         }
-      ]
+      ],
+      "auto": {
+        "updated_at": "2026-12-07T18:05:41.729Z",
+        "published": "2026-11-29"
+      }
     },
     {
       "id": "brand",
@@ -764,31 +890,45 @@
       "id": "video",
       "group": "media",
       "name": "영상 제작",
-      "basis": "글→영상 블라인드 투표 점수. 국가를 확인하지 못한 4위(Hyperflow H3)는 뺐습니다",
+      "basis": "LMArena 글→영상 블라인드 투표 점수",
       "unit": "점",
-      "source": "S6",
+      "source": "A1",
       "rows": [
         {
-          "model": "utopaix",
-          "value": 1172
+          "name": "Gemini Omni 1.2 Flash",
+          "company": "Google",
+          "country": "미국",
+          "value": 1540.6
         },
         {
-          "model": "wan30",
-          "value": 1172
+          "name": "Gemini Omni 1.1 Flash",
+          "company": "Google",
+          "country": "미국",
+          "value": 1513.6
         },
         {
-          "model": "minimaxh3",
-          "value": 1163
+          "name": "gemini-omni-flash",
+          "company": "Google",
+          "country": "미국",
+          "value": 1510.8
         },
         {
-          "model": "seedance25",
-          "value": 1151
+          "name": "kling-4.0-20261103",
+          "company": "Kuaishou",
+          "country": "중국",
+          "value": 1505.4
         },
         {
-          "model": "geminiomni12",
-          "value": 1150
+          "name": "Grok Imagine Video 1.5",
+          "company": "xAI",
+          "country": "미국",
+          "value": 1487.4
         }
-      ]
+      ],
+      "auto": {
+        "updated_at": "2026-12-07T18:05:41.729Z",
+        "published": "2026-11-30"
+      }
     },
     {
       "id": "voice",
@@ -949,7 +1089,7 @@
             "q": "Claude",
             "signals": {
               "survey": 59.3,
-              "arena": 1509
+              "arena": 1514.1
             },
             "org": "anthropic",
             "auto": {
@@ -961,7 +1101,7 @@
             "q": "Gemini",
             "signals": {
               "survey": 51.3,
-              "arena": 1528
+              "arena": 1538.9
             },
             "org": "google",
             "auto": {
@@ -972,7 +1112,8 @@
             "brand": "ChatGPT",
             "q": "ChatGPT",
             "signals": {
-              "survey": 53.5
+              "survey": 53.5,
+              "arena": 1471
             },
             "org": "openai",
             "auto": {
@@ -983,7 +1124,7 @@
             "brand": "Meta Muse",
             "q": "Meta Muse",
             "signals": {
-              "arena": 1507
+              "arena": 1503.7
             },
             "org": "meta",
             "auto": {
@@ -1005,7 +1146,7 @@
             "brand": "Kimi",
             "q": "Kimi",
             "signals": {
-              "arena": 1488
+              "arena": 1474.8
             },
             "org": "moonshot",
             "auto": {
@@ -1016,7 +1157,8 @@
             "brand": "DeepSeek",
             "q": "DeepSeek",
             "signals": {
-              "survey": 47
+              "survey": 47,
+              "arena": 1462.8
             },
             "org": "deepseek",
             "auto": {
@@ -1038,7 +1180,8 @@
             "brand": "Grok",
             "q": "Grok",
             "signals": {
-              "survey": 39
+              "survey": 39,
+              "arena": 1451.3
             },
             "org": "xai",
             "auto": {
@@ -1106,7 +1249,8 @@
             "brand": "GPT Image",
             "q": "GPT Image",
             "signals": {
-              "image": 1588
+              "image": 1588,
+              "arena_img": 1429.7
             },
             "org": "openai",
             "auto": {
@@ -1117,7 +1261,8 @@
             "brand": "MAI Image",
             "q": "MAI Image",
             "signals": {
-              "image": 1555
+              "image": 1555,
+              "arena_img": 1377.9
             },
             "org": "microsoft",
             "auto": {
@@ -1128,7 +1273,8 @@
             "brand": "Seedream",
             "q": "Seedream",
             "signals": {
-              "image": 1542
+              "image": 1542,
+              "arena_img": 1296.4
             },
             "org": "bytedance",
             "auto": {
@@ -1139,7 +1285,8 @@
             "brand": "Nano Banana",
             "q": "Nano Banana",
             "signals": {
-              "image": 1542
+              "image": 1542,
+              "arena_img": 1305.5
             },
             "org": "google",
             "auto": {
@@ -1161,7 +1308,8 @@
             "brand": "Grok Imagine",
             "q": "Grok Imagine",
             "signals": {
-              "image": 1523
+              "image": 1523,
+              "arena_img": 1317.6
             },
             "org": "xai",
             "auto": {
@@ -1189,7 +1337,8 @@
             "brand": "Wan",
             "q": "Wan 3.0",
             "signals": {
-              "video": 1172
+              "video": 1172,
+              "arena_vid": 1476.4
             },
             "org": "alibaba",
             "auto": {
@@ -1200,7 +1349,8 @@
             "brand": "Hailuo (MiniMax)",
             "q": "Hailuo",
             "signals": {
-              "video": 1163
+              "video": 1163,
+              "arena_vid": 1456.3
             },
             "org": "minimax",
             "auto": {
@@ -1211,7 +1361,8 @@
             "brand": "Seedance",
             "q": "Seedance",
             "signals": {
-              "video": 1151
+              "video": 1151,
+              "arena_vid": 1487
             },
             "org": "bytedance",
             "auto": {
@@ -1222,7 +1373,8 @@
             "brand": "Gemini Omni",
             "q": "Gemini Omni",
             "signals": {
-              "video": 1150
+              "video": 1150,
+              "arena_vid": 1540.6
             },
             "org": "google",
             "auto": {
@@ -1247,7 +1399,9 @@
             "auto": {
               "arena_vid": "text_to_video"
             },
-            "signals": {}
+            "signals": {
+              "arena_vid": 1456.1
+            }
           },
           {
             "brand": "Grok Imagine Video",
@@ -1256,7 +1410,9 @@
             "auto": {
               "arena_vid": "text_to_video"
             },
-            "signals": {}
+            "signals": {
+              "arena_vid": 1487.4
+            }
           }
         ]
       },
@@ -1310,8 +1466,12 @@
   "picks": [
     {
       "field": "대화·글쓰기",
-      "model": "g4carbon",
-      "why": "사람들이 이름을 모르고 고른 대화 투표에서 1위(1528점)입니다.",
+      "model": {
+        "name": "Gemini 4 Carbon",
+        "company": "Google",
+        "country": "미국"
+      },
+      "why": "LMArena 글 대화 블라인드 투표 점수 1위(1538.9점)입니다.",
       "auto": "chat"
     },
     {
@@ -1321,20 +1481,32 @@
     },
     {
       "field": "코딩·개발",
-      "model": "fable52",
-      "why": "코딩 시험(92.3%)과 웹 화면 만들기 투표 모두 1위입니다.",
+      "model": {
+        "name": "Claude Opus 5.5",
+        "company": "Anthropic",
+        "country": "미국"
+      },
+      "why": "LMArena 웹·앱 만들기(WebDev) 블라인드 투표 점수 1위(1817.9점)입니다.",
       "auto": "code"
     },
     {
       "field": "검색·리서치",
-      "model": "gpt56sol",
-      "why": "검색 답변 투표 1위(1256점)입니다. 출처를 바로 보고 싶다면 Perplexity.",
+      "model": {
+        "name": "Amazon-Web-Search-Agent",
+        "company": "Amazon",
+        "country": "미국"
+      },
+      "why": "LMArena 검색 답변 블라인드 투표 점수 1위(1266.3점)입니다.",
       "auto": "search"
     },
     {
       "field": "에이전트·업무 자동화",
-      "model": "fable52",
-      "why": "에이전트 판에서 2위와 점수 차가 큽니다(27.4 대 19.1).",
+      "model": {
+        "name": "Claude Fable 5.2",
+        "company": "Anthropic",
+        "country": "미국"
+      },
+      "why": "LMArena 에이전트(여러 단계 일 해내기) 점수 1위(0.3점)입니다.",
       "auto": "agent"
     },
     {
@@ -1344,8 +1516,12 @@
     },
     {
       "field": "그래픽·일러스트",
-      "model": "gptimg25",
-      "why": "이미지 투표 1위(1588점)로 2위와 33점 차입니다.",
+      "model": {
+        "name": "GPT-Image-2.5 Sunburst",
+        "company": "OpenAI",
+        "country": "미국"
+      },
+      "why": "LMArena 글→이미지 블라인드 투표 점수 1위(1429.7점)입니다.",
       "auto": "graphic"
     },
     {
@@ -1365,8 +1541,12 @@
     },
     {
       "field": "영상 제작",
-      "model": "wan30",
-      "why": "영상 투표 공동 1위(1172점)입니다.",
+      "model": {
+        "name": "Gemini Omni 1.2 Flash",
+        "company": "Google",
+        "country": "미국"
+      },
+      "why": "LMArena 글→영상 블라인드 투표 점수 1위(1540.6점)입니다.",
       "auto": "video"
     },
     {
@@ -1381,8 +1561,12 @@
     },
     {
       "field": "직접 설치(공개 모델)",
-      "model": "kimik31",
-      "why": "공개 모델 품질 97점, 종합 지능 지수도 공개 모델 공동 1위입니다.",
+      "model": {
+        "name": "MiMo-V2.6-Pro",
+        "company": "Xiaomi",
+        "country": "중국"
+      },
+      "why": "LMArena 글 대화 점수 중 공개(오픈) 라이선스 모델만 1위(1492.9점)입니다.",
       "auto": "open"
     }
   ],
@@ -1486,50 +1670,51 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-07T17:40:32.639Z",
+    "collected_at": "2026-12-07T18:05:41.732Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
-      "Gemini": 178,
-      "Perplexity": 42,
       "Claude": 977,
-      "Grok": 64,
-      "Seedream": 2,
-      "Gemini CLI": 3,
-      "DeepSeek": 83,
-      "Meta Muse": 16,
-      "Kimi": 12,
-      "GPT Image": 3,
-      "Wan 3.0": 0,
-      "Utopai": 0,
-      "Claude Code": 348,
-      "ChatGPT": 156,
-      "Seedance": 3,
-      "Mistral": 25,
-      "Codex": 205,
-      "Nano Banana": 2,
-      "Grok Imagine": 0,
       "Microsoft Copilot": 2,
-      "GitHub Copilot": 11,
-      "Fish Audio": 0,
-      "Hailuo": 0,
-      "HeyGen": 0,
-      "Midjourney": 1,
+      "Seedream": 2,
       "Gemini Omni": 0,
-      "MAI Image": 1,
+      "DeepSeek": 83,
+      "Kimi": 12,
+      "Gemini": 178,
+      "ChatGPT": 156,
+      "HeyGen": 0,
+      "Utopai": 0,
+      "FLUX Video": 0,
+      "ElevenLabs": 10,
       "Cursor": 76,
-      "Gemini TTS": 0,
+      "Seedance": 3,
       "Qwen TTS": 0,
+      "Claude Code": 349,
       "StepFun": 3,
-      "ElevenLabs": 10
+      "MAI Image": 1,
+      "Fish Audio": 0,
+      "Meta Muse": 16,
+      "Grok Imagine": 0,
+      "Gemini CLI": 3,
+      "Grok": 64,
+      "GitHub Copilot": 11,
+      "Hailuo": 0,
+      "Mistral": 25,
+      "Gemini TTS": 0,
+      "Codex": 204,
+      "Perplexity": 42,
+      "GPT Image": 3,
+      "Midjourney": 1,
+      "Nano Banana": 2,
+      "Wan 3.0": 0
     },
     "headlines": [
       {
         "title": "Making open-source models reliable research assistants for mathematicians",
         "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
         "discuss": "https://news.ycombinator.com/item?id=50784883",
-        "points": 961,
-        "comments": 336,
+        "points": 962,
+        "comments": 337,
         "at": "2026-12-06T16:04:41Z"
       },
       {
@@ -1751,5 +1936,6 @@
       "company": "IBM",
       "country": "미국"
     }
-  }
+  },
+  "rankings_updated_at": "2026-12-07T18:05:41.729Z"
 }
