@@ -42,7 +42,7 @@ test("ten grounded conversation topics preserve facts, dates, source URLs and ex
   assert.ok(d.topics.every((t) => t.sources.length));
   assert.ok(
     d.topics.every(
-      (t) => t.think_about.length >= 2 && t.action && t.change_mind,
+      (t) => t.think_about.length >= 2 && t.judgment && t.conversation_question,
     ),
   );
   const fed = d.topics.find((t) => t.id === "fed-hike");

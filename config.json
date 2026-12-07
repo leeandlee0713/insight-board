@@ -1,22 +1,22 @@
 {
   "indices": [
     {
-      "symbol": "^KS11",
-      "label": "코스피",
-      "unit": "pt",
-      "group": "equities"
-    },
-    {
       "symbol": "^GSPC",
       "label": "S&P 500",
       "unit": "pt",
       "group": "equities"
     },
     {
-      "symbol": "KRW=X",
-      "label": "원/달러",
-      "unit": "원",
-      "group": "fx"
+      "symbol": "^IXIC",
+      "label": "나스닥",
+      "unit": "pt",
+      "group": "equities"
+    },
+    {
+      "symbol": "^KS11",
+      "label": "코스피",
+      "unit": "pt",
+      "group": "equities"
     },
     {
       "symbol": "^TNX",
@@ -25,10 +25,40 @@
       "group": "rates"
     },
     {
+      "symbol": "DX-Y.NYB",
+      "label": "달러 인덱스",
+      "unit": "pt",
+      "group": "fx"
+    },
+    {
+      "symbol": "KRW=X",
+      "label": "원/달러",
+      "unit": "원",
+      "group": "fx"
+    },
+    {
       "symbol": "CL=F",
       "label": "WTI 유가",
       "unit": "$",
       "group": "commodities"
+    },
+    {
+      "symbol": "GC=F",
+      "label": "금",
+      "unit": "$ / oz",
+      "group": "commodities"
+    },
+    {
+      "symbol": "HG=F",
+      "label": "구리",
+      "unit": "$ / lb",
+      "group": "commodities"
+    },
+    {
+      "symbol": "^VIX",
+      "label": "VIX 공포지수",
+      "unit": "pt",
+      "group": "risk"
     }
   ],
   "extra": [
@@ -39,34 +69,10 @@
       "unit": "pt"
     },
     {
-      "symbol": "^IXIC",
-      "label": "나스닥",
-      "group": "equities",
-      "unit": "pt"
-    },
-    {
-      "symbol": "GC=F",
-      "label": "금",
-      "group": "commodities",
-      "unit": "$ / oz"
-    },
-    {
       "symbol": "^DJI",
       "label": "다우",
       "unit": "pt",
       "group": "equities"
-    },
-    {
-      "symbol": "DX-Y.NYB",
-      "label": "달러지수",
-      "unit": "pt",
-      "group": "fx"
-    },
-    {
-      "symbol": "^VIX",
-      "label": "VIX 변동성",
-      "unit": "pt",
-      "group": "risk"
     },
     {
       "symbol": "^IRX",
@@ -87,10 +93,16 @@
       "group": "rates"
     },
     {
-      "symbol": "HG=F",
-      "label": "구리 선물",
-      "unit": "$ / lb",
+      "symbol": "BZ=F",
+      "label": "브렌트유",
+      "unit": "$",
       "group": "commodities"
+    },
+    {
+      "symbol": "BTC-USD",
+      "label": "비트코인",
+      "unit": "$",
+      "group": "risk"
     }
   ],
   "watchlist": [
@@ -98,49 +110,67 @@
       "symbol": "005930.KS",
       "label": "삼성전자",
       "dart": "삼성전자",
-      "aliases": ["Samsung"]
+      "aliases": [
+        "Samsung"
+      ]
     },
     {
       "symbol": "000660.KS",
       "label": "SK하이닉스",
       "dart": "SK하이닉스",
-      "aliases": ["SK hynix", "SK Hynix"]
+      "aliases": [
+        "SK hynix",
+        "SK Hynix"
+      ]
     },
     {
       "symbol": "005380.KS",
       "label": "현대차",
       "dart": "현대자동차",
-      "aliases": ["현대자동차", "Hyundai"]
+      "aliases": [
+        "현대자동차",
+        "Hyundai"
+      ]
     },
     {
       "symbol": "035420.KS",
       "label": "NAVER",
       "dart": "NAVER",
-      "aliases": ["네이버"]
+      "aliases": [
+        "네이버"
+      ]
     },
     {
       "symbol": "NVDA",
       "label": "엔비디아",
       "sec": "NVDA",
-      "aliases": ["NVIDIA"]
+      "aliases": [
+        "NVIDIA"
+      ]
     },
     {
       "symbol": "AAPL",
       "label": "애플",
       "sec": "AAPL",
-      "aliases": ["Apple"]
+      "aliases": [
+        "Apple"
+      ]
     },
     {
       "symbol": "MSFT",
       "label": "마이크로소프트",
       "sec": "MSFT",
-      "aliases": ["Microsoft"]
+      "aliases": [
+        "Microsoft"
+      ]
     },
     {
       "symbol": "TSLA",
       "label": "테슬라",
       "sec": "TSLA",
-      "aliases": ["Tesla"]
+      "aliases": [
+        "Tesla"
+      ]
     }
   ],
   "news": [
@@ -207,6 +237,22 @@
     {
       "domain": "거시",
       "q": "은행 예금 대출 유동성 금융 when:7d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "여야 공방 논란 when:14d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "사회 논란 여론 when:14d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "국제 정세 선거 정상회담 when:14d"
+    },
+    {
+      "domain": "정치·정책",
+      "q": "전쟁 휴전 협상 when:14d"
     }
   ],
   "rss": [
@@ -214,6 +260,707 @@
       "domain": "거시",
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    }
+  ],
+  "regions": [
+    {
+      "id": "us",
+      "name": "미국",
+      "flag": "🇺🇸",
+      "items": [
+        {
+          "symbol": "^GSPC",
+          "label": "S&P 500",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "^IXIC",
+          "label": "나스닥",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "^DJI",
+          "label": "다우",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "^RUT",
+          "label": "러셀2000(중소형주)",
+          "unit": "pt",
+          "group": "equities"
+        }
+      ]
+    },
+    {
+      "id": "korea",
+      "name": "한국",
+      "flag": "🇰🇷",
+      "items": [
+        {
+          "symbol": "^KS11",
+          "label": "코스피",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "^KQ11",
+          "label": "코스닥",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "KRW=X",
+          "label": "원/달러",
+          "unit": "원",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "일본",
+      "flag": "🇯🇵",
+      "items": [
+        {
+          "symbol": "^N225",
+          "label": "닛케이225",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "JPY=X",
+          "label": "달러/엔",
+          "unit": "엔",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "중국·홍콩",
+      "flag": "🇨🇳",
+      "items": [
+        {
+          "symbol": "000001.SS",
+          "label": "상하이종합",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "^HSI",
+          "label": "항셍",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "CNY=X",
+          "label": "달러/위안",
+          "unit": "위안",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "name": "대만",
+      "flag": "🇹🇼",
+      "items": [
+        {
+          "symbol": "^TWII",
+          "label": "가권지수",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "TWD=X",
+          "label": "달러/대만달러",
+          "unit": "대만달러",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "name": "인도",
+      "flag": "🇮🇳",
+      "items": [
+        {
+          "symbol": "^NSEI",
+          "label": "니프티50",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "INR=X",
+          "label": "달러/루피",
+          "unit": "루피",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "name": "유럽(유로존)",
+      "flag": "🇪🇺",
+      "items": [
+        {
+          "symbol": "^STOXX50E",
+          "label": "유로스톡스50",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "^GDAXI",
+          "label": "DAX(독일)",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "^FCHI",
+          "label": "CAC40(프랑스)",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "EURUSD=X",
+          "label": "유로/달러",
+          "unit": "$",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "uk",
+      "name": "영국",
+      "flag": "🇬🇧",
+      "items": [
+        {
+          "symbol": "^FTSE",
+          "label": "FTSE100",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "GBPUSD=X",
+          "label": "파운드/달러",
+          "unit": "$",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "canada",
+      "name": "캐나다",
+      "flag": "🇨🇦",
+      "items": [
+        {
+          "symbol": "^GSPTSE",
+          "label": "S&P/TSX",
+          "unit": "pt",
+          "group": "equities"
+        }
+      ]
+    },
+    {
+      "id": "brazil",
+      "name": "브라질",
+      "flag": "🇧🇷",
+      "items": [
+        {
+          "symbol": "^BVSP",
+          "label": "보베스파",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "BRL=X",
+          "label": "달러/헤알",
+          "unit": "헤알",
+          "group": "fx"
+        }
+      ]
+    },
+    {
+      "id": "australia",
+      "name": "호주",
+      "flag": "🇦🇺",
+      "items": [
+        {
+          "symbol": "^AXJO",
+          "label": "S&P/ASX200",
+          "unit": "pt",
+          "group": "equities"
+        },
+        {
+          "symbol": "AUDUSD=X",
+          "label": "호주달러/달러",
+          "unit": "$",
+          "group": "fx"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "id": "ai",
+      "name": "AI 소프트웨어·클라우드",
+      "items": [
+        {
+          "symbol": "IGV",
+          "label": "소프트웨어 ETF(IGV)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "MSFT",
+          "label": "마이크로소프트",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "GOOGL",
+          "label": "알파벳",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "AMZN",
+          "label": "아마존",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "META",
+          "label": "메타",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "035420.KS",
+          "label": "NAVER",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "semis",
+      "name": "반도체",
+      "items": [
+        {
+          "symbol": "SOXX",
+          "label": "반도체 ETF(SOXX)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "NVDA",
+          "label": "엔비디아",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "TSM",
+          "label": "TSMC(ADR)",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "AVGO",
+          "label": "브로드컴",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "ASML",
+          "label": "ASML",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "005930.KS",
+          "label": "삼성전자",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "000660.KS",
+          "label": "SK하이닉스",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "name": "2차전지",
+      "items": [
+        {
+          "symbol": "LIT",
+          "label": "리튬·배터리 ETF(LIT)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "373220.KS",
+          "label": "LG에너지솔루션",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "006400.KS",
+          "label": "삼성SDI",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "300750.SZ",
+          "label": "CATL",
+          "unit": "위안",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "TSLA",
+          "label": "테슬라",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "name": "자동차",
+      "items": [
+        {
+          "symbol": "005380.KS",
+          "label": "현대차",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "000270.KS",
+          "label": "기아",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "TM",
+          "label": "도요타(ADR)",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "TSLA",
+          "label": "테슬라",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "GM",
+          "label": "GM",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "shipbuilding",
+      "name": "조선",
+      "items": [
+        {
+          "symbol": "009540.KS",
+          "label": "HD한국조선해양",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "329180.KS",
+          "label": "HD현대중공업",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "042660.KS",
+          "label": "한화오션",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "010140.KS",
+          "label": "삼성중공업",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "defense",
+      "name": "방산",
+      "items": [
+        {
+          "symbol": "ITA",
+          "label": "방산 ETF(ITA)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "012450.KS",
+          "label": "한화에어로스페이스",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "LMT",
+          "label": "록히드마틴",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "RTX",
+          "label": "RTX",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "RHM.DE",
+          "label": "라인메탈",
+          "unit": "€",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "name": "건설·인프라",
+      "items": [
+        {
+          "symbol": "PAVE",
+          "label": "인프라 ETF(PAVE)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "CAT",
+          "label": "캐터필러",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "VMC",
+          "label": "벌컨머티리얼즈",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "000720.KS",
+          "label": "현대건설",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "에너지(석유·가스)",
+      "items": [
+        {
+          "symbol": "XLE",
+          "label": "에너지 ETF(XLE)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "XOM",
+          "label": "엑슨모빌",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "CVX",
+          "label": "셰브론",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "096770.KS",
+          "label": "SK이노베이션",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "010950.KS",
+          "label": "S-Oil",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "name": "원자재·소재",
+      "items": [
+        {
+          "symbol": "XLB",
+          "label": "소재 ETF(XLB)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "FCX",
+          "label": "프리포트맥모란(구리)",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "BHP",
+          "label": "BHP",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "005490.KS",
+          "label": "POSCO홀딩스",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "HG=F",
+          "label": "구리 선물",
+          "unit": "$ / lb",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "금융",
+      "items": [
+        {
+          "symbol": "XLF",
+          "label": "금융 ETF(XLF)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "JPM",
+          "label": "JP모건",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "GS",
+          "label": "골드만삭스",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "105560.KS",
+          "label": "KB금융",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "055550.KS",
+          "label": "신한지주",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "name": "바이오·헬스케어",
+      "items": [
+        {
+          "symbol": "XBI",
+          "label": "바이오 ETF(XBI)",
+          "unit": "$",
+          "group": "sector",
+          "etf": true
+        },
+        {
+          "symbol": "LLY",
+          "label": "일라이릴리",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "NVO",
+          "label": "노보노디스크",
+          "unit": "$",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "207940.KS",
+          "label": "삼성바이오로직스",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        },
+        {
+          "symbol": "068270.KS",
+          "label": "셀트리온",
+          "unit": "원",
+          "group": "sector",
+          "etf": false
+        }
+      ]
     }
   ]
 }

@@ -109,11 +109,39 @@ async function news() {
 }
 
 const quote = (symbol) => fetchYahooQuote(symbol, NOW);
-async function market() {
-  const all = [...CFG.indices, ...CFG.extra, ...CFG.watchlist];
-  const res = await Promise.allSettled(
-    all.map((a) => quote(a.symbol).then((q) => ({ ...a, ...q }))),
+// 시세 대상: 핵심 지표·보조 지표·관심종목·권역·섹터 (심볼 중복 제거)
+const ALL_DEFS = (() => {
+  const seen = new Map();
+  for (const a of [
+    ...CFG.indices,
+    ...CFG.extra,
+    ...CFG.watchlist,
+    ...(CFG.regions || []).flatMap((r) => r.items),
+    ...(CFG.sectors || []).flatMap((s) => s.items),
+  ])
+    if (!seen.has(a.symbol)) seen.set(a.symbol, a);
+  return [...seen.values()];
+})();
+async function pool(items, n, fn) {
+  const out = new Array(items.length);
+  let i = 0;
+  await Promise.all(
+    Array.from({ length: n }, async () => {
+      while (i < items.length) {
+        const k = i++;
+        try {
+          out[k] = { status: "fulfilled", value: await fn(items[k]) };
+        } catch (reason) {
+          out[k] = { status: "rejected", reason };
+        }
+      }
+    }),
   );
+  return out;
+}
+async function market() {
+  const all = ALL_DEFS;
+  const res = await pool(all, 8, (a) => quote(a.symbol).then((q) => ({ ...a, ...q })));
   res.forEach((r, i) => {
     if (r.status === "rejected")
       status.errors["quote:" + all[i].symbol] = String(r.reason?.message);
@@ -351,7 +379,7 @@ const prevMarket = await readJSON("data/market.json", null);
 const marketOut = mergeQuotes(
   prevMarket,
   quotes,
-  [...CFG.indices, ...CFG.extra, ...CFG.watchlist],
+  ALL_DEFS,
   NOW,
 );
 await enrichFilings(keep);

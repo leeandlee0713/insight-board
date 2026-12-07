@@ -100,10 +100,23 @@ export function normalizeConfig(value) {
         symbol: text(v.symbol, 30),
         label: text(v.label, 80) || v.symbol,
       }));
+  const groups = (key) =>
+    array(value?.[key])
+      .filter((g) => g && text(g.id))
+      .map((g) => ({
+        ...g,
+        id: text(g.id, 40),
+        name: text(g.name, 60) || g.id,
+        items: array(g.items)
+          .filter((v) => v && text(v.symbol))
+          .map((v) => ({ ...v, symbol: text(v.symbol, 30), label: text(v.label, 80) || v.symbol })),
+      }));
   return {
     indices: rows("indices"),
     extra: rows("extra"),
     watchlist: rows("watchlist"),
+    regions: groups("regions"),
+    sectors: groups("sectors"),
   };
 }
 export function normalizeMarket(value) {
