@@ -3,7 +3,7 @@
 ## 프로젝트와 디자인
 - 정적 GitHub Pages 사이트다. RSS, Yahoo Finance, SEC EDGAR, OpenDART 수집 경로를 유지한다. 비밀키는 GitHub Actions secrets에서만 읽고 정적 파일에 기록하지 않는다.
 - UI 작업 전 `.agents/skills/ui-design/SKILL.md`를 읽고 적용한다. 이 스킬은 기존 HTML/CSS에서 추출한 규칙이며 Claude 파일의 복제본이 아니다.
-- 고대비 흰 바탕·진한 잉크, 화면별 대표 색(오늘 주황·트레이더 파랑·비서관 빨강·학생 초록·사전 청록)과 형광 노랑 강조, MaruBuri 제목·Pretendard 본문·JetBrains Mono 숫자, 왼쪽 정렬, 8px 간격 체계를 유지한다. 상승 빨강▲·하락 파랑▼. 보라·그라데이션 금지.
+- 2026-12-07 전면 재설계(unslop) 방향: 조간신문 지면 + 증권사 시세판. 거의 무채색 지면(`--paper` #f7f6f2)·먹색 잉크, 강조색은 주홍(`--accent`) 하나만 선택·지금·주요 버튼에 쓴다. 색이 풍부한 곳은 오늘 화면의 어두운 시세판(`.ticker`)과 트레이더의 시장 온도 보드뿐이다. MaruBuri는 큰 제목에만, 본문 Pretendard, 숫자 JetBrains Mono. 4px 간격 격자, 반경 태그 4·버튼 8·카드 12. 화면별 대표 색 띠·형광 노랑·굵은 검정 테두리는 쓰지 않는다. 상승 빨강▲·하락 파랑▼. 보라·그라데이션 금지.
 - 펼침·패널·설명 창은 한 번에 하나만 열리고, 다른 버튼이나 바깥을 누르면 닫힌다(`data-toggle`/`data-panel`, `details.excl`).
 - 역할 원고(`data/roles.json`, `data/editorial.json`, `data/explain.json`)는 근거표 `data/facts.json`(F·G 번호)에 있는 숫자만 쓴다. 원고는 `copy/**` 브랜치에 `content/copy-request.json`을 올려 Actions의 `scripts/copywriter.mjs`로 쓴다(모델 순서 gemini-4-neon 추론 보통 → gemini-4-hydrogen → gemini-3.5-flash). 매주 사실을 다시 확인해 `reviewed_at`을 갱신한다.
 - 수집 봇은 6시간마다 돈다. Gemini는 화두별 `today_note` 한 문장만 덧붙이고, 하루 한 번 `scripts/review-issues.mjs`가 쟁점(`data/issues.json`)을 최대 3개씩 바꿀지 검토한다. 강한 그림자·그라데이션·장식 이모지·중복 대제목을 넣지 않는다.
