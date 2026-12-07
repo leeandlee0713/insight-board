@@ -73,4 +73,11 @@
   --wrap: 1240px;
   --radius: 6px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-normal: 220ms;
+  --dur-panel: 260ms;
+
+  /* 모바일 아래 탭 막대 높이 (안전 영역 제외) */
+  --dock: 60px;
 }
