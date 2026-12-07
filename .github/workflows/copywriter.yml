@@ -1,0 +1,25 @@
+name: 원고 작성기 (Gemini)
+on:
+  push:
+    branches: ["copy/**"]
+    paths: [content/copy-request.json, scripts/copywriter.mjs, .github/workflows/copywriter.yml]
+permissions:
+  contents: read
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/copywriter.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: copy
+          path: out/
+          retention-days: 7
