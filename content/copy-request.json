@@ -1,2 +1,6 @@
-{"model":"gemini-4-hydrogen","system":"너는 한국어 편집자다.","gap_ms":2000,
- "tasks":[{"id":"probe","prompt":"{\"ok\":true, \"model\":\"이름\"} 형태로 너의 모델 이름을 적어라.","attempts":1,"fallback":["gemini-3.5-flash"]}]}
+{"model":"gemini-4-neon","system":"너는 한국어 편집자다.","gap_ms":3000,
+ "tasks":[
+ {"id":"neon_plain","thinking":"medium","prompt":"{\"ok\":true,\"what\":\"VIX를 초등학생에게 한 문장으로\"} 형태 JSON.","attempts":2},
+ {"id":"neon_search","thinking":"medium","search":true,"prompt":"2026년 12월 둘째 주 한국은행 금융통화위원회 일정이 있는지 검색해 {\"answer\":\"...\",\"date\":\"...\"} JSON으로.","attempts":2},
+ {"id":"hydrogen","model":"gemini-4-hydrogen","prompt":"{\"ok\":true} JSON.","attempts":3}
+ ]}
