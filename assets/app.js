@@ -147,10 +147,20 @@ function factLinks(ids) {
 }
 const head = (title, note = "", color = "") => `<div class="section-head ${color}"><h2>${title}</h2>${note ? `<p>${note}</p>` : ""}</div>`;
 
+/** 지금부터 몇 분·시간·일 전인지 짧게 */
+function ago(v) {
+  const t = timestamp(v);
+  if (!t) return "";
+  const min = Math.round((Date.now() - t) / 6e4);
+  if (min < 0) return "";
+  return min < 60 ? `${Math.max(1, min)}분 전` : min < 2880 ? `${Math.round(min / 60)}시간 전` : `${Math.round(min / 1440)}일 전`;
+}
 function renderEdition() {
   const { m, roles } = state.data;
   const now = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "short" }).format(new Date());
-  $("#edition").innerHTML = `<b>${esc(now)}</b><br>시세 ${esc(KST(m.updatedAt))} · 6시간마다 갱신 · 원고 ${esc(roles.reviewed_at || "—")}`;
+  const age = ago(m.updatedAt);
+  const stale = timestamp(m.updatedAt) && Date.now() - timestamp(m.updatedAt) > 12 * 36e5;
+  $("#edition").innerHTML = `<b>${esc(now)}</b><br>시세 ${esc(KST(m.updatedAt))}${age ? ` <span class="${stale ? "stale" : ""}">(${esc(age)}${stale ? " · 갱신 지연" : ""})</span>` : ""} · 6시간마다 갱신 · 원고 ${esc(roles.reviewed_at || "—")}`;
 }
 
 /* ── 오늘 ─────────────────────────── */
@@ -167,6 +177,7 @@ function renderToday() {
       <h2>${esc(t.headline || "시장 자료를 확인하고 있습니다")}</h2>
       <p class="lede">${rich(t.summary || "")}</p>
       ${factLinks(t.fact_ids)}
+      ${glanceHTML()}
     </div>
     <div class="ticker">
       <div class="ticker-head"><h2 id="kpi-h">${X("kpi", "세계 핵심 지표 10개")}</h2><p>${X("change", "전일 대비")} · ${X("market_time", "기준")} ${esc(KST(latest))}</p></div>
@@ -198,6 +209,32 @@ function renderToday() {
     </aside>
   </div>`;
 }
+/** 지난 일정을 뺀 공식 일정 */
+function upcoming() {
+  const now = Date.now();
+  return state.data.events.filter((e) => (timestamp(e.end_date || e.date) || 0) > now - 864e5);
+}
+const dday = (e) => {
+  const days = Math.ceil((timestamp(e.date) - Date.now()) / 864e5);
+  return days <= 0 ? "D-day" : "D-" + days;
+};
+/** 오늘 한눈에: 다른 화면의 핵심 하나씩을 네 줄로. 자료가 없는 줄은 그리지 않는다. */
+function glanceHTML() {
+  const { cfg, roles, issues } = state.data;
+  const rows = [];
+  const movers = cfg.indices.map((k) => k.symbol).filter((s) => unitOf(s) !== "%").map((s) => [s, changeOf(s).v]).filter(([, v]) => number(v) !== null);
+  if (movers.length) {
+    const [s] = movers.sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]))[0];
+    rows.push(["가장 큰 변동", `${X(`sym:${s}`, label(s))} ${chg(s)}`]);
+  }
+  const match = roles.trader?.now?.match;
+  if (match) rows.push(["시장 국면", `<a href="#/trader">${esc(match)}</a>`]);
+  const ev = upcoming()[0];
+  if (ev) rows.push(["다음 일정", `<span class="num dd">${dday(ev)}</span> ${link(ev.url, ev.title)}`]);
+  const hot = [...array(issues?.domestic), ...array(issues?.international)].find((r) => number(r.heat) >= 3);
+  if (hot) rows.push(["뜨거운 쟁점", `<a href="#/aide">${esc(hot.title)}</a>`]);
+  return rows.length ? `<dl class="glance" aria-label="오늘 한눈에">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>` : "";
+}
 function kpiRow(sym) {
   return `<li>${X(`sym:${sym}`, label(sym))}<span class="num">${price(sym)}<small class="muted"> ${esc(unitShow(sym))}</small></span><span class="chg">${chg(sym)}</span>${spark(sym)}</li>`;
 }
@@ -226,18 +263,16 @@ function topicHTML(t, i) {
     </div>
   </details></li>`;
 }
-function calendarHTML(limit = 7) {
-  const { events, roles } = state.data;
+function calendarHTML(limit = 7, cls = "") {
+  const { roles } = state.data;
   const notes = new Map(array(roles.trader?.events).map((e) => [e.id, e]));
-  const now = Date.now();
-  const list = events.filter((e) => (timestamp(e.end_date || e.date) || 0) > now - 864e5).slice(0, limit);
+  const list = upcoming().slice(0, limit);
   if (!list.length) return `<p class="empty">확인된 예정 일정이 없습니다.</p>`;
-  return `<ul class="cal">${list
+  return `<ul class="cal ${cls}">${list
     .map((e) => {
-      const days = Math.ceil((timestamp(e.date) - now) / 864e5);
       const n = notes.get(e.id);
       const when = e.display_date || (/T\d/.test(e.date) ? KST(e.date) + " (한국 시간)" : e.date + (e.end_date ? `~${e.end_date.slice(5)}` : "") + (e.time_zone === "America/New_York" ? " (미 동부)" : ""));
-      return `<li><span class="dday">${days <= 0 ? "D-day" : "D-" + days}</span><div><p>${link(e.url, e.title)}</p><small>${esc(when)}</small>${n ? `<p class="small">${esc(n.plain)}</p><p class="small muted">볼 것 · ${esc(n.watch)}</p>` : ""}</div></li>`;
+      return `<li><span class="dday">${dday(e)}</span><div><p>${link(e.url, e.title)}</p><small>${esc(when)}</small>${n ? `<p class="small">${esc(n.plain)}</p><p class="small muted">볼 것 · ${esc(n.watch)}</p>` : ""}</div></li>`;
     })
     .join("")}</ul>`;
 }
@@ -316,13 +351,14 @@ function renderTrader() {
       ${now.flip ? `<p class="small muted">판단을 바꿀 조건 · ${rich(now.flip)}</p>` : ""}
       ${factLinks(now.fact_ids)}
     </div>
-    <div class="scenarios">${array(tr.scenarios)
-      .map((s) => `<div class="scn ${s.name === now.match ? "on" : ""}"><h3>${esc(s.name)}${s.name === now.match ? ` <span class="pill mark">지금</span>` : ""}</h3><p class="small">${esc(s.meaning)}</p><ul class="signs">${array(s.signs).map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="small muted">${esc(s.horizon)}</p><p class="actions">${array(s.action).map((a) => `<span class="act">${esc(a)}</span>`).join("")}</p></div>`)
-      .join("")}</div>
+    ${array(tr.scenarios).length ? `<div class="scn-head" aria-hidden="true"><span>국면</span><span>무슨 일이</span><span>신호</span><span>교과서적 대응</span></div>` : ""}
+    <ol class="scenarios">${array(tr.scenarios)
+      .map((s) => `<li class="scn ${s.name === now.match ? "on" : ""}"><h3>${esc(s.name)}${s.name === now.match ? ` <span class="pill mark">지금</span>` : ""}</h3><div><p>${esc(s.meaning)}</p><p class="small muted">${esc(s.horizon)}</p></div><ul class="signs">${array(s.signs).map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="actions">${array(s.action).map((a) => `<span class="act">${esc(a)}</span>`).join("")}</p></li>`)
+      .join("")}</ol>
   </section>
   <section class="section">
     ${head(X("catalysts", "다가오는 주요 일정 7개"), "한국 시간 기준")}
-    ${calendarHTML(7)}
+    ${calendarHTML(7, "wide")}
   </section>`;
 }
 
@@ -345,9 +381,13 @@ function renderAide() {
   const iss = state.data.issues || {};
   const changed = array(iss.changes);
   const track = (rows) =>
-    array(rows)
-      .map((r) => `<div class="track"><div><h3>${esc(r.title)}</h3><p>${rich(r.plain)}</p><dl><dt>${X("winners_losers", "웃는 쪽")}</dt><dd>${rich(r.winners)}</dd><dt>${X("winners_losers", "우는 쪽")}</dt><dd>${rich(r.losers)}</dd><dt>다음 확인</dt><dd>${rich(r.next_check)}</dd></dl>${factLinks(r.fact_ids)}</div><div>${X("stage", "진행 단계")}${stageBar(r.stage)}</div></div>`)
-      .join("");
+    `<div class="tracks">${array(rows)
+      .map((r) => `<div class="track"><div class="track-top"><h3>${esc(r.title)}</h3>${stageBar(r.stage)}</div><p>${rich(r.plain)}</p><dl><dt>${X("winners_losers", "웃는 쪽")}</dt><dd>${rich(r.winners)}</dd><dt>${X("winners_losers", "우는 쪽")}</dt><dd>${rich(r.losers)}</dd><dt>다음 확인</dt><dd>${rich(r.next_check)}</dd></dl>${factLinks(r.fact_ids)}</div>`)
+      .join("")}</div>`;
+  /** 단계별 개수: "통과 3 · 시행 2" */
+  const stageCount = (rows) => STAGES.map((s) => [s, array(rows).filter((r) => r.stage === s).length]).filter(([, n]) => n).map(([s, n]) => `${s} ${n}`).join(" · ");
+  const geo = array(a.geo).map((g, i) => ({ ...g, lv: LEVELS.indexOf(g.level) + 1, i })).sort((x, y) => y.lv - x.lv || x.i - y.i);
+  const geoCount = [...LEVELS].reverse().map((l) => [l, geo.filter((g) => g.level === l).length]).filter(([, n]) => n).map(([l, n]) => `${l} ${n}`).join(" · ");
   return `
   <section aria-labelledby="iss-h">
     ${head(`<span id="iss-h">${X("issues", "쟁점")}</span>`, `최근 2주 · ${esc(iss.reviewed_at ? `검토 ${iss.reviewed_at}` : "")} · ${X("heat", "점 3개 = 가장 뜨거움")}`)}
@@ -357,12 +397,12 @@ function renderAide() {
       <div><h3 class="col-title">국제 사회·정치 ${array(iss.international).length}</h3>${issueList(iss.international, "iss-i")}</div>
     </div>
   </section>
-  <section class="section">${head(X("tracker", "국내 정책"), X("stage", "발언 → 발의 → 통과 → 시행"))}${track(a.domestic)}</section>
-  <section class="section">${head(X("tracker", "국제 정책"), "미국·일본의 결정이 한국 산업에 닿는 길")}${track(a.international)}</section>
-  <section class="section">${head(X("geo", `지정학 온도계 ${array(a.geo).length}곳`), X("geo-level", "평온 · 주의 · 경계 · 위기"))}
-    <div class="geo-grid">${array(a.geo)
+  <section class="section">${head(X("tracker", "국내 정책"), `${esc(stageCount(a.domestic))} · ${X("stage", "발언 → 발의 → 통과 → 시행")}`)}${track(a.domestic)}</section>
+  <section class="section">${head(X("tracker", "국제 정책"), `${esc(stageCount(a.international))} · 미국·일본의 결정이 한국 산업에 닿는 길`)}${track(a.international)}</section>
+  <section class="section">${head(X("geo", `지정학 온도계 ${geo.length}곳`), `${esc(geoCount)} · 위험한 곳부터 · ${X("geo-level", "단계 읽는 법")}`)}
+    <div class="geo-grid">${geo
       .map((g) => {
-        const lv = LEVELS.indexOf(g.level) + 1;
+        const lv = g.lv;
         return `<div class="geo-card lv-${lv}"><div class="geo-top"><h3>${esc(g.name)}</h3><span class="level">${esc(g.level)}</span></div><div class="meter" aria-hidden="true">${[1, 2, 3, 4].map((n) => `<span class="${n <= lv ? "on" : ""}"></span>`).join("")}</div><p>${rich(g.why)}</p><p class="small">${array(g.industries).map((i) => `<span class="pill">${esc(i)}</span>`).join(" ")}</p><p class="small muted">지켜볼 것 · ${rich(g.watch)}</p>${factLinks(g.fact_ids)}</div>`;
       })
       .join("")}</div>
@@ -394,7 +434,7 @@ function fieldHTML(f, i) {
         <h3>지금 무슨 일이</h3><ul class="rule-list">${array(f.now).map((n) => `<li>${rich(n.text)}${factLinks(n.fact_ids)}</li>`).join("")}</ul>
         <h3>${X("quiz", "확인 문제")}</h3>
         <ol class="quiz">${array(f.quiz).map((q) => `<li><details class="excl" data-group="quiz-${esc(f.id)}"><summary>${esc(q.q)}</summary><p class="small">${esc(q.a)}</p></details></li>`).join("")}</ol>
-        <h3>토론해 보기</h3><ol class="small" style="padding-left:1.2em;margin:0">${array(f.debate).map((d) => `<li style="padding:4px 0">${rich(d)}</li>`).join("")}</ol>
+        <h3>토론해 보기</h3><ol class="debate small">${array(f.debate).map((d) => `<li>${rich(d)}</li>`).join("")}</ol>
       </div>
     </div>
     ${f.id === "finance" ? financeHTML(f) : chainHTML(f)}
@@ -465,7 +505,8 @@ function countryHTML(x) {
 function renderGlossary() {
   const g = state.data.glossary;
   return `${head(X("view-glossary", "용어 사전"), `${g.length}개 · 화면 곳곳의 점선 밑줄 말과 연결됩니다`)}
-  <label class="sr-only" for="q">용어 찾기</label><input id="q" class="search" type="search" placeholder="예: 금리, HBM, 병목" autocomplete="off">
+  <div class="search-row"><label class="sr-only" for="q">용어 찾기</label><input id="q" class="search" type="search" placeholder="예: 금리, HBM, 병목" autocomplete="off" aria-describedby="q-count"><kbd class="key" aria-hidden="true">/</kbd><p id="q-count" class="small muted" role="status" aria-live="polite"></p></div>
+  <p class="empty" id="q-empty" hidden>찾는 말이 없습니다. 다른 낱말로 찾아 보세요.</p>
   <div class="terms" id="terms">${g.map((t) => `<div class="term" data-term="${esc(t.term + " " + t.definition)}"><h3>${X(`term:${t.id}`, t.term)}</h3><p>${esc(t.definition)}</p></div>`).join("")}</div>`;
 }
 
@@ -621,6 +662,19 @@ document.addEventListener("click", (e) => {
   }
 });
 document.addEventListener("keydown", (e) => {
+  const typing = e.target.closest?.("input, textarea, select, [contenteditable]");
+  if (!typing && !e.metaKey && !e.ctrlKey && !e.altKey) {
+    if (/^[1-5]$/.test(e.key)) {
+      location.hash = `#/${VIEWS[Number(e.key) - 1]}`;
+      return;
+    }
+    if (e.key === "/" && !$("#drawer").open) {
+      e.preventDefault();
+      if (location.hash !== "#/glossary") location.hash = "#/glossary";
+      setTimeout(() => $("#q")?.focus(), 60);
+      return;
+    }
+  }
   if (e.key === "Escape") {
     if ($("#drawer").open) return closeExplain();
     closePanels();
@@ -638,6 +692,10 @@ $("#drawer").addEventListener("cancel", (e) => {
 document.addEventListener("input", (e) => {
   if (e.target.id !== "q") return;
   const q = e.target.value.trim().toLowerCase();
-  $$("#terms .term").forEach((t) => (t.hidden = q && !t.dataset.term.toLowerCase().includes(q)));
+  const all = $$("#terms .term");
+  all.forEach((t) => (t.hidden = q && !t.dataset.term.toLowerCase().includes(q)));
+  const shown = all.filter((t) => !t.hidden).length;
+  $("#q-count").textContent = q ? `${all.length}개 중 ${shown}개` : "";
+  $("#q-empty").hidden = !q || shown > 0;
 });
 boot();
