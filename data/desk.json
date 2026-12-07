@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:02:23.339Z",
-  "evidence_signature": "um0sc",
-  "mode": "editorial",
+  "generated_at": "2026-12-07T06:05:47.572Z",
+  "evidence_signature": "fy1nm6",
+  "mode": "gemini",
   "topics": [
     {
       "id": "ai-payback",
@@ -55,7 +55,7 @@
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,220.48 pt · 전일 대비 -0.40%",
+          "text": "코스피 5,218.21 pt · 전일 대비 -0.45%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -147,10 +147,10 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,220.48 pt · 전일 대비 -0.40%",
+          "title": "코스피 5,218.21 pt · 전일 대비 -0.45%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796621930000,
+          "published": 1796622300000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -163,8 +163,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합인포맥스는 美 지수선물이 AI 투자 우려와 연준 금리 결정을 앞두고 약세를 보인다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "b9b2a95de83be413399a396a14198700b4e4987041f43150458fa28ef784a673"
+      ]
     },
     {
       "id": "nvidia-shock",
@@ -312,7 +317,7 @@
           "title": "SK하이닉스 1,230,000 KRW · 전일 대비 -1.84%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796621933000,
+          "published": 1796622301000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -325,8 +330,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "조선일보는 엔비디아가 20년 만에 분기보고서 제출을 연기했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "0591768b2ee97b1062d80495114dd02dc6a8fbb3dad06fa4455373b3b577000d"
+      ]
     },
     {
       "id": "fed-hike",
@@ -487,8 +497,13 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합인포맥스는 미국 지수선물이 인공지능 투자 우려와 연준 금리 결정을 앞두고 약세를 보이고 있다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "b9b2a95de83be413399a396a14198700b4e4987041f43150458fa28ef784a673"
+      ]
     },
     {
       "id": "bok-household",
@@ -525,27 +540,42 @@
       ],
       "facts": [
         {
+          "text": "“한은 점도표 ‘양날의 검’이지만 긍정적인 편”",
+          "type": "보도 제목",
+          "source_id": "66103b1aebc5fd6f8765d5b62a18ef1573c8295309e04e9a4a7d17c284aabe8c"
+        },
+        {
           "text": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
           "type": "보도 제목",
           "source_id": "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f"
         },
         {
-          "text": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
-          "type": "보도 제목",
-          "source_id": "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76"
-        },
-        {
-          "text": "원/달러 1,313.58 원 · 전일 대비 -0.21%",
+          "text": "원/달러 1,313.56 원 · 전일 대비 -0.21%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
         {
-          "text": "코스피 5,220.48 pt · 전일 대비 -0.40%",
+          "text": "코스피 5,218.21 pt · 전일 대비 -0.45%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
       ],
       "sources": [
+        {
+          "id": "66103b1aebc5fd6f8765d5b62a18ef1573c8295309e04e9a4a7d17c284aabe8c",
+          "title": "“한은 점도표 ‘양날의 검’이지만 긍정적인 편”",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lY1IwRndRMjdDWUh1SzMxekxQSUxGcW9GNV9UM0NRbnF1N2w1blV5SW81U0JBdEhHbTlJOVhRaEtlZzRqaENJT0ZiZk1nUFlRV2NYT3lHRUE0Vng5N0lkSXowOWNBeV9RU3FHRUNnQzRIQQ?oc=5",
+          "source": "한겨레",
+          "domain": "거시",
+          "published": 1796623200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796623501502,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f",
           "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
@@ -607,35 +637,20 @@
           "form": ""
         },
         {
-          "id": "623b0f8088bcffaec7d91a106e2b3087e3265b8bab3c6050160aeaac8577ecd7",
-          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EUXdJazBuV0szaHh6UDFoX1NXQ3dXMnBHQUJsQmMxbTlWYmxyUXR5VWZfelBZWmhpRDRZNEwwYmdUREZKZ3I2LWdvN05XYmstUnc?oc=5",
-          "source": "매일경제",
-          "domain": "거시",
-          "published": 1796505061000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796505776449,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,313.58 원 · 전일 대비 -0.21%",
+          "title": "원/달러 1,313.56 원 · 전일 대비 -0.21%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796623129000,
+          "published": 1796623494000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,220.48 pt · 전일 대비 -0.40%",
+          "title": "코스피 5,218.21 pt · 전일 대비 -0.45%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796621930000,
+          "published": 1796622300000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -648,8 +663,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합인포맥스는 한국경제연구원이 한국은행이 한두 차례 더 금리를 인상할 것으로 전망하며 소비에는 제약이 따를 것이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f"
+      ]
     },
     {
       "id": "chip-half",
@@ -697,7 +717,7 @@
           "source_id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
         },
         {
-          "text": "삼성전자 185,700 KRW · 전일 대비 -1.64%",
+          "text": "삼성전자 185,500 KRW · 전일 대비 -1.75%",
           "type": "최근 거래",
           "source_id": "quote:005930.KS"
         },
@@ -785,10 +805,10 @@
         },
         {
           "id": "quote:005930.KS",
-          "title": "삼성전자 185,700 KRW · 전일 대비 -1.64%",
+          "title": "삼성전자 185,500 KRW · 전일 대비 -1.75%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1796621933000,
+          "published": 1796622300000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
@@ -797,7 +817,7 @@
           "title": "SK하이닉스 1,230,000 KRW · 전일 대비 -1.84%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796621933000,
+          "published": 1796622301000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -810,8 +830,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "서울신문은 SK하이닉스가 日·대만 AI 동맹을 맺고 美에서 낸드 생산을 다각화하는 승부수를 띄웠다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
+      ]
     },
     {
       "id": "hormuz-oil",
@@ -858,12 +883,12 @@
           "source_id": "1495ec77344a4c8531ed0d6512ea47867fe3c26b2bee56a8ad6357b033a10722"
         },
         {
-          "text": "WTI 유가 84.26 $ · 전일 대비 1.33%",
+          "text": "WTI 유가 84.37 $ · 전일 대비 1.47%",
           "type": "최근 거래",
           "source_id": "quote:CL=F"
         },
         {
-          "text": "금 3,783.4 $ / oz · 전일 대비 0.00%",
+          "text": "금 3,781.3 $ / oz · 전일 대비 -0.05%",
           "type": "최근 거래",
           "source_id": "quote:GC=F"
         }
@@ -946,19 +971,19 @@
         },
         {
           "id": "quote:CL=F",
-          "title": "WTI 유가 84.26 $ · 전일 대비 1.33%",
+          "title": "WTI 유가 84.37 $ · 전일 대비 1.47%",
           "url": "https://finance.yahoo.com/quote/CL%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796622531000,
+          "published": 1796622894000,
           "kind": "quote",
           "symbol": "CL=F"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,783.4 $ / oz · 전일 대비 0.00%",
+          "title": "금 3,781.3 $ / oz · 전일 대비 -0.05%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796622531000,
+          "published": 1796622897000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -971,8 +996,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "뉴스1은 이란 외무부가 전쟁과 외교 모두 준비되어 있으며 미국의 요구를 수용하면 호르무즈를 개방하겠다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4a82a82eda685a6e0012469488fde65a0d7dda9c5c5470c9ac6f826c3195279c"
+      ]
     },
     {
       "id": "tariff-law",
@@ -1019,12 +1049,12 @@
           "source_id": "20bd4f1ff99369c47f84773c189b7cd53160d945a283372312e772d44f5bc654"
         },
         {
-          "text": "현대차 266,000 KRW · 전일 대비 -1.30%",
+          "text": "현대차 266,500 KRW · 전일 대비 -1.11%",
           "type": "최근 거래",
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,313.58 원 · 전일 대비 -0.21%",
+          "text": "원/달러 1,313.56 원 · 전일 대비 -0.21%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1107,19 +1137,19 @@
         },
         {
           "id": "quote:005380.KS",
-          "title": "현대차 266,000 KRW · 전일 대비 -1.30%",
+          "title": "현대차 266,500 KRW · 전일 대비 -1.11%",
           "url": "https://finance.yahoo.com/quote/005380.KS/",
           "source": "Yahoo Finance",
-          "published": 1796621932000,
+          "published": 1796622300000,
           "kind": "quote",
           "symbol": "005380.KS"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,313.58 원 · 전일 대비 -0.21%",
+          "title": "원/달러 1,313.56 원 · 전일 대비 -0.21%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796623129000,
+          "published": 1796623494000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1132,8 +1162,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "JTBC는 트럼프 입에서 또 나온 한국…이번엔 300% 관세 압박이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "66d553c403fdf0bb82645ef26729b0c4551a76660f29cb6427eca8ab403d8f7b"
+      ]
     },
     {
       "id": "us-congress",
@@ -1169,14 +1204,14 @@
       ],
       "facts": [
         {
+          "text": "“한준호는 ‘스펙냥이’, 강금실은 ‘친중’?”…이번 주 청문회 줄줄이 격돌",
+          "type": "보도 제목",
+          "source_id": "9e3138e17f74aa263f3141702629f0a79eccd2801a4c35ff7cde6ec08c9fe88e"
+        },
+        {
           "text": "엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 “젠슨 황 청문회는 노다지”",
           "type": "보도 제목",
           "source_id": "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124"
-        },
-        {
-          "text": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'",
-          "type": "보도 제목",
-          "source_id": "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
         },
         {
           "text": "S&P 500 7,297.07 pt · 전일 대비 -1.47%",
@@ -1184,12 +1219,27 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러 인덱스 104.994 pt · 전일 대비 0.09%",
+          "text": "달러 인덱스 104.996 pt · 전일 대비 0.09%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
       ],
       "sources": [
+        {
+          "id": "9e3138e17f74aa263f3141702629f0a79eccd2801a4c35ff7cde6ec08c9fe88e",
+          "title": "“한준호는 ‘스펙냥이’, 강금실은 ‘친중’?”…이번 주 청문회 줄줄이 격돌",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54NHd0TU55OGtjLXNFWFIwWHMxbnlGWVR0VHVXc2ZucUxCSzJNS2ZZOUs2MFJzN1l2dlZRa0l3V1VBZ1pTb1E?oc=5",
+          "source": "매일경제",
+          "domain": "정치·정책",
+          "published": 1796599366000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796623501502,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124",
           "title": "엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 “젠슨 황 청문회는 노다지”",
@@ -1251,21 +1301,6 @@
           "form": ""
         },
         {
-          "id": "6d50d08063e250e9d4a49266d561d30ec3b22ff65d6c17dff9a376a61e01116b",
-          "title": "젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DZHlFNnkxai1DQU1xQWlCRFZPWVZueFZBWlZUWFFfOW14bVZ2a011OXp3YzdkcVNTUVpIOHRtbFpnaUFUQnFaR2tFckF0NjAtX296QWlaYkhTUWlCaEE?oc=5",
-          "source": "YTN",
-          "domain": "기업·주가",
-          "published": 1796331180000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796574653521,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^GSPC",
           "title": "S&P 500 7,297.07 pt · 전일 대비 -1.47%",
           "url": "https://finance.yahoo.com/quote/%5EGSPC/",
@@ -1276,10 +1311,10 @@
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러 인덱스 104.994 pt · 전일 대비 0.09%",
+          "title": "달러 인덱스 104.996 pt · 전일 대비 0.09%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796622532000,
+          "published": 1796622899000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1292,8 +1327,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "중앙일보는 엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 젠슨 황 청문회는 노다지라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124"
+      ]
     },
     {
       "id": "korea-budget",
@@ -1340,12 +1380,12 @@
           "source_id": "447fb72bd6525a53bc04b09d6bb185195750c068bbaaf11181f51aa822544b61"
         },
         {
-          "text": "코스피 5,220.48 pt · 전일 대비 -0.40%",
+          "text": "코스피 5,218.21 pt · 전일 대비 -0.45%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         },
         {
-          "text": "코스닥 707.86 pt · 전일 대비 -0.50%",
+          "text": "코스닥 706.45 pt · 전일 대비 -0.69%",
           "type": "최근 거래",
           "source_id": "quote:^KQ11"
         }
@@ -1428,19 +1468,19 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,220.48 pt · 전일 대비 -0.40%",
+          "title": "코스피 5,218.21 pt · 전일 대비 -0.45%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796621930000,
+          "published": 1796622300000,
           "kind": "quote",
           "symbol": "^KS11"
         },
         {
           "id": "quote:^KQ11",
-          "title": "코스닥 707.86 pt · 전일 대비 -0.50%",
+          "title": "코스닥 706.45 pt · 전일 대비 -0.69%",
           "url": "https://finance.yahoo.com/quote/%5EKQ11/",
           "source": "Yahoo Finance",
-          "published": 1796621930000,
+          "published": 1796622300000,
           "kind": "quote",
           "symbol": "^KQ11"
         },
@@ -1453,8 +1493,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "헤럴드경제는 민주당이 조희대 탄핵 강행 수순을 밟고 있다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481"
+      ]
     },
     {
       "id": "risk-signals",
@@ -1506,7 +1551,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,313.58 원 · 전일 대비 -0.21%",
+          "text": "원/달러 1,313.56 원 · 전일 대비 -0.21%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1598,19 +1643,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,313.58 원 · 전일 대비 -0.21%",
+          "title": "원/달러 1,313.56 원 · 전일 대비 -0.21%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796623129000,
+          "published": 1796623494000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,783.4 $ / oz · 전일 대비 0.00%",
+          "title": "금 3,781.3 $ / oz · 전일 대비 -0.05%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796622531000,
+          "published": 1796622897000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1623,14 +1668,19 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "조선비즈는 원·달러 환율이 5.2원 내린 1317.5원이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115"
+      ]
     }
   ],
   "coverage": {
     "from": "2026-11-30T06:41:36.000Z",
-    "to": "2026-12-07T05:14:07.000Z",
-    "news_count": 505,
+    "to": "2026-12-07T06:00:00.000Z",
+    "news_count": 509,
     "filing_count": 1,
     "quote_count": 93,
     "window_days": 7
@@ -1674,5 +1724,12 @@
       "action": "수요가 약해졌다는 설명이 고용·생산·기업 주문 자료에서도 맞는지 확인한다.",
       "complete": true
     }
-  ]
+  ],
+  "accepted_topics": 10,
+  "model": "gemini-3.5-flash-lite",
+  "analysis_status": {
+    "requested_topics": 10,
+    "returned_topics": 10,
+    "failures": []
+  }
 }
