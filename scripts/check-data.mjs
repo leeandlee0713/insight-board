@@ -69,8 +69,7 @@ for (const topic of desk.topics) {
   assert.ok(
     topic.think_about.length >= 2 &&
       topic.judgment &&
-      topic.action &&
-      topic.change_mind,
+      topic.conversation_question,
   );
   if (topic.analysis_kind === "gemini")
     assert.ok(
