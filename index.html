@@ -49,6 +49,13 @@
       <span class="keys">단축키 <kbd class="key">1</kbd>–<kbd class="key">5</kbd> 화면 이동 · <kbd class="key">/</kbd> 용어 찾기</span>
       <span>시세는 지연될 수 있고, 분석은 판단을 돕는 참고 자료입니다. · <a href="https://github.com/leeandlee0713/insight-board" target="_blank" rel="noopener noreferrer">프로젝트 안내</a></span>
     </footer>
+    <button type="button" id="trend-fab" class="trend-fab" aria-haspopup="dialog" aria-controls="trend" aria-expanded="false">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M2 15l5-5 3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 6h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>트렌드</span>
+    </button>
+    <dialog id="trend" class="trend" aria-labelledby="trend-title">
+      <div class="trend-in" id="trend-in"></div>
+    </dialog>
     <dialog id="drawer" class="drawer" aria-labelledby="drawer-title">
       <div class="drawer-in" id="drawer-in"></div>
     </dialog>

@@ -1,0 +1,1358 @@
+{
+  "schema_version": 1,
+  "topic": "ai",
+  "title": "AI",
+  "checked_at": "2026-12-07T17:40:00Z",
+  "note": "순위·추천은 아래 출처를 사람이 확인해 정리했습니다(확인일 기준). 커뮤니티 화제성과 최근 화제 글은 '자료수집'을 누르거나 수집 봇이 돌 때마다 Hacker News에서 새로 가져옵니다.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Collective Brain 일일 AI 순위 (지능 지수)",
+      "url": "https://collectivebrain.de/en/ai-leaderboard/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "S2",
+      "title": "LMArena 글 대화 순위 (블라인드 사용자 투표)",
+      "url": "https://www.alphamoat.ai/en/ranking/lmarena-text",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "S3",
+      "title": "Arena 분야별 1위 (글·웹개발·에이전트·검색)",
+      "url": "https://ai.blocksize.hr/blog/en/lmarena-arena-ai-leaderboard-human-preference-2026",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "S4",
+      "title": "BenchLM 코딩 순위 (SWE-bench 등 가중)",
+      "url": "https://benchlm.ai/coding",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "S5",
+      "title": "BudgetPixel 이미지 생성 투표 순위",
+      "url": "https://budgetpixel.com/arena/leaderboard",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "S6",
+      "title": "Artificial Analysis 글→영상 투표 순위",
+      "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "S7",
+      "title": "Artificial Analysis 음성 합성 투표 순위",
+      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "S8",
+      "title": "SWFTE 오픈 모델 품질 지수",
+      "url": "https://www.swfte.com/ai/leaderboard",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "S9",
+      "title": "Rework, UI/UX 디자인 AI 도구 13선",
+      "url": "https://resources.rework.com/tools/ai-tools/best-ai-tools-for-ui-ux-design-2026",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "S10",
+      "title": "Krea, 건축 렌더링 AI 도구 (Krea 자사 글)",
+      "url": "https://www.krea.ai/blog/best-ai-tools-for-architectural-rendering-in-2026",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "S11",
+      "title": "Krea, 3D 모델 생성 AI 6선 (Krea 자사 글)",
+      "url": "https://www.krea.ai/blog/best-ai-3d-model-generators-2026",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "S12",
+      "title": "Dupple, AI 음악 생성기 순위",
+      "url": "https://dupple.com/learn/best-ai-music-generators",
+      "date": "2026-10-28"
+    },
+    {
+      "id": "S13",
+      "title": "X-Rush, 이미지 모델 강점 비교 (글자 표현)",
+      "url": "https://x-rush.ai/en/blog/best-ai-image-models-2026",
+      "date": "2026-07-21"
+    },
+    {
+      "id": "S14",
+      "title": "YouGov BrandIndex 미국 AI 만족도 (2026년 2~7월)",
+      "url": "https://yougov.com/en-us/articles/55428-us-ai-brand-rankings-2026-satisfied-users",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "S15",
+      "title": "State of AI 2026 개발자 설문 (유료 사용·호감)",
+      "url": "https://2026.stateofai.dev/en-US/models/",
+      "date": "2026"
+    },
+    {
+      "id": "S16",
+      "title": "Hacker News 검색 (Algolia) — 실시간 화제성",
+      "url": "https://hn.algolia.com/",
+      "date": "live"
+    }
+  ],
+  "models": {
+    "fable52": {
+      "name": "Claude Fable 5.2",
+      "company": "Anthropic",
+      "country": "미국"
+    },
+    "opus55": {
+      "name": "Claude Opus 5.5",
+      "company": "Anthropic",
+      "country": "미국"
+    },
+    "fable5": {
+      "name": "Claude Fable 5",
+      "company": "Anthropic",
+      "country": "미국"
+    },
+    "sonnet55": {
+      "name": "Claude Sonnet 5.5",
+      "company": "Anthropic",
+      "country": "미국"
+    },
+    "g4neon": {
+      "name": "Gemini 4 Neon",
+      "company": "Google",
+      "country": "미국"
+    },
+    "g4carbon": {
+      "name": "Gemini 4 Carbon",
+      "company": "Google",
+      "country": "미국"
+    },
+    "g4argon": {
+      "name": "Gemini 4 Argon",
+      "company": "Google",
+      "country": "미국"
+    },
+    "gpt62astra": {
+      "name": "GPT-6.2 Astra",
+      "company": "OpenAI",
+      "country": "미국"
+    },
+    "gpt62sol": {
+      "name": "GPT-6.2 Sol",
+      "company": "OpenAI",
+      "country": "미국"
+    },
+    "gpt6astra": {
+      "name": "GPT-6 Astra",
+      "company": "OpenAI",
+      "country": "미국"
+    },
+    "gpt56sol": {
+      "name": "GPT-5.6 Sol",
+      "company": "OpenAI",
+      "country": "미국"
+    },
+    "gpt61sol": {
+      "name": "GPT-6.1 Sol",
+      "company": "OpenAI",
+      "country": "미국"
+    },
+    "minimaxm4": {
+      "name": "MiniMax-M4",
+      "company": "MiniMax",
+      "country": "중국",
+      "open": true
+    },
+    "kimik31": {
+      "name": "Kimi K3.1 Pro",
+      "company": "Moonshot AI",
+      "country": "중국",
+      "open": true
+    },
+    "kimik3": {
+      "name": "Kimi K3",
+      "company": "Moonshot AI",
+      "country": "중국",
+      "open": true
+    },
+    "qwen38": {
+      "name": "Qwen3.8 Max",
+      "company": "Alibaba",
+      "country": "중국",
+      "open": true
+    },
+    "glm53": {
+      "name": "GLM-5.3",
+      "company": "Z.ai (Zhipu)",
+      "country": "중국",
+      "open": true
+    },
+    "musewonder": {
+      "name": "Muse Wonder",
+      "company": "Meta",
+      "country": "미국",
+      "open": true
+    },
+    "hy4": {
+      "name": "Hy4",
+      "company": "Tencent",
+      "country": "중국",
+      "open": true
+    },
+    "perplexity": {
+      "name": "Perplexity",
+      "company": "Perplexity AI",
+      "country": "미국",
+      "kind": "서비스"
+    },
+    "figmamake": {
+      "name": "Figma Make",
+      "company": "Figma",
+      "country": "미국",
+      "kind": "도구"
+    },
+    "stitch": {
+      "name": "Google Stitch",
+      "company": "Google",
+      "country": "미국",
+      "kind": "도구"
+    },
+    "v0": {
+      "name": "v0",
+      "company": "Vercel",
+      "country": "미국",
+      "kind": "도구"
+    },
+    "lovable": {
+      "name": "Lovable",
+      "company": "Lovable",
+      "country": "스웨덴",
+      "kind": "도구"
+    },
+    "gptimg25": {
+      "name": "GPT Image 2.5 Sunburst",
+      "company": "OpenAI",
+      "country": "미국"
+    },
+    "maiimg27": {
+      "name": "MAI Image 2.7",
+      "company": "Microsoft",
+      "country": "미국"
+    },
+    "seedream55": {
+      "name": "Seedream 5.5",
+      "company": "ByteDance",
+      "country": "중국"
+    },
+    "nanobanana21": {
+      "name": "Nano Banana 2.1",
+      "company": "Google",
+      "country": "미국"
+    },
+    "mj82": {
+      "name": "Midjourney V8.2",
+      "company": "Midjourney",
+      "country": "미국"
+    },
+    "grokimg2": {
+      "name": "Grok Imagine Image 2",
+      "company": "xAI",
+      "country": "미국"
+    },
+    "krea": {
+      "name": "Krea",
+      "company": "Krea",
+      "country": "미국",
+      "kind": "도구"
+    },
+    "veras": {
+      "name": "Veras",
+      "company": "EvolveLAB",
+      "country": "미국",
+      "kind": "도구"
+    },
+    "d5": {
+      "name": "D5 Render",
+      "company": "D5",
+      "country": "중국",
+      "kind": "도구"
+    },
+    "lookx": {
+      "name": "LookX",
+      "company": "LookX",
+      "country": "미확인",
+      "kind": "도구"
+    },
+    "krea3d": {
+      "name": "Krea 3D",
+      "company": "Krea",
+      "country": "미국",
+      "kind": "도구"
+    },
+    "meshy": {
+      "name": "Meshy",
+      "company": "Meshy",
+      "country": "미국",
+      "kind": "도구"
+    },
+    "tripo": {
+      "name": "Tripo",
+      "company": "VAST",
+      "country": "중국",
+      "kind": "도구"
+    },
+    "hunyuan3d": {
+      "name": "Hunyuan 3D",
+      "company": "Tencent",
+      "country": "중국",
+      "open": true
+    },
+    "rodin": {
+      "name": "Rodin (Hyper3D)",
+      "company": "Deemos",
+      "country": "중국",
+      "kind": "도구"
+    },
+    "utopaix": {
+      "name": "Utopai X",
+      "company": "Utopai Studios",
+      "country": "미국"
+    },
+    "wan30": {
+      "name": "Wan 3.0",
+      "company": "Alibaba",
+      "country": "중국"
+    },
+    "minimaxh3": {
+      "name": "MiniMax H3 (Hailuo)",
+      "company": "MiniMax",
+      "country": "중국"
+    },
+    "seedance25": {
+      "name": "Seedance 2.5",
+      "company": "ByteDance",
+      "country": "중국"
+    },
+    "geminiomni12": {
+      "name": "Gemini Omni Flash 1.2",
+      "company": "Google",
+      "country": "미국"
+    },
+    "qwentts": {
+      "name": "Qwen-Audio-3.1-TTS-Plus",
+      "company": "Alibaba",
+      "country": "중국"
+    },
+    "eleven4t": {
+      "name": "Eleven v4 Turbo",
+      "company": "ElevenLabs",
+      "country": "미국"
+    },
+    "fishs3": {
+      "name": "Fish Audio S3 Pro",
+      "company": "Fish Audio",
+      "country": "미국"
+    },
+    "stepaudio3": {
+      "name": "StepAudio 3 TTS",
+      "company": "StepFun",
+      "country": "중국"
+    },
+    "geminitts": {
+      "name": "Gemini 3.8 Flash TTS",
+      "company": "Google",
+      "country": "미국"
+    },
+    "suno6": {
+      "name": "Suno v6",
+      "company": "Suno",
+      "country": "미국"
+    },
+    "udio": {
+      "name": "Udio",
+      "company": "Udio",
+      "country": "미국"
+    },
+    "elevenmusic": {
+      "name": "ElevenLabs Music v2.5",
+      "company": "ElevenLabs",
+      "country": "미국"
+    },
+    "soundraw": {
+      "name": "Soundraw",
+      "company": "Soundraw",
+      "country": "일본"
+    },
+    "aiva": {
+      "name": "AIVA",
+      "company": "AIVA",
+      "country": "룩셈부르크"
+    }
+  },
+  "overall": {
+    "basis": "종합 지능 지수 (여러 시험 점수를 묶은 값, 높을수록 좋음)",
+    "unit": "점",
+    "source": "S1",
+    "rows": [
+      {
+        "model": "fable52",
+        "value": 65
+      },
+      {
+        "model": "g4neon",
+        "value": 62
+      },
+      {
+        "model": "gpt62astra",
+        "value": 62
+      },
+      {
+        "model": "g4carbon",
+        "value": 60
+      },
+      {
+        "model": "opus55",
+        "value": 59
+      },
+      {
+        "model": "gpt62sol",
+        "value": 57
+      },
+      {
+        "model": "gpt6astra",
+        "value": 57
+      },
+      {
+        "model": "minimaxm4",
+        "value": 47
+      },
+      {
+        "model": "kimik31",
+        "value": 47
+      },
+      {
+        "model": "musewonder",
+        "value": 44
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "lang",
+      "name": "글·생각"
+    },
+    {
+      "id": "design",
+      "name": "디자인"
+    },
+    {
+      "id": "media",
+      "name": "영상·소리"
+    }
+  ],
+  "fields": [
+    {
+      "id": "chat",
+      "group": "lang",
+      "name": "대화·글쓰기",
+      "basis": "블라인드 투표 점수 (사람들이 이름을 모른 채 더 나은 답을 고른 결과)",
+      "unit": "점",
+      "source": "S2",
+      "rows": [
+        {
+          "model": "g4carbon",
+          "value": 1528
+        },
+        {
+          "model": "g4argon",
+          "value": 1520
+        },
+        {
+          "model": "opus55",
+          "value": 1509
+        },
+        {
+          "model": "musewonder",
+          "value": 1507
+        },
+        {
+          "model": "fable5",
+          "value": 1506
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "group": "lang",
+      "name": "코딩·개발",
+      "basis": "코딩 시험 가중 점수 (실제 버그 고치기 등)",
+      "unit": "%",
+      "source": "S4",
+      "rows": [
+        {
+          "model": "fable52",
+          "value": 92.3
+        },
+        {
+          "model": "g4carbon",
+          "value": 91.8
+        },
+        {
+          "model": "g4neon",
+          "value": 91.6
+        },
+        {
+          "model": "gpt62astra",
+          "value": 88.3
+        },
+        {
+          "model": "opus55",
+          "value": 88.1
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "group": "lang",
+      "name": "검색·리서치",
+      "basis": "검색 답변 블라인드 투표 점수. 3위는 일반 사용자 추천 서비스",
+      "unit": "점",
+      "source": "S3",
+      "rows": [
+        {
+          "model": "gpt56sol",
+          "value": 1256
+        },
+        {
+          "model": "gpt61sol",
+          "value": 1249
+        },
+        {
+          "model": "perplexity",
+          "value": null,
+          "note": "출처를 달아 주는 검색 서비스로 추천 (S1)"
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "group": "lang",
+      "name": "에이전트·업무 자동화",
+      "basis": "여러 단계 일을 스스로 해내는 능력 점수 (Arena 에이전트판, 점수 척도가 달라 숫자만 비교)",
+      "unit": "점",
+      "source": "S3",
+      "rows": [
+        {
+          "model": "fable52",
+          "value": 27.4
+        },
+        {
+          "model": "opus55",
+          "value": 19.1
+        },
+        {
+          "model": "hy4",
+          "value": 6.1,
+          "note": "공개 모델 중 1위 (전체 22위)"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "group": "lang",
+      "name": "공개 모델 (직접 설치)",
+      "basis": "공개 가중치 모델 품질 지수 (100점 만점)",
+      "unit": "점",
+      "source": "S8",
+      "rows": [
+        {
+          "model": "kimik3",
+          "value": 97
+        },
+        {
+          "model": "kimik31",
+          "value": 97
+        },
+        {
+          "model": "qwen38",
+          "value": 96
+        },
+        {
+          "model": "glm53",
+          "value": 96
+        },
+        {
+          "model": "minimaxm4",
+          "value": null,
+          "note": "종합 지능 지수 47점, 공개 모델 공동 1위 (S1)"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "group": "design",
+      "name": "UI·UX 디자인",
+      "basis": "1위는 웹 화면 만들기 투표(WebDev) 1위 모델, 2~5위는 쓰임새별 도구 비교 기사 순서",
+      "unit": "",
+      "source": "S9",
+      "rows": [
+        {
+          "model": "fable52",
+          "value": null,
+          "note": "웹 화면 만들기 투표 1위 (S3, 1838점)"
+        },
+        {
+          "model": "figmamake",
+          "value": null,
+          "note": "피그마 부품으로 화면을 바로 만듦"
+        },
+        {
+          "model": "stitch",
+          "value": null,
+          "note": "무료, 글 한 줄로 빠른 시안"
+        },
+        {
+          "model": "v0",
+          "value": null,
+          "note": "React·Tailwind 부품 코드로 뽑기"
+        },
+        {
+          "model": "lovable",
+          "value": null,
+          "note": "화면이 아니라 돌아가는 앱까지"
+        }
+      ]
+    },
+    {
+      "id": "graphic",
+      "group": "design",
+      "name": "그래픽·일러스트",
+      "basis": "이미지 생성 블라인드 투표 점수 (1500이 평균)",
+      "unit": "점",
+      "source": "S5",
+      "rows": [
+        {
+          "model": "gptimg25",
+          "value": 1588
+        },
+        {
+          "model": "maiimg27",
+          "value": 1555
+        },
+        {
+          "model": "seedream55",
+          "value": 1542
+        },
+        {
+          "model": "nanobanana21",
+          "value": 1542
+        },
+        {
+          "model": "mj82",
+          "value": 1533
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "group": "design",
+      "name": "브랜딩·타이포 (글자 들어간 디자인)",
+      "basis": "그림 속 글자를 정확히 쓰는 능력 비교. 투표 점수는 S5",
+      "unit": "점",
+      "source": "S13",
+      "rows": [
+        {
+          "model": "gptimg25",
+          "value": 1588,
+          "note": "글자 표현 최상위 계열 (GPT Image 2)"
+        },
+        {
+          "model": "nanobanana21",
+          "value": 1542,
+          "note": "글자 표현 최상위, 값이 쌈"
+        },
+        {
+          "model": "seedream55",
+          "value": 1542
+        },
+        {
+          "model": "mj82",
+          "value": 1533,
+          "note": "분위기는 강하지만 글자는 약함"
+        }
+      ]
+    },
+    {
+      "id": "arch",
+      "group": "design",
+      "name": "건축·인테리어",
+      "basis": "건축 렌더링 도구 비교 기사 순서 (작성사 Krea가 자사 도구를 1위로 둠)",
+      "unit": "",
+      "source": "S10",
+      "rows": [
+        {
+          "model": "krea",
+          "value": null,
+          "note": "콘셉트·스케치를 렌더로"
+        },
+        {
+          "model": "veras",
+          "value": null,
+          "note": "Revit·SketchUp·Rhino 안에서 렌더"
+        },
+        {
+          "model": "d5",
+          "value": null,
+          "note": "최종 장면 렌더 + AI 기능"
+        },
+        {
+          "model": "lookx",
+          "value": null,
+          "note": "건축 학습 모델로 매스·입면 검토"
+        },
+        {
+          "model": "mj82",
+          "value": null,
+          "note": "콘셉트·분위기 이미지"
+        }
+      ]
+    },
+    {
+      "id": "3d",
+      "group": "design",
+      "name": "3D·제품",
+      "basis": "3D 모델 생성 도구 비교 기사 순서 (작성사 Krea가 자사 도구를 1위로 둠)",
+      "unit": "",
+      "source": "S11",
+      "rows": [
+        {
+          "model": "krea3d",
+          "value": null
+        },
+        {
+          "model": "meshy",
+          "value": null
+        },
+        {
+          "model": "tripo",
+          "value": null
+        },
+        {
+          "model": "hunyuan3d",
+          "value": null,
+          "note": "공개 모델"
+        },
+        {
+          "model": "rodin",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "group": "media",
+      "name": "영상 제작",
+      "basis": "글→영상 블라인드 투표 점수. 국가를 확인하지 못한 4위(Hyperflow H3)는 뺐습니다",
+      "unit": "점",
+      "source": "S6",
+      "rows": [
+        {
+          "model": "utopaix",
+          "value": 1172
+        },
+        {
+          "model": "wan30",
+          "value": 1172
+        },
+        {
+          "model": "minimaxh3",
+          "value": 1163
+        },
+        {
+          "model": "seedance25",
+          "value": 1151
+        },
+        {
+          "model": "geminiomni12",
+          "value": 1150
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "group": "media",
+      "name": "음성·더빙",
+      "basis": "음성 합성 블라인드 투표 점수",
+      "unit": "점",
+      "source": "S7",
+      "rows": [
+        {
+          "model": "qwentts",
+          "value": 1353
+        },
+        {
+          "model": "eleven4t",
+          "value": 1346
+        },
+        {
+          "model": "fishs3",
+          "value": 1340
+        },
+        {
+          "model": "stepaudio3",
+          "value": 1310
+        },
+        {
+          "model": "geminitts",
+          "value": 1286
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "group": "media",
+      "name": "음악 작곡",
+      "basis": "AI 음악 생성기 비교 기사 순서",
+      "unit": "",
+      "source": "S12",
+      "rows": [
+        {
+          "model": "suno6",
+          "value": null,
+          "note": "2026년 9월 v6"
+        },
+        {
+          "model": "udio",
+          "value": null
+        },
+        {
+          "model": "elevenmusic",
+          "value": null,
+          "note": "2026년 9월 v2.5"
+        },
+        {
+          "model": "soundraw",
+          "value": null
+        },
+        {
+          "model": "aiva",
+          "value": null
+        }
+      ]
+    }
+  ],
+  "consumer": {
+    "method": "각 신호를 1~5점으로 바꾼 뒤(기준값 lo=1점, hi=5점, 사이는 직선) 무게를 곱해 평균했습니다. 만족도 설문과 블라인드 투표는 무게 1, 커뮤니티 화제성은 무게 0.5입니다. 화제성은 많이 이야기된다는 뜻이지 좋다는 뜻은 아니라서 낮게 반영합니다.",
+    "signals": {
+      "survey": {
+        "name": "만족도 설문",
+        "source": "S14",
+        "lo": 30,
+        "hi": 65,
+        "weight": 1,
+        "unit": "순만족"
+      },
+      "arena": {
+        "name": "블라인드 투표",
+        "source": "S2",
+        "lo": 1400,
+        "hi": 1540,
+        "weight": 1,
+        "unit": "점"
+      },
+      "paid": {
+        "name": "개발자 유료 사용",
+        "source": "S15",
+        "lo": 50,
+        "hi": 5000,
+        "log": true,
+        "weight": 1,
+        "unit": "명"
+      },
+      "bench": {
+        "name": "코딩 시험",
+        "source": "S4",
+        "lo": 60,
+        "hi": 95,
+        "weight": 1,
+        "unit": "%"
+      },
+      "image": {
+        "name": "이미지 투표",
+        "source": "S5",
+        "lo": 1450,
+        "hi": 1600,
+        "weight": 1,
+        "unit": "점"
+      },
+      "video": {
+        "name": "영상 투표",
+        "source": "S6",
+        "lo": 1050,
+        "hi": 1180,
+        "weight": 1,
+        "unit": "점"
+      },
+      "tts": {
+        "name": "음성 투표",
+        "source": "S7",
+        "lo": 1200,
+        "hi": 1360,
+        "weight": 1,
+        "unit": "점"
+      },
+      "buzz": {
+        "name": "커뮤니티 화제성",
+        "source": "S16",
+        "lo": 3,
+        "hi": 400,
+        "log": true,
+        "weight": 0.5,
+        "unit": "글/30일"
+      }
+    },
+    "fields": [
+      {
+        "id": "chat",
+        "name": "대화·글쓰기",
+        "rows": [
+          {
+            "brand": "Claude",
+            "q": "Claude",
+            "signals": {
+              "survey": 59.3,
+              "arena": 1509
+            }
+          },
+          {
+            "brand": "Gemini",
+            "q": "Gemini",
+            "signals": {
+              "survey": 51.3,
+              "arena": 1528
+            }
+          },
+          {
+            "brand": "ChatGPT",
+            "q": "ChatGPT",
+            "signals": {
+              "survey": 53.5
+            }
+          },
+          {
+            "brand": "Meta Muse",
+            "q": "Meta Muse",
+            "signals": {
+              "arena": 1507
+            }
+          },
+          {
+            "brand": "Perplexity",
+            "q": "Perplexity",
+            "signals": {
+              "survey": 49.0
+            }
+          },
+          {
+            "brand": "Kimi",
+            "q": "Kimi",
+            "signals": {
+              "arena": 1488
+            }
+          },
+          {
+            "brand": "DeepSeek",
+            "q": "DeepSeek",
+            "signals": {
+              "survey": 47.0
+            }
+          },
+          {
+            "brand": "Copilot",
+            "q": "Microsoft Copilot",
+            "signals": {
+              "survey": 40.6
+            }
+          },
+          {
+            "brand": "Grok",
+            "q": "Grok",
+            "signals": {
+              "survey": 39.0
+            }
+          }
+        ]
+      },
+      {
+        "id": "code",
+        "name": "코딩",
+        "rows": [
+          {
+            "brand": "Claude",
+            "q": "Claude Code",
+            "signals": {
+              "paid": 4592,
+              "bench": 92.3
+            }
+          },
+          {
+            "brand": "Gemini",
+            "q": "Gemini CLI",
+            "signals": {
+              "paid": 2129,
+              "bench": 91.8
+            }
+          },
+          {
+            "brand": "ChatGPT·Codex",
+            "q": "Codex",
+            "signals": {
+              "paid": 3261,
+              "bench": 88.3
+            }
+          },
+          {
+            "brand": "GitHub Copilot",
+            "q": "GitHub Copilot",
+            "signals": {
+              "paid": 403
+            }
+          },
+          {
+            "brand": "Cursor",
+            "q": "Cursor",
+            "signals": {
+              "paid": 129
+            }
+          },
+          {
+            "brand": "Mistral",
+            "q": "Mistral",
+            "signals": {
+              "paid": 110
+            }
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "name": "디자인·이미지",
+        "rows": [
+          {
+            "brand": "GPT Image",
+            "q": "GPT Image",
+            "signals": {
+              "image": 1588
+            }
+          },
+          {
+            "brand": "MAI Image",
+            "q": "MAI Image",
+            "signals": {
+              "image": 1555
+            }
+          },
+          {
+            "brand": "Seedream",
+            "q": "Seedream",
+            "signals": {
+              "image": 1542
+            }
+          },
+          {
+            "brand": "Nano Banana",
+            "q": "Nano Banana",
+            "signals": {
+              "image": 1542
+            }
+          },
+          {
+            "brand": "Midjourney",
+            "q": "Midjourney",
+            "signals": {
+              "image": 1533
+            }
+          },
+          {
+            "brand": "Grok Imagine",
+            "q": "Grok Imagine",
+            "signals": {
+              "image": 1523
+            }
+          }
+        ]
+      },
+      {
+        "id": "video",
+        "name": "영상",
+        "rows": [
+          {
+            "brand": "Utopai X",
+            "q": "Utopai",
+            "signals": {
+              "video": 1172
+            }
+          },
+          {
+            "brand": "Wan",
+            "q": "Wan 3.0",
+            "signals": {
+              "video": 1172
+            }
+          },
+          {
+            "brand": "Hailuo (MiniMax)",
+            "q": "Hailuo",
+            "signals": {
+              "video": 1163
+            }
+          },
+          {
+            "brand": "Seedance",
+            "q": "Seedance",
+            "signals": {
+              "video": 1151
+            }
+          },
+          {
+            "brand": "Gemini Omni",
+            "q": "Gemini Omni",
+            "signals": {
+              "video": 1150
+            }
+          },
+          {
+            "brand": "HeyGen",
+            "q": "HeyGen",
+            "signals": {
+              "video": 1147
+            }
+          }
+        ]
+      },
+      {
+        "id": "voice",
+        "name": "음성",
+        "rows": [
+          {
+            "brand": "Qwen Audio",
+            "q": "Qwen TTS",
+            "signals": {
+              "tts": 1353
+            }
+          },
+          {
+            "brand": "ElevenLabs",
+            "q": "ElevenLabs",
+            "signals": {
+              "tts": 1346
+            }
+          },
+          {
+            "brand": "Fish Audio",
+            "q": "Fish Audio",
+            "signals": {
+              "tts": 1340
+            }
+          },
+          {
+            "brand": "StepAudio",
+            "q": "StepFun",
+            "signals": {
+              "tts": 1310
+            }
+          },
+          {
+            "brand": "Gemini TTS",
+            "q": "Gemini TTS",
+            "signals": {
+              "tts": 1286
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "만족도 설문은 미국 YouGov BrandIndex(2026년 2~7월, 현재·과거 사용자 순만족)입니다. 영국 조사(2026년 3~7월)에서도 Claude 56.2, Gemini 46.5, ChatGPT 46.0 순이었습니다.",
+      "개발자 설문(State of AI 2026)에서 호감이 가장 높은 곳은 Claude, 가장 싫어하는 곳은 Grok이었고, ChatGPT는 만족도가 내려가고 Gemini만 올라갔다고 적었습니다."
+    ]
+  },
+  "picks": [
+    {
+      "field": "대화·글쓰기",
+      "model": "g4carbon",
+      "why": "사람들이 이름을 모르고 고른 대화 투표에서 1위(1528점)입니다."
+    },
+    {
+      "field": "긴 글·보고서",
+      "model": "opus55",
+      "why": "대화 투표 3위이면서 만족도 설문 1위 브랜드(Claude)의 모델입니다."
+    },
+    {
+      "field": "코딩·개발",
+      "model": "fable52",
+      "why": "코딩 시험(92.3%)과 웹 화면 만들기 투표 모두 1위입니다."
+    },
+    {
+      "field": "검색·리서치",
+      "model": "gpt56sol",
+      "why": "검색 답변 투표 1위(1256점)입니다. 출처를 바로 보고 싶다면 Perplexity."
+    },
+    {
+      "field": "에이전트·업무 자동화",
+      "model": "fable52",
+      "why": "에이전트 판에서 2위와 점수 차가 큽니다(27.4 대 19.1)."
+    },
+    {
+      "field": "UI·UX 디자인",
+      "model": "figmamake",
+      "why": "디자이너가 쓰는 피그마 부품으로 바로 화면을 만들어 수정이 쉽습니다."
+    },
+    {
+      "field": "그래픽·일러스트",
+      "model": "gptimg25",
+      "why": "이미지 투표 1위(1588점)로 2위와 33점 차입니다."
+    },
+    {
+      "field": "브랜딩·타이포",
+      "model": "nanobanana21",
+      "why": "그림 속 글자 표현이 최상위이면서 값이 싼 편입니다."
+    },
+    {
+      "field": "건축·인테리어",
+      "model": "veras",
+      "why": "Revit·SketchUp 등 쓰던 설계 프로그램 안에서 바로 렌더합니다. 콘셉트 단계는 Krea."
+    },
+    {
+      "field": "3D·제품",
+      "model": "meshy",
+      "why": "비교 기사에서 작성사 자기 도구를 빼면 1위입니다."
+    },
+    {
+      "field": "영상 제작",
+      "model": "wan30",
+      "why": "영상 투표 공동 1위(1172점)입니다."
+    },
+    {
+      "field": "음성·더빙",
+      "model": "eleven4t",
+      "why": "1위와 7점 차 2위이고, 음악까지 한 회사에서 이어 쓸 수 있습니다."
+    },
+    {
+      "field": "음악 작곡",
+      "model": "suno6",
+      "why": "비교 기사 1위, 2026년 9월 v6가 나왔습니다."
+    },
+    {
+      "field": "직접 설치(공개 모델)",
+      "model": "kimik31",
+      "why": "공개 모델 품질 97점, 종합 지능 지수도 공개 모델 공동 1위입니다."
+    }
+  ],
+  "combos": [
+    {
+      "name": "유튜브 영상 한 편",
+      "steps": [
+        [
+          "대본",
+          "fable52"
+        ],
+        [
+          "썸네일",
+          "gptimg25"
+        ],
+        [
+          "영상",
+          "wan30"
+        ],
+        [
+          "내레이션",
+          "eleven4t"
+        ],
+        [
+          "배경음악",
+          "suno6"
+        ]
+      ]
+    },
+    {
+      "name": "앱·웹 서비스 만들기",
+      "steps": [
+        [
+          "화면 설계",
+          "figmamake"
+        ],
+        [
+          "코드·배포",
+          "fable52"
+        ],
+        [
+          "로고·아이콘",
+          "nanobanana21"
+        ]
+      ]
+    },
+    {
+      "name": "건축 설계 제안서",
+      "steps": [
+        [
+          "콘셉트 이미지",
+          "krea"
+        ],
+        [
+          "설계 안 렌더",
+          "veras"
+        ],
+        [
+          "설명문",
+          "opus55"
+        ]
+      ]
+    },
+    {
+      "name": "브랜드·제품 출시",
+      "steps": [
+        [
+          "로고·포스터",
+          "nanobanana21"
+        ],
+        [
+          "제품 3D",
+          "meshy"
+        ],
+        [
+          "광고 영상",
+          "seedance25"
+        ],
+        [
+          "시장 조사",
+          "gpt56sol"
+        ]
+      ]
+    },
+    {
+      "name": "비용 아끼는 조합",
+      "steps": [
+        [
+          "대화·코딩",
+          "kimik31"
+        ],
+        [
+          "시안",
+          "stitch"
+        ],
+        [
+          "영상",
+          "wan30"
+        ]
+      ]
+    }
+  ],
+  "live": null
+}
