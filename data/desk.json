@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T05:52:08.113Z",
-  "evidence_signature": "555uk3",
+  "generated_at": "2026-12-07T05:53:14.129Z",
+  "evidence_signature": "1v3n31b",
   "mode": "editorial",
   "topics": [
     {
@@ -55,7 +55,7 @@
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,273 pt · 전일 대비 0.60%",
+          "text": "코스피 5,228.24 pt · 전일 대비 -0.25%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -147,10 +147,10 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,273 pt · 전일 대비 0.60%",
+          "title": "코스피 5,228.24 pt · 전일 대비 -0.25%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796615600000,
+          "published": 1796621310000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -217,7 +217,7 @@
           "source_id": "quote:NVDA"
         },
         {
-          "text": "SK하이닉스 1,242,000 KRW · 전일 대비 -0.88%",
+          "text": "SK하이닉스 1,232,000 KRW · 전일 대비 -1.68%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -309,10 +309,10 @@
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,242,000 KRW · 전일 대비 -0.88%",
+          "title": "SK하이닉스 1,232,000 KRW · 전일 대비 -1.68%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796615606000,
+          "published": 1796621313000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -369,9 +369,9 @@
           "source_id": "b9b2a95de83be413399a396a14198700b4e4987041f43150458fa28ef784a673"
         },
         {
-          "text": "트럼프 \"금리 높은 건 연준 탓…대폭 내려야\" FOMC 앞두고 압박",
+          "text": "[뉴욕 주간 프리뷰] AI 불안 속 연준 점도표와 브로드컴 실적 초점",
           "type": "보도 제목",
-          "source_id": "fbcfa06ba6fa0adc5b5230c4ab32842f84349638b0d26d0a9ca71439097552fc"
+          "source_id": "f2411349432a4f4288314d969080ad939005d290c263aac2c5c33218eff14679"
         },
         {
           "text": "미 국채 10년 5.022 % · 전일 대비 -5.40bp",
@@ -396,6 +396,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1796616808484,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f2411349432a4f4288314d969080ad939005d290c263aac2c5c33218eff14679",
+          "title": "[뉴욕 주간 프리뷰] AI 불안 속 연준 점도표와 브로드컴 실적 초점",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96RzgyUFlBcU5sZDdGWC1YaExqWEQ3SmlZcWVXcmVxNDkxMm1xX3NQSUtUUDZYanpmTjNzMVdRRHl3Z0Nsa1RXTTAwUXI3cnZCS240V0hvTE9VSll6?oc=5",
+          "source": "뉴스핌",
+          "domain": "기업·주가",
+          "published": 1796608140000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796622514363,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -441,21 +456,6 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1796605855354,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "c6d6d42c6732a79ad76bdaeb27ccd2bda9a2db8e2446488aeebb3d2c650c2707",
-          "title": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\"",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa1Mwc1NVVEFXTXpRVnFSLV91RWhKakJyUldiMGFDcHpWWS1vUklXaG1NUjV0REhkVzZVQmlWVG1mT1dNSVNZQXc2Y2JwcDZaNDJmLQ?oc=5",
-          "source": "JTBC",
-          "domain": "거시",
-          "published": 1796594520000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796597315408,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -525,27 +525,42 @@
       ],
       "facts": [
         {
+          "text": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
+          "type": "보도 제목",
+          "source_id": "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f"
+        },
+        {
           "text": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
           "type": "보도 제목",
           "source_id": "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76"
         },
         {
-          "text": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
-          "type": "보도 제목",
-          "source_id": "52190d5b2b4fa38005e9eba7a7f0b9db65da8ea2ccfd6e55440291e3bc4e5d26"
-        },
-        {
-          "text": "원/달러 1,314.33 원 · 전일 대비 -0.16%",
+          "text": "원/달러 1,313.24 원 · 전일 대비 -0.24%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
         {
-          "text": "코스피 5,273 pt · 전일 대비 0.60%",
+          "text": "코스피 5,228.24 pt · 전일 대비 -0.25%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
       ],
       "sources": [
+        {
+          "id": "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f",
+          "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zTGw3cDFFaFRFd2VmMlR6aEtfZW1oS3BqM0JJLVAzbkhLYXE5dUZWZG95TGRMWmhmNlVXLWNWMjhvRmp3TFJIN01xTEp1NWt3N3BGNHVGamhZelpoZ1JvR1VCX3MxeVVxeWNYMTFTYVdHUlBD?oc=5",
+          "source": "연합인포맥스",
+          "domain": "거시",
+          "published": 1796613939000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796622514363,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76",
           "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
@@ -607,35 +622,20 @@
           "form": ""
         },
         {
-          "id": "e4afbff858aac6c5ef1a3ed3d672f369810b130a7b6bdb9160e40bc33a82bf54",
-          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBdUlHaTQ1LXd1OFJIc2hucnZxT1E4QnRaQWtJZG9ueHl3NFNxQl9SelRUdkg5cmRNcEFDLU45ajU0dGNrSElGTlB3MlhsQzEwN1c5TDZjRTl6ZVNrUDBJatIBYEFVX3lxTFBBdUlHaTQ1LXd1OFJIc2hucnZxT1E4QnRaQWtJZG9ueHl3NFNxQl9SelRUdkg5cmRNcEFDLU45ajU0dGNrSElGTlB3MlhsQzEwN1c5TDZjRTl6ZVNrUDBJag?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1796505061000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796512681315,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,314.33 원 · 전일 대비 -0.16%",
+          "title": "원/달러 1,313.24 원 · 전일 대비 -0.24%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796616807000,
+          "published": 1796622513000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,273 pt · 전일 대비 0.60%",
+          "title": "코스피 5,228.24 pt · 전일 대비 -0.25%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796615600000,
+          "published": 1796621310000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -697,12 +697,12 @@
           "source_id": "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
         },
         {
-          "text": "삼성전자 188,300 KRW · 전일 대비 -0.26%",
+          "text": "삼성전자 185,700 KRW · 전일 대비 -1.64%",
           "type": "최근 거래",
           "source_id": "quote:005930.KS"
         },
         {
-          "text": "SK하이닉스 1,242,000 KRW · 전일 대비 -0.88%",
+          "text": "SK하이닉스 1,232,000 KRW · 전일 대비 -1.68%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -785,19 +785,19 @@
         },
         {
           "id": "quote:005930.KS",
-          "title": "삼성전자 188,300 KRW · 전일 대비 -0.26%",
+          "title": "삼성전자 185,700 KRW · 전일 대비 -1.64%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1796615608000,
+          "published": 1796621313000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,242,000 KRW · 전일 대비 -0.88%",
+          "title": "SK하이닉스 1,232,000 KRW · 전일 대비 -1.68%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796615606000,
+          "published": 1796621313000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -853,12 +853,12 @@
           "source_id": "cf4bc07090828b7ce9c666e5a59332b660f3c3d2f2c1388578ed39d169c11e36"
         },
         {
-          "text": "WTI 유가 84.35 $ · 전일 대비 1.44%",
+          "text": "WTI 유가 84.33 $ · 전일 대비 1.42%",
           "type": "최근 거래",
           "source_id": "quote:CL=F"
         },
         {
-          "text": "금 3,795.3 $ / oz · 전일 대비 0.32%",
+          "text": "금 3,786.2 $ / oz · 전일 대비 0.08%",
           "type": "최근 거래",
           "source_id": "quote:GC=F"
         }
@@ -881,19 +881,19 @@
         },
         {
           "id": "quote:CL=F",
-          "title": "WTI 유가 84.35 $ · 전일 대비 1.44%",
+          "title": "WTI 유가 84.33 $ · 전일 대비 1.42%",
           "url": "https://finance.yahoo.com/quote/CL%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796616205000,
+          "published": 1796621896000,
           "kind": "quote",
           "symbol": "CL=F"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,795.3 $ / oz · 전일 대비 0.32%",
+          "title": "금 3,786.2 $ / oz · 전일 대비 0.08%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796616202000,
+          "published": 1796621908000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -954,12 +954,12 @@
           "source_id": "20bd4f1ff99369c47f84773c189b7cd53160d945a283372312e772d44f5bc654"
         },
         {
-          "text": "현대차 270,000 KRW · 전일 대비 0.19%",
+          "text": "현대차 267,000 KRW · 전일 대비 -0.93%",
           "type": "최근 거래",
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,314.33 원 · 전일 대비 -0.16%",
+          "text": "원/달러 1,313.24 원 · 전일 대비 -0.24%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1042,19 +1042,19 @@
         },
         {
           "id": "quote:005380.KS",
-          "title": "현대차 270,000 KRW · 전일 대비 0.19%",
+          "title": "현대차 267,000 KRW · 전일 대비 -0.93%",
           "url": "https://finance.yahoo.com/quote/005380.KS/",
           "source": "Yahoo Finance",
-          "published": 1796615601000,
+          "published": 1796621309000,
           "kind": "quote",
           "symbol": "005380.KS"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,314.33 원 · 전일 대비 -0.16%",
+          "title": "원/달러 1,313.24 원 · 전일 대비 -0.24%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796616807000,
+          "published": 1796622513000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1119,7 +1119,7 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러 인덱스 104.986 pt · 전일 대비 0.08%",
+          "text": "달러 인덱스 104.982 pt · 전일 대비 0.08%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
@@ -1211,10 +1211,10 @@
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러 인덱스 104.986 pt · 전일 대비 0.08%",
+          "title": "달러 인덱스 104.982 pt · 전일 대비 0.08%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796616207000,
+          "published": 1796621912000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1275,12 +1275,12 @@
           "source_id": "1dd913341fc3f32a1ae58f80c5e0e7b2202a054618fb62ce85380d111642a115"
         },
         {
-          "text": "코스피 5,273 pt · 전일 대비 0.60%",
+          "text": "코스피 5,228.24 pt · 전일 대비 -0.25%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         },
         {
-          "text": "코스닥 710.2 pt · 전일 대비 -0.17%",
+          "text": "코스닥 708.36 pt · 전일 대비 -0.43%",
           "type": "최근 거래",
           "source_id": "quote:^KQ11"
         }
@@ -1348,19 +1348,19 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,273 pt · 전일 대비 0.60%",
+          "title": "코스피 5,228.24 pt · 전일 대비 -0.25%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796615600000,
+          "published": 1796621310000,
           "kind": "quote",
           "symbol": "^KS11"
         },
         {
           "id": "quote:^KQ11",
-          "title": "코스닥 710.2 pt · 전일 대비 -0.17%",
+          "title": "코스닥 708.36 pt · 전일 대비 -0.43%",
           "url": "https://finance.yahoo.com/quote/%5EKQ11/",
           "source": "Yahoo Finance",
-          "published": 1796615600000,
+          "published": 1796621310000,
           "kind": "quote",
           "symbol": "^KQ11"
         },
@@ -1426,7 +1426,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,314.33 원 · 전일 대비 -0.16%",
+          "text": "원/달러 1,313.24 원 · 전일 대비 -0.24%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1518,19 +1518,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,314.33 원 · 전일 대비 -0.16%",
+          "title": "원/달러 1,313.24 원 · 전일 대비 -0.24%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796616807000,
+          "published": 1796622513000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,795.3 $ / oz · 전일 대비 0.32%",
+          "title": "금 3,786.2 $ / oz · 전일 대비 0.08%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796616202000,
+          "published": 1796621908000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1549,8 +1549,8 @@
   ],
   "coverage": {
     "from": "2026-11-30T06:41:36.000Z",
-    "to": "2026-12-07T03:20:29.000Z",
-    "news_count": 461,
+    "to": "2026-12-07T05:14:07.000Z",
+    "news_count": 467,
     "filing_count": 1,
     "quote_count": 23,
     "window_days": 7

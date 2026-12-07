@@ -1,15 +1,15 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612070413",
- "generated_at": "2026-12-07T04:13:28.484Z",
+ "briefing_id": "brf-202612070548",
+ "generated_at": "2026-12-07T05:48:34.363Z",
  "mode": "rule",
- "item_count": 194,
+ "item_count": 193,
  "market_snapshot": [
   {
    "symbol": "^KS11",
    "label": "코스피",
-   "price": 5273,
-   "changePct": 0.6000171034218571
+   "price": 5228.24,
+   "changePct": -0.2539288031871312
   },
   {
    "symbol": "^GSPC",
@@ -20,8 +20,8 @@
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1314.33,
-   "changePct": -0.1564896896447343
+   "price": 1313.24,
+   "changePct": -0.23929189779510196
   },
   {
    "symbol": "^TNX",
@@ -32,14 +32,14 @@
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 84.35,
-   "changePct": 1.4431731233914835
+   "price": 84.33,
+   "changePct": 1.4191202074167686
   },
   {
    "symbol": "^KQ11",
    "label": "코스닥",
-   "price": 710.2,
-   "changePct": -0.1672802012867125
+   "price": 708.36,
+   "changePct": -0.4259287572281889
   },
   {
    "symbol": "^IXIC",
@@ -50,8 +50,8 @@
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3795.3,
-   "changePct": 0.31718211659137463
+   "price": 3786.2,
+   "changePct": 0.07665136612078349
   },
   {
    "symbol": "^DJI",
@@ -62,8 +62,8 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러지수",
-   "price": 104.986,
-   "changePct": 0.08198138500492558
+   "price": 104.982,
+   "changePct": 0.07816822967430248
   },
   {
    "symbol": "^VIX",
@@ -92,32 +92,32 @@
   {
    "symbol": "HG=F",
    "label": "구리 선물",
-   "price": 5.5975,
-   "changePct": 0.34958643053795146
+   "price": 5.5895,
+   "changePct": 0.2061658514501019
   },
   {
    "symbol": "005930.KS",
    "label": "삼성전자",
-   "price": 188300,
-   "changePct": -0.26483050847457834
+   "price": 185700,
+   "changePct": -1.6419491525423768
   },
   {
    "symbol": "000660.KS",
    "label": "SK하이닉스",
-   "price": 1242000,
-   "changePct": -0.8778930566640031
+   "price": 1232000,
+   "changePct": -1.6759776536312887
   },
   {
    "symbol": "005380.KS",
    "label": "현대차",
-   "price": 270000,
-   "changePct": 0.18552875695732052
+   "price": 267000,
+   "changePct": -0.927643784786647
   },
   {
    "symbol": "035420.KS",
    "label": "NAVER",
-   "price": 163100,
-   "changePct": 0.5548705302096169
+   "price": 161700,
+   "changePct": -0.30826140567200566
   },
   {
    "symbol": "NVDA",
@@ -147,7 +147,7 @@
  "market_regime": {
   "state": "neutral",
   "label": "중립 · 주요 지수 제한적 변동",
-  "summary": "코스피 +0.60% · S&P 500 -1.47%",
+  "summary": "코스피 -0.25% · S&P 500 -1.47%",
   "quote_symbols": [
    "^KS11",
    "^GSPC"
@@ -160,9 +160,17 @@
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "코스피 +0.60% · S&P 500 -1.47%",
+   "summary": "코스피 -0.25% · S&P 500 -1.47%",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f",
+     "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zTGw3cDFFaFRFd2VmMlR6aEtfZW1oS3BqM0JJLVAzbkhLYXE5dUZWZG95TGRMWmhmNlVXLWNWMjhvRmp3TFJIN01xTEp1NWt3N3BGNHVGamhZelpoZ1JvR1VCX3MxeVVxeWNYMTFTYVdHUlBD?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796613939000
+    },
     {
      "id": "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76",
      "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
@@ -170,14 +178,6 @@
      "source": "연합인포맥스",
      "domain": "거시",
      "published": 1796613629000
-    },
-    {
-     "id": "b9b2a95de83be413399a396a14198700b4e4987041f43150458fa28ef784a673",
-     "title": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세 |",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oWWNUU0VxbDlvZmJ4QUVPZ1RQb3Y1MzhlMjVCYnlyU09HZGY5QW93cW9GY3lyR1U4SElBNGVGS2FqZ2tNTV9DMjlQTURmUmQ0dEdOVUJncmtsNDZUVmh6WmE3ZTZKVEc5TENobS1Uc1JRR0ND?oc=5",
-     "source": "연합인포맥스",
-     "domain": "거시",
-     "published": 1796612257000
     }
    ],
    "analysis_kind": "rule"
@@ -208,9 +208,17 @@
   },
   {
    "domain": "기업·주가",
-   "summary": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각'",
+   "summary": "[뉴욕 주간 프리뷰] AI 불안 속 연준 점도표와 브로드컴 실적 초점",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "f2411349432a4f4288314d969080ad939005d290c263aac2c5c33218eff14679",
+     "title": "[뉴욕 주간 프리뷰] AI 불안 속 연준 점도표와 브로드컴 실적 초점",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96RzgyUFlBcU5sZDdGWC1YaExqWEQ3SmlZcWVXcmVxNDkxMm1xX3NQSUtUUDZYanpmTjNzMVdRRHl3Z0Nsa1RXTTAwUXI3cnZCS240V0hvTE9VSll6?oc=5",
+     "source": "뉴스핌",
+     "domain": "기업·주가",
+     "published": 1796608140000
+    },
     {
      "id": "951e13ba03fe2035f2475c8ff62e62d5efdd73870370a2b4f8c63f09311a2e4a",
      "title": "[미리보는 증시재료] 美 FOMC에 쏠린 눈…테슬라·스페이스X 합병 '촉각'",
@@ -218,14 +226,6 @@
      "source": "뉴스핌",
      "domain": "기업·주가",
      "published": 1796590800000
-    },
-    {
-     "id": "653ab1e1f7d419ea7897683dede0d9dca0cf13f8c8e7985ec0a4542dd66d21e1",
-     "title": "반짝 랠리 벌써 끝났나...美 FOMC, 올해 마지막 네 마녀의 날 분수령",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQY0pGMGJ1V0REcmJvTGw3RU5Dc3lQQ0tzYUdmT3pwakdFWnRJbjZJTllNWG5RUTNXVG1sLWl1dnNHSEFub2cxaFFqNHJaQXZ2VWZfVVB2MlhMZ9IBWEFVX3lxTE0tRlBITmFHU2VPZlVQVXF1YWdYY2NEajRxcml1OTZpS1lRMlM0R2JYSWwyUDYwZWd1RGhYYmRmMWRaZ0dYenBuNnVxNV95WHVmZEMzMjRMTEM?oc=5",
-     "source": "아주경제",
-     "domain": "기업·주가",
-     "published": 1796543108000
     }
    ],
    "analysis_kind": "rule"
@@ -622,6 +622,34 @@
     "008135ee5ef27fea7580ed23536fd3f08ab8e1ef0c9a183be5a50e5d726db570",
     "00ada45a2efa659b77fd9edc96f90d28e77777fbce12b5c9d4844c4faa7800ed",
     "4d95cb683738d588e4f46a99db39ab26d85e1e01bd7fd697b21eff6edc39922d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-9wrag7",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[뉴욕 주간 프리뷰] AI 불안 속 연준 점도표와 브로드컴 실적 초점",
+   "representative": {
+    "id": "f2411349432a4f4288314d969080ad939005d290c263aac2c5c33218eff14679",
+    "title": "[뉴욕 주간 프리뷰] AI 불안 속 연준 점도표와 브로드컴 실적 초점",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96RzgyUFlBcU5sZDdGWC1YaExqWEQ3SmlZcWVXcmVxNDkxMm1xX3NQSUtUUDZYanpmTjNzMVdRRHl3Z0Nsa1RXTTAwUXI3cnZCS240V0hvTE9VSll6?oc=5",
+    "source": "뉴스핌",
+    "domain": "기업·주가",
+    "published": 1796608140000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796622514363,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f2411349432a4f4288314d969080ad939005d290c263aac2c5c33218eff14679"
    ],
    "method": "title_similarity"
   },
@@ -2906,6 +2934,21 @@
      "form": ""
     },
     {
+     "id": "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
+     "title": "[외환] 원/달러 환율 4.9원 내린 1,321.3원(15:30 기준가)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTVJabUp4RTUzNHVobU5jMVFGdi1zWkNFQk1fUXg4bVE0blVNSXdISlVPT3hwREVTMWt3QTJlOF9hLXNRNVdXV0JXSUJDRkhCVFZuQk5Lc1Z6aHfSAWBBVV95cUxQNG5RLWJNSjVWc0hONnQxUmotOWVjRDR1U09yaXNxMGxITklsa1V3MjI3eURVX1YxM2x1MTJvNEFHalBBTDhGVVc2Z1lqb1UtWUYzS0pibjl3VElUMXpiWFQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796279930000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796622514363,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
      "title": "원·달러 환율, 0.3원 오른 1326.5원",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjFvOXZfOGNyMWtndDl5TExqN3FLYnljOXFabjA1bk1zMnJzVVlCZzhjcXU3YlhhdmEyV29NUS16RVZHWTlNVTJvVTBRSVA5LVlNcnBxQ0o5dXdhMHZ1a3NOdWZBR25UUDJDYnpTTTg0cWltLUFqYlB1aVNwbDlWc21VVk03QdIBmgFBVV95cUxPYTZRbExTQXQtVXZ0SFpsZlhMeWZJdHRFQ085eThVYWNod3pPQzh3RG8teXh4ZF92ZjV1Sk0tVzJWYldKQ2QwX2dsaUNBZWt2SzNSdkxTdEFOU1RxTUx4dFR3T3NOYWw2NndPaVFlQ1VPQkJCaC1MWTNSYVpHNUdfTW5Na0xsQjFWdGhhV1hIZ3NLd3RoVTZuaUp3?oc=5",
@@ -2933,6 +2976,7 @@
     "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
     "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
     "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
+    "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
     "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7"
    ],
    "method": "title_similarity"
@@ -3855,29 +3899,102 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-t6najg",
-   "domain": "거시",
+   "id": "cluster-12a63xr",
+   "domain": "정치·정책",
    "domains": [
-    "거시"
+    "정치·정책"
    ],
-   "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
+   "title": "\"배달앱 수수료 공개하라\"…정부 조사만 네 번째, 플랫폼 업계 반발",
    "representative": {
-    "id": "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76",
-    "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NXdIVVNrT3dndy1HLV8ybWlKYndobzF5S0RCVG5zdnYyYy0tOHVwWGFYTWl2OTVKRVI1VEJ4QzRnMWVpRkVxQmV4ejdBRGY3eWI0YnczUU1wdmcxQU5uMlhzZEY4LUdwTHp6MUdMQlg?oc=5",
-    "source": "연합인포맥스",
-    "domain": "거시",
-    "published": 1796613629000,
+    "id": "fb2fd5265ec1ea98b56da47c03b76cc5eeb4af3f224eb5e41da4fff0e0e9822d",
+    "title": "\"배달앱 수수료 공개하라\"…정부 조사만 네 번째, 플랫폼 업계 반발",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByNVRWTkpvYWRFMG1zaTJtS3F6aGdBOEpKQjJaSmJma3hpQ3p2bGpnOEVYRlo0aXc3QzdRdlRuQzc2a25WUUF0TGZDLTRTLXIwZWc1d0pDUjIyRkllT1dzMlJDNUlvS0HSAWxBVV95cUxNS2doQmY1NXV4S2dnMWpwcHl0WnpSdTh6NkFqVm9rVDFDX0JwVVpXWHBiRHFVXzc4T2hhZXduWk00RERKclRwUzh5NkJTWEE2SF95TnZPMDJib1pUTFhkdGN6RzlZREViZTZRS1c?oc=5",
+    "source": "머니투데이",
+    "domain": "정치·정책",
+    "published": 1796620447000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796616808484,
+    "firstSeen": 1796622514363,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
+    "fb2fd5265ec1ea98b56da47c03b76cc5eeb4af3f224eb5e41da4fff0e0e9822d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1co2ujn",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[지식과혁신 의정대상]김소희 국민의힘 의원 “청년이 만든 기후위기 해법이 일자리로 이어지도록 입법할 것”",
+   "representative": {
+    "id": "f83f0c26f50f6f8171fa41e9521a796fb71d5056847fdeb05d7f47ae17f4f1b7",
+    "title": "[지식과혁신 의정대상]김소희 국민의힘 의원 “청년이 만든 기후위기 해법이 일자리로 이어지도록 입법할 것”",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FVnpCYkRqWEthSmVLaTZYSGJiUGlSQmRJZm9GN1ZxTXVwVlduY3FON3Fsb21VckJ0WUl4WE1vYkVmekR1ckdnZ2NzdlViUQ?oc=5",
+    "source": "전자신문",
+    "domain": "정치·정책",
+    "published": 1796619600000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796622514363,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f83f0c26f50f6f8171fa41e9521a796fb71d5056847fdeb05d7f47ae17f4f1b7"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-m1v1pb",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
+   "representative": {
+    "id": "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f",
+    "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\" |",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zTGw3cDFFaFRFd2VmMlR6aEtfZW1oS3BqM0JJLVAzbkhLYXE5dUZWZG95TGRMWmhmNlVXLWNWMjhvRmp3TFJIN01xTEp1NWt3N3BGNHVGamhZelpoZ1JvR1VCX3MxeVVxeWNYMTFTYVdHUlBD?oc=5",
+    "source": "연합인포맥스",
+    "domain": "거시",
+    "published": 1796613939000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796622514363,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76",
+     "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NXdIVVNrT3dndy1HLV8ybWlKYndobzF5S0RCVG5zdnYyYy0tOHVwWGFYTWl2OTVKRVI1VEJ4QzRnMWVpRkVxQmV4ejdBRGY3eWI0YnczUU1wdmcxQU5uMlhzZEY4LUdwTHp6MUdMQlg?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796613629000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796616808484,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f",
     "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76"
    ],
    "method": "title_similarity"
@@ -9487,6 +9604,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-mhx2hh",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "힘든 작업은 로봇, 세심한 작업은 사람…현대차 울산EV공장",
+   "representative": {
+    "id": "6629d6f08de7e8704482036ed97ef0170d940f73793828c4ce23a7ff3b9428a7",
+    "title": "힘든 작업은 로봇, 세심한 작업은 사람…현대차 울산EV공장",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qYlY3NmpzNTVxTklmMHI3MnJOTUJsZ184TkYwbUpWMmpia3M4ODRKT2pobmVwSzkzNHF0WDlKbS0xVHJDYUoxVVhUTHVMbnc5Y2xRVEZDZHBaYUHSAWBBVV95cUxNYkk1QmdLZnRUTWFXbnE5OUlyd1NuTlNRd2NTa3BYZW1pRVc4amJ2ZHpRcnRUaXcxQ2VfU1FtaFpxX1QtWnV2NFVPSlVIT3d6SWoyRmV4YnVEdndMZU9Yc24?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1796283135000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796622514363,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "6629d6f08de7e8704482036ed97ef0170d940f73793828c4ce23a7ff3b9428a7"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-4ax70d",
    "domain": "기업·주가",
    "domains": [
@@ -11493,34 +11638,6 @@
    "related": [],
    "item_ids": [
     "2a59665a19a31aeb440eba6d91b031d7f9d59c59bd5458ea1e5a5effe49a1090"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1jg6n8y",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "현대차, 이승조 부사장 대표이사 신규 선임…3인 각자 대표 체제",
-   "representative": {
-    "id": "46ec9666b0bd9cb5a1c54e0850f7f90b73249957aed89c9fdfbc5eefad9637ac",
-    "title": "현대차, 이승조 부사장 대표이사 신규 선임…3인 각자 대표 체제",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZW04R29QT19DcFI4MVczWHplejEwQkVZVlM2QVVUOVl2WXdYYnFOSzEwVnlmYmFCYUVMNUdWTW9qTTk5QnFfWmtEbmNFMmZxYjF1NHYzdG92dw?oc=5",
-    "source": "한국경제",
-    "domain": "기업·주가",
-    "published": 1796016479000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "46ec9666b0bd9cb5a1c54e0850f7f90b73249957aed89c9fdfbc5eefad9637ac"
    ],
    "method": "title_similarity"
   }
