@@ -1,45 +1,15 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612070548",
- "generated_at": "2026-12-07T05:48:34.363Z",
+ "briefing_id": "brf-202612070558",
+ "generated_at": "2026-12-07T05:58:54.010Z",
  "mode": "rule",
- "item_count": 193,
+ "item_count": 197,
  "market_snapshot": [
-  {
-   "symbol": "^KS11",
-   "label": "코스피",
-   "price": 5228.24,
-   "changePct": -0.2539288031871312
-  },
   {
    "symbol": "^GSPC",
    "label": "S&P 500",
    "price": 7297.07,
    "changePct": -1.4705681186820696
-  },
-  {
-   "symbol": "KRW=X",
-   "label": "원/달러",
-   "price": 1313.24,
-   "changePct": -0.23929189779510196
-  },
-  {
-   "symbol": "^TNX",
-   "label": "미 국채 10년",
-   "price": 5.022,
-   "changePct": -1.0638339509545292
-  },
-  {
-   "symbol": "CL=F",
-   "label": "WTI 유가",
-   "price": 84.33,
-   "changePct": 1.4191202074167686
-  },
-  {
-   "symbol": "^KQ11",
-   "label": "코스닥",
-   "price": 708.36,
-   "changePct": -0.4259287572281889
   },
   {
    "symbol": "^IXIC",
@@ -48,28 +18,64 @@
    "changePct": -2.3664435839583
   },
   {
+   "symbol": "^KS11",
+   "label": "코스피",
+   "price": 5220.48,
+   "changePct": -0.40197661898886405
+  },
+  {
+   "symbol": "^TNX",
+   "label": "미 국채 10년",
+   "price": 5.022,
+   "changePct": -1.0638339509545292
+  },
+  {
+   "symbol": "DX-Y.NYB",
+   "label": "달러 인덱스",
+   "price": 104.994,
+   "changePct": 0.08960769566614957
+  },
+  {
+   "symbol": "KRW=X",
+   "label": "원/달러",
+   "price": 1313.58,
+   "changePct": -0.21346368607847443
+  },
+  {
+   "symbol": "CL=F",
+   "label": "WTI 유가",
+   "price": 84.26,
+   "changePct": 1.334935001505233
+  },
+  {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3786.2,
-   "changePct": 0.07665136612078349
+   "price": 3783.4,
+   "changePct": 0.0026419044375280976
+  },
+  {
+   "symbol": "HG=F",
+   "label": "구리",
+   "price": 5.587,
+   "changePct": 0.1613469204851281
+  },
+  {
+   "symbol": "^VIX",
+   "label": "VIX 공포지수",
+   "price": 21.67,
+   "changePct": 17.388954901018327
+  },
+  {
+   "symbol": "^KQ11",
+   "label": "코스닥",
+   "price": 707.86,
+   "changePct": -0.49621369090793177
   },
   {
    "symbol": "^DJI",
    "label": "다우",
    "price": 50760.79,
    "changePct": -0.7742480829684428
-  },
-  {
-   "symbol": "DX-Y.NYB",
-   "label": "달러지수",
-   "price": 104.982,
-   "changePct": 0.07816822967430248
-  },
-  {
-   "symbol": "^VIX",
-   "label": "VIX 변동성",
-   "price": 21.67,
-   "changePct": 17.388954901018327
   },
   {
    "symbol": "^IRX",
@@ -90,10 +96,16 @@
    "changePct": -0.7382838615535348
   },
   {
-   "symbol": "HG=F",
-   "label": "구리 선물",
-   "price": 5.5895,
-   "changePct": 0.2061658514501019
+   "symbol": "BZ=F",
+   "label": "브렌트유",
+   "price": 92.91,
+   "changePct": 1.3969254446684731
+  },
+  {
+   "symbol": "BTC-USD",
+   "label": "비트코인",
+   "price": 47787.29,
+   "changePct": 11.085863640631445
   },
   {
    "symbol": "005930.KS",
@@ -104,20 +116,20 @@
   {
    "symbol": "000660.KS",
    "label": "SK하이닉스",
-   "price": 1232000,
-   "changePct": -1.6759776536312887
+   "price": 1230000,
+   "changePct": -1.8355945730247458
   },
   {
    "symbol": "005380.KS",
    "label": "현대차",
-   "price": 267000,
-   "changePct": -0.927643784786647
+   "price": 266000,
+   "changePct": -1.2987012987012991
   },
   {
    "symbol": "035420.KS",
    "label": "NAVER",
-   "price": 161700,
-   "changePct": -0.30826140567200566
+   "price": 161100,
+   "changePct": -0.6781750924784169
   },
   {
    "symbol": "NVDA",
@@ -142,12 +154,420 @@
    "label": "테슬라",
    "price": 410.65,
    "changePct": -3.3218781055708746
+  },
+  {
+   "symbol": "^RUT",
+   "label": "러셀2000(중소형주)",
+   "price": 2772.905,
+   "changePct": -0.20854900758288109
+  },
+  {
+   "symbol": "^N225",
+   "label": "닛케이225",
+   "price": 59653.74,
+   "changePct": -0.4854312738993838
+  },
+  {
+   "symbol": "JPY=X",
+   "label": "달러/엔",
+   "price": 160.825,
+   "changePct": -0.06834906034264288
+  },
+  {
+   "symbol": "000001.SS",
+   "label": "상하이종합",
+   "price": 3587.841,
+   "changePct": -0.8524624565262151
+  },
+  {
+   "symbol": "^HSI",
+   "label": "항셍",
+   "price": 22285.88,
+   "changePct": 0.059986337563899816
+  },
+  {
+   "symbol": "CNY=X",
+   "label": "달러/위안",
+   "price": 6.6664,
+   "changePct": 0.09609838940729531
+  },
+  {
+   "symbol": "^TWII",
+   "label": "가권지수",
+   "price": 38886.28,
+   "changePct": -5.070814061998474
+  },
+  {
+   "symbol": "TWD=X",
+   "label": "달러/대만달러",
+   "price": 33.023,
+   "changePct": 0.3189766533754579
+  },
+  {
+   "symbol": "^NSEI",
+   "label": "니프티50",
+   "price": 25760.5,
+   "changePct": 0.23969745179241997
+  },
+  {
+   "symbol": "INR=X",
+   "label": "달러/루피",
+   "price": 92.71,
+   "changePct": 0.49864498644984767
+  },
+  {
+   "symbol": "^STOXX50E",
+   "label": "유로스톡스50",
+   "price": 6201.54,
+   "changePct": -0.3129679321929868
+  },
+  {
+   "symbol": "^GDAXI",
+   "label": "DAX(독일)",
+   "price": 25917.05,
+   "changePct": 0.4043373790073357
+  },
+  {
+   "symbol": "^FCHI",
+   "label": "CAC40(프랑스)",
+   "price": 8347.4,
+   "changePct": -0.21743647596577098
+  },
+  {
+   "symbol": "EURUSD=X",
+   "label": "유로/달러",
+   "price": 1.0825,
+   "changePct": 0.10959606655562837
+  },
+  {
+   "symbol": "^FTSE",
+   "label": "FTSE100",
+   "price": 10976.26,
+   "changePct": 0.45540658033222936
+  },
+  {
+   "symbol": "GBPUSD=X",
+   "label": "파운드/달러",
+   "price": 1.2986,
+   "changePct": 0.15582542101326702
+  },
+  {
+   "symbol": "^GSPTSE",
+   "label": "S&P/TSX",
+   "price": 35458.83,
+   "changePct": -0.03600503483750517
+  },
+  {
+   "symbol": "^BVSP",
+   "label": "보베스파",
+   "price": 170284.48,
+   "changePct": -0.24517436717572672
+  },
+  {
+   "symbol": "BRL=X",
+   "label": "달러/헤알",
+   "price": 5.7004,
+   "changePct": 0.7404754618688392
+  },
+  {
+   "symbol": "^AXJO",
+   "label": "S&P/ASX200",
+   "price": 9142.1,
+   "changePct": -0.21611663280317606
+  },
+  {
+   "symbol": "AUDUSD=X",
+   "label": "호주달러/달러",
+   "price": 0.6585,
+   "changePct": -0.5346922613882588
+  },
+  {
+   "symbol": "IGV",
+   "label": "소프트웨어 ETF(IGV)",
+   "price": 100.92,
+   "changePct": -1.300733496332518
+  },
+  {
+   "symbol": "GOOGL",
+   "label": "알파벳",
+   "price": 285.39,
+   "changePct": -2.1665323918297785
+  },
+  {
+   "symbol": "AMZN",
+   "label": "아마존",
+   "price": 254.52,
+   "changePct": -1.6461854855058022
+  },
+  {
+   "symbol": "META",
+   "label": "메타",
+   "price": 625.7,
+   "changePct": -0.28844317022146404
+  },
+  {
+   "symbol": "SOXX",
+   "label": "반도체 ETF(SOXX)",
+   "price": 137.6,
+   "changePct": -6.58520220692016
+  },
+  {
+   "symbol": "TSM",
+   "label": "TSMC(ADR)",
+   "price": 358.41,
+   "changePct": -4.690862482537906
+  },
+  {
+   "symbol": "AVGO",
+   "label": "브로드컴",
+   "price": 317.18,
+   "changePct": -7.81794571670501
+  },
+  {
+   "symbol": "ASML",
+   "label": "ASML",
+   "price": 1323.35,
+   "changePct": -3.27944129335187
+  },
+  {
+   "symbol": "LIT",
+   "label": "리튬·배터리 ETF(LIT)",
+   "price": 55.74,
+   "changePct": -2.925806726782365
+  },
+  {
+   "symbol": "373220.KS",
+   "label": "LG에너지솔루션",
+   "price": 301500,
+   "changePct": -2.898550724637683
+  },
+  {
+   "symbol": "006400.KS",
+   "label": "삼성SDI",
+   "price": 440000,
+   "changePct": -2.4390243902439046
+  },
+  {
+   "symbol": "300750.SZ",
+   "label": "CATL",
+   "price": 203.8,
+   "changePct": -0.595065967728492
+  },
+  {
+   "symbol": "000270.KS",
+   "label": "기아",
+   "price": 99800,
+   "changePct": 1.9407558733401498
+  },
+  {
+   "symbol": "TM",
+   "label": "도요타(ADR)",
+   "price": 217.22,
+   "changePct": 2.413952734157654
+  },
+  {
+   "symbol": "GM",
+   "label": "GM",
+   "price": 84.39,
+   "changePct": 3.4444693624358758
+  },
+  {
+   "symbol": "009540.KS",
+   "label": "HD한국조선해양",
+   "price": 252500,
+   "changePct": 4.123711340206193
+  },
+  {
+   "symbol": "329180.KS",
+   "label": "HD현대중공업",
+   "price": 251000,
+   "changePct": -0.9861932938856066
+  },
+  {
+   "symbol": "042660.KS",
+   "label": "한화오션",
+   "price": 48900,
+   "changePct": 0.3076923076922977
+  },
+  {
+   "symbol": "010140.KS",
+   "label": "삼성중공업",
+   "price": 15350,
+   "changePct": -0.19505851755526882
+  },
+  {
+   "symbol": "ITA",
+   "label": "방산 ETF(ITA)",
+   "price": 73.17,
+   "changePct": -0.772983293032592
+  },
+  {
+   "symbol": "012450.KS",
+   "label": "한화에어로스페이스",
+   "price": 707000,
+   "changePct": -1.9417475728155331
+  },
+  {
+   "symbol": "LMT",
+   "label": "록히드마틴",
+   "price": 627.11,
+   "changePct": 1.4281507221196588
+  },
+  {
+   "symbol": "RTX",
+   "label": "RTX",
+   "price": 206.26,
+   "changePct": 0.37471141479021863
+  },
+  {
+   "symbol": "RHM.DE",
+   "label": "라인메탈",
+   "price": 800.2,
+   "changePct": 4.546638943809556
+  },
+  {
+   "symbol": "PAVE",
+   "label": "인프라 ETF(PAVE)",
+   "price": 54.17,
+   "changePct": -0.6784028406974341
+  },
+  {
+   "symbol": "CAT",
+   "label": "캐터필러",
+   "price": 586.44,
+   "changePct": -1.6221814076574304
+  },
+  {
+   "symbol": "VMC",
+   "label": "벌컨머티리얼즈",
+   "price": 292.15,
+   "changePct": 0.7240173402559114
+  },
+  {
+   "symbol": "000720.KS",
+   "label": "현대건설",
+   "price": 80700,
+   "changePct": 1.5094339622641506
+  },
+  {
+   "symbol": "XLE",
+   "label": "에너지 ETF(XLE)",
+   "price": 62.91,
+   "changePct": 0.127324791682204
+  },
+  {
+   "symbol": "XOM",
+   "label": "엑슨모빌",
+   "price": 162.3,
+   "changePct": 0.5763183435291808
+  },
+  {
+   "symbol": "CVX",
+   "label": "셰브론",
+   "price": 212.31,
+   "changePct": -0.009420162427442591
+  },
+  {
+   "symbol": "096770.KS",
+   "label": "SK이노베이션",
+   "price": 96600,
+   "changePct": 1.577287066246047
+  },
+  {
+   "symbol": "010950.KS",
+   "label": "S-Oil",
+   "price": 100600,
+   "changePct": 0.9027081243731194
+  },
+  {
+   "symbol": "XLB",
+   "label": "소재 ETF(XLB)",
+   "price": 52.59,
+   "changePct": 0.7471249642920341
+  },
+  {
+   "symbol": "FCX",
+   "label": "프리포트맥모란(구리)",
+   "price": 54.06,
+   "changePct": 0.4459314502724965
+  },
+  {
+   "symbol": "BHP",
+   "label": "BHP",
+   "price": 76.16,
+   "changePct": 0.44843089757884425
+  },
+  {
+   "symbol": "005490.KS",
+   "label": "POSCO홀딩스",
+   "price": 267500,
+   "changePct": 2.6871401151631558
+  },
+  {
+   "symbol": "XLF",
+   "label": "금융 ETF(XLF)",
+   "price": 56.45,
+   "changePct": -0.2650149790899281
+  },
+  {
+   "symbol": "JPM",
+   "label": "JP모건",
+   "price": 317.85,
+   "changePct": -0.9535395055279339
+  },
+  {
+   "symbol": "GS",
+   "label": "골드만삭스",
+   "price": 819.5,
+   "changePct": -2.7380522833328813
+  },
+  {
+   "symbol": "105560.KS",
+   "label": "KB금융",
+   "price": 149200,
+   "changePct": -0.06697923643670389
+  },
+  {
+   "symbol": "055550.KS",
+   "label": "신한지주",
+   "price": 89000,
+   "changePct": 2.064220183486243
+  },
+  {
+   "symbol": "XBI",
+   "label": "바이오 ETF(XBI)",
+   "price": 164.49,
+   "changePct": -0.07896678474261787
+  },
+  {
+   "symbol": "LLY",
+   "label": "일라이릴리",
+   "price": 1424.07,
+   "changePct": 2.381110032048328
+  },
+  {
+   "symbol": "NVO",
+   "label": "노보노디스크",
+   "price": 41.23,
+   "changePct": -0.8417552083734736
+  },
+  {
+   "symbol": "207940.KS",
+   "label": "삼성바이오로직스",
+   "price": 1331000,
+   "changePct": 1.2937595129375978
+  },
+  {
+   "symbol": "068270.KS",
+   "label": "셀트리온",
+   "price": 217000,
+   "changePct": -0.4587155963302725
   }
  ],
  "market_regime": {
   "state": "neutral",
   "label": "중립 · 주요 지수 제한적 변동",
-  "summary": "코스피 -0.25% · S&P 500 -1.47%",
+  "summary": "코스피 -0.40% · S&P 500 -1.47%",
   "quote_symbols": [
    "^KS11",
    "^GSPC"
@@ -160,7 +580,7 @@
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "코스피 -0.25% · S&P 500 -1.47%",
+   "summary": "코스피 -0.40% · S&P 500 -1.47%",
    "sentiment": "neutral",
    "sources": [
     {
@@ -196,12 +616,12 @@
      "published": 1796609571000
     },
     {
-     "id": "fe2a302acb1fdb8816adcc4dd94373fa9bec759f79d98ea1029835e6064f668f",
-     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
-     "source": "연합뉴스",
+     "id": "4a82a82eda685a6e0012469488fde65a0d7dda9c5c5470c9ac6f826c3195279c",
+     "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EU293WFVNMlFpT1ZvU1FFaWZkdFQxV0xfNG1hWlNCcThJakRtU2tmcVV2bjYxLTBybl9vRzFNQTJ3RGJ5Q1d4UG9wVU1KSnpfaF9MdFh5b0JrRFVLUlM4cWN3?oc=5",
+     "source": "뉴스1",
      "domain": "정치·정책",
-     "published": 1796545164000
+     "published": 1796602955000
     }
    ],
    "analysis_kind": "rule"
@@ -236,7 +656,7 @@
  "upcoming_events": [
   {
    "id": "fomc-2026-12",
-   "title": "FOMC 회의 · 경제전망 발표 예정",
+   "title": "미국 FOMC 금리 결정",
    "date": "2026-12-08",
    "end_date": "2026-12-09",
    "time_zone": "America/New_York",
@@ -270,6 +690,58 @@
    "source": "U.S. Bureau of Labor Statistics",
    "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
    "note": "미 동부 08:30 / 한국 22:30 발표 예정.",
+   "domain": "거시",
+   "status": "scheduled"
+  },
+  {
+   "id": "ecb-2026-12",
+   "title": "유럽중앙은행(ECB) 금리 결정",
+   "date": "2026-12-17T13:45:00+01:00",
+   "end_date": "",
+   "time_zone": "Europe/Berlin",
+   "date_precision": "time",
+   "source": "ECB",
+   "url": "https://ecb.europa.eu/press/calendars/mgcgc",
+   "note": "중부유럽시간 13:45 / 한국 21:45",
+   "domain": "거시",
+   "status": "scheduled"
+  },
+  {
+   "id": "boj-2026-12",
+   "title": "일본은행(BOJ) 금리 결정",
+   "date": "2026-12-18",
+   "end_date": "",
+   "time_zone": "Asia/Tokyo",
+   "date_precision": "day",
+   "source": "Bank of Japan",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "note": "발표 시각은 일본은행이 '미정'으로 표시",
+   "domain": "거시",
+   "status": "scheduled"
+  },
+  {
+   "id": "us-pce-2026-11",
+   "title": "미국 11월 개인소비지출(PCE) 물가",
+   "date": "2026-12-23T08:30:00-05:00",
+   "end_date": "",
+   "time_zone": "America/New_York",
+   "date_precision": "time",
+   "source": "U.S. Bureau of Economic Analysis",
+   "url": "https://bea.gov/news/2026/personal-income-and-outlays-october-2026",
+   "note": "미 동부 08:30 / 한국 22:30",
+   "domain": "거시",
+   "status": "scheduled"
+  },
+  {
+   "id": "us-jobs-2026-12",
+   "title": "미국 12월 고용보고서",
+   "date": "2027-01-08T08:30:00-05:00",
+   "end_date": "",
+   "time_zone": "America/New_York",
+   "date_precision": "time",
+   "source": "U.S. Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "note": "미 동부 08:30 / 한국 22:30",
    "domain": "거시",
    "status": "scheduled"
   }
@@ -871,6 +1343,34 @@
     "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
     "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
     "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1pfkbh",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
+   "representative": {
+    "id": "4a82a82eda685a6e0012469488fde65a0d7dda9c5c5470c9ac6f826c3195279c",
+    "title": "이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EU293WFVNMlFpT1ZvU1FFaWZkdFQxV0xfNG1hWlNCcThJakRtU2tmcVV2bjYxLTBybl9vRzFNQTJ3RGJ5Q1d4UG9wVU1KSnpfaF9MdFh5b0JrRFVLUlM4cWN3?oc=5",
+    "source": "뉴스1",
+    "domain": "정치·정책",
+    "published": 1796602955000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4a82a82eda685a6e0012469488fde65a0d7dda9c5c5470c9ac6f826c3195279c"
    ],
    "method": "title_similarity"
   },
@@ -1781,6 +2281,34 @@
    "item_ids": [
     "8abf1548238091e249c76311e0d11d40e4c6ab4626e74d57da547ea5311e07b1",
     "3a8ba3aa9aaaf3e3c56e8b3520588ab330d7a184ab51b38e9279479f1ffe4c43"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-8j0fq0",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "이란 \"美와 세차례 협상 모두 전쟁으로 귀결…신뢰없으면 위험 지속\"",
+   "representative": {
+    "id": "1495ec77344a4c8531ed0d6512ea47867fe3c26b2bee56a8ad6357b033a10722",
+    "title": "이란 \"美와 세차례 협상 모두 전쟁으로 귀결…신뢰없으면 위험 지속\"",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jN0JhWHdHXzBkSUV3MXVKZlhCdURTUHRhOHhnWXZ4MW1jMWtuZkJXcElsLWZCM2U1bXhoeHRCMEhNYmVTeXNaYW9sSGdobnc4T1VHdEpKeVE2Wk44a1ZyR3B3?oc=5",
+    "source": "뉴스1",
+    "domain": "정치·정책",
+    "published": 1796523926000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "1495ec77344a4c8531ed0d6512ea47867fe3c26b2bee56a8ad6357b033a10722"
    ],
    "method": "title_similarity"
   },
@@ -3759,6 +4287,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-mc7v22",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "이란 안보수장 \"美 전쟁 재개 땐 AI 데이터센터 타격\" 경고",
+   "representative": {
+    "id": "f0b6bc8cecef3a2c6f2a8127ebddc3402fb225fce73ad606eb455797bb3c9e75",
+    "title": "이란 안보수장 \"美 전쟁 재개 땐 AI 데이터센터 타격\" 경고",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWRHExZWlZclFrNzVPZFlyTW04bVpiYjY4QVZYUXRMQ20xMTk2dTFVb3JQWm03WktXazRGQ1gyM3p0cUM3TG5jbFBYbDRHemZKMktFSVFBaVVnVjFyVEpBRWdUQXVjbHBkUUI0MmZIT3RHbDg?oc=5",
+    "source": "이데일리",
+    "domain": "정치·정책",
+    "published": 1796081981000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f0b6bc8cecef3a2c6f2a8127ebddc3402fb225fce73ad606eb455797bb3c9e75"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-7wydn3",
    "domain": "거시",
    "domains": [
@@ -4341,6 +4897,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1qtjm6j",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[뉴스픽] 여야, 한준호 공방 가열‥국힘 \"허언증·논문도 오류\" 민주 \"낙인찍기 골몰\"",
+   "representative": {
+    "id": "ead42d9fb450fc73707f9b48b67888ccda58711659c0465a33a56a2ef8e76e22",
+    "title": "[뉴스픽] 여야, 한준호 공방 가열‥국힘 \"허언증·논문도 오류\" 민주 \"낙인찍기 골몰\"",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BMDJ1Mi0xcjN3ZEVQMGxHOC1KT2ZBbVNMZkV6MlQ4bWZFWndZaHAtVld6eVd1cTdoeHRIZmFCazYtWVF0MktpZnRnWnV3OTdjMWxLY1VfYkpIQ0p4Q2I2QVc0emJPTXpPY2pqVG1rS2ZCcTJrSlhzekVR0gF6QVVfeXFMUGFISENqeF91XzRhYi0xd204YWhoRmNVT2E1N3BCTEtjS21BYzVKMTBPbDhFRzhiVFBoOFhfLXh6ci14MFlhbFl0VVFacVZ4R2l3NXRFRVFsM3h2VGxQWTJ4SEktYzhCVllpX2c5WmNDb25LNG5RT0M4RVE?oc=5",
+    "source": "MBC",
+    "domain": "정치·정책",
+    "published": 1796594029000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ead42d9fb450fc73707f9b48b67888ccda58711659c0465a33a56a2ef8e76e22"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-wy2t40",
    "domain": "정치·정책",
    "domains": [
@@ -4365,6 +4949,34 @@
    "related": [],
    "item_ids": [
     "5e97190eee09f6216ebfdd01ac17a22cbbc38b40d4837c47c9599481c3a72ad3"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1mrbkkl",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "‘현역 불패 신화’ 또 깨지나? 한준호 ‘위태위태’ [이슈 현미경]",
+   "representative": {
+    "id": "21a6237c1d359f47e6bffd49cd1aa529272e04f4ff57226778be3bb99fbd7ca7",
+    "title": "‘현역 불패 신화’ 또 깨지나? 한준호 ‘위태위태’ [이슈 현미경]",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEdZZXg3VFo0UWdIX25ZZ0c1T01NSnhxUzA2NlNsS19mWHdVN0Q2YTRpdE9UZVF4X19YZXRZWUZCUkN4MU81VVlsdC01RER5RnNpamI0WW11MjhpWGtxd1RMUEg5dUdBbHdCLXdRcThyRXpPeExZaHhRWU9Zc2tQQw?oc=5",
+    "source": "이데일리",
+    "domain": "정치·정책",
+    "published": 1796591942000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "21a6237c1d359f47e6bffd49cd1aa529272e04f4ff57226778be3bb99fbd7ca7"
    ],
    "method": "title_similarity"
   },
@@ -5551,6 +6163,34 @@
    "related": [],
    "item_ids": [
     "8f08987ceaa326044ae5ca1228649e485ba696fd820d212b2e9b771a280dd4d2"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1btvhx6",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "민주당, 조희대 탄핵 강행 수순…사법부 반발·여론 역풍은 부담",
+   "representative": {
+    "id": "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481",
+    "title": "민주당, 조희대 탄핵 강행 수순…사법부 반발·여론 역풍은 부담",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zc0JEdC0xYVdqbUtGYnR3bE4tTU5oa09vcG8tb2RYNHRtZDQ1bW5kSjQzUTZQb2hZUDlyQzNYSHVPZHUxOEVyUy1ZTFJVMzZqbDVETVhn?oc=5",
+    "source": "헤럴드경제",
+    "domain": "정치·정책",
+    "published": 1796538465000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481"
    ],
    "method": "title_similarity"
   },
@@ -7162,6 +7802,67 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1qshmi0",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "여야 한준호 공방…野 \"허위학력 수사대상\" vs \"저열한 정치공세\"",
+   "representative": {
+    "id": "ec0acc83e96ebfdf875ece6a4e5d53f6e1fd8d7f7254aed69818bee41d68d088",
+    "title": "여야 한준호 공방…野 \"허위학력 수사대상\" vs \"저열한 정치공세\"",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QcVhUN0FnXzdURUM4aTNVRm9PTXNKT2ZaRlg3amtMeGd5a1FhZ3NJb2hGV0pxRVdBenpEakN6Vy1MNi1JakRTeU9ydl9VWlpCdkg5dG1qbnpiUU0w?oc=5",
+    "source": "파이낸셜뉴스",
+    "domain": "정치·정책",
+    "published": 1796465940000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "b9d868c3d341ee5e36452282ae11cd631e6329fd1a3c30bf57516c310f73774c",
+     "title": "여야 한준호 공방…野 \"허위학력 수사대상\" vs \"저열한 정치공세\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IZjZ5c0wyUnZzVHNZYjVWRWV3Rk1UVFZwRlBXakx2NWNSemMzRW5UY0tvYW5PajdVVVF2VFcxNHUzQmpBMTVjR3dtNmk2SzlyVTNELU41VEZ6V0F2YWFuLdIBeEFVX3lxTE9uWEdBN1hRT3BrY2FhSjhQNkZsTlNtMktGZ3pPYnpEUDY3V0gzRE1weTh4WG84V0tWM01Rc0ZtODRGYUJkNjVGUW00a25lX3hFRmEzUWY3M2x5a0RhYkxTT2hld1R1TUlLMVhsSnN2djJiVlMzVTdpUQ?oc=5",
+     "source": "뉴시스",
+     "domain": "정치·정책",
+     "published": 1796465908000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796623134010,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "ef2ccf5f4ee11db502a68e62729962af3d2b29bd4da15f8957f5cb9ce7765120",
+     "title": "한준호 논란에 여야 공방…“인생 날조” VS “저열한 정치공세” [이런 정치]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45VnU1WnpVUmxMOEdNcVVuSURXWDZlRFNiMGM3ZExTYnB5Z21rYzRGMjlNNlpGVkpRVnU2WnJzWkdIaGlIQnM3OW45aGc3cDRZTmZ6OW93?oc=5",
+     "source": "헤럴드경제",
+     "domain": "정치·정책",
+     "published": 1796458057000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796623134010,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "ec0acc83e96ebfdf875ece6a4e5d53f6e1fd8d7f7254aed69818bee41d68d088",
+    "b9d868c3d341ee5e36452282ae11cd631e6329fd1a3c30bf57516c310f73774c",
+    "ef2ccf5f4ee11db502a68e62729962af3d2b29bd4da15f8957f5cb9ce7765120"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1ymp9su",
    "domain": "기업·주가",
    "domains": [
@@ -7246,6 +7947,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-pu4k26",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "여야, 한준호 '학력 기재' 공방 격화…野 \"고발 준비\" 與 \"악의적 왜곡\"",
+   "representative": {
+    "id": "c7f41139c83ae490fe6feffa07786569ac9485bb85753fd4121e7dbae68d349d",
+    "title": "여야, 한준호 '학력 기재' 공방 격화…野 \"고발 준비\" 與 \"악의적 왜곡\"",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5MDlmUHZINHl4U3huWkR3cXZtSDZQdFJKWEFNZFpPSkFONUYzZHBZYTBiMm5tYi12VDZyRUUyOGFvUmdJWUZBY0NDZExySFl2WWNyYQ?oc=5",
+    "source": "이투데이",
+    "domain": "정치·정책",
+    "published": 1796461320000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "c7f41139c83ae490fe6feffa07786569ac9485bb85753fd4121e7dbae68d349d"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-f0je3w",
    "domain": "기업·주가",
    "domains": [
@@ -7274,6 +8003,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-nm6xvy",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "더 치열해진 한준호 여야 공방…“고발 준비 중”vs“김건희 감싼 당”",
+   "representative": {
+    "id": "d5f6d3d8614d21a42cfa483f334bea188e2fcaa94c20668bfe8e24e2f0bb6f5b",
+    "title": "더 치열해진 한준호 여야 공방…“고발 준비 중”vs“김건희 감싼 당”",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41eHBSNnA5SEd4WWN4N0x3MGpoa3FoREhUbkI4M1IyNnNFZ1ZYSGVSWXNfUmV4b0xGRlV3dEFSa1ZCT2F0cDV4QmN4VGhhZw?oc=5",
+    "source": "디지털타임스",
+    "domain": "정치·정책",
+    "published": 1796460467000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "d5f6d3d8614d21a42cfa483f334bea188e2fcaa94c20668bfe8e24e2f0bb6f5b"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-7qtt00",
    "domain": "거시",
    "domains": [
@@ -7298,6 +8055,62 @@
    "related": [],
    "item_ids": [
     "bd728815dfcb13a42f40c88d4d504416c98d9c8a702bdc3204ba56c96568662d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-3dvchm",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "“날조 인생” vs “정치공세”…한준호 ‘학력 누락’ 여야 공방 계속",
+   "representative": {
+    "id": "a0be729ed0185535960c05eeaccd678cdb2ebbf2d4796d8c19c1b1685889fb67",
+    "title": "“날조 인생” vs “정치공세”…한준호 ‘학력 누락’ 여야 공방 계속",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xZ0liWEppLWExVC1rN2FoS2VUWTlEeEhOX2RXOVJ4ZkVhamlSNW1YUG9NWUkzamQxclZENjdsQlZXQmpSZXBNaTI2aXFyV1ktZUNpdmJreGJ6UdIBX0FVX3lxTE9FVWtLR0U5MHlfTWdmalJrNFhJc3NNeUxTUTduZERsMlpqTUlhV0wwUldJOFd4aGVWb0lVN2lyenk0QWVVMmQzaE9hRE1GaTFpVzlTQUZUTnktTE5GZlo4?oc=5",
+    "source": "경향신문",
+    "domain": "정치·정책",
+    "published": 1796458740000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "a0be729ed0185535960c05eeaccd678cdb2ebbf2d4796d8c19c1b1685889fb67"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-2civm",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "한준호 후보자 논란 확산...'조희대 탄핵' 공방 가열",
+   "representative": {
+    "id": "447fb72bd6525a53bc04b09d6bb185195750c068bbaaf11181f51aa822544b61",
+    "title": "한준호 후보자 논란 확산...'조희대 탄핵' 공방 가열",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MMG0xWjFncWM2UTJ4VU1iS2NXQ0d4VG9tbkVYcDE4WjRFLXpjRVdTQ3N2UmQ4ZTNNZWpmX1FvQWpDTFBDYjAtMTJBVHhkVlhXUVV1VWN1UG5hdnVOOUE?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1796454360000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "447fb72bd6525a53bc04b09d6bb185195750c068bbaaf11181f51aa822544b61"
    ],
    "method": "title_similarity"
   },
@@ -7371,6 +8184,34 @@
    "item_ids": [
     "84b4cfaf2f22e09c2010e3146cf05027b77d322fde7958d3d357955e5d060d74",
     "4bf6204cf2550822c35810b05f19e55d376a40be3372955bbb4e2acd98947697"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-6lywdn",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "한준호 논란에 여야 격돌…\"수사 대상\" vs \"억지\"",
+   "representative": {
+    "id": "4280865f1cfb437cff21535ee9033cc951bee103840186f2685ceb088a838db4",
+    "title": "한준호 논란에 여야 격돌…\"수사 대상\" vs \"억지\"",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQU1QV2taM0pJZnVkdmxia2FjOFdJRVllaVVnam45ZDJMVFdDRHhHNlE0Q2E2cy1oQU1EV3ZJbHZYbE9ycE10RVVZTC1wMjZaeG8td0pPaGtmZmJLaTVFV1hFNExxcl9keDBxV2tvdHNFQ0xDci15ZFp3aDNkWnhhaA?oc=5",
+    "source": "이데일리",
+    "domain": "정치·정책",
+    "published": 1796443797000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4280865f1cfb437cff21535ee9033cc951bee103840186f2685ceb088a838db4"
    ],
    "method": "title_similarity"
   },
@@ -7483,6 +8324,34 @@
    "related": [],
    "item_ids": [
     "44c9b21c6f9250019764336a709a2d3af2a817d8f3ea807a949a0ff5d2c65067"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1dyf93v",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "국힘, 한준호 사퇴 압박…민주 \"저열한 정치공세\" 맞불",
+   "representative": {
+    "id": "92f59c2426431e775037335725acad3dd8c9d81fa848b5cbbcac1089a0f562c6",
+    "title": "국힘, 한준호 사퇴 압박…민주 \"저열한 정치공세\" 맞불",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZHF1Q2lIcnluVXhhRFk1d3RuYW1lRXMyVFpNNnhTU0hrMUo2a2NnWl9ORmpocGE0eHhhRWd2OFowMk45ZHhsQ1cyNzZIc1N3ZXdJLVVocXAzR3EtR0tIVQ?oc=5",
+    "source": "아시아경제",
+    "domain": "정치·정책",
+    "published": 1796440502000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "92f59c2426431e775037335725acad3dd8c9d81fa848b5cbbcac1089a0f562c6"
    ],
    "method": "title_similarity"
   },
@@ -8283,6 +9152,62 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-r9qkmz",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "중재국 파키스탄 총리, 美·이란에 '이슬라마바드 회담' 제안",
+   "representative": {
+    "id": "6407270449847927063ad3f113588a880567358811fc2105d38c345d9e61cdfd",
+    "title": "중재국 파키스탄 총리, 美·이란에 '이슬라마바드 회담' 제안",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HLURWYjdYRTg3YnJOaE9WZDhlS1RUNVhuQTJVZEJYUXY2Z3lreDNzX2tDMHd3Z0NUc2cwcmZzY2RsM2RBRjBHcXZyQ05mYURCREJGUjctc1JETFdxbkhTZNIBYEFVX3lxTE1HLURWYjdYRTg3YnJOaE9WZDhlS1RUNVhuQTJVZEJYUXY2Z3lreDNzX2tDMHd3Z0NUc2cwcmZzY2RsM2RBRjBHcXZyQ05mYURCREJGUjctc1JETFdxbkhTZA?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1796402048000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "6407270449847927063ad3f113588a880567358811fc2105d38c345d9e61cdfd"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1f0dwss",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
+   "representative": {
+    "id": "9bd8ca70aab664d8689d3b33b281d93ee9c388cb0e5bbfbc5871cbf390246946",
+    "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mWWxFVGhWeldBV2YtRndEYWJheUlVTHA1dTVXWEVndG5qbWg0RnpkeEZaWVBLVWh4Q09MeVoxeUNhbVB1bkZsc3hFTVdiNTlzaWlhWV91Sm9MTDBNUTdITGphZE5OVUtkMllOMVBKSG9HS2JsOVlKdtIBeEFVX3lxTFBHWFlzbWZGbVFEdFE0MkRlODJRWm5jdjUwQldNUjdEQ1luNklDVXc1T3RjNTFqT1VXODhaSkc0bXNzejZOSnktZnFpMU1UV3JlVGpCNm9DR0xvVkJZS1Q0R0F3bkNVNklJVTVxQ3BGRTZXT3Q5S2FPNw?oc=5",
+    "source": "MBC",
+    "domain": "정치·정책",
+    "published": 1796399597000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "9bd8ca70aab664d8689d3b33b281d93ee9c388cb0e5bbfbc5871cbf390246946"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-c3ll5r",
    "domain": "기업·주가",
    "domains": [
@@ -8581,6 +9506,34 @@
    "related": [],
    "item_ids": [
     "05e0b23b6b40521dbf37d67a1f6e5fd797eb39759ce1aee8b584411bc0671558"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-ryc5kn",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[여의도1번지] 학력부터 IQ·경력까지…한준호 논란 일파만파",
+   "representative": {
+    "id": "3eeb5acb6946e40380e1597cae2e1e653cee4b1a2a7420fdbcd7cc614e05168c",
+    "title": "[여의도1번지] 학력부터 IQ·경력까지…한준호 논란 일파만파",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWUzljUkxVWWlHUTJxV3JGNFVWdlpjZ1NYVVB0bllnSGl2a2ZDaTA4YmhpNWlqWkhFMTgxSjhDSjRnNGtLRzJXVEIwYjA1MXlZbkZ5TW41NXh2YVZaQWFuetIBYEFVX3lxTFBWUzljUkxVWWlHUTJxV3JGNFVWdlpjZ1NYVVB0bllnSGl2a2ZDaTA4YmhpNWlqWkhFMTgxSjhDSjRnNGtLRzJXVEIwYjA1MXlZbkZ5TW41NXh2YVZaQWFueg?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1796368632000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "3eeb5acb6946e40380e1597cae2e1e653cee4b1a2a7420fdbcd7cc614e05168c"
    ],
    "method": "title_similarity"
   },
@@ -9459,6 +10412,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1rl8rau",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "\"왜 인간으로 태어났을까\" 연인 폭행 논란 미녀 파이터, 은퇴 선언→단 하루 만에 복귀설... \"동정심 유발하지 마라\" 싸늘 여론",
+   "representative": {
+    "id": "2684a163bb686060fbc405dffe369c07ec15e9938a8875f7e893f63c32196695",
+    "title": "\"왜 인간으로 태어났을까\" 연인 폭행 논란 미녀 파이터, 은퇴 선언→단 하루 만에 복귀설... \"동정심 유발하지 마라\" 싸늘 여론",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yeHk1UGtYRFVOWDV0dUFZano5Rmt4VzNJYV9BYVFpdGhfRU9YaWRWRG1yUkZ1ZnQ0RW9yTk02djNEaTktRUE3d19uVHZ4YUh2T05lbGVxbndBMENmTUpmWTlzQnh0X0ZhR2fSAW9BVV95cUxPbVc5S2I1X3VsaHlyeXBOUFl5LXA0SEJQTGpfd0dKVnc2blVFb2ZwQVp6dkk3LUc3c0NzdzVzMDBaWlJZZzItanoxbTk5YlNjbFZranVsZVRZMDJXcTh0RFl6TVlBN2hoeFA3cmpxbjQ?oc=5",
+    "source": "머니투데이",
+    "domain": "정치·정책",
+    "published": 1796314920000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "2684a163bb686060fbc405dffe369c07ec15e9938a8875f7e893f63c32196695"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-11jka8",
    "domain": "기업·주가",
    "domains": [
@@ -9511,6 +10492,34 @@
    "related": [],
    "item_ids": [
     "f1b33a1b910fa57dc8eb596e6127b0815aba901c8145cbeb68db743ca5098ecc"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-ehg1qv",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "美 의원들, '푸틴은 인도주의자' 칭찬한 위트코프 협상 배제 촉구",
+   "representative": {
+    "id": "8ddc7397f3aaa5b9a1341d99d9ffc84b371dbf81f651fe9ea92070d690230231",
+    "title": "美 의원들, '푸틴은 인도주의자' 칭찬한 위트코프 협상 배제 촉구",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVLUV2Z0pIM3RVVzNhNUxsTjk5ZjlEeDdvT091dDJRbkI0Wk10M0JzYTFOTFhDYndVRFBSNlBiWDlFc0laVkY1R3UtTVdDZ1JMUFhv?oc=5",
+    "source": "뉴스1",
+    "domain": "정치·정책",
+    "published": 1796300286000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8ddc7397f3aaa5b9a1341d99d9ffc84b371dbf81f651fe9ea92070d690230231"
    ],
    "method": "title_similarity"
   },
@@ -9817,6 +10826,62 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1e84syw",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "현대차, 30년만에 국내 신공장…정의선 \"미래 모빌리티 이정표\"(종합)",
+   "representative": {
+    "id": "bb702d7720d658147af461a1f4a846ac21cd5bc29bbfc764021c13fb58755ecb",
+    "title": "현대차, 30년만에 국내 신공장…정의선 \"미래 모빌리티 이정표\"(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xNm5hUU1lUWJnM0pjTlhmZThSLXhnQ0dwSDVPSDFGaXJGUjFyamQ3bGp0eXpsNnVocjRUTGk3d0V5M0taSVRoanJBNXVpbkV6VlE4N0NEX0RETUHSAWBBVV95cUxQMjZHem1vMkhxaC1EMWRYOUZNbWtNTHZOYXd2ZktxcWxtdDVneGliaXZTYkozdU1NR3hVUXZzOFIyTnNDWC1zdHpqVGNJRHEtN1hkT0FOTGVvU0VpYXc4SFA?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1796271705000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "bb702d7720d658147af461a1f4a846ac21cd5bc29bbfc764021c13fb58755ecb"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-109td90",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "日전문가 \"中, 북핵 사실상 묵인…북중회담은 대미관계용 포석\"",
+   "representative": {
+    "id": "d68609477b3c6cc7b464ca5794fc4f7280cc604cabd174506de2784d7409e506",
+    "title": "日전문가 \"中, 북핵 사실상 묵인…북중회담은 대미관계용 포석\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HT0diUm1pZ1RpSmFqc3B3NEd1UFViM0NRZEtBaTBIeFo5MVVxdkNSNDhjRkYzOXVXancwa1RWYy1UX3M2YXNiNUlPc1ZEQXd6U2hpYWt5R2V5LXfSAWBBVV95cUxQZzMyVFJmcmVXSkdVSDVnODZwQTc3X2FGOGxnbW5uQTFMekxsT0NiYXJCZkZDMmlXdmVLbS1QZXJLSkg5OGdVb0loQmJKdTFLanI3c21UWUlpZXp6MGFTSUg?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1796263917000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "d68609477b3c6cc7b464ca5794fc4f7280cc604cabd174506de2784d7409e506"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-edlzth",
    "domain": "정치·정책",
    "domains": [
@@ -9993,11 +11058,27 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
+    },
+    {
+     "id": "634264a6a021fe73a4b4054bd525d15b0a50d5dd3978d06fdcb7dbf74b9c0e4e",
+     "title": "이형일 \"잠재성장률 3% 실천방안 내년 경제정책방향에 담을 것\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZSEZmR05xUDJsQzdKTGUwVERyb3hSZGVMSVpCeXREUFZKcWNJU1cwcTNYYWpfbEoxUERpT1I2ODVrUDVHSzFRMkdWWV9jSGV2SXptLQ?oc=5",
+     "source": "뉴스1",
+     "domain": "정치·정책",
+     "published": 1796211867000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796623134010,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
     }
    ],
    "item_ids": [
     "f9e9fb3485fb2aa5841c897d6a16871109e21c637f5ad99521947a7886bda2b9",
-    "1777d711dcd757ecb6e560e630648d761bdab51766ef8532ce2d1d284308d3bc"
+    "1777d711dcd757ecb6e560e630648d761bdab51766ef8532ce2d1d284308d3bc",
+    "634264a6a021fe73a4b4054bd525d15b0a50d5dd3978d06fdcb7dbf74b9c0e4e"
    ],
    "method": "title_similarity"
   },
@@ -10054,6 +11135,34 @@
    "related": [],
    "item_ids": [
     "129a07e9e7fded83a12ddd0e0a6f6e630b2edc40f00a1fe69037a7e26b8dca2c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-dsqmal",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "李대통령 \"재외공관, 문화·기업활동 전초기지 돼야\"",
+   "representative": {
+    "id": "80f2007a9ad926c791f34ddbb47b0f677bf065983163109a335e6fa7efa49cba",
+    "title": "李대통령 \"재외공관, 문화·기업활동 전초기지 돼야\"",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JeU1qZnkya0VEWVdoRTNoallmQUJhOVZYRkxjMHVERzE1LUJVS3dORVZESGtSbVV2UmY4VWJHNU85UWkxMDgyOFVYaTdMbmhiYmYydWpiMVladw?oc=5",
+    "source": "한국경제",
+    "domain": "정치·정책",
+    "published": 1796202842000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "80f2007a9ad926c791f34ddbb47b0f677bf065983163109a335e6fa7efa49cba"
    ],
    "method": "title_similarity"
   },
@@ -10264,9 +11373,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "27e1a1431e39770a9f2d71dcf5e07417e9743c401b331d11ac11a0fdac4c7395",
+     "title": "코스피 5거래일 연속 상승 마감…외국인 순매수 이어가",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BOG83Q19FRXVQY0R3ODByWXlzWko5Z1ZSWVBmZHBDRld5SFR0a1BBdXloSWZpMU5FbXBTTnlvQzdPNmg3N1d0bFlzRnVMazczUjhGcXJKZF80bFk?oc=5",
+     "source": "KBS",
+     "domain": "기업·주가",
+     "published": 1796195820000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796623134010,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "5759bc9cf0852382cc72a87ed80f62e1a91065a46838f551a22979d05f1ff23d"
+    "5759bc9cf0852382cc72a87ed80f62e1a91065a46838f551a22979d05f1ff23d",
+    "27e1a1431e39770a9f2d71dcf5e07417e9743c401b331d11ac11a0fdac4c7395"
    ],
    "method": "title_similarity"
   },
@@ -10551,6 +11677,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-13p25",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "김정은·시진핑, 밀착 과시...국제 정세 영향은? [뉴스퀘어10]",
+   "representative": {
+    "id": "ffdcd78b29670728d25bd69e7a26470029dd0808f9b38261793a6f31e81a10d2",
+    "title": "김정은·시진핑, 밀착 과시...국제 정세 영향은? [뉴스퀘어10]",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VVzI0Sks3VkFlU1hPVVBRUXN0R29QN0JTZlhJRE5HTkpvQ2xkMkZjWC1aMkNUT1d0MXpOVmZtcmRUcWQ0bDB2b2U4QlY3YWUtdVVCSnVJaXRXOUU4b3c?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1796174160000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ffdcd78b29670728d25bd69e7a26470029dd0808f9b38261793a6f31e81a10d2"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-994x4n",
    "domain": "거시",
    "domains": [
@@ -10668,6 +11822,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-11b2y4q",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "비핵화 언급 없었다...시진핑, '북 체제 보장' 약속 [뉴스UP]",
+   "representative": {
+    "id": "3ef4e5109a48a1251200d73423234bd24df9da084944548336b209ecbdad821f",
+    "title": "비핵화 언급 없었다...시진핑, '북 체제 보장' 약속 [뉴스UP]",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2OG9WUzlSeDBUUmQ0N1ZnSVUtMEdCblh2RFBqZ21jY0o5WjN2RFhubk5TX0ZmeUZIc1F6OC1vNE1xb085QnppUTE3SEY1czlyeEhsbngwUzVMQUF2QkE?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1796167500000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "3ef4e5109a48a1251200d73423234bd24df9da084944548336b209ecbdad821f"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1jvq5z4",
    "domain": "기업·주가",
    "domains": [
@@ -10692,6 +11874,34 @@
    "related": [],
    "item_ids": [
     "2e59ea5a1af8ed941472694fd36b1043dbb8d92f8918aee304a53400f999bfdb"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-14jhh6p",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "시진핑 “국제정세 어떻게 변하든 김정은 확고히 지지”",
+   "representative": {
+    "id": "39b03d65e9f7afcc2f8776169e49b7ea0fd6768e038ca78e29e7c2980f9f6b67",
+    "title": "시진핑 “국제정세 어떻게 변하든 김정은 확고히 지지”",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jSERNTFB0Y2tZWnBPUWhnanE0TDFsU0RnQmRrZlhvdGxrV3hGM1R5d0xrX0hqNkRnTU1seld6SGJQR01xTHBHSVEyeXJnakY3WWg0bklfTFdSd3YwZXY5LTkzRkZzYUJFaDdacWlqVGhHWXZhTHRv0gFmQVVfeXFMTldkYVdDM0xqZXJYcXp0UHRDOENtNXVhd1FTLXA2azhLRjV5cmNDblRQRy1rcTQ4RFlPaE9DLUJ0NmIzYV9xdDctMkFtUkFPRXR1a1d6X3pCakFjc0ttcXgtQzQyazZn?oc=5",
+    "source": "동아일보",
+    "domain": "정치·정책",
+    "published": 1796165040000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "39b03d65e9f7afcc2f8776169e49b7ea0fd6768e038ca78e29e7c2980f9f6b67"
    ],
    "method": "title_similarity"
   },
@@ -10724,6 +11934,62 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-12bw9dq",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "北 \"북중정상, 중요문제 토의…주권·안보 공동수호 견해일치\"",
+   "representative": {
+    "id": "37ae364dbbd0d3d82212e6e01cfee8e84f3a0b92f382079256250574b91e833f",
+    "title": "北 \"북중정상, 중요문제 토의…주권·안보 공동수호 견해일치\"",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zktoek9hdDh0RUVlYm1IaEVoRTlCTUVDZkZ1QWtHNEMxam5tQk1mc2NpMWhDUzNZczJnTWxZMDV1a2FEeURrdllWbG8xVVVWUzZRaklBSnlmZw?oc=5",
+    "source": "한국경제",
+    "domain": "정치·정책",
+    "published": 1796164300000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "37ae364dbbd0d3d82212e6e01cfee8e84f3a0b92f382079256250574b91e833f"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-m51idz",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "김정은 \"북중, 가장 특수하고 공고한 전략적 관계\"…북한, 정상회담 보도",
+   "representative": {
+    "id": "c1433502182c0352325360b46e8d8d8d1cb42d43d008f6957ffd8e91ddc0cfab",
+    "title": "김정은 \"북중, 가장 특수하고 공고한 전략적 관계\"…북한, 정상회담 보도",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNGlzaHlXNnR4RF9TNWRBR25fTDBBUHM3bGUyVjZJMG5zYzJrcy1OTG9kdnhETXJhcGd1MTkwSHNXMWN2YTdmemlMbnpEWmMxX0lJZA?oc=5",
+    "source": "JTBC",
+    "domain": "정치·정책",
+    "published": 1796161680000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "c1433502182c0352325360b46e8d8d8d1cb42d43d008f6957ffd8e91ddc0cfab"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-tnxzzp",
    "domain": "거시",
    "domains": [
@@ -10752,6 +12018,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-94y4gc",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "방중 첫날 '정상회담'까지 몰아쳐...'남은 이틀' 경제시찰?",
+   "representative": {
+    "id": "b5953fb5745a91789bba7688ba3274a0b05d1e4df7bd0c26abe40904e92331df",
+    "title": "방중 첫날 '정상회담'까지 몰아쳐...'남은 이틀' 경제시찰?",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53OTNJeTVmeER3eHlROGdycTk5X3F2WDQ2aGdKd25xOUFfQ3h2dXQ3Z0xRejRQeWhsZjVfdU4yaWZ2Ym9SaXpUdDJ1czlkaXZkLUpnNW94ZHRmWTM2VGc?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1796137560000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "b5953fb5745a91789bba7688ba3274a0b05d1e4df7bd0c26abe40904e92331df"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-4dh8zx",
    "domain": "정치·정책",
    "domains": [
@@ -10776,6 +12070,118 @@
    "related": [],
    "item_ids": [
     "2e77b1c70781e262506a63f576c64ca21a35de0e8189951aff487566067ceccf"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-rdcbfj",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "\"변치 않는 전략 협력\"...방중 첫날 정상회담까지",
+   "representative": {
+    "id": "92cc0f3244a1a14856c039ece8f8a478b528934d6561758d4af57046cff88c8b",
+    "title": "\"변치 않는 전략 협력\"...방중 첫날 정상회담까지",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zeXVnc25oQkpzT2ZrcDdHSjVfdElZNEF2WlgtWkkydXBEZzBfdF80ZTBCVXdybjNzdFVnYWY5UGNRcGg2eWtNOFNDcFQyT3JQWXBMemZXNE1WLUd0Y0E?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1796129100000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "92cc0f3244a1a14856c039ece8f8a478b528934d6561758d4af57046cff88c8b"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-z768go",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[속보]시진핑, 김정은과 정상회담서 북한에 대한 “확고한 지지” 약속",
+   "representative": {
+    "id": "5896ca31a084f0a6aeefbca41fd951df862db39d95c003457e1c5717d229418d",
+    "title": "[속보]시진핑, 김정은과 정상회담서 북한에 대한 “확고한 지지” 약속",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84bktYN1JuekJyM0RfcUtOU3E3dk9qLUV6bl9CMmk2MjM1clFkMlY1ZjNsLWMxREpId05DbGs4MFRHRXhVZ19IZzNtdVA4ZzZ0Mnk2enNwcy1Td9IBX0FVX3lxTE9zZ0xlWVV3Y2w3YTFZOGkxNzB5V2c2T0xERmRPb1Jocnhnc2Q0bzRHQ0RyZXVtdGtGdHN4Rkx4NU96c2JTZDBGNDhXR3llaG1obVFETnlhbVdsQXZpeDRZ?oc=5",
+    "source": "경향신문",
+    "domain": "정치·정책",
+    "published": 1796125560000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "5896ca31a084f0a6aeefbca41fd951df862db39d95c003457e1c5717d229418d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-flgs1h",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[속보]시진핑, 김정은 환영식 후 정상회담 돌입 -CCTV",
+   "representative": {
+    "id": "63d76c4479dda12e4b46d83d03157415715c5ee79f8ffa942cd56ae3cd384f0e",
+    "title": "[속보]시진핑, 김정은 환영식 후 정상회담 돌입 -CCTV",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fZWRaSmxoTUJnNzI5aUJFZTJTVTQzRG5YNFZvQzdFQkItaTV6V3g3T3lqdm9LRDVmZVZNak5sYzNDczJyZzNLNFI5WXJmTEJJ?oc=5",
+    "source": "문화일보",
+    "domain": "정치·정책",
+    "published": 1796118890000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "63d76c4479dda12e4b46d83d03157415715c5ee79f8ffa942cd56ae3cd384f0e"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-swzeaz",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[속보] 시진핑, 김정은 국빈방문 환영행사…이어서 정상회담",
+   "representative": {
+    "id": "25d858dfe5594a0088eb9ac003cdb650e05c0235ac1cdc12bafb048769182f2f",
+    "title": "[속보] 시진핑, 김정은 국빈방문 환영행사…이어서 정상회담",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5ZmlTTXNfaUpOcHJhYjJWb1R1UUxQVmptQ0k1NDU4Rm5fekRsUWVwb2tNRjFQek5NUEVvNHp3WVZjUGlCWUVWS3FTX0JzM3ZpZGJ5OA?oc=5",
+    "source": "JTBC",
+    "domain": "정치·정책",
+    "published": 1796116740000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "25d858dfe5594a0088eb9ac003cdb650e05c0235ac1cdc12bafb048769182f2f"
    ],
    "method": "title_similarity"
   },
@@ -10832,6 +12238,34 @@
    "related": [],
    "item_ids": [
     "3ed4f550b3b48242aed782fb06e971845764c33f71e2d80d83fbcd47199f1a30"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1ggnuq5",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
+   "representative": {
+    "id": "d1d023650570cd3f14815f9078e55a8f7e9af39ab18f17f7598e3dad40452fb2",
+    "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JRzFHNVRFSDdrdGJ3WW4wWGRFTEZiRnZldFFlcUpVd0VLUXMyYmdhWkpsY2RUUUM4cjJrUDdMMjZDRm44aGJVeXA2UWNhd0szNTU2NG9aNkk0NVhy?oc=5",
+    "source": "뉴스핌",
+    "domain": "기업·주가",
+    "published": 1796108100000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "d1d023650570cd3f14815f9078e55a8f7e9af39ab18f17f7598e3dad40452fb2"
    ],
    "method": "title_similarity"
   },
@@ -11278,6 +12712,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-169ih4m",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "김정은, 오늘부터 국빈 방중 공식 일정 돌입…시진핑과 정상회담",
+   "representative": {
+    "id": "699c45497fa4e4369692c1f4987f55a50bfe6ab372800eea8dbc5690e1f57123",
+    "title": "김정은, 오늘부터 국빈 방중 공식 일정 돌입…시진핑과 정상회담",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1waURTb0lJNXJnSWpTTVlnb19XWEg1cjFacXlwVm5WVEllY2YzdDNxeER1aWszaFJSU0gxMnVWbE1jRzdFVWczZFNlTTBEUzJPSWJ4anRqMmFaS0U5VFRGWkFjZlFfWmFQbThxZlVhNEtoYzNyX2kw0gFmQVVfeXFMUGtiNDBjb2lMR3lOcVUzNzF1WHZISTBGRlBBLW5TMUZ2bWdiNE8zTk9zU0JRVGYyQTY4YjhWaUpkdHhhYXFnbTdUaE9JU2ZiNlZPMmltbkp3NWtKeThDckxoZ2dzMkxn?oc=5",
+    "source": "동아일보",
+    "domain": "정치·정책",
+    "published": 1796066163000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "699c45497fa4e4369692c1f4987f55a50bfe6ab372800eea8dbc5690e1f57123"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-yzvsyc",
    "domain": "기업·주가",
    "domains": [
@@ -11302,6 +12764,34 @@
    "related": [],
    "item_ids": [
     "39c2f36004e5197fc6def1a573b9091c189bf49a7e0a649d437db82c408cbb6e"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-jyb0ur",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "이스라엘, ‘국제안정화군’ 가자 진입 승인…트럼프 압박에 입장 선회",
+   "representative": {
+    "id": "9dc537035b2e87121b9ee7f9d0becb1d4509b38caff8678cf113d7d9aa1de5bc",
+    "title": "이스라엘, ‘국제안정화군’ 가자 진입 승인…트럼프 압박에 입장 선회",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80VFJGWS1CV1ZmbWsxcTl5djZFZVM5WkRiLTF3RTNmaTMyck9CS2JOcS13R0w2Q0lQRlZFcjhYUHJfbklzR21JcE1iQzRfd1pxWW5PLWREN090S1lTaFRBYmVBcGxVZUZsSHdJczBSQldyd3c?oc=5",
+    "source": "한겨레",
+    "domain": "정치·정책",
+    "published": 1796037660000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796623134010,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "9dc537035b2e87121b9ee7f9d0becb1d4509b38caff8678cf113d7d9aa1de5bc"
    ],
    "method": "title_similarity"
   },
