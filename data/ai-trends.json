@@ -956,7 +956,7 @@
             "brand": "Perplexity",
             "q": "Perplexity",
             "signals": {
-              "survey": 49.0
+              "survey": 49
             }
           },
           {
@@ -970,7 +970,7 @@
             "brand": "DeepSeek",
             "q": "DeepSeek",
             "signals": {
-              "survey": 47.0
+              "survey": 47
             }
           },
           {
@@ -984,7 +984,7 @@
             "brand": "Grok",
             "q": "Grok",
             "signals": {
-              "survey": 39.0
+              "survey": 39
             }
           }
         ]
@@ -1354,5 +1354,61 @@
       ]
     }
   ],
-  "live": null
+  "live": {
+    "collected_at": "2026-12-07T17:40:32.639Z",
+    "source": "S16",
+    "window_days": 30,
+    "buzz": {
+      "Gemini": 178,
+      "Perplexity": 42,
+      "Claude": 977,
+      "Grok": 64,
+      "Seedream": 2,
+      "Gemini CLI": 3,
+      "DeepSeek": 83,
+      "Meta Muse": 16,
+      "Kimi": 12,
+      "GPT Image": 3,
+      "Wan 3.0": 0,
+      "Utopai": 0,
+      "Claude Code": 348,
+      "ChatGPT": 156,
+      "Seedance": 3,
+      "Mistral": 25,
+      "Codex": 205,
+      "Nano Banana": 2,
+      "Grok Imagine": 0,
+      "Microsoft Copilot": 2,
+      "GitHub Copilot": 11,
+      "Fish Audio": 0,
+      "Hailuo": 0,
+      "HeyGen": 0,
+      "Midjourney": 1,
+      "Gemini Omni": 0,
+      "MAI Image": 1,
+      "Cursor": 76,
+      "Gemini TTS": 0,
+      "Qwen TTS": 0,
+      "StepFun": 3,
+      "ElevenLabs": 10
+    },
+    "headlines": [
+      {
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "discuss": "https://news.ycombinator.com/item?id=50784883",
+        "points": 961,
+        "comments": 336,
+        "at": "2026-12-06T16:04:41Z"
+      },
+      {
+        "title": "Minimax M4 Benchmarks on Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/minimax-m4",
+        "discuss": "https://news.ycombinator.com/item?id=50766453",
+        "points": 76,
+        "comments": 40,
+        "at": "2026-12-04T20:35:27Z"
+      }
+    ]
+  }
 }

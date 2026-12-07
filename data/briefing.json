@@ -1,207 +1,207 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612071335",
- "generated_at": "2026-12-07T13:35:35.885Z",
+ "briefing_id": "brf-202612071739",
+ "generated_at": "2026-12-07T17:39:23.992Z",
  "mode": "rule",
- "item_count": 189,
+ "item_count": 159,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
    "label": "S&P 500",
-   "price": 7297.07,
-   "changePct": -1.4705681186820696
+   "price": 7208.3,
+   "changePct": -1.2165132903638298
   },
   {
    "symbol": "^IXIC",
    "label": "나스닥",
-   "price": 24186.78,
-   "changePct": -2.3664435839583
+   "price": 23749.51,
+   "changePct": -1.807885587030178
   },
   {
    "symbol": "^KS11",
    "label": "코스피",
    "price": 5223.94,
-   "changePct": -0.3359656083349982
+   "changePct": -5.333737176497433
   },
   {
    "symbol": "^TNX",
    "label": "미 국채 10년",
-   "price": 5.004,
-   "changePct": -0.35841968450698314
+   "price": 5.016,
+   "changePct": -0.11947105065687191
   },
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 104.677,
-   "changePct": -0.2125848642851369
+   "price": 104.692,
+   "changePct": -0.19828553179533914
   },
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1313.47,
-   "changePct": -0.22181987222208432
+   "price": 1313.16,
+   "changePct": -0.2453691240813627
   },
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 83.26,
-   "changePct": 0.13228920276913136
+   "price": 82.03,
+   "changePct": -1.346965129676303
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3783.8,
-   "changePct": 0.013214684678009014
+   "price": 3773.7,
+   "changePct": -0.2537480163937511
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.5755,
-   "changePct": -0.04482016195366256
+   "price": 5.5525,
+   "changePct": -0.457154326831255
   },
   {
    "symbol": "^VIX",
    "label": "VIX 공포지수",
-   "price": 22.66,
-   "changePct": 4.56852755062549
+   "price": 24.03,
+   "changePct": 10.890631820014596
   },
   {
    "symbol": "^KQ11",
    "label": "코스닥",
    "price": 707.27,
-   "changePct": -0.5791499126500343
+   "changePct": -6.461852402006585
   },
   {
    "symbol": "^DJI",
    "label": "다우",
-   "price": 50760.79,
-   "changePct": -0.7742480829684428
+   "price": 50401.9,
+   "changePct": -0.7070202593937425
   },
   {
    "symbol": "^IRX",
    "label": "미 국채 13주",
-   "price": 4.218,
-   "changePct": 0.0000015374550521585206
+   "price": 4.237,
+   "changePct": 0.4504519948309804
   },
   {
    "symbol": "^FVX",
    "label": "미 국채 5년",
-   "price": 4.832,
-   "changePct": -0.5556741067915039
+   "price": 4.848,
+   "changePct": -0.22638825946299512
   },
   {
    "symbol": "^TYX",
    "label": "미 국채 30년",
-   "price": 5.37,
-   "changePct": -0.14875014662876218
+   "price": 5.378,
+   "changePct": 0.000004043096923922462
   },
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 92.13,
-   "changePct": 0.5456758284071439
+   "price": 90.59,
+   "changePct": -1.1349964908780708
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 46743.35,
-   "changePct": 0.7205523651780732
+   "price": 47208.14,
+   "changePct": 1.7220617891669843
   },
   {
    "symbol": "005930.KS",
    "label": "삼성전자",
    "price": 185500,
-   "changePct": -1.7478813559322015
+   "changePct": -7.7114427860696555
   },
   {
    "symbol": "000660.KS",
    "label": "SK하이닉스",
    "price": 1234000,
-   "changePct": -1.5163607342378316
+   "changePct": -7.703814510097229
   },
   {
    "symbol": "005380.KS",
    "label": "현대차",
    "price": 268000,
-   "changePct": -0.5565862708719838
+   "changePct": -4.285714285714281
   },
   {
    "symbol": "035420.KS",
    "label": "NAVER",
    "price": 161300,
-   "changePct": -0.5548705302096169
+   "changePct": -4.893867924528306
   },
   {
    "symbol": "NVDA",
    "label": "엔비디아",
-   "price": 138.81,
-   "changePct": -7.810325265440287
+   "price": 130.015,
+   "changePct": -6.335997199972043
   },
   {
    "symbol": "AAPL",
    "label": "애플",
-   "price": 345.87,
-   "changePct": -0.2825446407007215
+   "price": 346.33,
+   "changePct": 0.13299936083110975
   },
   {
    "symbol": "MSFT",
    "label": "마이크로소프트",
-   "price": 450,
-   "changePct": -3.6629457489942063
+   "price": 451.2,
+   "changePct": 0.2666666666666595
   },
   {
    "symbol": "TSLA",
    "label": "테슬라",
-   "price": 410.65,
-   "changePct": -3.3218781055708746
+   "price": 366.12,
+   "changePct": -10.843782919356226
   },
   {
    "symbol": "^RUT",
    "label": "러셀2000(중소형주)",
-   "price": 2772.905,
-   "changePct": -0.20854900758288109
+   "price": 2735.7793,
+   "changePct": -1.3390486271199986
   },
   {
    "symbol": "^N225",
    "label": "닛케이225",
    "price": 59623.36,
-   "changePct": -0.5361112915797217
+   "changePct": -3.2243819384238037
   },
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 160.364,
-   "changePct": -0.35480011635495856
+   "price": 160.323,
+   "changePct": -0.3802762406423854
   },
   {
    "symbol": "000001.SS",
    "label": "상하이종합",
    "price": 3600.621,
-   "changePct": -0.4992958781283363
+   "changePct": -1.7303393228734532
   },
   {
    "symbol": "^HSI",
    "label": "항셍",
    "price": 22351.86,
-   "changePct": 0.35622583533345686
+   "changePct": -0.8198174689474591
   },
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6544,
-   "changePct": -0.0840817949010253
+   "price": 6.6558,
+   "changePct": -0.06306077339838234
   },
   {
    "symbol": "^TWII",
    "label": "가권지수",
    "price": 38886.28,
-   "changePct": -5.070814061998474
+   "changePct": -7.508510567329962
   },
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 32.966,
-   "changePct": 0.14581910653710395
+   "price": 32.948,
+   "changePct": 0.09113777595657346
   },
   {
    "symbol": "^NSEI",
@@ -218,56 +218,56 @@
   {
    "symbol": "^STOXX50E",
    "label": "유로스톡스50",
-   "price": 6187.84,
-   "changePct": -0.2209134985214245
+   "price": 6188.39,
+   "changePct": -0.21204473372210542
   },
   {
    "symbol": "^GDAXI",
    "label": "DAX(독일)",
-   "price": 25812.57,
-   "changePct": -0.4031353032096896
+   "price": 25799.36,
+   "changePct": -0.45410560886481877
   },
   {
    "symbol": "^FCHI",
    "label": "CAC40(프랑스)",
-   "price": 8364.69,
-   "changePct": 0.20712567465217546
+   "price": 8346.75,
+   "changePct": -0.007791535023649043
   },
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0874,
-   "changePct": 0.5627480487506498
+   "price": 1.0871,
+   "changePct": 0.5350040498407704
   },
   {
    "symbol": "^FTSE",
    "label": "FTSE100",
-   "price": 10964.98,
-   "changePct": -0.10312951439852558
+   "price": 10976.93,
+   "changePct": 0.0057414185446358346
   },
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.2996,
-   "changePct": 0.23295142241557265
+   "price": 1.2995,
+   "changePct": 0.2252388222753421
   },
   {
    "symbol": "^GSPTSE",
    "label": "S&P/TSX",
-   "price": 35458.83,
-   "changePct": -0.03600503483750517
+   "price": 35308.63,
+   "changePct": -0.42350778351593066
   },
   {
    "symbol": "^BVSP",
    "label": "보베스파",
-   "price": 170431.98,
-   "changePct": 0.0863141204451523
+   "price": 170606.27,
+   "changePct": 0.1886660598408474
   },
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.6838,
-   "changePct": 0.4471115062399278
+   "price": 5.6573,
+   "changePct": -0.021210471119470498
   },
   {
    "symbol": "^AXJO",
@@ -278,296 +278,296 @@
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6591,
-   "changePct": -0.4440632793940802
+   "price": 0.6587,
+   "changePct": -0.5044826007235437
   },
   {
    "symbol": "IGV",
    "label": "소프트웨어 ETF(IGV)",
-   "price": 100.92,
-   "changePct": -1.300733496332518
+   "price": 98.7,
+   "changePct": -2.1997604134206594
   },
   {
    "symbol": "GOOGL",
    "label": "알파벳",
-   "price": 285.39,
-   "changePct": -2.1665323918297785
+   "price": 289.04,
+   "changePct": 1.2789464116531146
   },
   {
    "symbol": "AMZN",
    "label": "아마존",
-   "price": 254.52,
-   "changePct": -1.6461854855058022
+   "price": 254.96,
+   "changePct": 0.17287274876360836
   },
   {
    "symbol": "META",
    "label": "메타",
-   "price": 625.7,
-   "changePct": -0.28844317022146404
+   "price": 652.98,
+   "changePct": 4.3599148570804935
   },
   {
    "symbol": "SOXX",
    "label": "반도체 ETF(SOXX)",
-   "price": 137.6,
-   "changePct": -6.58520220692016
+   "price": 131.14,
+   "changePct": -4.6947716693092385
   },
   {
    "symbol": "TSM",
    "label": "TSMC(ADR)",
-   "price": 358.41,
-   "changePct": -4.690862482537906
+   "price": 341.01,
+   "changePct": -4.854776229547775
   },
   {
    "symbol": "AVGO",
    "label": "브로드컴",
-   "price": 317.18,
-   "changePct": -7.81794571670501
+   "price": 308.95,
+   "changePct": -2.5947389071901195
   },
   {
    "symbol": "ASML",
    "label": "ASML",
-   "price": 1323.35,
-   "changePct": -3.27944129335187
+   "price": 1318.26,
+   "changePct": -0.3846280787275336
   },
   {
    "symbol": "LIT",
    "label": "리튬·배터리 ETF(LIT)",
-   "price": 55.74,
-   "changePct": -2.925806726782365
+   "price": 54.35,
+   "changePct": -2.493723782939483
   },
   {
    "symbol": "373220.KS",
    "label": "LG에너지솔루션",
    "price": 302000,
-   "changePct": -2.7375201288244777
+   "changePct": -7.503828483920372
   },
   {
    "symbol": "006400.KS",
    "label": "삼성SDI",
    "price": 441500,
-   "changePct": -2.106430155210648
+   "changePct": -7.732497387669801
   },
   {
    "symbol": "300750.SZ",
    "label": "CATL",
    "price": 205.8,
-   "changePct": 0.3804485958855519
+   "changePct": -2.7639943610608064
   },
   {
    "symbol": "000270.KS",
    "label": "기아",
    "price": 100000,
-   "changePct": 2.1450459652706755
+   "changePct": 1.0101010101010166
   },
   {
    "symbol": "TM",
    "label": "도요타(ADR)",
-   "price": 217.22,
-   "changePct": 2.413952734157654
+   "price": 216.87,
+   "changePct": -0.16112752911160433
   },
   {
    "symbol": "GM",
    "label": "GM",
-   "price": 84.39,
-   "changePct": 3.4444693624358758
+   "price": 84.47,
+   "changePct": 0.0947986857805061
   },
   {
    "symbol": "009540.KS",
    "label": "HD한국조선해양",
    "price": 252000,
-   "changePct": 3.9175257731958846
+   "changePct": -0.1980198019801982
   },
   {
    "symbol": "329180.KS",
    "label": "HD현대중공업",
    "price": 252000,
-   "changePct": -0.591715976331364
+   "changePct": -7.522935779816509
   },
   {
    "symbol": "042660.KS",
    "label": "한화오션",
    "price": 48850,
-   "changePct": 0.20512820512821328
+   "changePct": -6.417624521072796
   },
   {
    "symbol": "010140.KS",
    "label": "삼성중공업",
    "price": 15320,
-   "changePct": -0.39011703511053764
+   "changePct": -7.710843373493981
   },
   {
    "symbol": "ITA",
    "label": "방산 ETF(ITA)",
-   "price": 73.17,
-   "changePct": -0.772983293032592
+   "price": 71.56,
+   "changePct": -2.200352889483359
   },
   {
    "symbol": "012450.KS",
    "label": "한화에어로스페이스",
    "price": 709000,
-   "changePct": -1.664355062413314
+   "changePct": -5.592543275632488
   },
   {
    "symbol": "LMT",
    "label": "록히드마틴",
-   "price": 627.11,
-   "changePct": 1.4281507221196588
+   "price": 613.985,
+   "changePct": -2.0929319669825586
   },
   {
    "symbol": "RTX",
    "label": "RTX",
-   "price": 206.26,
-   "changePct": 0.37471141479021863
+   "price": 202.355,
+   "changePct": -1.893238927002161
   },
   {
    "symbol": "RHM.DE",
    "label": "라인메탈",
-   "price": 775.5,
-   "changePct": -3.0867297963300677
+   "price": 778.1,
+   "changePct": -2.7618110309792665
   },
   {
    "symbol": "PAVE",
    "label": "인프라 ETF(PAVE)",
-   "price": 54.17,
-   "changePct": -0.6784028406974341
+   "price": 52.87,
+   "changePct": -2.3998490176995846
   },
   {
    "symbol": "CAT",
    "label": "캐터필러",
-   "price": 586.44,
-   "changePct": -1.6221814076574304
+   "price": 558.63,
+   "changePct": -4.742173508906378
   },
   {
    "symbol": "VMC",
    "label": "벌컨머티리얼즈",
-   "price": 292.15,
-   "changePct": 0.7240173402559114
+   "price": 285.61,
+   "changePct": -2.238574031530405
   },
   {
    "symbol": "000720.KS",
    "label": "현대건설",
    "price": 80800,
-   "changePct": 1.6352201257861632
+   "changePct": -3.5799522673030992
   },
   {
    "symbol": "XLE",
    "label": "에너지 ETF(XLE)",
-   "price": 62.91,
-   "changePct": 0.127324791682204
+   "price": 62.74,
+   "changePct": -0.27022706695984944
   },
   {
    "symbol": "XOM",
    "label": "엑슨모빌",
-   "price": 162.3,
-   "changePct": 0.5763183435291808
+   "price": 162.84,
+   "changePct": 0.33271530381302483
   },
   {
    "symbol": "CVX",
    "label": "셰브론",
-   "price": 212.31,
-   "changePct": -0.009420162427442591
+   "price": 212.95,
+   "changePct": 0.30144715216702256
   },
   {
    "symbol": "096770.KS",
    "label": "SK이노베이션",
    "price": 96900,
-   "changePct": 1.8927444794952786
+   "changePct": -2.219979818365292
   },
   {
    "symbol": "010950.KS",
    "label": "S-Oil",
    "price": 100800,
-   "changePct": 1.1033099297893756
+   "changePct": -1.4662756598240456
   },
   {
    "symbol": "XLB",
    "label": "소재 ETF(XLB)",
-   "price": 52.59,
-   "changePct": 0.7471249642920341
+   "price": 51.805,
+   "changePct": -1.4926795023963546
   },
   {
    "symbol": "FCX",
    "label": "프리포트맥모란(구리)",
-   "price": 54.06,
-   "changePct": 0.4459314502724965
+   "price": 52.475,
+   "changePct": -2.93192995380519
   },
   {
    "symbol": "BHP",
    "label": "BHP",
-   "price": 76.16,
-   "changePct": 0.44843089757884425
+   "price": 75.93,
+   "changePct": -0.3020005922397262
   },
   {
    "symbol": "005490.KS",
    "label": "POSCO홀딩스",
    "price": 267000,
-   "changePct": 2.49520153550864
+   "changePct": -0.743494423791824
   },
   {
    "symbol": "XLF",
    "label": "금융 ETF(XLF)",
-   "price": 56.45,
-   "changePct": -0.2650149790899281
+   "price": 56.355,
+   "changePct": -0.16829187184320693
   },
   {
    "symbol": "JPM",
    "label": "JP모건",
-   "price": 317.85,
-   "changePct": -0.9535395055279339
+   "price": 315.425,
+   "changePct": -0.7629403985997874
   },
   {
    "symbol": "GS",
    "label": "골드만삭스",
-   "price": 819.5,
-   "changePct": -2.7380522833328813
+   "price": 802.365,
+   "changePct": -2.0909090909090877
   },
   {
    "symbol": "105560.KS",
    "label": "KB금융",
    "price": 149300,
-   "changePct": 0
+   "changePct": -0.7973421926910307
   },
   {
    "symbol": "055550.KS",
    "label": "신한지주",
    "price": 88800,
-   "changePct": 1.83486238532109
+   "changePct": 1.0238907849829282
   },
   {
    "symbol": "XBI",
    "label": "바이오 ETF(XBI)",
-   "price": 164.49,
-   "changePct": -0.07896678474261787
+   "price": 160.36,
+   "changePct": -2.5107941852039684
   },
   {
    "symbol": "LLY",
    "label": "일라이릴리",
-   "price": 1424.07,
-   "changePct": 2.381110032048328
+   "price": 1421.73,
+   "changePct": -0.16431399982564932
   },
   {
    "symbol": "NVO",
    "label": "노보노디스크",
-   "price": 41.23,
-   "changePct": -0.8417552083734736
+   "price": 40.975,
+   "changePct": -0.6184805846895625
   },
   {
    "symbol": "207940.KS",
    "label": "삼성바이오로직스",
    "price": 1338000,
-   "changePct": 1.82648401826484
+   "changePct": 2.2935779816513735
   },
   {
    "symbol": "068270.KS",
    "label": "셀트리온",
    "price": 217500,
-   "changePct": -0.2293577981651418
+   "changePct": -0.6849315068493178
   }
  ],
  "market_regime": {
-  "state": "neutral",
-  "label": "중립 · 주요 지수 제한적 변동",
-  "summary": "코스피 -0.34% · S&P 500 -1.47%",
+  "state": "risk_off",
+  "label": "Risk-Off · 주요 지수 약세",
+  "summary": "코스피 -5.33% · S&P 500 -1.22%",
   "quote_symbols": [
    "^KS11",
    "^GSPC"
@@ -580,8 +580,8 @@
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "코스피 -0.34% · S&P 500 -1.47%",
-   "sentiment": "neutral",
+   "summary": "코스피 -5.33% · S&P 500 -1.22%",
+   "sentiment": "negative",
    "sources": [
     {
      "id": "e954ba45bc4afe94a08fadd768f1be7531e74606359d212c24c36a7731a23a62",
@@ -1212,6 +1212,21 @@
      "form": ""
     },
     {
+     "id": "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
+     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ha3NnWm5OOVhIT1E2S2lRT0lOMUhVSG5Wb19FeVBUdlNfYWhoYXhGUTFLS1VUVlEwblc3VzFYU0dhM25hUURkT2dqVjJOWnJOUjlfeXZ3dHpLTjDSAWBBVV95cUxNbkRET0tPS1hUUHk0eGk1YXZXM211bkJqYV9hbmRqZnBKMXZXYmtvQUM2bnVNbGpLT2lzQndraU1heFNyMGR6V0h6UkVjTGpIT0JUMFZfdk1SM2hlaU00VVE?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796627093000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796665163992,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
      "title": "원·달러 환율, 8.3원 내린 1314.4원… 2년 2개월 만에 최저",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU9Ia1Y2RGZTZk9BOXk3MXN4aXZFNlVUMGVfemVKcjF0V1NfWmkwaE1fZ0dHaWdXSkNOaHhjeXUwNjE1RVV5TVdVZWNnZ2R3WHR3bWlpV1hRa24tMzBOSkFfVGttYWVLTWZlZU5odUZ3MUZRWlNzc2hqY1hJYVcycHlUdTZJUdIBmgFBVV95cUxNUzVydmhleDduR0l5QkRkNHRxQVpuSlgwNXQ3ZXZ0TXRiNzJSR0FybUJZd0VLSTRyYkpUYW1pUGFiM2dJNlhkVWVHdlpMRHV3VFgxOWtOY0VVaHBWWEN3b29BWkZEdVZHcE1LVHV3bk9UYUJHY3Z6TVpnejdiOU15SVFmUnJIdzdRUUk1T1g4b2kyc3hsaTRWTG13?oc=5",
@@ -1441,6 +1456,7 @@
     "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
     "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
     "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
+    "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
     "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
     "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
     "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
@@ -4098,9 +4114,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "d04fc8a02d3426c5dcd761f845a87d96c790761778aa72df1a341c40d8c407f1",
+     "title": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcEpBUm5SSkRBOThDZEU5ZUhQS2JTdUQtVHBVZHAwbWEzVTF3X19JVElNcFB1Wmdzd01iV1NQRThqSlB6QVppS3JZcERDVTJuVTdoSkVLalZhTGFnWXdyd3VOSnhKSHowUF9xYWR0MWlfSWpQWFHSAWZBVV95cUxOODNGd042bVRsTGtxZW91VlVhZWhJUm1Bal84Y2pLR2VKc2lteExVazZ1V2xOUW5odlppZHc0WDBSb2lkcWpNXzBGQjN3d3NRc2cxNHlKZFh0VldDSVUyS2N3S3RKNXc?oc=5",
+     "source": "동아일보",
+     "domain": "거시",
+     "published": 1796306940000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796665163992,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "8e90cfb2fd50cacb53bc7df50a094f3228e87daea477e4fd4d75f3ccea5950d6"
+    "8e90cfb2fd50cacb53bc7df50a094f3228e87daea477e4fd4d75f3ccea5950d6",
+    "d04fc8a02d3426c5dcd761f845a87d96c790761778aa72df1a341c40d8c407f1"
    ],
    "method": "title_similarity"
   },
@@ -4826,30 +4859,142 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-43s25e",
-   "domain": "거시",
+   "id": "cluster-1fjadjm",
+   "domain": "기업·주가",
    "domains": [
-    "거시"
+    "기업·주가"
    ],
-   "title": "미 국채가, 고용지표 경계에 혼조…커브 플래트닝 지속",
+   "title": "머스크 제국 합병 무산…테슬라 주가 10%대 급락",
    "representative": {
-    "id": "0d7b712adfcde4b15eca4cc2865ad6472c6b01b98b28f7e2b4564e7926c9fd8d",
-    "title": "미 국채가, 고용지표 경계에 혼조…커브 플래트닝 지속",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BMzJsLUR1cU1tenNmREZVRC1WdXZZMGFiTVc4Yl9sVFpGTnk4QmlqN0ZEQlRMeWc3d2QzMVlfMHFzYXctLUUzaGhOX0FBc1FYcUpSakZFRjF5TS1OTzhMUDlMSVoxd094RVNzb2RtQjA?oc=5",
-    "source": "연합인포맥스",
-    "domain": "거시",
-    "published": 1796053060000,
+    "id": "fdf69d621fe2ec4852f327766406e01726763007ded770f44cb1b6de0b0c4483",
+    "title": "머스크 제국 합병 무산…테슬라 주가 10%대 급락",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NSkVzQVpzNS1xYkhBYjRLUVQxd2tPdDhQbjB6VmtDQldyZGNuSTZxVlAxNGxtZGFxUEZta01WekdVeHJLUjFkWGtwR2E5clRrc09iWjk0d3J1QW5Y?oc=5",
+    "source": "뉴스핌",
+    "domain": "기업·주가",
+    "published": 1796663940000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796574653521,
+    "firstSeen": 1796665163992,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "0d7b712adfcde4b15eca4cc2865ad6472c6b01b98b28f7e2b4564e7926c9fd8d"
+    "fdf69d621fe2ec4852f327766406e01726763007ded770f44cb1b6de0b0c4483"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1vkd6ex",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운]",
+   "representative": {
+    "id": "90cc06f368b12242b7af7d5e935671ea66f78c6666b445008ec15b17a045b7e1",
+    "title": "머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPUktLTmtHaUJQMU5EbUhkMXRjS2tNWmpQX2g5TkpyVURvamRjT19xMzhGeGdwc2lRdm0zOHg2NTJ3akN1Zk5qcEEtRHBGbW1lRlFITkFOQThkUQ?oc=5",
+    "source": "한국경제",
+    "domain": "기업·주가",
+    "published": 1796659188000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "90cc06f368b12242b7af7d5e935671ea66f78c6666b445008ec15b17a045b7e1"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-kgcok5",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합)",
+   "representative": {
+    "id": "24dea785974e7856590898c95ba402fbb48bac7c3c308660bd9ac7108a1dcf80",
+    "title": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합)",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9td1FRR1lhMXFzTmFXcDQ5akI5Sy1MazV3T19vZjJKcE1GWlkwOUFrcWF1MmxlbmYyaHpmdkRxNmlhRW1jVndjYzRtTFFpUGVZdDkyTnRVVF8xbVhOZENCOdIBYEFVX3lxTE9td1FRR1lhMXFzTmFXcDQ5akI5Sy1MazV3T19vZjJKcE1GWlkwOUFrcWF1MmxlbmYyaHpmdkRxNmlhRW1jVndjYzRtTFFpUGVZdDkyTnRVVF8xbVhOZENCOQ?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1796657018000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "24dea785974e7856590898c95ba402fbb48bac7c3c308660bd9ac7108a1dcf80"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-hn7ecq",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[사설] 거짓말 의혹에 ‘학벌 사회’ 탓…韓 후보자에 행안부 맡겨도 되나",
+   "representative": {
+    "id": "69087063aae54c792352049d6d25c7dcd68dc2d91aea07c3b276d9b6abc5edd2",
+    "title": "[사설] 거짓말 의혹에 ‘학벌 사회’ 탓…韓 후보자에 행안부 맡겨도 되나",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKT25FSXRBNU1qaHpTVXpMZ3VyemxxOVhwUFk4RGY4Q2g4UDUtLUFsdS1aNG9GTEF1ck5WSlpQWEtaQUJVQVRGZ0NPMUdCbWN0MUHSAVNBVV95cUxPYzBnSzltTnN6clVjMUlOMGExNnFxTzNuUU94UENSWmhLRjk3eEJGb0ctMVl2VVlJZkxaeEdjY05JYkYzUjhFTDlKQnAwRUtNWk52SQ?oc=5",
+    "source": "서울경제",
+    "domain": "정치·정책",
+    "published": 1796655780000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "69087063aae54c792352049d6d25c7dcd68dc2d91aea07c3b276d9b6abc5edd2"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-11uh5kt",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "테슬라∙스페이스X 합병 협상 결렬…테슬라 주가 9% 넘게 급락",
+   "representative": {
+    "id": "ba244ff60d328fa3396426991a275282432c28f677f293eb26cf566bb2abe81e",
+    "title": "테슬라∙스페이스X 합병 협상 결렬…테슬라 주가 9% 넘게 급락",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aUGJ2aEZNYnczU1k3UklfLTU5aHJHWjJFWDR3ZUxBa3cwSTJsUWdadEpoY3EtTW13bkg1bHFBNm5VQ29sQThsWXliSmtTbi1NVE1oVFpB?oc=5",
+    "source": "중앙일보",
+    "domain": "기업·주가",
+    "published": 1796653334000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ba244ff60d328fa3396426991a275282432c28f677f293eb26cf566bb2abe81e"
    ],
    "method": "title_similarity"
   },
@@ -5390,6 +5535,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-7c7c2p",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "코스피 0.34% 하락 마감…외국인 8522억원 순매도",
+   "representative": {
+    "id": "b453e19cd7ae490d71ecb2c7997741b28d99be70df64e0a367616610c0af7cda",
+    "title": "코스피 0.34% 하락 마감…외국인 8522억원 순매도",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rMmlmd2d2Zi02YW9kQ1cwQnpXaHVVRkhuNWp3Wk90VG1haVFWa2VZNjBwalhaUUdEY0NHUXJVOUpFSVRUQlVGeThLc3pUQQ?oc=5",
+    "source": "전자신문",
+    "domain": "기업·주가",
+    "published": 1796627115000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "b453e19cd7ae490d71ecb2c7997741b28d99be70df64e0a367616610c0af7cda"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1qusb0m",
    "domain": "기업·주가",
    "domains": [
@@ -5739,6 +5912,34 @@
    "related": [],
    "item_ids": [
     "f83f0c26f50f6f8171fa41e9521a796fb71d5056847fdeb05d7f47ae17f4f1b7"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-7e933o",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "한준호, ‘학력 부풀리기' 사과 \"국민께 실망 안겨드려 죄송\" [시사정각]",
+   "representative": {
+    "id": "853a2c1b6b86f5afd61d0bff82f678794b2ce308f196eaa4847f10a5a2a94686",
+    "title": "한준호, ‘학력 부풀리기' 사과 \"국민께 실망 안겨드려 죄송\" [시사정각]",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIZ1M2bFA0clF6OWdQMTh6UGRoeURKZkZkcjRxSjZwdlQzZHpOM1Iyay04eVZtNlExTFFfWmp6NmMwUk10Y3JWODExS1ZxelpuZUhnMG1ZdWNsTEVqWnc?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1796614080000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "853a2c1b6b86f5afd61d0bff82f678794b2ce308f196eaa4847f10a5a2a94686"
    ],
    "method": "title_similarity"
   },
@@ -6801,6 +7002,34 @@
    "related": [],
    "item_ids": [
     "92f8276fcf6a8a4901b4f811972722ea314f055d212c2a19e9746dba54a0fb29"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-c1tzyb",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "김정은 손 들어준 시진핑...한·중 북핵셈법 '동상이몽'",
+   "representative": {
+    "id": "9a59476e8886ad22f7669d69f7731c4863f02b3f7a1ae2f44d2d06dae959103d",
+    "title": "김정은 손 들어준 시진핑...한·중 북핵셈법 '동상이몽'",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVQWNrU1UyR0hpdnMwYlpuOTJhVEFfUXVBMGtBc3FvQmUxeHhDRWNjWlRVSllDczFvWHkzLW9ldUROZ1doR2tGRFB1QjNRQ2FoeEJZcElfMmlkWm41aFE?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1796565840000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "9a59476e8886ad22f7669d69f7731c4863f02b3f7a1ae2f44d2d06dae959103d"
    ],
    "method": "title_similarity"
   },
@@ -11402,6 +11631,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-rz5yy4",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "삼성전자, 3분기 글로벌 낸드 매출·점유율 1위…SK하이닉스 2위",
+   "representative": {
+    "id": "d261b318c56a2343ea2efd8493345bc564baff5f55c755a1c5b3b5e3a88118f8",
+    "title": "삼성전자, 3분기 글로벌 낸드 매출·점유율 1위…SK하이닉스 2위",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nMHhEOHRDU3E1RVFUbG53V1pKUzM3VzlXV1ZYamR2Qnh2RzV2TVc4ZWxESEh1WUhiQ3F6bUhZaHNPX2JnYzg3Zk5JaVp0SUwzVlZ4SFMxaF9hUnhodk5jYVhWc3VyTDNoR0JTd3BTLWQ?oc=5",
+    "source": "연합인포맥스",
+    "domain": "기업·주가",
+    "published": 1796361000000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796665163992,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "d261b318c56a2343ea2efd8493345bc564baff5f55c755a1c5b3b5e3a88118f8"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-6pb2l9",
    "domain": "기업·주가",
    "domains": [
@@ -12000,9 +12257,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "9ad2584916e222bc6bd0bd22a1db4a0d869cf238259b864039a2a943c566aa04",
+     "title": "신세계, AI 사업 기반 넓힌다…'아마존' 베이조스가 세운 기업에 투자",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VVFpCWGdCcXR4Qy1NYk5rVm9wSndLN2xwblk5dmhOcHNCVG5CbVEtaVJpT1IxRkdzRnREc1g2UUk3VlBJM2NFdGJuWlVIR0pFRVhLYks2eGhDaFhHcWd1ddIBeEFVX3lxTE0wZ0VMOVZlSEtFNWlUNXJXQWVPYVhNQWR3a0lYM09SNmRYUzl5YUtRcWgxaXdUU2NOcDVmXzNXWDJqWTNOUFBrY3ZDVWFFUThCUWktYXFublRkS0NZcFNJNkpySjVsbmhLbDZ5XzBta0VIZGlHWmNfbw?oc=5",
+     "source": "뉴시스",
+     "domain": "기업·주가",
+     "published": 1796304293000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796665163992,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "f1b33a1b910fa57dc8eb596e6127b0815aba901c8145cbeb68db743ca5098ecc"
+    "f1b33a1b910fa57dc8eb596e6127b0815aba901c8145cbeb68db743ca5098ecc",
+    "9ad2584916e222bc6bd0bd22a1db4a0d869cf238259b864039a2a943c566aa04"
    ],
    "method": "title_similarity"
   },
@@ -14450,34 +14724,6 @@
     "699c45497fa4e4369692c1f4987f55a50bfe6ab372800eea8dbc5690e1f57123"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-yzvsyc",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "테슬라 목표주가 400→520달러…나스닥 상승세 [월가 업&다운]",
-   "representative": {
-    "id": "39c2f36004e5197fc6def1a573b9091c189bf49a7e0a649d437db82c408cbb6e",
-    "title": "테슬라 목표주가 400→520달러…나스닥 상승세 [월가 업&다운]",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aWXhZc1c0RmhYUXZScVJ0bmtsZkFqajBqN1RoUFJ6V3RPOXpfVGVJb2gtVVJNeko0N1ZCWEtTaVVMd3hXVGJCLUFYNnhFSHN3LTB5N3kzeFZMUQ?oc=5",
-    "source": "한국경제",
-    "domain": "기업·주가",
-    "published": 1796047515000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "39c2f36004e5197fc6def1a573b9091c189bf49a7e0a649d437db82c408cbb6e"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [
@@ -14628,23 +14874,23 @@
   {
    "symbol": "TSLA",
    "driver_tag": "",
-   "summary": "테슬라·스페이스X, 합병 협상 종료…\"기업가치 평가 합의 안돼\"",
+   "summary": "머스크 제국 합병 무산…테슬라 주가 10%대 급락",
    "sources": [
     {
-     "id": "c238894fbc7269dff27efde2f0c3f4c9cb80976051466d6fe4b22bf168d7483d",
-     "title": "테슬라·스페이스X, 합병 협상 종료…\"기업가치 평가 합의 안돼\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MYklGQndyVHQzLWVYbm8wMDgyV0t4M25RWnRvRklWRUluNlpmSXBaZzFkQUxHcGJ3bllKcHd2NTB6eG4wSTU3M0RJU3FsLVZKV3cyaS1PSi1hT2_SAWBBVV95cUxONWRiX0JLTU1qcFBidURqWHp3Z2hOY1VfSy1rUWduWEtXMHAxZ0M4eWdJc2JEN1RMV0FnR3R2NWJJUU5nZEhlbk5xM3BQSGNvYTJTY3ZyajhYcXNKamE5cnM?oc=5",
-     "source": "연합뉴스",
+     "id": "fdf69d621fe2ec4852f327766406e01726763007ded770f44cb1b6de0b0c4483",
+     "title": "머스크 제국 합병 무산…테슬라 주가 10%대 급락",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NSkVzQVpzNS1xYkhBYjRLUVQxd2tPdDhQbjB6VmtDQldyZGNuSTZxVlAxNGxtZGFxUEZta01WekdVeHJLUjFkWGtwR2E5clRrc09iWjk0d3J1QW5Y?oc=5",
+     "source": "뉴스핌",
      "domain": "기업·주가",
-     "published": 1796646324000
+     "published": 1796663940000
     },
     {
-     "id": "2ff63f9f55262d21768012ee13a055a7a525abc287dd1ae7e269d247add1399b",
-     "title": "테슬라-스페이스X ‘세기의 합병’ 무산…테슬라 주가 8% 급락",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfRC1zV0Z0UnA1cmdUblRMYjJvNjkzS0dMaWRpT2c4QklvZy1UNW8wSENjTGNZTWpzOEpITmxhYUdPd1Z4UzgzSlVWSnQxNVVsVVh6a2Z2aWRYYnhuUmRsdFBwbHNqWWM2M0Q2b2RTMHdveTjSAWZBVV95cUxPTVFVMWl0akgtWmFhcm8tRHpZWmFaNnBESFNxQkp3ek11RGZ1X2lJem5kVGQyWVd5NTJSSWE4Q2FYcHVfVzJ2VnZEc1B6cWpMcHFxRlVacGVVSDJHRzdlcnNrQW5OV0E?oc=5",
-     "source": "동아일보",
+     "id": "90cc06f368b12242b7af7d5e935671ea66f78c6666b445008ec15b17a045b7e1",
+     "title": "머스크의 ‘빅딜’ 무산…테슬라 주가 11% 급락 [월가 업&다운]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPUktLTmtHaUJQMU5EbUhkMXRjS2tNWmpQX2g5TkpyVURvamRjT19xMzhGeGdwc2lRdm0zOHg2NTJ3akN1Zk5qcEEtRHBGbW1lRlFITkFOQThkUQ?oc=5",
+     "source": "한국경제",
      "domain": "기업·주가",
-     "published": 1796646180000
+     "published": 1796659188000
     }
    ],
    "analysis_kind": "rule",
