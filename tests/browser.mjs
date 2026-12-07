@@ -190,8 +190,19 @@ try {
       : { nbHits: u.includes("Claude") ? 250 : 20 };
     return r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify(body) });
   });
+  await p.route(/datasets-server\.huggingface\.co/, (r) => {
+    const u = r.request().url();
+    const rows = u.includes("config=text&")
+      ? [["Test Model Alpha (High)", "anthropic", 1561], ["Test Model Alpha", "anthropic", 1550], ["Test Open Beta", "deepseek", 1500, "MIT"]]
+      : [["Test Board Top", "google", 1400]];
+    const body = { rows: rows.map(([n, o, s, l], i) => ({ row: { model_name: n, organization: o, license: l || "Proprietary", rating: s, rank: i + 1, category: "overall", leaderboard_publish_date: "2026-12-01" } })) };
+    return r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify(body) });
+  });
   for (const [w, h] of [[1280, 900], [390, 820]]) {
     await p.setViewportSize({ width: w, height: h });
+    await visit(p, "aide");
+    await p.evaluate(() => localStorage.clear());
+    await p.reload();
     await visit(p, "aide");
     await p.mouse.wheel(0, 2000);
     const fab = p.locator("#trend-fab");
@@ -218,6 +229,10 @@ try {
     await p.locator("#trend [data-collect]").click();
     await p.waitForFunction(() => /수집 완료/.test(document.querySelector("#trend .trend-status")?.textContent || ""));
     assert.ok((await p.locator("#trend .trend-news li").count()) >= 1, "최근 화제 글");
+    assert.match(await p.locator("#trend .trend-status").innerText(), /순위·커뮤니티 반응 수집 완료/);
+    await p.locator('#trend [data-tv="all"]').click();
+    assert.match(await p.locator("#trend .trend-table tbody tr").first().innerText(), /Test Model Alpha/, "자료수집으로 순위 자동 갱신");
+    assert.match(await p.locator("#trend .trend-picks").innerText(), /Test Model Alpha/, "추천도 갱신");
     assert.match(await p.locator("#trend .trend-score").innerText(), /화제성/);
     assert.ok(await p.evaluate(() => { const d = document.querySelector("#trend"); return d.scrollWidth <= d.clientWidth + 1; }), `트렌드 가로 넘침 @${w}`);
     if (shots) await p.screenshot({ path: `${shots}/trend-${w}.png` });

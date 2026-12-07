@@ -3,8 +3,14 @@
   "topic": "ai",
   "title": "AI",
   "checked_at": "2026-12-07T17:40:00Z",
-  "note": "순위·추천은 아래 출처를 사람이 확인해 정리했습니다(확인일 기준). 커뮤니티 화제성과 최근 화제 글은 '자료수집'을 누르거나 수집 봇이 돌 때마다 Hacker News에서 새로 가져옵니다.",
+  "note": "'자료수집'을 누르면(그리고 수집 봇이 6시간마다) LMArena 공개 리더보드에서 전체·대화·코딩·검색·에이전트·공개 모델·이미지·영상 순위와 그 1위 추천을 새로 받고, Hacker News에서 화제성과 화제 글을 가져옵니다. UI 도구·브랜딩·건축·3D·음성·음악은 공개 자료가 없어 사람이 확인한 값(확인일 기준)입니다.",
   "sources": [
+    {
+      "id": "A1",
+      "title": "LMArena 공개 리더보드 자료 (Hugging Face, 자동 갱신)",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+      "date": "auto"
+    },
     {
       "id": "S1",
       "title": "Collective Brain 일일 AI 순위 (지능 지수)",
@@ -848,7 +854,7 @@
     }
   ],
   "consumer": {
-    "method": "각 신호를 1~5점으로 바꾼 뒤(기준값 lo=1점, hi=5점, 사이는 직선) 무게를 곱해 평균했습니다. 만족도 설문과 블라인드 투표는 무게 1, 커뮤니티 화제성은 무게 0.5입니다. 화제성은 많이 이야기된다는 뜻이지 좋다는 뜻은 아니라서 낮게 반영합니다.",
+    "method": "각 신호를 1~5점으로 바꾼 뒤(기준값 lo=1점, hi=5점, 사이는 직선) 무게를 곱해 평균했습니다. 만족도 설문과 블라인드 투표(여러 곳)는 무게 1, 커뮤니티 화제성은 무게 0.5입니다. 화제성은 많이 이야기된다는 뜻이지 좋다는 뜻은 아니라서 낮게 반영합니다.",
     "signals": {
       "survey": {
         "name": "만족도 설문",
@@ -860,9 +866,9 @@
       },
       "arena": {
         "name": "블라인드 투표",
-        "source": "S2",
+        "source": "A1",
         "lo": 1400,
-        "hi": 1540,
+        "hi": 1545,
         "weight": 1,
         "unit": "점"
       },
@@ -915,6 +921,22 @@
         "log": true,
         "weight": 0.5,
         "unit": "글/30일"
+      },
+      "arena_img": {
+        "name": "LMArena 이미지 투표",
+        "source": "A1",
+        "lo": 1200,
+        "hi": 1440,
+        "weight": 1,
+        "unit": "점"
+      },
+      "arena_vid": {
+        "name": "LMArena 영상 투표",
+        "source": "A1",
+        "lo": 1350,
+        "hi": 1550,
+        "weight": 1,
+        "unit": "점"
       }
     },
     "fields": [
@@ -928,6 +950,10 @@
             "signals": {
               "survey": 59.3,
               "arena": 1509
+            },
+            "org": "anthropic",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -936,6 +962,10 @@
             "signals": {
               "survey": 51.3,
               "arena": 1528
+            },
+            "org": "google",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -943,6 +973,10 @@
             "q": "ChatGPT",
             "signals": {
               "survey": 53.5
+            },
+            "org": "openai",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -950,6 +984,10 @@
             "q": "Meta Muse",
             "signals": {
               "arena": 1507
+            },
+            "org": "meta",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -957,6 +995,10 @@
             "q": "Perplexity",
             "signals": {
               "survey": 49
+            },
+            "org": "perplexity",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -964,6 +1006,10 @@
             "q": "Kimi",
             "signals": {
               "arena": 1488
+            },
+            "org": "moonshot",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -971,6 +1017,10 @@
             "q": "DeepSeek",
             "signals": {
               "survey": 47
+            },
+            "org": "deepseek",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -978,6 +1028,10 @@
             "q": "Microsoft Copilot",
             "signals": {
               "survey": 40.6
+            },
+            "org": "microsoft",
+            "auto": {
+              "arena": "text"
             }
           },
           {
@@ -985,6 +1039,10 @@
             "q": "Grok",
             "signals": {
               "survey": 39
+            },
+            "org": "xai",
+            "auto": {
+              "arena": "text"
             }
           }
         ]
@@ -1049,6 +1107,10 @@
             "q": "GPT Image",
             "signals": {
               "image": 1588
+            },
+            "org": "openai",
+            "auto": {
+              "arena_img": "text_to_image"
             }
           },
           {
@@ -1056,6 +1118,10 @@
             "q": "MAI Image",
             "signals": {
               "image": 1555
+            },
+            "org": "microsoft",
+            "auto": {
+              "arena_img": "text_to_image"
             }
           },
           {
@@ -1063,6 +1129,10 @@
             "q": "Seedream",
             "signals": {
               "image": 1542
+            },
+            "org": "bytedance",
+            "auto": {
+              "arena_img": "text_to_image"
             }
           },
           {
@@ -1070,6 +1140,10 @@
             "q": "Nano Banana",
             "signals": {
               "image": 1542
+            },
+            "org": "google",
+            "auto": {
+              "arena_img": "text_to_image"
             }
           },
           {
@@ -1077,6 +1151,10 @@
             "q": "Midjourney",
             "signals": {
               "image": 1533
+            },
+            "org": "midjourney",
+            "auto": {
+              "arena_img": "text_to_image"
             }
           },
           {
@@ -1084,6 +1162,10 @@
             "q": "Grok Imagine",
             "signals": {
               "image": 1523
+            },
+            "org": "xai",
+            "auto": {
+              "arena_img": "text_to_image"
             }
           }
         ]
@@ -1097,6 +1179,10 @@
             "q": "Utopai",
             "signals": {
               "video": 1172
+            },
+            "org": "utopai",
+            "auto": {
+              "arena_vid": "text_to_video"
             }
           },
           {
@@ -1104,6 +1190,10 @@
             "q": "Wan 3.0",
             "signals": {
               "video": 1172
+            },
+            "org": "alibaba",
+            "auto": {
+              "arena_vid": "text_to_video"
             }
           },
           {
@@ -1111,6 +1201,10 @@
             "q": "Hailuo",
             "signals": {
               "video": 1163
+            },
+            "org": "minimax",
+            "auto": {
+              "arena_vid": "text_to_video"
             }
           },
           {
@@ -1118,6 +1212,10 @@
             "q": "Seedance",
             "signals": {
               "video": 1151
+            },
+            "org": "bytedance",
+            "auto": {
+              "arena_vid": "text_to_video"
             }
           },
           {
@@ -1125,6 +1223,10 @@
             "q": "Gemini Omni",
             "signals": {
               "video": 1150
+            },
+            "org": "google",
+            "auto": {
+              "arena_vid": "text_to_video"
             }
           },
           {
@@ -1132,7 +1234,29 @@
             "q": "HeyGen",
             "signals": {
               "video": 1147
+            },
+            "org": "heygen",
+            "auto": {
+              "arena_vid": "text_to_video"
             }
+          },
+          {
+            "brand": "FLUX Video",
+            "q": "FLUX Video",
+            "org": "bfl",
+            "auto": {
+              "arena_vid": "text_to_video"
+            },
+            "signals": {}
+          },
+          {
+            "brand": "Grok Imagine Video",
+            "q": "Grok Imagine",
+            "org": "xai",
+            "auto": {
+              "arena_vid": "text_to_video"
+            },
+            "signals": {}
           }
         ]
       },
@@ -1187,7 +1311,8 @@
     {
       "field": "대화·글쓰기",
       "model": "g4carbon",
-      "why": "사람들이 이름을 모르고 고른 대화 투표에서 1위(1528점)입니다."
+      "why": "사람들이 이름을 모르고 고른 대화 투표에서 1위(1528점)입니다.",
+      "auto": "chat"
     },
     {
       "field": "긴 글·보고서",
@@ -1197,17 +1322,20 @@
     {
       "field": "코딩·개발",
       "model": "fable52",
-      "why": "코딩 시험(92.3%)과 웹 화면 만들기 투표 모두 1위입니다."
+      "why": "코딩 시험(92.3%)과 웹 화면 만들기 투표 모두 1위입니다.",
+      "auto": "code"
     },
     {
       "field": "검색·리서치",
       "model": "gpt56sol",
-      "why": "검색 답변 투표 1위(1256점)입니다. 출처를 바로 보고 싶다면 Perplexity."
+      "why": "검색 답변 투표 1위(1256점)입니다. 출처를 바로 보고 싶다면 Perplexity.",
+      "auto": "search"
     },
     {
       "field": "에이전트·업무 자동화",
       "model": "fable52",
-      "why": "에이전트 판에서 2위와 점수 차가 큽니다(27.4 대 19.1)."
+      "why": "에이전트 판에서 2위와 점수 차가 큽니다(27.4 대 19.1).",
+      "auto": "agent"
     },
     {
       "field": "UI·UX 디자인",
@@ -1217,7 +1345,8 @@
     {
       "field": "그래픽·일러스트",
       "model": "gptimg25",
-      "why": "이미지 투표 1위(1588점)로 2위와 33점 차입니다."
+      "why": "이미지 투표 1위(1588점)로 2위와 33점 차입니다.",
+      "auto": "graphic"
     },
     {
       "field": "브랜딩·타이포",
@@ -1237,7 +1366,8 @@
     {
       "field": "영상 제작",
       "model": "wan30",
-      "why": "영상 투표 공동 1위(1172점)입니다."
+      "why": "영상 투표 공동 1위(1172점)입니다.",
+      "auto": "video"
     },
     {
       "field": "음성·더빙",
@@ -1252,7 +1382,8 @@
     {
       "field": "직접 설치(공개 모델)",
       "model": "kimik31",
-      "why": "공개 모델 품질 97점, 종합 지능 지수도 공개 모델 공동 1위입니다."
+      "why": "공개 모델 품질 97점, 종합 지능 지수도 공개 모델 공동 1위입니다.",
+      "auto": "open"
     }
   ],
   "combos": [
@@ -1261,15 +1392,15 @@
       "steps": [
         [
           "대본",
-          "fable52"
+          "@chat"
         ],
         [
           "썸네일",
-          "gptimg25"
+          "@graphic"
         ],
         [
           "영상",
-          "wan30"
+          "@video"
         ],
         [
           "내레이션",
@@ -1290,7 +1421,7 @@
         ],
         [
           "코드·배포",
-          "fable52"
+          "@code"
         ],
         [
           "로고·아이콘",
@@ -1328,11 +1459,11 @@
         ],
         [
           "광고 영상",
-          "seedance25"
+          "@video"
         ],
         [
           "시장 조사",
-          "gpt56sol"
+          "@search"
         ]
       ]
     },
@@ -1341,7 +1472,7 @@
       "steps": [
         [
           "대화·코딩",
-          "kimik31"
+          "@open"
         ],
         [
           "시안",
@@ -1349,7 +1480,7 @@
         ],
         [
           "영상",
-          "wan30"
+          "@video"
         ]
       ]
     }
@@ -1410,5 +1541,215 @@
         "at": "2026-12-04T20:35:27Z"
       }
     ]
+  },
+  "orgs": {
+    "google": {
+      "company": "Google",
+      "country": "미국"
+    },
+    "anthropic": {
+      "company": "Anthropic",
+      "country": "미국"
+    },
+    "openai": {
+      "company": "OpenAI",
+      "country": "미국"
+    },
+    "meta": {
+      "company": "Meta",
+      "country": "미국"
+    },
+    "xai": {
+      "company": "xAI",
+      "country": "미국"
+    },
+    "microsoft": {
+      "company": "Microsoft",
+      "country": "미국"
+    },
+    "amazon": {
+      "company": "Amazon",
+      "country": "미국"
+    },
+    "nvidia": {
+      "company": "NVIDIA",
+      "country": "미국"
+    },
+    "midjourney": {
+      "company": "Midjourney",
+      "country": "미국"
+    },
+    "runway": {
+      "company": "Runway",
+      "country": "미국"
+    },
+    "luma": {
+      "company": "Luma AI",
+      "country": "미국"
+    },
+    "pika": {
+      "company": "Pika",
+      "country": "미국"
+    },
+    "heygen": {
+      "company": "HeyGen",
+      "country": "미국"
+    },
+    "utopai": {
+      "company": "Utopai Studios",
+      "country": "미국"
+    },
+    "perplexity": {
+      "company": "Perplexity AI",
+      "country": "미국"
+    },
+    "adobe": {
+      "company": "Adobe",
+      "country": "미국"
+    },
+    "meshy": {
+      "company": "Meshy",
+      "country": "미국"
+    },
+    "krea": {
+      "company": "Krea",
+      "country": "미국"
+    },
+    "alibaba": {
+      "company": "Alibaba",
+      "country": "중국"
+    },
+    "qwen": {
+      "company": "Alibaba",
+      "country": "중국"
+    },
+    "bytedance": {
+      "company": "ByteDance",
+      "country": "중국"
+    },
+    "moonshot": {
+      "company": "Moonshot AI",
+      "country": "중국"
+    },
+    "deepseek": {
+      "company": "DeepSeek",
+      "country": "중국"
+    },
+    "zhipu": {
+      "company": "Z.ai (Zhipu)",
+      "country": "중국"
+    },
+    "zai": {
+      "company": "Z.ai (Zhipu)",
+      "country": "중국"
+    },
+    "minimax": {
+      "company": "MiniMax",
+      "country": "중국"
+    },
+    "tencent": {
+      "company": "Tencent",
+      "country": "중국"
+    },
+    "kuaishou": {
+      "company": "Kuaishou",
+      "country": "중국"
+    },
+    "kling": {
+      "company": "Kuaishou",
+      "country": "중국"
+    },
+    "stepfun": {
+      "company": "StepFun",
+      "country": "중국"
+    },
+    "baidu": {
+      "company": "Baidu",
+      "country": "중국"
+    },
+    "xiaomi": {
+      "company": "Xiaomi",
+      "country": "중국"
+    },
+    "meituan": {
+      "company": "Meituan",
+      "country": "중국"
+    },
+    "sandai": {
+      "company": "Sand.ai",
+      "country": "중국"
+    },
+    "shengshu": {
+      "company": "Shengshu (Vidu)",
+      "country": "중국"
+    },
+    "vidu": {
+      "company": "Shengshu (Vidu)",
+      "country": "중국"
+    },
+    "vast": {
+      "company": "VAST (Tripo)",
+      "country": "중국"
+    },
+    "tripo": {
+      "company": "VAST (Tripo)",
+      "country": "중국"
+    },
+    "deemos": {
+      "company": "Deemos (Rodin)",
+      "country": "중국"
+    },
+    "mistral": {
+      "company": "Mistral AI",
+      "country": "프랑스"
+    },
+    "bfl": {
+      "company": "Black Forest Labs",
+      "country": "독일"
+    },
+    "blackforest": {
+      "company": "Black Forest Labs",
+      "country": "독일"
+    },
+    "cohere": {
+      "company": "Cohere",
+      "country": "캐나다"
+    },
+    "ideogram": {
+      "company": "Ideogram",
+      "country": "캐나다"
+    },
+    "ai21": {
+      "company": "AI21 Labs",
+      "country": "이스라엘"
+    },
+    "lg": {
+      "company": "LG AI연구원",
+      "country": "한국"
+    },
+    "naver": {
+      "company": "NAVER",
+      "country": "한국"
+    },
+    "upstage": {
+      "company": "Upstage",
+      "country": "한국"
+    },
+    "kakao": {
+      "company": "Kakao",
+      "country": "한국"
+    },
+    "sarvam": {
+      "company": "Sarvam AI",
+      "country": "인도"
+    },
+    "reka": {
+      "company": "Reka AI",
+      "country": "미국"
+    },
+    "ibm": {
+      "company": "IBM",
+      "country": "미국"
+    }
   }
 }

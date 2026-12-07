@@ -1,12 +1,13 @@
 // 트렌드 창 — 어느 화면에서나 오른쪽 아래 고정 버튼으로 연다. 지금은 주제 하나(AI).
 // 자료: data/ai-trends.json (순위·추천은 사람이 확인, live는 수집 봇이 6시간마다 갱신)
 // '자료수집'을 누르면 파일을 새로 읽고 Hacker News에서 화제성·최근 글을 바로 가져온다.
-import { normalizeTrends, scoreField, collectLive } from "./ai-trends-core.mjs";
+import { normalizeTrends, scoreField, collectLive, collectArena, applyArena } from "./ai-trends-core.mjs";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const safe = (u) => (/^https:\/\//.test(String(u || "")) ? String(u) : "");
 const LS = "ib-ai-trends-live";
+const LS_RANK = "ib-ai-trends-arena";
 const st = { t: null, mode: "all", field: null, cfield: null, busy: false, msg: "" };
 
 const kst = (v, withTime = true) => {
@@ -24,10 +25,18 @@ const srcLink = (id) => {
   const s = src(id);
   if (!s) return "";
   const u = safe(s.url);
-  const label = `${s.title}${s.date && s.date !== "live" ? ` · ${s.date}` : ""}`;
+  const label = `${s.title}${s.date && !["live", "auto"].includes(s.date) ? ` · ${s.date}` : ""}`;
   return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>` : esc(label);
 };
-const model = (id) => st.t.models[id] || { name: id, company: "", country: "" };
+/** 모델: id, 자동 갱신으로 들어온 객체, 또는 "@분야"(그 분야 추천) */
+function model(ref) {
+  if (ref && typeof ref === "object") return ref;
+  if (typeof ref === "string" && ref.startsWith("@")) {
+    const p = st.t.picks.find((x) => x.auto === ref.slice(1));
+    return p ? model(p.model) : { name: ref.slice(1), company: "", country: "" };
+  }
+  return st.t.models[ref] || { name: ref, company: "", country: "" };
+}
 
 async function getJSON(url, opt) {
   const r = await fetch(url, opt);
@@ -44,8 +53,19 @@ function storedLive() {
 }
 const newer = (a, b) => (!a ? b : !b ? a : new Date(a.collected_at) >= new Date(b.collected_at) ? a : b);
 
-async function loadFile(fresh = false) {
+function storedArena() {
+  try {
+    const v = JSON.parse(localStorage.getItem(LS_RANK) || "null");
+    return v && v.at && v.boards ? v : null;
+  } catch {
+    return null;
+  }
+}
+async function loadFile(fresh = false, boards = null) {
   const raw = await getJSON(`data/ai-trends.json${fresh ? `?t=${Date.now()}` : ""}`, { cache: fresh ? "no-store" : "no-cache" });
+  // 브라우저에서 직접 받아 둔 리더보드가 파일보다 새것이면 그것을 반영
+  const saved = boards ? { at: Date.now(), boards } : storedArena();
+  if (saved && (!raw.rankings_updated_at || new Date(saved.at) > new Date(raw.rankings_updated_at))) applyArena(raw, saved.boards, saved.at);
   const t = normalizeTrends(raw);
   t.live = newer(t.live, storedLive());
   st.t = t;
@@ -57,19 +77,21 @@ async function loadFile(fresh = false) {
 function rankTable(rows, unit, showValue = true) {
   return `<div class="table-wrap"><table class="trend-table stack-sm"><thead><tr><th scope="col" class="r">순위</th><th scope="col">모델·도구</th><th scope="col">기업</th><th scope="col">국가</th>${showValue ? `<th scope="col" class="r">기준값</th>` : ""}</tr></thead><tbody>${rows
     .map((r, i) => {
-      const m = model(r.model);
-      const tag = m.open ? `<span class="pill">공개</span>` : m.kind ? `<span class="pill">${esc(m.kind)}</span>` : "";
+      const m = r.model ? model(r.model) : r;
+      const tag = m.open || r.open ? `<span class="pill">공개</span>` : m.kind ? `<span class="pill">${esc(m.kind)}</span>` : "";
       return `<tr><td class="r num rank">${i + 1}</td><td><b>${esc(m.name)}</b> ${tag}${r.note ? `<span class="trend-note">${esc(r.note)}</span>` : ""}</td><td>${esc(m.company)}</td><td>${esc(m.country)}</td>${showValue ? `<td class="r num">${fmt(r.value, unit)}</td>` : ""}</tr>`;
     })
     .join("")}</tbody></table></div>`;
 }
 
+const autoNote = (f) =>
+  f?.auto ? ` · <span class="auto">자동 갱신 ${esc(kst(f.auto.updated_at))}${f.auto.published ? `, 리더보드 ${esc(f.auto.published)} 발표분` : ""}</span>` : ` · <span>사람이 확인한 값</span>`;
 function secTop() {
   const t = st.t;
   const seg = `<div class="seg" role="group" aria-label="보기"><button type="button" data-tv="all" aria-pressed="${st.mode === "all"}">전체 TOP 10</button><button type="button" data-tv="field" aria-pressed="${st.mode === "field"}">분야별 TOP 5</button></div>`;
   let body = "";
   if (st.mode === "all" && t.overall) {
-    body = rankTable(t.overall.rows.slice(0, 10), t.overall.unit) + `<p class="src">기준: ${esc(t.overall.basis)} · ${srcLink(t.overall.source)}</p>`;
+    body = rankTable(t.overall.rows.slice(0, 10), t.overall.unit) + `<p class="src">기준: ${esc(t.overall.basis)} · ${srcLink(t.overall.source)}${autoNote(t.overall)}</p>`;
   } else {
     const f = t.fields.find((x) => x.id === st.field) || t.fields[0];
     const groups = t.groups.length ? t.groups : [{ id: "", name: "" }];
@@ -83,7 +105,7 @@ function secTop() {
       })
       .join("");
     const hasValue = f.rows.some((r) => typeof r.value === "number");
-    body = `<div class="trend-groups">${chips}</div><h4 class="trend-sub">${esc(f.name)} <span class="muted">최대 5개</span></h4>${rankTable(f.rows.slice(0, 5), f.unit, hasValue)}<p class="src">기준: ${esc(f.basis)} · ${srcLink(f.source)}</p>`;
+    body = `<div class="trend-groups">${chips}</div><h4 class="trend-sub">${esc(f.name)} <span class="muted">최대 5개</span></h4>${rankTable(f.rows.slice(0, 5), f.unit, hasValue)}<p class="src">기준: ${esc(f.basis)} · ${srcLink(f.source)}${autoNote(f)}</p>`;
   }
   return `<section class="trend-sec" aria-labelledby="tr-1"><div class="section-head"><h3 id="tr-1"><span class="num">1</span> 주요 AI 모델 순위</h3>${seg}</div>${body}</section>`;
 }
@@ -144,7 +166,7 @@ function render() {
   const live = t.live;
   const status = st.busy
     ? "새 자료를 모으는 중입니다."
-    : st.msg || `순위 확인 ${kst(t.checked_at, false) || "날짜 미상"}${live ? ` · 커뮤니티 수집 ${kst(live.collected_at)}` : ""}`;
+    : st.msg || `순위 ${t.rankings_updated_at ? `자동 갱신 ${kst(t.rankings_updated_at)}` : `확인 ${kst(t.checked_at, false) || "날짜 미상"}`}${live ? ` · 커뮤니티 수집 ${kst(live.collected_at)}` : ""}`;
   $("#trend-in").innerHTML = `
     <div class="trend-top">
       <div><p class="wordmark">트렌드</p><h2 id="trend-title">AI 지금 지도</h2></div>
@@ -192,24 +214,32 @@ async function collect() {
   st.busy = true;
   st.msg = "";
   render();
+  const fetchJSON = (u) => getJSON(u, { cache: "no-store" });
+  const boards = await collectArena(fetchJSON).catch(() => null);
   let fileOK = true;
   try {
-    await loadFile(true);
+    await loadFile(true, boards);
   } catch {
     fileOK = false;
   }
-  let live = null;
-  if (st.t) live = await collectLive(st.t, (u) => getJSON(u, { cache: "no-store" })).catch(() => null);
+  if (boards)
+    try {
+      localStorage.setItem(LS_RANK, JSON.stringify({ at: Date.now(), boards }));
+    } catch {}
+  const live = st.t ? await collectLive(st.t, fetchJSON).catch(() => null) : null;
   st.busy = false;
   if (live) {
     st.t.live = live;
     try {
       localStorage.setItem(LS, JSON.stringify(live));
     } catch {}
-    st.msg = `${kst(live.collected_at)} 수집 완료 · 순위 확인 ${kst(st.t.checked_at, false)}`;
-  } else {
-    st.msg = fileOK ? "커뮤니티 자료를 가져오지 못해 저장된 자료를 보여 줍니다. 잠시 뒤 다시 눌러 주세요." : "새 자료를 가져오지 못했습니다. 잠시 뒤 다시 눌러 주세요.";
   }
+  const done = [boards && "순위", live && "커뮤니티 반응"].filter(Boolean);
+  st.msg = done.length
+    ? `${kst(Date.now())} ${done.join("·")} 수집 완료${boards ? "" : " (순위는 저장된 값)"}`
+    : fileOK
+      ? "새 자료를 가져오지 못해 저장된 자료를 보여 줍니다. 잠시 뒤 다시 눌러 주세요."
+      : "새 자료를 가져오지 못했습니다. 잠시 뒤 다시 눌러 주세요.";
   if (st.t) render();
   $("[data-collect]")?.focus({ preventScroll: true });
 }
