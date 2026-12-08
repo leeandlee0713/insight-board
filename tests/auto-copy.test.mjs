@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { numbersOK, applyToday, applyTopics, ruleHeadline, recentArticles, relatedCount, dateLine } from "../scripts/auto-copy.mjs";
+import { parseLoose, numbersOK, applyToday, applyTopics, ruleHeadline, recentArticles, relatedCount, dateLine } from "../scripts/auto-copy.mjs";
 
 const now = Date.UTC(2026, 11, 8, 3);
 const arts = [
@@ -65,4 +65,10 @@ test("화두 검토: 근거 2건·낱말이 기사를 찾을 때만 교체, 남�
   assert.equal(badNum.topics[0].id, "old-topic");
   const dup = applyTopics(ed, { replace: [{ remove: "old-topic", add: { ...add, id: "keep" } }] }, arts);
   assert.equal(dup.topics[0].id, "old-topic", "id 중복 금지");
+});
+
+test("느슨한 JSON 읽기", () => {
+  assert.deepEqual(parseLoose('```json\n{"a":1}\n```'), { a: 1 });
+  assert.deepEqual(parseLoose('결과입니다 {"a":2} 끝'), { a: 2 });
+  assert.throws(() => parseLoose("없음"));
 });

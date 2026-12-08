@@ -196,14 +196,32 @@ async function callGemini(model, system, payload, key) {
   if (!r.ok) throw Error(`${model} HTTP ${r.status}`);
   const j = await r.json();
   const text = (j.candidates?.[0]?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || "").join("");
-  return JSON.parse(text);
+  return parseLoose(text);
 }
+/** 모델이 JSON 앞뒤에 글을 붙이거나 코드 울타리를 칠 때도 읽는다 */
+export function parseLoose(text) {
+  const t = String(text).trim().replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "");
+  try {
+    return JSON.parse(t);
+  } catch (e) {
+    const a = t.indexOf("{"), b = t.lastIndexOf("}");
+    if (a >= 0 && b > a) return JSON.parse(t.slice(a, b + 1));
+    throw e;
+  }
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** 모델 순서대로, 붐빔(429·503)·깨진 JSON은 한 번 더 기다렸다 다시 묻는다 */
 async function ask(system, payload, key) {
   for (const model of (process.env.GEMINI_COPY_MODELS || "gemini-4-hydrogen,gemini-3.5-flash,gemini-3.5-flash-lite").split(",")) {
-    try {
-      return { model: model.trim(), data: await callGemini(model.trim(), system, payload, key) };
-    } catch (e) {
-      console.log("자동 원고: 모델 실패", String(e.message).slice(0, 120));
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        return { model: model.trim(), data: await callGemini(model.trim(), system, payload, key) };
+      } catch (e) {
+        const msg = String(e.message);
+        console.log("자동 원고: 모델 실패", model.trim(), msg.slice(0, 100));
+        if (!/429|503|JSON|Unexpected|Expected/.test(msg)) break;
+        await sleep(20000 * (attempt + 1));
+      }
     }
   }
   return null;
