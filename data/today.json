@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T13:30:47.647Z",
+ "generated_at": "2026-12-08T19:16:50.943Z",
  "model": "gemini-3.5-flash",
- "headline": "국내 증시는 상승하고 미국 증시는 약세를 보였다.",
- "summary": "코스피는 5,328.41로 상승 마감하고 나스닥은 23,826.04로 내렸다. 테슬라와 스페이스X의 합병이 무산되며 테슬라 주가가 급락했다.",
+ "headline": "코스피가 5,328.41로 오르며 상승세를 보였다.",
+ "summary": "코스피 지수는 5,328.41로 상승 마감했다. 테슬라와 스페이스X의 합병 소식은 무산되었다.",
  "sources": [
   {
    "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
@@ -21,15 +21,9 @@
  "questions": {
   "정치": [
    {
-    "q": "내년 국고채 발행액과 예산 배정 계획은 어떻게 될까?",
-    "hint": "정부가 내년 국고채 219.8조 원을 발행하고 세출예산 75%를 상반기에 배정한다.",
+    "q": "내년 세출예산(국가가 쓸 돈) 조기 집행 소식 들었어?",
+    "hint": "정부는 내년 세출예산 849.6조원 중 75%를 상반기에 배정한다.",
     "sources": [
-     {
-      "title": "정부 \"내년 국고채 219.8조 발행\"…상반기 55~60% 공급",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtdlpFX0FYbnZVclg5UzBUS2ppR1JxVU1PcDFFUzQtWGlMejZmS2NQd3FCcGZBNUxVMXBqZFpfN0kyMndtb0hiRE54UEFQTU5rZVh4OFNHOGdNQQ?oc=5",
-      "source": "한국경제",
-      "published": 1796727891000
-     },
      {
       "title": "내년 세출예산 849.6조원…상반기에 75% 배정",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lclpsVFNpdkFBVk1FcTRzZ2NqRGtqalpiU2t5QmtRQUJ2UFZRMTQ5YjJ3RDZOeVBra0s0M04zR0p2YzZTa2Znb3N0WS1vVURiNE9qMDZ5SU85eHU3dHRTR2ZONEhFTWFUX2dmbkx6RHk?oc=5",
@@ -39,22 +33,22 @@
     ]
    },
    {
-    "q": "정부와 지자체는 인공지능 관련 법안 지원에 동의했을까?",
-    "hint": "현대차 정의선 회장이 법안 통과에 힘써준 정부와 국회에 감사를 표했다.",
+    "q": "미국의 무역적자(수출보다 수입이 많은 상태) 소식 알아?",
+    "hint": "관세 부과에도 미국의 무역적자가 15% 급증했다고 한다.",
     "sources": [
      {
-      "title": "국회의장 만난 정의선 회장 \"법안 통과 물꼬 터…정부·국회 감사\"",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ya01yR2NHdjV4YWpwTkVyUTRqUjFmSU0xTVFJZEdDSFNUUm4zUks1RDdmYnFCVFE1ZG83aGNzck1KRlhhYUJLTlVlS2NqOGt5dE9sODlVcElvdw?oc=5",
-      "source": "한국경제",
-      "published": 1796709380000
+      "title": "트럼프 관세도 못 막았다…美 무역적자 15% 급증",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWUjAta3pHQzI3MVNkT0NzR2U2anNIdUJNMEdydlNzeTJPeVR4NE4xOFp5R292cFVhQXBmelhIc0pURG5wczZ3WHZqbFNyY1hybjBDVjFKX1lvdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": 1796740178000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "테슬라와 스페이스X의 합병 무산이 주가에 어떤 영향을 주었을까?",
-    "hint": "합병 소식이 무산되면서 테슬라 주가가 하루 만에 10.36% 급락했다.",
+    "q": "테슬라와 스페이스X의 합병 무산 이야기 들었어?",
+    "hint": "합병이 무산되면서 테슬라 주가가 10.36% 급락했다.",
     "sources": [
      {
       "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
@@ -65,38 +59,14 @@
     ]
    },
    {
-    "q": "국내 대표 반도체 기업들의 목표주가가 낮아진 이유는 무엇일까?",
-    "hint": "증권사들이 삼성전자와 SK하이닉스의 목표주가를 낮추어 발표했다.",
+    "q": "삼성전자와 SK하이닉스 목표가 조정 소식 알아?",
+    "hint": "번스타인이 두 기업의 목표주가를 대폭 내렸다.",
     "sources": [
      {
       "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
       "source": "조선비즈",
       "published": 1796686020000
-     },
-     {
-      "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCT3hlSXBRU3JpMzloR0JaaEFCNi1jLTlnT195VnIyNjVhd0VhRkJpMXIxamMwaUJlZ05BQXlvLTZQMFQyRVV4UjBPM200QnhIT1E?oc=5",
-      "source": "매일경제",
-      "published": 1796676724000
-     }
-    ]
-   },
-   {
-    "q": "미국 기준금리 결정과 경제 지표 발표는 시장에 어떤 영향을 미칠까?",
-    "hint": "연준의 금리 결정과 기업 실적 지표 발표를 앞두고 증시 변동성이 커졌다.",
-    "sources": [
-     {
-      "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc2tBamVRUmstQ25uQ3lVdk5sX0JTc3llaF9sSXdUN2xpS1lmSFNoZVFxTHVmd3BDRGo0UEYtS0dmdkdqZlBfS0hOc0JicXB1Ym9PZlFhYWwtZUpBX2lMOTBhNEhLS1k?oc=5",
-      "source": "연합뉴스TV",
-      "published": 1796728200000
-     },
-     {
-      "title": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5SnlNaUlBMGduYy0xanhuWGs2REdsRkxmSzM1eEsyQ3k3dmNSa0JYT3F3RDRfbFFIY2VqVUxISmVQUERERjljQzBaS0cyY3dC?oc=5",
-      "source": "문화일보",
-      "published": 1796688890000
      }
     ]
    }
