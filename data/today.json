@@ -1,16 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T10:15:52.551Z",
- "model": "gemini-4-hydrogen",
- "headline": "미국 증시는 내렸지만 코스피가 오르며 분위기가 엇갈렸다.",
- "summary": "미국 기술주 약세 속에 나스닥(미국 기술주 시장)은 1.49% 내린 23,826.04를 기록했다. 반면 코스피(한국 대표 주가지수)는 비반도체 강세 속에 2.00% 오른 5,328.41에 마쳤다.",
+ "generated_at": "2026-12-08T10:35:53.505Z",
+ "model": "gemini-3.5-flash",
+ "headline": "미국 증시는 내렸지만 코스피는 상승했다.",
+ "summary": "코스피 지수는 전일 대비 +2.00% 상승한 5,328.41로 장을 마감했다. 테슬라와 스페이스X의 합병이 무산되면서 테슬라 주가가 급락했다고 보도했다.",
  "sources": [
-  {
-   "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10.4%↓(종합)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TX1BrUWRQeWpBOU1kRm1pT2pTcDBmRk1JRzRONmw5WGdRZzRrR0hYdHlhbHkyYVdEeDliU0dJMks2eUh5akt2VDhYRnEzdmxvbGNyYW5pV29MOGtMWHJRLdIBYEFVX3lxTE1TX1BrUWRQeWpBOU1kRm1pT2pTcDBmRk1JRzRONmw5WGdRZzRrR0hYdHlhbHkyYVdEeDliU0dJMks2eUh5akt2VDhYRnEzdmxvbGNyYW5pV29MOGtMWHJRLQ?oc=5",
-   "source": "연합뉴스",
-   "published": 1796681690000
-  },
   {
    "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5",
@@ -18,80 +12,56 @@
    "published": 1796713351000
   },
   {
-   "title": "'하락 출발' 코스피, 비반도체 강세에 2% 반등 마감‥코스닥 3% 상승",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5md0hZdFdWM3ZjaEYwNm9ZUEdmV3BULXo4cnJXbDZYMXE0c0FEQ05tNzhhNF9aaHFFWVVPMkk2eVBBY2dpVFBBTndGeWxXb1VFbTY4ZVE4c3RuZGFXeDY3WTdSNG5ZM0ZwdUJfMTJBVWxyMEhl0gF0QVVfeXFMTnljSWN5T3pJeUxPSVF0VFhBWmgxUWVkOUw5RjcybUExczNJY2x2dFFnb2NwTG1tOExrUkQ4bjZNay1mdUNQdHhEb1J6Yy0zbkkta1J0cEpOUHV6eDU3X0QydG5yVFhHM2wyWmtaUEd4bDBqczU?oc=5",
-   "source": "MBC",
-   "published": 1796713487000
+   "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
+   "source": "한국경제",
+   "published": 1796680058000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "정부가 내년 세출예산(나라가 쓸 돈) 75%를 상반기에 몰아 쓰는 이유는 무엇일까?",
-    "hint": "내년 예산 849.6조원 중 많은 돈을 먼저 쓰면 경기에 어떤 영향을 줄지 의견이 갈린다.",
+    "q": "정의선 회장이 국회의장을 찾아가 감사 인사를 한 이유는 무엇인가?",
+    "hint": "기업 관련 법안 통과로 사업 추진에 도움을 받았다며 고마움을 전했다.",
+    "sources": [
+     {
+      "title": "국회의장 만난 정의선 회장 \"법안 통과 물꼬 터…정부·국회 감사\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ya01yR2NHdjV4YWpwTkVyUTRqUjFmSU0xTVFJZEdDSFNUUm4zUks1RDdmYnFCVFE1ZG83aGNzck1KRlhhYUJLTlVlS2NqOGt5dE9sODlVcElvdw?oc=5",
+      "source": "한국경제",
+      "published": 1796709380000
+     }
+    ]
+   },
+   {
+    "q": "내년 세출예산(나라가 쓰는 돈) 849.6조 원은 언제 주로 쓰이는가?",
+    "hint": "정부가 내년 상반기에 전체 예산의 75%를 쏟아붓기로 결정했다.",
     "sources": [
      {
       "title": "내년 세출예산 849.6조원…상반기에 75% 배정",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lclpsVFNpdkFBVk1FcTRzZ2NqRGtqalpiU2t5QmtRQUJ2UFZRMTQ5YjJ3RDZOeVBra0s0M04zR0p2YzZTa2Znb3N0WS1vVURiNE9qMDZ5SU85eHU3dHRTR2ZONEhFTWFUX2dmbkx6RHk?oc=5",
       "source": "연합인포맥스",
       "published": 1796701889000
-     },
-     {
-      "title": "[논단]확장적 재정정책의 득과 실",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZXg0T3l4alJWbmVnVXRLOElsM3BBczRsWUlEUjhVbEo3WkFwcXpGbDdiLU4zNFVkc2lmdk5TUnZQX2MxUnJSd2FDOVRaZ2RHR0VfeHF0Y2dDVVBWTU5QSA?oc=5",
-      "source": "아시아경제",
-      "published": 1796695200000
-     }
-    ]
-   },
-   {
-    "q": "장관 후보자의 학력 논란을 청문회(자격을 따지는 자리)에서 어디까지 물어야 할까?",
-    "hint": "한준호 후보자의 학력 논란과 소명을 두고 여야와 여론의 평가가 엇갈리고 있다.",
-    "sources": [
-     {
-      "title": "靑, 강금실 등 청문 정국 여론 촉각…'野 집중포화' 한준호 소명 예의주시",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXNkNCOEgzMkc3Wmt0ZXNvMkNQNzVhUGtKYnpYY29LblllSEp4TzhyV3FwV0pNa3pwVGJYMW9yVXBmRkc5T3lEbXFMZVZVblFGY1BqOVk3bWRWQlU?oc=5",
-      "source": "뉴스1",
-      "published": 1796674500000
-     },
-     {
-      "title": "[사설] 거짓말 의혹에 ‘학벌 사회’ 탓…韓 후보자에 행안부 맡겨도 되나",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKT25FSXRBNU1qaHpTVXpMZ3VyemxxOVhwUFk4RGY4Q2g4UDUtLUFsdS1aNG9GTEF1ck5WSlpQWEtaQUJVQVRGZ0NPMUdCbWN0MUHSAVNBVV95cUxPYzBnSzltTnN6clVjMUlOMGExNnFxTzNuUU94UENSWmhLRjk3eEJGb0ctMVl2VVlJZkxaeEdjY05JYkYzUjhFTDlKQnAwRUtNWk52SQ?oc=5",
-      "source": "서울경제",
-      "published": 1796655780000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "테슬라와 스페이스X 합병(두 회사가 하나로 합침) 무산 뒤 주가는 어떻게 될까?",
-    "hint": "기업가치 이견으로 합병이 무산되자 테슬라 주가가 10.4% 내렸다는 보도가 나왔다.",
+    "q": "테슬라와 스페이스X의 합병 추진은 어떻게 끝났는가?",
+    "hint": "두 회사가 기업 가치에 대한 의견 차이를 줄이지 못해 합병이 무산되었다.",
     "sources": [
      {
       "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
       "source": "한국경제",
       "published": 1796680058000
-     },
-     {
-      "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10.4%↓(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TX1BrUWRQeWpBOU1kRm1pT2pTcDBmRk1JRzRONmw5WGdRZzRrR0hYdHlhbHkyYVdEeDliU0dJMks2eUh5akt2VDhYRnEzdmxvbGNyYW5pV29MOGtMWHJRLdIBYEFVX3lxTE1TX1BrUWRQeWpBOU1kRm1pT2pTcDBmRk1JRzRONmw5WGdRZzRrR0hYdHlhbHkyYVdEeDliU0dJMks2eUh5akt2VDhYRnEzdmxvbGNyYW5pV29MOGtMWHJRLQ?oc=5",
-      "source": "연합뉴스",
-      "published": 1796681690000
      }
     ]
    },
    {
-    "q": "반도체 목표주가(증권사가 예상한 적정 가격)가 내려갈 때 다른 주식을 봐야 할까?",
-    "hint": "삼성전자와 SK하이닉스 목표가가 낮아지며 실적 반등주를 찾는 움직임이 보도됐다.",
+    "q": "반도체 주가가 불안할 때 어떤 기업들이 언급되는가?",
+    "hint": "녹십자나 신세계처럼 실적이 돌아어서는 주식이 들려오고 있다.",
     "sources": [
-     {
-      "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-      "source": "조선비즈",
-      "published": 1796686020000
-     },
      {
       "title": "녹십자·신세계·에쓰오일…반도체 흔들릴 때 '실적 반등주' 주목",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FclRPazZlYjJBdHRES0hvOHdLY3lYX0dXeGRROVpWRFRiWWd6UVAya2p5UGljMmdKSl92Qnh3N3JxM1FDT3NJWjFUbW1KSFBYQU1oTV9Hdmhidw?oc=5",

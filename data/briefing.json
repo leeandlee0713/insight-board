@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612081015",
- "generated_at": "2026-12-08T10:15:26.761Z",
+ "briefing_id": "brf-202612081035",
+ "generated_at": "2026-12-08T10:35:47.407Z",
  "mode": "rule",
- "item_count": 141,
+ "item_count": 144,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -32,38 +32,38 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 104.813,
-   "changePct": 0.16532933042876508
+   "price": 104.761,
+   "changePct": 0.11563514053645196
   },
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1320.65,
-   "changePct": 0.36020439826400796
+   "price": 1320.29,
+   "changePct": 0.33284690492103586
   },
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 81.93,
-   "changePct": 0.41672224215003606
+   "price": 81.88,
+   "changePct": 0.35544021954403426
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3807.5,
-   "changePct": 0.5997661931679499
+   "price": 3806.1,
+   "changePct": 0.5627761281199017
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.626,
-   "changePct": 2.8707284928039423
+   "price": 5.6205,
+   "changePct": 2.770161659048087
   },
   {
    "symbol": "^VIX",
    "label": "VIX 공포지수",
-   "price": 22.23,
-   "changePct": -4.4282038639143595
+   "price": 22.26,
+   "changePct": -4.299227081004664
   },
   {
    "symbol": "^KQ11",
@@ -98,14 +98,14 @@
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 90.13,
-   "changePct": 0.2669936722451416
+   "price": 90.07,
+   "changePct": 0.2002454239334206
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 47517.86,
-   "changePct": 0.24138843449748038
+   "price": 47504.89,
+   "changePct": 0.2140275472858999
   },
   {
    "symbol": "005930.KS",
@@ -170,8 +170,8 @@
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 160.55,
-   "changePct": -0.11820672307500946
+   "price": 160.565,
+   "changePct": -0.10887488315503013
   },
   {
    "symbol": "000001.SS",
@@ -188,8 +188,8 @@
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6719,
-   "changePct": 0.026982921479468125
+   "price": 6.6602,
+   "changePct": -0.1484267369658565
   },
   {
    "symbol": "^TWII",
@@ -200,8 +200,8 @@
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 32.935,
-   "changePct": -0.3171893915209001
+   "price": 32.939,
+   "changePct": -0.3050827802431155
   },
   {
    "symbol": "^NSEI",
@@ -218,38 +218,38 @@
   {
    "symbol": "^STOXX50E",
    "label": "유로스톡스50",
-   "price": 6224.81,
-   "changePct": 0.5885191863575834
+   "price": 6218.57,
+   "changePct": 0.4876852075336613
   },
   {
    "symbol": "^GDAXI",
    "label": "DAX(독일)",
-   "price": 25872.28,
-   "changePct": 0.28264509959368134
+   "price": 25839.45,
+   "changePct": 0.1553938778760866
   },
   {
    "symbol": "^FCHI",
    "label": "CAC40(프랑스)",
-   "price": 8378.63,
-   "changePct": 0.381945068439804
+   "price": 8373.78,
+   "changePct": 0.32383861982210327
   },
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0854,
-   "changePct": 0.29964464053711115
+   "price": 1.0858,
+   "changePct": 0.3366078410680151
   },
   {
    "symbol": "^FTSE",
    "label": "FTSE100",
-   "price": 10987.52,
-   "changePct": 0.09674506460921606
+   "price": 10978.9,
+   "changePct": 0.01821652109286198
   },
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.2996,
-   "changePct": 0.08349558329676654
+   "price": 1.3004,
+   "changePct": 0.14510438328647624
   },
   {
    "symbol": "^GSPTSE",
@@ -278,8 +278,8 @@
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6578,
-   "changePct": -0.1262200470588115
+   "price": 0.658,
+   "changePct": -0.09585404524886654
   },
   {
    "symbol": "IGV",
@@ -422,8 +422,8 @@
   {
    "symbol": "RHM.DE",
    "label": "라인메탈",
-   "price": 766.9,
-   "changePct": -1.4394005831324663
+   "price": 768.4,
+   "changePct": -1.2466232990989479
   },
   {
    "symbol": "PAVE",
@@ -5219,6 +5219,51 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-xyem3u",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "美, 텍사스 가스발전 76억弗 추가 요청…이달 송금 여부 결정(종합)",
+   "representative": {
+    "id": "db973060bdefc5172a5e58485572cdab15bd45e6bc382fb7585239d9e13e4832",
+    "title": "美, 텍사스 가스발전 76억弗 추가 요청…이달 송금 여부 결정(종합)",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04M0lTLUNsVTdyWG8yZTJ3ZVlPTVVoNks3OXZzTEVvQVhxeHZQTG1YQ3o4RklyalBRU1JYVGNmZkhqU0FZcDFCUFdOOFJyaElDOWZNUkRLM3NVS0EtUDE1dlZQZnA2MUY2NVEzVXFXTUM?oc=5",
+    "source": "연합인포맥스",
+    "domain": "정치·정책",
+    "published": 1796715692000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796726147407,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "66fae6d0e6569c67162a9b9fd94edf482b3f8ee3aac549202220e3e22f4f348c",
+     "title": "美, 텍사스 가스발전 76억弗 추가 요청…이달 하순 송금 여부 결정",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PbFl5a3RwZGNaV2QtdTFNNE5VdnIwNC1BeXdscVkxcjFGd2k0OUk4NDM3S2hkcHFkcHFZU3FPY0ltNlhfN3NOd2RtSHVRMlZRNGtYYkkzaTlwYm5feFduTThfQ0wtbWx0bl8zSnhQU2k?oc=5",
+     "source": "연합인포맥스",
+     "domain": "정치·정책",
+     "published": 1796713201000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796726147407,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "db973060bdefc5172a5e58485572cdab15bd45e6bc382fb7585239d9e13e4832",
+    "66fae6d0e6569c67162a9b9fd94edf482b3f8ee3aac549202220e3e22f4f348c"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-ohxrkl",
    "domain": "정치·정책",
    "domains": [
@@ -5243,6 +5288,34 @@
    "related": [],
    "item_ids": [
     "599e9c8864ebb5199d31deaf45738aa44c98f5d483e651eb54f642a1ac90ab9a"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1bv3036",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "우크라 대통령 비서실장 \"독립하던 때 국경 회복해야 평화 가능\"",
+   "representative": {
+    "id": "a251d0cecc59f88d9b6130c5cd4fddd2d46a14d0b56bd0632e188fb9935520c6",
+    "title": "우크라 대통령 비서실장 \"독립하던 때 국경 회복해야 평화 가능\"",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40SjJ0c3Z3SndTcWpTZThTbEtUTXBKZktuYVA4SVlsTnhYUTFMVWM4cWVveGpoRjdGT2UwNnp4Q0Rja21NeVlMNzRwZWFhRmotbUctUQ?oc=5",
+    "source": "JTBC",
+    "domain": "정치·정책",
+    "published": 1796708784000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796726147407,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "a251d0cecc59f88d9b6130c5cd4fddd2d46a14d0b56bd0632e188fb9935520c6"
    ],
    "method": "title_similarity"
   },
@@ -12184,6 +12257,21 @@
      "form": ""
     },
     {
+     "id": "2c69abb3f0179bc01d6587dd1c908654b7b72a487219dc17d7eff92c765a864e",
+     "title": "“SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ja0Q3WHFzWlJyMENoQllXOGhBeWg1WjJiOWk2N3BqWk16ZzdYMlp0TWI5T3JVZl84OGlxb1BnWFNPUWxLeFhWb0ZSc1dzOHFHZjVCWmV3amhEQQ?oc=5",
+     "source": "경향신문",
+     "domain": "기업·주가",
+     "published": 1796393100000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796726147407,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "a147a5bec46274c5e9572ea0d767e54c35aa901d14373c1fb386a523ff9c8d3b",
      "title": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
@@ -12217,6 +12305,7 @@
    "item_ids": [
     "055e2b779cae23222f6e8791148311f7fe960d5e9b60cde444de3d6477529334",
     "197615cefcaeee532560f4e0790db36205cf4f1888fb858a4e0120bd7313abe4",
+    "2c69abb3f0179bc01d6587dd1c908654b7b72a487219dc17d7eff92c765a864e",
     "a147a5bec46274c5e9572ea0d767e54c35aa901d14373c1fb386a523ff9c8d3b",
     "3917bdd315a264aa9b5caf3b12fcf530d4db0c2181e2fe92aa3e64fecd496ce8"
    ],
@@ -15402,9 +15491,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "31dd1488772d7bce9bad0b1b59b73eb2c17eb2e29ed5838a8e094b11161547a6",
+     "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상\"",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rN0pSTnhaOC0wRDZiX1NOLVFRWDE1VjNMN0pCQmdxby1xanZBcWo3SEt0NHJDcW0zX1JHYnAwUklhaVZDWW9NU2hhSTZ3dW9zbUZJTw?oc=5",
+     "source": "JTBC",
+     "domain": "정치·정책",
+     "published": 1796128260000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796726147407,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "2e77b1c70781e262506a63f576c64ca21a35de0e8189951aff487566067ceccf"
+    "2e77b1c70781e262506a63f576c64ca21a35de0e8189951aff487566067ceccf",
+    "31dd1488772d7bce9bad0b1b59b73eb2c17eb2e29ed5838a8e094b11161547a6"
    ],
    "method": "title_similarity"
   },
