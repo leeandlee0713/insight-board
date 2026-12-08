@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:27:53.666Z",
-  "evidence_signature": "1goitc9",
+  "generated_at": "2026-12-08T07:38:13.644Z",
+  "evidence_signature": "f8g648",
   "mode": "mixed",
   "topics": [
     {
@@ -121,10 +121,10 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,293.08 pt · 전일 대비 1.32%",
+          "title": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796706320000,
+          "published": 1796711440000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -154,7 +154,7 @@
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,293.08 pt · 전일 대비 1.32%",
+          "text": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -176,7 +176,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크로 메타도 비밀계약을 폐지했다고 전했다.",
+      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크 메타도 비밀계약 폐지라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
@@ -300,10 +300,10 @@
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
+          "title": "SK하이닉스 1,270,000 KRW · 전일 대비 2.92%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796706325000,
+          "published": 1796711412000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -333,7 +333,7 @@
           "source_id": "quote:NVDA"
         },
         {
-          "text": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
+          "text": "SK하이닉스 1,270,000 KRW · 전일 대비 2.92%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -355,10 +355,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "이데일리는 밴스가 젠슨 황은 수사받은 적이 없다고 밝혔다고 전했다.",
+      "today_note": "문화일보는 엔비디아 쇼크·점도표·AI 실적 연말 美증시 3대 고비 넘길까 박석현의 미장 돋보기라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "d62861892f7a94fe07bff420c2e5c06f83c9466b5420f51af3c06da1e84f6cd9"
+        "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94"
       ]
     },
     {
@@ -392,6 +392,21 @@
       "term_plain": "가격 변동이 심한 식료품과 에너지를 빼고 계산한 물가 지수다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b",
+          "title": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mS0t2SXVqM0c5TDlseVkwRDNuZnlsV0lZaFBBTXpEOGVXT18zdnNtV3lyYm80Vm5DUjdTTmZleEJITmNVUm1fTWdsVGNDcjVkU09DNUlJQy0?oc=5",
+          "source": "뉴스1",
+          "domain": "거시",
+          "published": 1796692745000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796715216807,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2",
           "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
@@ -453,21 +468,6 @@
           "form": ""
         },
         {
-          "id": "97f3853e44ffa5f72ad648a9e421cd1246c2a188e1cf9865454fcbfad7ce0860",
-          "title": "[머니버스] 오픈AI발 악재에 \"아시아 시장 길들이려는 의심도\"…미 연준, 내년 초 공격적인 금리 인상 가능성은?",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54T3FndGlWS2lsbURUTHZPYmlHOFRRcTRmT2o5ck1jaFo2Y1ZFSHNhbnQ3VU5HTkdkMXptLVdwaUVGVzAyOGNaYmxJV1BydGZjRHRpWVdtd0dWRnhqNzRsUy11ZGVFM0dyYUHSAWZBVV95cUxNQndKdV8wUGVudmhKZTBiTnJMTE5QODhNeG9VVWNYaE51QjNLeUJRUlFQQWpmQW44UHpSeV9oT2N3V0pVekpGNy1jTVZZWHktTERYZTVpU3NLRlZoWWJEc1ZfUThTVVE?oc=5",
-          "source": "SBS",
-          "domain": "거시",
-          "published": 1796628396000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796648308633,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^TNX",
           "title": "미 국채 10년 5.004 % · 전일 대비 -1.80bp",
           "url": "https://finance.yahoo.com/quote/%5ETNX/",
@@ -496,14 +496,14 @@
       "refreshed_on": "2026-12-08",
       "facts": [
         {
+          "text": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
+          "type": "보도 제목",
+          "source_id": "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b"
+        },
+        {
           "text": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
           "type": "보도 제목",
           "source_id": "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2"
-        },
-        {
-          "text": "FOMC·브로드컴 실적, 반도체 주가 가른다",
-          "type": "보도 제목",
-          "source_id": "39bcb6c1d1525a89d6a2a442a6edb13e992a41f6113eccf33ce2a56db91b4d0d"
         },
         {
           "text": "미 국채 10년 5.004 % · 전일 대비 -1.80bp",
@@ -533,10 +533,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 월가가 연준 금리 인상은 쉬운 선택이며 진짜 문제는 그다음이라고 전했다.",
+      "today_note": "뉴스1은 트럼프가 연준 기준금리 인상 시 불쾌할 것이라고 말했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2"
+        "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b"
       ]
     },
     {
@@ -647,19 +647,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.56 원 · 전일 대비 0.20%",
+          "title": "원/달러 1,320.55 원 · 전일 대비 0.35%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796707522000,
+          "published": 1796715215000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,293.08 pt · 전일 대비 1.32%",
+          "title": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796706320000,
+          "published": 1796711440000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -684,12 +684,12 @@
           "source_id": "ac3d41bbe5e2516527da63c48cf2790999d3935a03e6d46854b72c892db2827c"
         },
         {
-          "text": "원/달러 1,318.56 원 · 전일 대비 0.20%",
+          "text": "원/달러 1,320.55 원 · 전일 대비 0.35%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
         {
-          "text": "코스피 5,293.08 pt · 전일 대비 1.32%",
+          "text": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -711,7 +711,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "세계일보는 김진일 한은 금통위원이 서브프라임 모기지 실수 반복 안 되며 고금리 선호한다고 전했다.",
+      "today_note": "세계일보는 김진일 한은 금통위원이 서브프라임 모기지 실수 반복 안 돼 고금리 선호라고 말했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "706a2dee0f6cd4d986d8a71b303ae4032161932ed41d29517fd1d1786cb0faa9"
@@ -765,6 +765,21 @@
           "form": ""
         },
         {
+          "id": "d0280f81fa9427acde47fd2ddb295973dcbb1d751de499f452fc0aaf3c0e8931",
+          "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796694471000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796715216807,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253",
           "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
@@ -810,35 +825,20 @@
           "form": ""
         },
         {
-          "id": "0b3f8efba908aa824fe2a4515eaa1add5e320d6da37f0c5f7adcdef241c1c07d",
-          "title": "삼성전자, 美 냉각업체 모덱서스 인수설에 \"확정된 사항 없어\"",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqVU4wV1FXRlFlSmpod2FIQUhzdE85aS1hWDVvUGhnQm5TODFTUVJELWJnQ2RaWnltemdUTXFPSk5CM3hMZEZ1WHNHOV9sLVA4Qkx4RERaYlllc1Jv?oc=5",
-          "source": "뉴스핌",
-          "domain": "기업·주가",
-          "published": 1796626680000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796703671461,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:005930.KS",
-          "title": "삼성전자 185,900 KRW · 전일 대비 0.22%",
+          "title": "삼성전자 187,000 KRW · 전일 대비 0.81%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1796706325000,
+          "published": 1796711419000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
+          "title": "SK하이닉스 1,270,000 KRW · 전일 대비 2.92%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796706325000,
+          "published": 1796711412000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -858,17 +858,17 @@
           "source_id": "b57d9f0c70586543937b4d89eef635b0761eaed1ba69b7ab38c1f48caa1fa236"
         },
         {
-          "text": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
+          "text": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
           "type": "보도 제목",
-          "source_id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253"
+          "source_id": "d0280f81fa9427acde47fd2ddb295973dcbb1d751de499f452fc0aaf3c0e8931"
         },
         {
-          "text": "삼성전자 185,900 KRW · 전일 대비 0.22%",
+          "text": "삼성전자 187,000 KRW · 전일 대비 0.81%",
           "type": "최근 거래",
           "source_id": "quote:005930.KS"
         },
         {
-          "text": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
+          "text": "SK하이닉스 1,270,000 KRW · 전일 대비 2.92%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -890,10 +890,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "조선비즈는 번스타인이 삼성전자와 SK하이닉스의 목표가를 대폭 낮췄다고 전했다.",
+      "today_note": "뉴스핌은 삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253"
+        "b57d9f0c70586543937b4d89eef635b0761eaed1ba69b7ab38c1f48caa1fa236"
       ]
     },
     {
@@ -989,19 +989,19 @@
         },
         {
           "id": "quote:CL=F",
-          "title": "WTI 유가 81.32 $ · 전일 대비 -0.33%",
+          "title": "WTI 유가 81.15 $ · 전일 대비 -0.54%",
           "url": "https://finance.yahoo.com/quote/CL%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796706922000,
+          "published": 1796714609000,
           "kind": "quote",
           "symbol": "CL=F"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,801.5 $ / oz · 전일 대비 0.44%",
+          "title": "금 3,812.5 $ / oz · 전일 대비 0.73%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796706925000,
+          "published": 1796714614000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1026,12 +1026,12 @@
           "source_id": "1495ec77344a4c8531ed0d6512ea47867fe3c26b2bee56a8ad6357b033a10722"
         },
         {
-          "text": "WTI 유가 81.32 $ · 전일 대비 -0.33%",
+          "text": "WTI 유가 81.15 $ · 전일 대비 -0.54%",
           "type": "최근 거래",
           "source_id": "quote:CL=F"
         },
         {
-          "text": "금 3,801.5 $ / oz · 전일 대비 0.44%",
+          "text": "금 3,812.5 $ / oz · 전일 대비 0.73%",
           "type": "최근 거래",
           "source_id": "quote:GC=F"
         }
@@ -1047,7 +1047,7 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스1은 이란 외무가 미국의 요구를 수용할 시 호르무즈를 개방한다고 전했다.",
+      "today_note": "뉴스1은 이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "4a82a82eda685a6e0012469488fde65a0d7dda9c5c5470c9ac6f826c3195279c"
@@ -1161,19 +1161,19 @@
         },
         {
           "id": "quote:005380.KS",
-          "title": "현대차 269,500 KRW · 전일 대비 0.56%",
+          "title": "현대차 270,500 KRW · 전일 대비 0.93%",
           "url": "https://finance.yahoo.com/quote/005380.KS/",
           "source": "Yahoo Finance",
-          "published": 1796706321000,
+          "published": 1796711423000,
           "kind": "quote",
           "symbol": "005380.KS"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.56 원 · 전일 대비 0.20%",
+          "title": "원/달러 1,320.55 원 · 전일 대비 0.35%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796707522000,
+          "published": 1796715215000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1198,12 +1198,12 @@
           "source_id": "8a05eea0fe75a48859e656cb462da96ca518467252b82e1bee27de6fec00bd41"
         },
         {
-          "text": "현대차 269,500 KRW · 전일 대비 0.56%",
+          "text": "현대차 270,500 KRW · 전일 대비 0.93%",
           "type": "최근 거래",
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,318.56 원 · 전일 대비 0.20%",
+          "text": "원/달러 1,320.55 원 · 전일 대비 0.35%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1343,10 +1343,10 @@
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러 인덱스 104.765 pt · 전일 대비 0.12%",
+          "title": "달러 인덱스 104.646 pt · 전일 대비 0.01%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796706924000,
+          "published": 1796714607000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1376,7 +1376,7 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러 인덱스 104.765 pt · 전일 대비 0.12%",
+          "text": "달러 인덱스 104.646 pt · 전일 대비 0.01%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
@@ -1392,10 +1392,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "중앙일보는 미국 변호인단이 젠슨 황 청문회는 노다지라고 말했다고 전했다.",
+      "today_note": "매일경제는 한준호는 스펙냥이 강금실은 친중 이번 주 청문회 줄줄이 격돌이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124"
+        "9e3138e17f74aa263f3141702629f0a79eccd2801a4c35ff7cde6ec08c9fe88e"
       ]
     },
     {
@@ -1505,19 +1505,19 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,293.08 pt · 전일 대비 1.32%",
+          "title": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796706320000,
+          "published": 1796711440000,
           "kind": "quote",
           "symbol": "^KS11"
         },
         {
           "id": "quote:^KQ11",
-          "title": "코스닥 722.44 pt · 전일 대비 2.14%",
+          "title": "코스닥 729.53 pt · 전일 대비 3.15%",
           "url": "https://finance.yahoo.com/quote/%5EKQ11/",
           "source": "Yahoo Finance",
-          "published": 1796706320000,
+          "published": 1796711560000,
           "kind": "quote",
           "symbol": "^KQ11"
         },
@@ -1542,12 +1542,12 @@
           "source_id": "447fb72bd6525a53bc04b09d6bb185195750c068bbaaf11181f51aa822544b61"
         },
         {
-          "text": "코스피 5,293.08 pt · 전일 대비 1.32%",
+          "text": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         },
         {
-          "text": "코스닥 722.44 pt · 전일 대비 2.14%",
+          "text": "코스닥 729.53 pt · 전일 대비 3.15%",
           "type": "최근 거래",
           "source_id": "quote:^KQ11"
         }
@@ -1569,7 +1569,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "헤럴드경제는 민주당이 조희대 탄핵을 강행하는 수순이라고 전했다.",
+      "today_note": "헤럴드경제는 민주당이 조희대 탄핵 강행 수순을 밟고 있다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481"
@@ -1606,6 +1606,21 @@
       "term_plain": "주식 시장이 앞으로 얼마나 흔들릴지 나타내는 지수로, 높아질수록 투자자의 불안이 크다는 뜻이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
+          "title": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOXVSSmRMRXlYUENTanl6STlhUU5LTllGTG55VkRjSTNRQm5xdjExWWcyUWxpN0Fyd1RaeUw1bXdkTlY0SlRjZC1JTEhrNmtId2hGejl6U1VmWGREMUtZRFJjUVZoRG5IZEJhb1NJMWFPZTBIS0ZvQW4wSFA2dWYxTVVIVXI0d9IBmgFBVV95cUxQN2k5ckFFaUV0WVdJZ0IxWTBIM0EzVk5XV19SM1FNc2RyVHQ4QVhJelBOQmpLWF9TLVlCS1FGOENvR01iVHFhX1Bqc2U5T2hqelh3OXpaYlNDdVRsdlpVSFo0OXptNUMzaVNhMG1wTDYydnM2YmFvbkh1RXlpdVE3UTBPWktoN1Y4WEtoY2FZSXlkWTJUdDZZeTRn?oc=5",
+          "source": "조선비즈",
+          "domain": "거시",
+          "published": 1796711700000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796715216807,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
           "title": "원·달러 환율, 2원 내린 1312.4원",
@@ -1667,21 +1682,6 @@
           "form": ""
         },
         {
-          "id": "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
-          "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
-          "source": "MBC",
-          "domain": "거시",
-          "published": 1796630951000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796648308633,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^VIX",
           "title": "VIX 공포지수 23.26 pt · 전일 대비 7.34%",
           "url": "https://finance.yahoo.com/quote/%5EVIX/",
@@ -1692,19 +1692,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.56 원 · 전일 대비 0.20%",
+          "title": "원/달러 1,320.55 원 · 전일 대비 0.35%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796707522000,
+          "published": 1796715215000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,801.5 $ / oz · 전일 대비 0.44%",
+          "title": "금 3,812.5 $ / oz · 전일 대비 0.73%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796706925000,
+          "published": 1796714614000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1719,14 +1719,14 @@
       "refreshed_on": "2026-12-08",
       "facts": [
         {
+          "text": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
+          "type": "보도 제목",
+          "source_id": "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9"
+        },
+        {
           "text": "원·달러 환율, 2원 내린 1312.4원",
           "type": "보도 제목",
           "source_id": "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6"
-        },
-        {
-          "text": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
-          "type": "보도 제목",
-          "source_id": "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad"
         },
         {
           "text": "VIX 공포지수 23.26 pt · 전일 대비 7.34%",
@@ -1734,7 +1734,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,318.56 원 · 전일 대비 0.20%",
+          "text": "원/달러 1,320.55 원 · 전일 대비 0.35%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1756,17 +1756,17 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "조선비즈는 원·달러 환율이 2원 내린 1312.4원이라고 전했다.",
+      "today_note": "조선비즈는 원·달러 환율이 5.8원 오른 1320.2원이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6"
+        "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-12-01T06:22:35.000Z",
-    "to": "2026-12-08T05:18:57.000Z",
-    "news_count": 602,
+    "from": "2026-12-01T08:29:26.000Z",
+    "to": "2026-12-08T07:02:31.000Z",
+    "news_count": 606,
     "filing_count": 2,
     "quote_count": 93,
     "window_days": 7

@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612080525",
- "generated_at": "2026-12-08T05:25:26.169Z",
+ "briefing_id": "brf-202612080733",
+ "generated_at": "2026-12-08T07:33:36.807Z",
  "mode": "rule",
- "item_count": 138,
+ "item_count": 143,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -20,8 +20,8 @@
   {
    "symbol": "^KS11",
    "label": "코스피",
-   "price": 5293.08,
-   "changePct": 1.3235232290043975
+   "price": 5328.41,
+   "changePct": 1.999832688842651
   },
   {
    "symbol": "^TNX",
@@ -32,32 +32,32 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 104.765,
-   "changePct": 0.11945777052817519
+   "price": 104.646,
+   "changePct": 0.005734528274614625
   },
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1318.56,
-   "changePct": 0.20137895080072354
+   "price": 1320.55,
+   "changePct": 0.352605094557612
   },
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 81.32,
-   "changePct": -0.33091843364287943
+   "price": 81.15,
+   "changePct": -0.5392773105031834
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3801.5,
-   "changePct": 0.441237342962042
+   "price": 3812.5,
+   "changePct": 0.7318735683395472
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.629,
-   "changePct": 2.925583129398035
+   "price": 5.6295,
+   "changePct": 2.9347255688303875
   },
   {
    "symbol": "^VIX",
@@ -68,8 +68,8 @@
   {
    "symbol": "^KQ11",
    "label": "코스닥",
-   "price": 722.44,
-   "changePct": 2.144864061791285
+   "price": 729.53,
+   "changePct": 3.1473100589648917
   },
   {
    "symbol": "^DJI",
@@ -98,38 +98,38 @@
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 89.72,
-   "changePct": -0.18911935788489265
+   "price": 89.42,
+   "changePct": -0.5228605994434532
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 47364.89,
-   "changePct": 2.0598199212486845
+   "price": 47478.3,
+   "changePct": 0.1579345641744334
   },
   {
    "symbol": "005930.KS",
    "label": "삼성전자",
-   "price": 185900,
-   "changePct": 0.21563342318058343
+   "price": 187000,
+   "changePct": 0.8086253369272267
   },
   {
    "symbol": "000660.KS",
    "label": "SK하이닉스",
-   "price": 1257000,
-   "changePct": 1.8638573743922304
+   "price": 1270000,
+   "changePct": 2.9173419773095732
   },
   {
    "symbol": "005380.KS",
    "label": "현대차",
-   "price": 269500,
-   "changePct": 0.5597014925373234
+   "price": 270500,
+   "changePct": 0.9328358208955168
   },
   {
    "symbol": "035420.KS",
    "label": "NAVER",
-   "price": 162100,
-   "changePct": 0.49597024178549276
+   "price": 162900,
+   "changePct": 0.9919404835709855
   },
   {
    "symbol": "NVDA",
@@ -164,56 +164,56 @@
   {
    "symbol": "^N225",
    "label": "닛케이225",
-   "price": 59827.06,
-   "changePct": 0.34164566897150195
+   "price": 60012.33,
+   "changePct": 0.6523795859162851
   },
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 160.541,
-   "changePct": -0.12380582702700149
+   "price": 160.395,
+   "changePct": -0.21463573558153648
   },
   {
    "symbol": "000001.SS",
    "label": "상하이종합",
-   "price": 3636.403,
-   "changePct": 0.9937703890062322
+   "price": 3639.595,
+   "changePct": 1.0824217610025944
   },
   {
    "symbol": "^HSI",
    "label": "항셍",
-   "price": 22569.27,
-   "changePct": 0.9726735541436327
+   "price": 22582.53,
+   "changePct": 1.0319974778384644
   },
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6739,
-   "changePct": 0.056967478478653355
+   "price": 6.672,
+   "changePct": 0.028482149329422946
   },
   {
    "symbol": "^TWII",
    "label": "가권지수",
-   "price": 39084.57,
-   "changePct": 0.5099195490697594
+   "price": 38976.81,
+   "changePct": 0.23280382461359217
   },
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 32.973,
-   "changePct": -0.2021765843819301
+   "price": 32.963,
+   "changePct": -0.23244311257639705
   },
   {
    "symbol": "^NSEI",
    "label": "니프티50",
-   "price": 26103.35,
-   "changePct": 0.7027096999364213
+   "price": 26010.8,
+   "changePct": 0.34566603378900496
   },
   {
    "symbol": "INR=X",
    "label": "달러/루피",
-   "price": 92.5225,
-   "changePct": -0.4845488204361814
+   "price": 92.635,
+   "changePct": -0.36354594807862517
   },
   {
    "symbol": "^STOXX50E",
@@ -236,8 +236,8 @@
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0865,
-   "changePct": 0.40129344199704153
+   "price": 1.0873,
+   "changePct": 0.47521984305878284
   },
   {
    "symbol": "^FTSE",
@@ -248,8 +248,8 @@
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.2982,
-   "changePct": -0.02431981668523653
+   "price": 1.2996,
+   "changePct": 0.08349558329676654
   },
   {
    "symbol": "^GSPTSE",
@@ -266,20 +266,20 @@
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.6825,
-   "changePct": -0.3175130123107217
+   "price": 5.6779,
+   "changePct": -0.3982062705849554
   },
   {
    "symbol": "^AXJO",
    "label": "S&P/ASX200",
-   "price": 9143.9,
-   "changePct": 0.019693404162368644
+   "price": 9135.8,
+   "changePct": -0.06890768690094307
   },
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6564,
-   "changePct": -0.33878205972850406
+   "price": 0.658,
+   "changePct": -0.09585404524886654
   },
   {
    "symbol": "IGV",
@@ -338,26 +338,26 @@
   {
    "symbol": "373220.KS",
    "label": "LG에너지솔루션",
-   "price": 327000,
-   "changePct": 8.278145695364248
+   "price": 326000,
+   "changePct": 7.947019867549665
   },
   {
    "symbol": "006400.KS",
    "label": "삼성SDI",
-   "price": 473500,
-   "changePct": 7.248018120045296
+   "price": 474500,
+   "changePct": 7.474518686296716
   },
   {
    "symbol": "300750.SZ",
    "label": "CATL",
-   "price": 204.16,
-   "changePct": -0.7968916557038908
+   "price": 201.25,
+   "changePct": -2.21088580383233
   },
   {
    "symbol": "000270.KS",
    "label": "기아",
-   "price": 100100,
-   "changePct": 0.09999999999998899
+   "price": 100500,
+   "changePct": 0.49999999999998934
   },
   {
    "symbol": "TM",
@@ -374,26 +374,26 @@
   {
    "symbol": "009540.KS",
    "label": "HD한국조선해양",
-   "price": 259500,
-   "changePct": 2.9761904761904656
+   "price": 260000,
+   "changePct": 3.1746031746031855
   },
   {
    "symbol": "329180.KS",
    "label": "HD현대중공업",
-   "price": 259250,
-   "changePct": 2.8769841269841168
+   "price": 260500,
+   "changePct": 3.3730158730158832
   },
   {
    "symbol": "042660.KS",
    "label": "한화오션",
-   "price": 50300,
-   "changePct": 2.9682702149437024
+   "price": 50500,
+   "changePct": 3.377686796315249
   },
   {
    "symbol": "010140.KS",
    "label": "삼성중공업",
-   "price": 15860,
-   "changePct": 3.5248041775456818
+   "price": 15970,
+   "changePct": 4.242819843342027
   },
   {
    "symbol": "ITA",
@@ -404,8 +404,8 @@
   {
    "symbol": "012450.KS",
    "label": "한화에어로스페이스",
-   "price": 714000,
-   "changePct": 0.7052186177715081
+   "price": 716000,
+   "changePct": 0.9873060648801113
   },
   {
    "symbol": "LMT",
@@ -446,8 +446,8 @@
   {
    "symbol": "000720.KS",
    "label": "현대건설",
-   "price": 81500,
-   "changePct": 0.866336633663356
+   "price": 81900,
+   "changePct": 1.3613861386138515
   },
   {
    "symbol": "XLE",
@@ -470,14 +470,14 @@
   {
    "symbol": "096770.KS",
    "label": "SK이노베이션",
-   "price": 98900,
-   "changePct": 2.063983488132104
+   "price": 99100,
+   "changePct": 2.270381836945301
   },
   {
    "symbol": "010950.KS",
    "label": "S-Oil",
-   "price": 99800,
-   "changePct": -0.9920634920634885
+   "price": 100800,
+   "changePct": 0
   },
   {
    "symbol": "XLB",
@@ -500,8 +500,8 @@
   {
    "symbol": "005490.KS",
    "label": "POSCO홀딩스",
-   "price": 290000,
-   "changePct": 8.614232209737827
+   "price": 289500,
+   "changePct": 8.426966292134841
   },
   {
    "symbol": "XLF",
@@ -524,14 +524,14 @@
   {
    "symbol": "105560.KS",
    "label": "KB금융",
-   "price": 153700,
-   "changePct": 2.9470864032149935
+   "price": 154700,
+   "changePct": 3.6168787675820546
   },
   {
    "symbol": "055550.KS",
    "label": "신한지주",
-   "price": 91000,
-   "changePct": 2.4774774774774855
+   "price": 91200,
+   "changePct": 2.7027027027026973
   },
   {
    "symbol": "XBI",
@@ -554,20 +554,20 @@
   {
    "symbol": "207940.KS",
    "label": "삼성바이오로직스",
-   "price": 1362500,
-   "changePct": 1.8310911808669728
+   "price": 1364000,
+   "changePct": 1.943198804185342
   },
   {
    "symbol": "068270.KS",
    "label": "셀트리온",
-   "price": 218000,
-   "changePct": 0.22988505747125743
+   "price": 219500,
+   "changePct": 0.9195402298850519
   }
  ],
  "market_regime": {
   "state": "neutral",
   "label": "중립 · 주요 지수 제한적 변동",
-  "summary": "코스피 +1.32% · S&P 500 -1.02%",
+  "summary": "코스피 +2.00% · S&P 500 -1.02%",
   "quote_symbols": [
    "^KS11",
    "^GSPC"
@@ -580,9 +580,17 @@
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "코스피 +1.32% · S&P 500 -1.02%",
+   "summary": "코스피 +2.00% · S&P 500 -1.02%",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b",
+     "title": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mS0t2SXVqM0c5TDlseVkwRDNuZnlsV0lZaFBBTXpEOGVXT18zdnNtV3lyYm80Vm5DUjdTTmZleEJITmNVUm1fTWdsVGNDcjVkU09DNUlJQy0?oc=5",
+     "source": "뉴스1",
+     "domain": "거시",
+     "published": 1796692745000
+    },
     {
      "id": "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2",
      "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
@@ -590,23 +598,23 @@
      "source": "연합인포맥스",
      "domain": "거시",
      "published": 1796691370000
-    },
-    {
-     "id": "f3b1da6cf9ca1a37ff4d2e3cbe8dc8d819467f10fb8126f439fb83c3169e0afa",
-     "title": "美 12월 금리 인상 확률 94%...채권 투자 어떻게 해야 될까",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVV9oc0tER0RtNDRSSl9yUjZqUXhhRU1QVEJNV2JrRUI5QW1VWVppaW5MbElCVmxfNDVQTTZhblI4UDZLRHc2X09fMWJBanlPdjRhR3ZMenRFMVZibFd2TldldkNQUXUwdi1EMDBwMGxJUllfOUxoeHhtTFpRd0MzWA?oc=5",
-     "source": "조선일보",
-     "domain": "거시",
-     "published": 1796687760000
     }
    ],
    "analysis_kind": "rule"
   },
   {
    "domain": "정치·정책",
-   "summary": "내년 세출예산 849.6조원…상반기에 75% 배정",
+   "summary": "국회의장 만난 정의선 회장 \"법안 통과 물꼬 터…정부·국회 감사\"",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "599e9c8864ebb5199d31deaf45738aa44c98f5d483e651eb54f642a1ac90ab9a",
+     "title": "국회의장 만난 정의선 회장 \"법안 통과 물꼬 터…정부·국회 감사\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ya01yR2NHdjV4YWpwTkVyUTRqUjFmSU0xTVFJZEdDSFNUUm4zUks1RDdmYnFCVFE1ZG83aGNzck1KRlhhYUJLTlVlS2NqOGt5dE9sODlVcElvdw?oc=5",
+     "source": "한국경제",
+     "domain": "정치·정책",
+     "published": 1796709380000
+    },
     {
      "id": "c769396c77a1c68be1e433c425f197e42ba6662b6a166e4c712354e380d76b65",
      "title": "내년 세출예산 849.6조원…상반기에 75% 배정",
@@ -614,14 +622,6 @@
      "source": "연합인포맥스",
      "domain": "정치·정책",
      "published": 1796701889000
-    },
-    {
-     "id": "487488af00ebad0124e8def05655750b5fc768d45258184a5b8c9f4f7452807c",
-     "title": "[논단]확장적 재정정책의 득과 실",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZXg0T3l4alJWbmVnVXRLOElsM3BBczRsWUlEUjhVbEo3WkFwcXpGbDdiLU4zNFVkc2lmdk5TUnZQX2MxUnJSd2FDOVRaZ2RHR0VfeHF0Y2dDVVBWTU5QSA?oc=5",
-     "source": "아시아경제",
-     "domain": "정치·정책",
-     "published": 1796695200000
     }
    ],
    "analysis_kind": "rule"
@@ -749,28 +749,320 @@
  "policy_issues": [],
  "clustered_signals": [
   {
-   "id": "cluster-sao10d",
+   "id": "cluster-1m9nriz",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
+   "representative": {
+    "id": "e1668101fc1679f11a55dd4b00d7b84910ef34bc860fa97922c06bdf9a1173d7",
+    "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5",
+    "source": "머니투데이",
+    "domain": "기업·주가",
+    "published": 1796713351000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796715216807,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "e1668101fc1679f11a55dd4b00d7b84910ef34bc860fa97922c06bdf9a1173d7"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1r76sjx",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "녹십자·신세계·에쓰오일…반도체 흔들릴 때 '실적 반등주' 주목",
+   "representative": {
+    "id": "4d9620b9f99f11375c690b3766a338b971166b2d4e506f84536f7d6034d5d53f",
+    "title": "녹십자·신세계·에쓰오일…반도체 흔들릴 때 '실적 반등주' 주목",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FclRPazZlYjJBdHRES0hvOHdLY3lYX0dXeGRROVpWRFRiWWd6UVAya2p5UGljMmdKSl92Qnh3N3JxM1FDT3NJWjFUbW1KSFBYQU1oTV9Hdmhidw?oc=5",
+    "source": "한국경제",
+    "domain": "기업·주가",
+    "published": 1796713078000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796715216807,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4d9620b9f99f11375c690b3766a338b971166b2d4e506f84536f7d6034d5d53f"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-wrb9du",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
+   "title": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
    "representative": {
-    "id": "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2",
-    "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUFTMUVKNTRsVjVSd24ycjdPLUhrNW1iSmhrSEZUdTgwZ1c4LTJMcW1NQnhCc3hmLTBsTHlpQV9UYXlseWpCNGotSm8wNmhmRjNjQk51aUU5SG5lbjFYaFp4aG9lWlF1UnVJZ0ZoTEs3Wmhh?oc=5",
-    "source": "연합인포맥스",
+    "id": "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
+    "title": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOXVSSmRMRXlYUENTanl6STlhUU5LTllGTG55VkRjSTNRQm5xdjExWWcyUWxpN0Fyd1RaeUw1bXdkTlY0SlRjZC1JTEhrNmtId2hGejl6U1VmWGREMUtZRFJjUVZoRG5IZEJhb1NJMWFPZTBIS0ZvQW4wSFA2dWYxTVVIVXI0d9IBmgFBVV95cUxQN2k5ckFFaUV0WVdJZ0IxWTBIM0EzVk5XV19SM1FNc2RyVHQ4QVhJelBOQmpLWF9TLVlCS1FGOENvR01iVHFhX1Bqc2U5T2hqelh3OXpaYlNDdVRsdlpVSFo0OXptNUMzaVNhMG1wTDYydnM2YmFvbkh1RXlpdVE3UTBPWktoN1Y4WEtoY2FZSXlkWTJUdDZZeTRn?oc=5",
+    "source": "조선비즈",
     "domain": "거시",
-    "published": 1796691370000,
+    "published": 1796711700000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796703671461,
+    "firstSeen": 1796715216807,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
+     "title": "원·달러 환율, 2원 내린 1312.4원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHVRSUtKc3dsQVJrVkFYR1piSHVuTGwtRjhjM2IyOG9zeXUxSm9OSTA0TXg5VDh4V0NTeElhem85VklxS2dpTElOWkdLV3lmYUdyRUxyR0NkMHpFdFNwUFZSOHhTcUIxcUtFQS00N000WmxaTnN5RFJlQjg1MjlLYzdwMUNBUdIBmgFBVV95cUxPaTZJcElwTkpmOVBzR0pIZnF3dEM3VXAwR1J0d0U4YzlnQW44RmRNN2kzV2VaU2FBaWxxcC1zRkZKNVktbGROWWhTZWo4TkEtSlpOM2IySEs0Vlg3dUE5RHNLRVA4SnNyZ01OZllSSnBKWXdKQzc1T3VBazF0d2VudGktTlZ1N0d4c2ZDQTBBOFZUUm1VbVE5NFFn?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796689020000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796693353730,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
+     "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796688251000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796703671461,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
+     "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EV3RFZjF4MExGN25nWVBxSjRxQTMzU2FRQjJ5eFY3Qm1yQkN2OHR5REJoTk1CZjFkVllvSnBUN0pCRFktS0FzeFM0bDlPWEkxT3I3dVZMc0h1ZHNhbUNqd3lBSjBfWUllSXhtWHBrZTJhVWY40gF0QVVfeXFMTkRXdEVmMXgwTEY3bmdZUHFKNHFBMzNTYVFCMnl4VjdCbXJCQ3Y4dHlEQmhOTUJmMWRWWW9KcFQ3SkJEWS1LQXN4UzRsOU9YSTFPcjd1VkxzSHVkc2FtQ2p3eUFKMF9ZSWVJeG1YcGtlMmFVZjg?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796687465000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796693353730,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
+     "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+     "source": "MBC",
+     "domain": "거시",
+     "published": 1796630951000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
+     "title": "코스피, 장 내내 혼조세...원·달러 환율, 장중 2년여 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ec2lSaUlVaTB5RjNLX3BZU29wYVhNYkNZVHk4S3FSMXdPLTQ2akNNYkp0S2wxSTVEOUdWS3dheFFWR21WamhJbkVDM29Mc3lLTmtsUzY4RGctTmhhQ2RnUmdIRHB1RXUtTnN3NXBPSQ?oc=5",
+     "source": "YTN",
+     "domain": "거시",
+     "published": 1796629380000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
+     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUdIBYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796627093000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
+     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ha3NnWm5OOVhIT1E2S2lRT0lOMUhVSG5Wb19FeVBUdlNfYWhoYXhGUTFLS1VUVlEwblc3VzFYU0dhM25hUURkT2dqVjJOWnJOUjlfeXZ3dHpLTjDSAWBBVV95cUxNbkRET0tPS1hUUHk0eGk1YXZXM211bkJqYV9hbmRqZnBKMXZXYmtvQUM2bnVNbGpLT2lzQndraU1heFNyMGR6V0h6UkVjTGpIT0JUMFZfdk1SM2hlaU00VVE?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796627093000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796665163992,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
+     "title": "원·달러 환율, 8.3원 내린 1314.4원… 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU9Ia1Y2RGZTZk9BOXk3MXN4aXZFNlVUMGVfemVKcjF0V1NfWmkwaE1fZ0dHaWdXSkNOaHhjeXUwNjE1RVV5TVdVZWNnZ2R3WHR3bWlpV1hRa24tMzBOSkFfVGttYWVLTWZlZU5odUZ3MUZRWlNzc2hqY1hJYVcycHlUdTZJUdIBmgFBVV95cUxNUzVydmhleDduR0l5QkRkNHRxQVpuSlgwNXQ3ZXZ0TXRiNzJSR0FybUJZd0VLSTRyYkpUYW1pUGFiM2dJNlhkVWVHdlpMRHV3VFgxOWtOY0VVaHBWWEN3b29BWkZEdVZHcE1LVHV3bk9UYUJHY3Z6TVpnejdiOU15SVFmUnJIdzdRUUk1T1g4b2kyc3hsaTRWTG13?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796626560000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
+     "title": "[속보]원·달러 환율, 8.3원 내린 1314.4원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zQzF4TTdWT0oyT0RGTGtKWS1OZzZEb2FueHYzY01nQW0zcXJwdmRESF9KWTBHUmp4elk4U0pJc1lXYk84ZnRFdVBITWc0NU92Q3BCdi0zcUk2VXF4ZDhYdNIBeEFVX3lxTFBwS1o3dTJzRTlzMDdtWUJETW1RV3lFNHVIWGxKNjhzVDVDQlFaQ1hocnNrNVA5OXBJUHczZTFoX1pwUzJGaUVGc3E1M1dwa3pwRjBjUGNGV05VNEhoSTZDdjBXODdaYTV0QUs5ZWh6UEJobHhLSHFtMA?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796625466000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796707526169,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
+     "title": "[외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96emJhWEpiREh2WGwtU3lXdElTeEtxY1NHZnktNEdrQzZTYTZFd1lkcElNSWtyTUJpZnVKcXIyaS0ySllqUmJrZlA5X09zODNTTzE1cU9xZ0s1aEXSAWBBVV95cUxON3lFRllnVEEzZlVQOUQ1NkxiN2pVcFRqM1o4NFFnSzF1cnJMcVQ5YXpYbWl4SVRKMmc2bWRRWm85aWF0LXFVdHh1dnFReF9rVDgzU1hRc25qdWMwdFhDZU8?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796625278000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
+     "title": "원·달러 환율, 5.2원 내린 1317.5원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtldw?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796602980000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796605855354,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c",
+     "title": "원·달러 환율, 5.2원 내린 1317.5원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtld9IBmgFBVV95cUxPYVBmcWV4aHE4M01yUmk5dEcyc2RRbEJLYmswbDdHQWhDYVJkZERNaGwxQkt5V0FyMnFQdy1WUllnS2tEcjJHUG9tS3kzMUJqXzZfaVM5QkYxMkFMVXhFVlpXSEdIcEttVlJSRUhMMHViN0ttakpLYjR4NTJtZ245RGxsTDRrSm9OTEktZEZxeE9BTGZRR1NMaHFn?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796602980000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796611237196,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
+    "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
+    "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
+    "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
+    "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
+    "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
+    "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
+    "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
+    "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
+    "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
+    "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
+    "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
+    "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-3nggph",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
+   "representative": {
+    "id": "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b",
+    "title": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mS0t2SXVqM0c5TDlseVkwRDNuZnlsV0lZaFBBTXpEOGVXT18zdnNtV3lyYm80Vm5DUjdTTmZleEJITmNVUm1fTWdsVGNDcjVkU09DNUlJQy0?oc=5",
+    "source": "뉴스1",
+    "domain": "거시",
+    "published": 1796692745000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796715216807,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2",
+     "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUFTMUVKNTRsVjVSd24ycjdPLUhrNW1iSmhrSEZUdTgwZ1c4LTJMcW1NQnhCc3hmLTBsTHlpQV9UYXlseWpCNGotSm8wNmhmRjNjQk51aUU5SG5lbjFYaFp4aG9lWlF1UnVJZ0ZoTEs3Wmhh?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796691370000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796703671461,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "e954ba45bc4afe94a08fadd768f1be7531e74606359d212c24c36a7731a23a62",
      "title": "트럼프 압박·증시 불안에도…\"연준 연속 금리인상\" 전망 제기",
@@ -1088,6 +1380,7 @@
     }
    ],
    "item_ids": [
+    "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b",
     "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2",
     "e954ba45bc4afe94a08fadd768f1be7531e74606359d212c24c36a7731a23a62",
     "018ac79c0af2ea82c2873833d06d5e6dd9e6b0096c8a8fa7619f2d22c558c2b0",
@@ -1110,291 +1403,6 @@
     "1ea50d7ca8604e97afc9dae85d841367014953ffbcea1417b2d968deefe41056",
     "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
     "9fa758037cf5a634109c530a611904d60ff90bbba2e139c49911a5657781e0ba"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1f8be5e",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "원·달러 환율, 2원 내린 1312.4원",
-   "representative": {
-    "id": "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
-    "title": "원·달러 환율, 2원 내린 1312.4원",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHVRSUtKc3dsQVJrVkFYR1piSHVuTGwtRjhjM2IyOG9zeXUxSm9OSTA0TXg5VDh4V0NTeElhem85VklxS2dpTElOWkdLV3lmYUdyRUxyR0NkMHpFdFNwUFZSOHhTcUIxcUtFQS00N000WmxaTnN5RFJlQjg1MjlLYzdwMUNBUdIBmgFBVV95cUxPaTZJcElwTkpmOVBzR0pIZnF3dEM3VXAwR1J0d0U4YzlnQW44RmRNN2kzV2VaU2FBaWxxcC1zRkZKNVktbGROWWhTZWo4TkEtSlpOM2IySEs0Vlg3dUE5RHNLRVA4SnNyZ01OZllSSnBKWXdKQzc1T3VBazF0d2VudGktTlZ1N0d4c2ZDQTBBOFZUUm1VbVE5NFFn?oc=5",
-    "source": "조선비즈",
-    "domain": "거시",
-    "published": 1796689020000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796693353730,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
-     "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796688251000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796703671461,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
-     "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EV3RFZjF4MExGN25nWVBxSjRxQTMzU2FRQjJ5eFY3Qm1yQkN2OHR5REJoTk1CZjFkVllvSnBUN0pCRFktS0FzeFM0bDlPWEkxT3I3dVZMc0h1ZHNhbUNqd3lBSjBfWUllSXhtWHBrZTJhVWY40gF0QVVfeXFMTkRXdEVmMXgwTEY3bmdZUHFKNHFBMzNTYVFCMnl4VjdCbXJCQ3Y4dHlEQmhOTUJmMWRWWW9KcFQ3SkJEWS1LQXN4UzRsOU9YSTFPcjd1VkxzSHVkc2FtQ2p3eUFKMF9ZSWVJeG1YcGtlMmFVZjg?oc=5",
-     "source": "연합인포맥스",
-     "domain": "거시",
-     "published": 1796687465000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796693353730,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
-     "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
-     "source": "MBC",
-     "domain": "거시",
-     "published": 1796630951000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
-     "title": "코스피, 장 내내 혼조세...원·달러 환율, 장중 2년여 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ec2lSaUlVaTB5RjNLX3BZU29wYVhNYkNZVHk4S3FSMXdPLTQ2akNNYkp0S2wxSTVEOUdWS3dheFFWR21WamhJbkVDM29Mc3lLTmtsUzY4RGctTmhhQ2RnUmdIRHB1RXUtTnN3NXBPSQ?oc=5",
-     "source": "YTN",
-     "domain": "거시",
-     "published": 1796629380000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
-     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUdIBYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796627093000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
-     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ha3NnWm5OOVhIT1E2S2lRT0lOMUhVSG5Wb19FeVBUdlNfYWhoYXhGUTFLS1VUVlEwblc3VzFYU0dhM25hUURkT2dqVjJOWnJOUjlfeXZ3dHpLTjDSAWBBVV95cUxNbkRET0tPS1hUUHk0eGk1YXZXM211bkJqYV9hbmRqZnBKMXZXYmtvQUM2bnVNbGpLT2lzQndraU1heFNyMGR6V0h6UkVjTGpIT0JUMFZfdk1SM2hlaU00VVE?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796627093000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796665163992,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
-     "title": "원·달러 환율, 8.3원 내린 1314.4원… 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU9Ia1Y2RGZTZk9BOXk3MXN4aXZFNlVUMGVfemVKcjF0V1NfWmkwaE1fZ0dHaWdXSkNOaHhjeXUwNjE1RVV5TVdVZWNnZ2R3WHR3bWlpV1hRa24tMzBOSkFfVGttYWVLTWZlZU5odUZ3MUZRWlNzc2hqY1hJYVcycHlUdTZJUdIBmgFBVV95cUxNUzVydmhleDduR0l5QkRkNHRxQVpuSlgwNXQ3ZXZ0TXRiNzJSR0FybUJZd0VLSTRyYkpUYW1pUGFiM2dJNlhkVWVHdlpMRHV3VFgxOWtOY0VVaHBWWEN3b29BWkZEdVZHcE1LVHV3bk9UYUJHY3Z6TVpnejdiOU15SVFmUnJIdzdRUUk1T1g4b2kyc3hsaTRWTG13?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796626560000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
-     "title": "[속보]원·달러 환율, 8.3원 내린 1314.4원 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zQzF4TTdWT0oyT0RGTGtKWS1OZzZEb2FueHYzY01nQW0zcXJwdmRESF9KWTBHUmp4elk4U0pJc1lXYk84ZnRFdVBITWc0NU92Q3BCdi0zcUk2VXF4ZDhYdNIBeEFVX3lxTFBwS1o3dTJzRTlzMDdtWUJETW1RV3lFNHVIWGxKNjhzVDVDQlFaQ1hocnNrNVA5OXBJUHczZTFoX1pwUzJGaUVGc3E1M1dwa3pwRjBjUGNGV05VNEhoSTZDdjBXODdaYTV0QUs5ZWh6UEJobHhLSHFtMA?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796625466000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796707526169,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
-     "title": "[외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96emJhWEpiREh2WGwtU3lXdElTeEtxY1NHZnktNEdrQzZTYTZFd1lkcElNSWtyTUJpZnVKcXIyaS0ySllqUmJrZlA5X09zODNTTzE1cU9xZ0s1aEXSAWBBVV95cUxON3lFRllnVEEzZlVQOUQ1NkxiN2pVcFRqM1o4NFFnSzF1cnJMcVQ5YXpYbWl4SVRKMmc2bWRRWm85aWF0LXFVdHh1dnFReF9rVDgzU1hRc25qdWMwdFhDZU8?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796625278000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
-     "title": "원·달러 환율, 5.2원 내린 1317.5원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtldw?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796602980000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796605855354,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c",
-     "title": "원·달러 환율, 5.2원 내린 1317.5원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtld9IBmgFBVV95cUxPYVBmcWV4aHE4M01yUmk5dEcyc2RRbEJLYmswbDdHQWhDYVJkZERNaGwxQkt5V0FyMnFQdy1WUllnS2tEcjJHUG9tS3kzMUJqXzZfaVM5QkYxMkFMVXhFVlpXSEdIcEttVlJSRUhMMHViN0ttakpLYjR4NTJtZ245RGxsTDRrSm9OTEktZEZxeE9BTGZRR1NMaHFn?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796602980000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796611237196,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
-     "title": "원·달러 환율 10원 가량 급등, 미국·",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZUhSLXlZSklVSnk2dTBRcmgtZXFoWE1DREZNNjQ0MGRMdGwyVnJGVHh2WGVnQU5GM3NrX0RzZExqVDVKeG9rVUlYUkJpYXJaR3A1WkdYMDhHT19EN3FYbG9SaEpHdTQt?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796532754000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796564414221,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
-     "title": "[환율마감] 원·달러 네고 우위에 134",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xaVZFQ0YtejVwazkwd3Jkd1RHV1pkUHc4SjlUQlZ5VHdQVG1oWXZURWRELWdod0JTTFM5VFRLaEZSQXoxNVhSWGpGMVV6QUNXTy1rOTkwSmF5ODViT0hrdXhhT3hYaWtL?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796524898000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796545785000,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
-     "title": "연고점 뚫은 원·달러 환율, 어디까지",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OcFZTaUpTTExKSnhlOURwdVV6MGJYaDV5WU1zUHZDS01NM29jYl9wbTdmMWVMYm5mTzVJUUdILTM0Y0R0Uy11VjJzbFVyZUl1djM5ZkVyZlNHZlN3LUFnbkdxdjNMdnFV?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796518086000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796536834219,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
-     "title": "씨티, 원·달러 환율 장기 전망 1250",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNWXdNeWlQRXdYd0M0d1NFR0NJWlFDRkJJMzBZWGJoSUVPV3NrLW16X0JFb0ZvWi11RUJMRE5DeU8tcThrWnlXS0g4R3hib3gtell1dUxQZ3p4bndFTGFFOG9IUHVKRUM5?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796517108000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796559952078,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4",
-     "title": "[환율마감] 원·달러 6거래일째 하락",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0waFJRZFdkd0hZbTlySFlDWkRHWEtBVzJzMU9xQjFtV2dMa2J1dl9oLV8zYWl6elM5NWdIODJwcVdTeU1mN3A1OXhwd1V5bVZhRXZqdEhacjlsbHZZV2ZORXRGNXdHTlRq?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796516371000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796529496247,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
-    "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
-    "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
-    "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
-    "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
-    "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
-    "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
-    "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
-    "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
-    "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
-    "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
-    "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c",
-    "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
-    "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
-    "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
-    "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
-    "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4"
    ],
    "method": "title_similarity"
   },
@@ -2228,6 +2236,307 @@
     "ca74f838c2a94b2424bc96b581b9747a577ca331bd72d5ff78bc81c8bf8cc43e",
     "1cb373060b3309521bfddfa8be50bcc9b520e530b4ecf02549e90899c4abdc43",
     "b7c277ddaa341ebb1f0bea97b6ebb6baf186938f2c56b9136e563c1f4abdfc50"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-a0l25x",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "원·달러 환율 10원 가량 급등, 미국·",
+   "representative": {
+    "id": "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
+    "title": "원·달러 환율 10원 가량 급등, 미국·",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZUhSLXlZSklVSnk2dTBRcmgtZXFoWE1DREZNNjQ0MGRMdGwyVnJGVHh2WGVnQU5GM3NrX0RzZExqVDVKeG9rVUlYUkJpYXJaR3A1WkdYMDhHT19EN3FYbG9SaEpHdTQt?oc=5",
+    "source": "이투데이",
+    "domain": "거시",
+    "published": 1796532754000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796564414221,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
+     "title": "[환율마감] 원·달러 네고 우위에 134",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xaVZFQ0YtejVwazkwd3Jkd1RHV1pkUHc4SjlUQlZ5VHdQVG1oWXZURWRELWdod0JTTFM5VFRLaEZSQXoxNVhSWGpGMVV6QUNXTy1rOTkwSmF5ODViT0hrdXhhT3hYaWtL?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796524898000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796545785000,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
+     "title": "연고점 뚫은 원·달러 환율, 어디까지",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OcFZTaUpTTExKSnhlOURwdVV6MGJYaDV5WU1zUHZDS01NM29jYl9wbTdmMWVMYm5mTzVJUUdILTM0Y0R0Uy11VjJzbFVyZUl1djM5ZkVyZlNHZlN3LUFnbkdxdjNMdnFV?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796518086000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796536834219,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
+     "title": "씨티, 원·달러 환율 장기 전망 1250",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNWXdNeWlQRXdYd0M0d1NFR0NJWlFDRkJJMzBZWGJoSUVPV3NrLW16X0JFb0ZvWi11RUJMRE5DeU8tcThrWnlXS0g4R3hib3gtell1dUxQZ3p4bndFTGFFOG9IUHVKRUM5?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796517108000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796559952078,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4",
+     "title": "[환율마감] 원·달러 6거래일째 하락",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0waFJRZFdkd0hZbTlySFlDWkRHWEtBVzJzMU9xQjFtV2dMa2J1dl9oLV8zYWl6elM5NWdIODJwcVdTeU1mN3A1OXhwd1V5bVZhRXZqdEhacjlsbHZZV2ZORXRGNXdHTlRq?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796516371000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796529496247,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
+     "title": "한은 신뉴스심리지수, 원·달러 환율",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTM1V05WNzhFMHlHWUVOSFd5dWdFMWpscHRPcHYtRl96UlVEbDJUNWp4UkpkZFY4N2hVX0xuM0c5cXItUTNKc0tWbDQ1RGFFc01rWUhhZ2ljcE1fLW5vdXIzMXItMlAx?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796511306000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796545785000,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
+     "title": "[환율마감] 원·달러 6개월만 가장 큰",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FUnY0c3pZaGpHYkx0ME1jUTZGR3RmMElnT01sQlcyQ3E3WXRjQXE3dDRubVg1WGlINkJZRG1VcWF1VzdzbnN0YVZpTVhOMUYwOUpPaC1JVE4tbTJyZUN4NFFBcS1hbldx?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796496857000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796509203948,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
+     "title": "1410원대 원·달러 환율, 10개월만에",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TDlSRkJGUThSTG1VczdIYWx6eWthMmR3d0RVRlV4Y1BUUDlfX0VGaDJLLU5CMlJXSV9uVlFERWdLTV9WYUI2V2djUzVhbU43M3NuVm1ETFFSMGNUVGk4NDJTbi1pbXIt?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796494660000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796516343602,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
+     "title": "[환율마감] 원·달러 소폭 상승, 주가",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYY1lwaHJreTcydDJNaV84ellDLUJGM3NwRjN5b0pUbllxOF91UFFJREZDM3FRandLVFpueGtRN21OVXNaa2xjZkU4M3dfVFVKT0hMNGtxaXpaM1RSbE95TUZoWGRhNzhY?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796492995000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796533482339,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
+     "title": "[환율마감] 원·달러 20원 넘게 급락",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TbTNqeExHY0lhdmxhcVVTX0s1M254NndvaVhUOVZzZngxdXF3YkQ3cmF3Y1pUMlozWmtkeWg2S0dNdHM2UVJYU0hkTmNHZ1RZWFcxNnJJQ1RfYW1nZkZlTEQ0b2N0RlUt?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796492900000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796509203948,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4",
+     "title": "[환율마감] 위험선호 회복⋯원·달러",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1X2dTd205Wi0wTk1uc1c0VjFHbm9sMWtUME1idFdzZ3JNQ0hXM005cldOMy01blNsR2dEOV85QjBVYklwTWd0dG5zUmc2RWZDV19hbjdMeEFobnRONktyZjllQkpTRnpf?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796492858000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796509203948,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
+     "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDeTE1UUdNVGhQbVd5T0pmUU5yb2cxNzluOUlwRUFtcF9CMkJnLXdUbW9INFg4VmpreTdxRUhrcm5SWDg2UzQ4MUs5UlZ6b3lZY0w3VEFIc0VQSWvSAWBBVV95cUxNZ2ZTRTN6TGdPRWRKS3YxSnRlR1dNVDdYVmxEUnBCWXRreVdoQldlNHpycl95V05VY3JqZTl0aElxM2JDMWZLM2NzXzFXbEllM2FhaERyb2MybzZBaFFhelk?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368520000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVYzaWM0Mk5UQlpReHBxaEZyNmhLU09zZmxRVGlrME1ma1hPdm9Nei16MnNwYkRrUS1jVlhXemY5RWNITThrWUhELTA5UGh5enNCbk5UN3Rvblk1eUk3b1VwWFlUbWRCcXBvNzh3QUE3aTYzeE9odGtsT3JrRFFhQWp6Z2Z1eFdFbzJV?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LdIBYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796616808484,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02V1FfeUplRGFFOGtyZExaVkN2S3oyb043NUxMZVJDdlRQcGtkUE5xNW1wYl9KZGNRNldyMlZlLUVyb1dQUWZ4ZjZvN18xQjRDMVE?oc=5",
+     "source": "매일경제",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a96dc9d5ee3ee44da0d5b38e526dd92166c9ad7881c2ca3600a4dd654f70ea7c",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbk1Pcm40dFVBRXdzRzdZelNnREt1MDg5aUFoM2d1aGlVVUtBS3FNTHFudndaVWg2OG45aGV4eXVRNUFaVmpkN21NMTZaRERKVmE2ZlFCOGNEakE?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796715216807,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
+     "title": "원·달러 환율, 1.4원 오른 1322.7원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qSGVRODMwUXNCN1FkRURmOTlzek9WYkNPZG80ZkxoNFo0Y3hwMWFmQTdreGRYSFhqbnBGZXY2ZHc2ODVzMEhyOTlDNk9IeTctbVd2THdZdEFmekp2THJrVtIBeEFVX3lxTE03WS1DZFB4b3owWEZKM3RDcGxKOC1ZUzBqYTUwVHk4aTZLNmI5Skw0Y2VrQ3p0QnVrc1JFeEVwUTlwV1F0RU9NQ213VnZnVFE4RWx2SlhMa1NSWUtTU0ZMZFdZVGhmTngwWkJNaG1paFV0OEtDcTJnMw?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796367731000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796611237196,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226",
+     "title": "원·달러 환율, 1.4원 오른 1322.7원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXVXTlBmVTI1NnROdjhvVWdGZjUtVjRYQmVCQTVJalJwamttR3dneVRTaDVEQmd5MFMzXzlnVnBnY3JhZ1EzQWJYNFVzUlVGTGhvZkJpb2hXQU5UTXc1X3oxQy1IM29qcFpoVlp2RzkyNUluR0tVT1pLTUlGVHdCSDAzN2tod9IBmgFBVV95cUxQbklpZ3I2TWFDU1VFWWdjUkE4Z0NhUGktWkJKVnNuNDUyZ1NfOVptUWVPVmZaRE5KRWl0LXVRRTdSWVJBZE8tckpNTDlMUS1mUUhPVjRwTUE4dUpMaUE0RnkzbFlITDVKUl9xb1VlS2ZKcm01QW9wM21XUF9qTkptR0xwQVZVd3I0ckhnT0hsZWNkMXJ3YzlVSm53?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796366040000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
+    "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
+    "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
+    "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
+    "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4",
+    "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
+    "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
+    "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
+    "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
+    "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
+    "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4",
+    "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
+    "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
+    "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
+    "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
+    "a96dc9d5ee3ee44da0d5b38e526dd92166c9ad7881c2ca3600a4dd654f70ea7c",
+    "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
+    "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226"
    ],
    "method": "title_similarity"
   },
@@ -3161,243 +3470,6 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-1x6dp4m",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "한은 신뉴스심리지수, 원·달러 환율",
-   "representative": {
-    "id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
-    "title": "한은 신뉴스심리지수, 원·달러 환율",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTM1V05WNzhFMHlHWUVOSFd5dWdFMWpscHRPcHYtRl96UlVEbDJUNWp4UkpkZFY4N2hVX0xuM0c5cXItUTNKc0tWbDQ1RGFFc01rWUhhZ2ljcE1fLW5vdXIzMXItMlAx?oc=5",
-    "source": "이투데이",
-    "domain": "거시",
-    "published": 1796511306000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796545785000,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
-     "title": "[환율마감] 원·달러 6개월만 가장 큰",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FUnY0c3pZaGpHYkx0ME1jUTZGR3RmMElnT01sQlcyQ3E3WXRjQXE3dDRubVg1WGlINkJZRG1VcWF1VzdzbnN0YVZpTVhOMUYwOUpPaC1JVE4tbTJyZUN4NFFBcS1hbldx?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796496857000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796509203948,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
-     "title": "1410원대 원·달러 환율, 10개월만에",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TDlSRkJGUThSTG1VczdIYWx6eWthMmR3d0RVRlV4Y1BUUDlfX0VGaDJLLU5CMlJXSV9uVlFERWdLTV9WYUI2V2djUzVhbU43M3NuVm1ETFFSMGNUVGk4NDJTbi1pbXIt?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796494660000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796516343602,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
-     "title": "[환율마감] 원·달러 소폭 상승, 주가",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYY1lwaHJreTcydDJNaV84ellDLUJGM3NwRjN5b0pUbllxOF91UFFJREZDM3FRandLVFpueGtRN21OVXNaa2xjZkU4M3dfVFVKT0hMNGtxaXpaM1RSbE95TUZoWGRhNzhY?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796492995000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796533482339,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
-     "title": "[환율마감] 원·달러 20원 넘게 급락",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TbTNqeExHY0lhdmxhcVVTX0s1M254NndvaVhUOVZzZngxdXF3YkQ3cmF3Y1pUMlozWmtkeWg2S0dNdHM2UVJYU0hkTmNHZ1RZWFcxNnJJQ1RfYW1nZkZlTEQ0b2N0RlUt?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796492900000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796509203948,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4",
-     "title": "[환율마감] 위험선호 회복⋯원·달러",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1X2dTd205Wi0wTk1uc1c0VjFHbm9sMWtUME1idFdzZ3JNQ0hXM005cldOMy01blNsR2dEOV85QjBVYklwTWd0dG5zUmc2RWZDV19hbjdMeEFobnRONktyZjllQkpTRnpf?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796492858000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796509203948,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
-     "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDeTE1UUdNVGhQbVd5T0pmUU5yb2cxNzluOUlwRUFtcF9CMkJnLXdUbW9INFg4VmpreTdxRUhrcm5SWDg2UzQ4MUs5UlZ6b3lZY0w3VEFIc0VQSWvSAWBBVV95cUxNZ2ZTRTN6TGdPRWRKS3YxSnRlR1dNVDdYVmxEUnBCWXRreVdoQldlNHpycl95V05VY3JqZTl0aElxM2JDMWZLM2NzXzFXbEllM2FhaERyb2MybzZBaFFhelk?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368520000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVYzaWM0Mk5UQlpReHBxaEZyNmhLU09zZmxRVGlrME1ma1hPdm9Nei16MnNwYkRrUS1jVlhXemY5RWNITThrWUhELTA5UGh5enNCbk5UN3Rvblk1eUk3b1VwWFlUbWRCcXBvNzh3QUE3aTYzeE9odGtsT3JrRFFhQWp6Z2Z1eFdFbzJV?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LdIBYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796616808484,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02V1FfeUplRGFFOGtyZExaVkN2S3oyb043NUxMZVJDdlRQcGtkUE5xNW1wYl9KZGNRNldyMlZlLUVyb1dQUWZ4ZjZvN18xQjRDMVE?oc=5",
-     "source": "매일경제",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
-     "title": "원·달러 환율, 1.4원 오른 1322.7원 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qSGVRODMwUXNCN1FkRURmOTlzek9WYkNPZG80ZkxoNFo0Y3hwMWFmQTdreGRYSFhqbnBGZXY2ZHc2ODVzMEhyOTlDNk9IeTctbVd2THdZdEFmekp2THJrVtIBeEFVX3lxTE03WS1DZFB4b3owWEZKM3RDcGxKOC1ZUzBqYTUwVHk4aTZLNmI5Skw0Y2VrQ3p0QnVrc1JFeEVwUTlwV1F0RU9NQ213VnZnVFE4RWx2SlhMa1NSWUtTU0ZMZFdZVGhmTngwWkJNaG1paFV0OEtDcTJnMw?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796367731000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796611237196,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226",
-     "title": "원·달러 환율, 1.4원 오른 1322.7원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXVXTlBmVTI1NnROdjhvVWdGZjUtVjRYQmVCQTVJalJwamttR3dneVRTaDVEQmd5MFMzXzlnVnBnY3JhZ1EzQWJYNFVzUlVGTGhvZkJpb2hXQU5UTXc1X3oxQy1IM29qcFpoVlp2RzkyNUluR0tVT1pLTUlGVHdCSDAzN2tod9IBmgFBVV95cUxQbklpZ3I2TWFDU1VFWWdjUkE4Z0NhUGktWkJKVnNuNDUyZ1NfOVptUWVPVmZaRE5KRWl0LXVRRTdSWVJBZE8tckpNTDlMUS1mUUhPVjRwTUE4dUpMaUE0RnkzbFlITDVKUl9xb1VlS2ZKcm01QW9wM21XUF9qTkptR0xwQVZVd3I0ckhnT0hsZWNkMXJ3YzlVSm53?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796366040000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
-     "title": "원·달러 환율, 4.8원 내린 1316.5원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWldDWGV2NzdoYW44Ujc0N2U4V0JTMlA2elFaN1lJWUVmMDJ4b0tHV3pVaXdZVnB0ZFhpV1NGQ1pWRHpnNGdmR05fV1JaU092UTZWaUpualF6N2xWUlkzRkxWeFZVRVFYYWozWndEUkp4a2JobmRiUXBocG41d21YUE80X2RSUdIBmgFBVV95cUxPWGJyU3ZzaTUyZ2NxazFJZUFDdk8wdUN5aU5GWWhWeEdKZVFBVUp2VG1tMmp3OGJScFFsa3FrSElaY2N1NVdlQVVMRXZEd2tVUG5tM1I0V1NFWjNjRXpOOEo2aUpqd1VsaXMwQ1hFS3JsRGpuczVXVjAzeEtjcjRtZXhSSFJmTUdVRC16Q29nQUZCclQtaUtBVE9B?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796343660000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c",
-     "title": "19년 만에 최저 엔·원 환율…iM證 “800원 위협, 원·달러는 내년 1200원대”",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHNwYktGUnRETDdaTS04cHJxeENmY0NyUWxvaVlNbEFxVUJ3czY4UDRiMDNMbkRYUjAtQS0yRFZqZE5LeGdXbDdmRkppdTc2OEtJNktUVXRvOE1XY3V1Vy1IVTRqS2FaTVUwanRfZFRITmRRWmdlRGFLZ2lYbkgweFJFSk9rTWZ30gGcAUFVX3lxTE1hb2xZaVRTV1pTZWFZdFRwUUo3cm1oYTNkZ19FV1FHMmZ2Y3d4NlhOZ1YzNUpPMU5jWEhoMEptbzItOXBIU2lZZ1B3R3EzNkRnTHZCTXNpMWsxX3pVRFo5RlJiWl9oNkNzVFFxRVFrYVFTWTFJNlBwdmhOQno0TmYzZXRZaUhrNFFBbU1hSnYyQS1lN2FxZHZBUFluUQ?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796340420000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
-    "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
-    "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
-    "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
-    "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
-    "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4",
-    "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
-    "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
-    "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
-    "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
-    "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
-    "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226",
-    "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
-    "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c"
-   ],
-   "method": "title_similarity"
-  },
-  {
    "id": "cluster-ciszei",
    "domain": "거시",
    "domains": [
@@ -4069,6 +4141,227 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-5o84q7",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "원·달러 환율, 4.8원 내린 1316.5원",
+   "representative": {
+    "id": "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
+    "title": "원·달러 환율, 4.8원 내린 1316.5원",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWldDWGV2NzdoYW44Ujc0N2U4V0JTMlA2elFaN1lJWUVmMDJ4b0tHV3pVaXdZVnB0ZFhpV1NGQ1pWRHpnNGdmR05fV1JaU092UTZWaUpualF6N2xWUlkzRkxWeFZVRVFYYWozWndEUkp4a2JobmRiUXBocG41d21YUE80X2RSUdIBmgFBVV95cUxPWGJyU3ZzaTUyZ2NxazFJZUFDdk8wdUN5aU5GWWhWeEdKZVFBVUp2VG1tMmp3OGJScFFsa3FrSElaY2N1NVdlQVVMRXZEd2tVUG5tM1I0V1NFWjNjRXpOOEo2aUpqd1VsaXMwQ1hFS3JsRGpuczVXVjAzeEtjcjRtZXhSSFJmTUdVRC16Q29nQUZCclQtaUtBVE9B?oc=5",
+    "source": "조선비즈",
+    "domain": "거시",
+    "published": 1796343660000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796574653521,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c",
+     "title": "19년 만에 최저 엔·원 환율…iM證 “800원 위협, 원·달러는 내년 1200원대”",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHNwYktGUnRETDdaTS04cHJxeENmY0NyUWxvaVlNbEFxVUJ3czY4UDRiMDNMbkRYUjAtQS0yRFZqZE5LeGdXbDdmRkppdTc2OEtJNktUVXRvOE1XY3V1Vy1IVTRqS2FaTVUwanRfZFRITmRRWmdlRGFLZ2lYbkgweFJFSk9rTWZ30gGcAUFVX3lxTE1hb2xZaVRTV1pTZWFZdFRwUUo3cm1oYTNkZ19FV1FHMmZ2Y3d4NlhOZ1YzNUpPMU5jWEhoMEptbzItOXBIU2lZZ1B3R3EzNkRnTHZCTXNpMWsxX3pVRFo5RlJiWl9oNkNzVFFxRVFrYVFTWTFJNlBwdmhOQno0TmYzZXRZaUhrNFFBbU1hSnYyQS1lN2FxZHZBUFluUQ?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796340420000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
+     "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92bVhGV1RwQmQzVHJlSHR6TnRyLTFtd3lfeFpPWGp1b0RhM3l6M2lGcG1IN0c3SF9XOWhHbDRVazhYS3p3emlncFppa3BBZjF6SmREd0pxZXlSUdIBX0FVX3lxTE1QelBEeE53akJkMzZMTkdFeTFKUldjWmdJcENpbXUzRUN3TDV3Qi1fN0FQUlhIUVpJaXZyX3kwT0YtNzRRU3RzTW5RYnVUNl95cmdEMWxsTU1HSGNpcGJ3?oc=5",
+     "source": "경향신문",
+     "domain": "거시",
+     "published": 1796288340000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
+     "title": "원/달러 환율 장중 1,318원대‥2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2VnQ2eFFLRVo4UGlBTllnLW81ZmxkVmFYZS1ldmVSOUVMTDV1LVhTdzZ1aGVjM1lQS0N1ZG9sRkFGUnc1VjJ1cHlncmRXUF82OFZPT2hLNG9YTzZncEltVHVEelBQRF91bWNXbFJPYkVYTVJs0gF0QVVfeXFMTXNhOGh3ZndpeWpQcmltZGFKMktCWXNfWU0za2N2SWhxSEpOR3ZMUTd2UWVIbnVFNkQxSHltSlJ0VzZ3VVExTUFuemRTQmpqS1RtSU8xNjQ5ZkFFVWw3VTRDRFh6dW0zc3BnRDdRMW8tNmRpeHc?oc=5",
+     "source": "MBC",
+     "domain": "거시",
+     "published": 1796283638000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
+     "title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rb3lXT0xaaHRySkFwM2xNRVhSTm5BQ0FqTlFDV0N0SFNRR1d0X19jTkVPbzVIS1gwaHpwTkpjejdUNmZKRTFuYUFrSUVId2dtSmhfMGhEWUtqa0JXQV9HUXduaDJ2Y0o1QUJv0gFwQVVfeXFMTnBXM3dzUWhYSVdGSXVyektzNGUxUHp2aUZHY1doS2trWlBiMzBuZElxeThhMEdmOXhTTmppQVBSc01yOGZLOU9EVmItcHcxcGNTYlZ5UF9OVHZkOHYyd0RVbExvSHl2SkVZbUdoUGpjQg?oc=5",
+     "source": "머니투데이",
+     "domain": "거시",
+     "published": 1796282980000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
+     "title": "원·달러 환율, 4.9원 내린 1321.3원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZngzOWFJYlZWNVBrbG55dVFkeUwxa2cyU1BmT3lzN0tmcWItdV9TZS0xUlBBWm5xN3ZtRmZzWkd1ZDdiZUJ6LTBFT3RSZXhEMnExZGZGbFVieDg3Q0lsWdIBeEFVX3lxTE93Mzl6WVJqRVEyNi0weXF4SVYzNE5JckhmNUpFNkE4SVkxaUM1TUpwU0xYZlQtUHA1cnNiY01YeHNxSkF5WllBbTFQaDk5N1RNZ3ZsZ3duYzdiOG9PYi1WbWhuUzZUeW1Ua004dlVxaV9WS1A0b19DMA?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796281865000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796611237196,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
+     "title": "원/달러 환율 장중 1,320원 밑으로…2년 2개월만 처음",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9teWZreFZBajBCUmF6RjBLY3lVVkl4YzNMRTJjQ19WN3lHME5KaV9GdjQ2X3pJLU1hbmlGd0RuX1psaDZxMDZtRXdsYzZHSU10NlZKenlQa0hYbU3SAWBBVV95cUxOcHJaNFIybVVwWUlyRmdFQk1ndGhKcUg2Wms2MjdMaDRjVVJVZnU2UnFyalRqaE5OTVB1ZHhGTnFLcUpYaGlvVjdsLWdnUEJaZWV0MUtMdWxXSUhfX0ZwSVo?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796280798000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
+     "title": "원·달러 환율, 4.9원 내린 1321.3원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnphaVVNdGVBenRuSFQ2eWx1dFJ4N095eklYeFBKSDNvOGk4UlAtYURQODVIYlNwdVpVN2NsU2hncEVjVXRRNmxfdFpkR3FKU2dkeTZnT1R6UkRjM3dxNW13UEhIbjgxcUpHVFJSWFRtX2FyNjlkQTRacGR4LTVPbElmTzVEZ9IBmgFBVV95cUxPNENndWRJejZ0MzRQMGNvS0RsNHpOZUtoeUJXX1dFU2VLMDFIMUhuaE8tckFkYUNaLXk1QlZGeFJGWmQ5MG1GYU9LWkszMjRjWkIyYjdSS01SbXRwYkJQcmRxRkpFMXREX2JRaDBTZWpmR01IZS1vTnNtMlBuWGNzSW5BTUJhZkpXUWs1R1pJSDhkNkZJZ19Rclp3?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796280480000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
+     "title": "[외환] 원/달러 환율 4.9원 내린 1,321.3원(15:30 기준가)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTVJabUp4RTUzNHVobU5jMVFGdi1zWkNFQk1fUXg4bVE0blVNSXdISlVPT3hwREVTMWt3QTJlOF9hLXNRNVdXV0JXSUJDRkhCVFZuQk5Lc1Z6aHfSAWBBVV95cUxQNG5RLWJNSjVWc0hONnQxUmotOWVjRDR1U09yaXNxMGxITklsa1V3MjI3eURVX1YxM2x1MTJvNEFHalBBTDhGVVc2Z1lqb1UtWUYzS0pibjl3VElUMXpiWFQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796279930000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796622514363,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
+     "title": "원·달러 환율, 0.3원 오른 1326.5원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjFvOXZfOGNyMWtndDl5TExqN3FLYnljOXFabjA1bk1zMnJzVVlCZzhjcXU3YlhhdmEyV29NUS16RVZHWTlNVTJvVTBRSVA5LVlNcnBxQ0o5dXdhMHZ1a3NOdWZBR25UUDJDYnpTTTg0cWltLUFqYlB1aVNwbDlWc21VVk03QdIBmgFBVV95cUxPYTZRbExTQXQtVXZ0SFpsZlhMeWZJdHRFQ085eThVYWNod3pPQzh3RG8teXh4ZF92ZjV1Sk0tVzJWYldKQ2QwX2dsaUNBZWt2SzNSdkxTdEFOU1RxTUx4dFR3T3NOYWw2NndPaVFlQ1VPQkJCaC1MWTNSYVpHNUdfTW5Na0xsQjFWdGhhV1hIZ3NLd3RoVTZuaUp3?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796257800000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "6c3cbaf20dc86f6a89c3cdbd03a027b05b03f9bdad8f33ddf115b00a891c8465",
+     "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796194307000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "5534042f954639d28cca27060b0177d2392c599989fab479353834be3aaf2418",
+     "title": "원·달러 환율, 0.1원 오른 1326.2원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnJVQVNkZDJKU2ZiUF9IR1hfYnA1bEJUdnk4MjBSbWk0cXYxVVhLc0EyVXF4S2JxRWF3MEJ4M2l0TWNTU2tXQTRSNWxzWUxHUU1nclp1U0dEZXFtdEozb0tBYlpIdFRwTzFsNkhQY2E1NVVqbFZfMVlrVWFGQ1k4Q04xMVBXZ9IBmgFBVV95cUxNdk9ubTNIcWRSMzhST0Raa1pKNWxFNXJmZHVSYWQ1cjgwcFRIR2kwTjRndlVHcHZZeTI3cVJObC1IR1ZTelg3RHR3TzIyV1dsSUxrNHVSbXh1SmdGREV5WEo5R2lIVkZBekRYS2dqRTVJVng2WUlGV0FqYmFONmxuWHdFYm1PWU9WQ0R5YzFGeXBFUXR1cmJLS0xn?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796193840000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796586976866,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "d356ffa93a1d56116f341cd69790a35cffb4655208fc74ed8b8eae694b5691b0",
+     "title": "원·달러 환율, 9.7원 오른 1335.8원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTdUdGVwTm03bTA1VFV1RUE1VjhkTHlSNGVnLWdXdVgxMUVKWUpObW5OTGZ0SlRYc2FySjZEM283OXQ4dHZENlRONXlCYVFZSGt2R2x4SHJHVFlNcHk1blFiUDhSTTVNamNMTlNtbnJRVF8zeGhvd2lvRnhsUm9ITmNLZXhOUdIBmgFBVV95cUxNTjRIQVd6LWF4eV9XWVdvdmh0aGZqTjItbHI2MWNCT1ItTUxJUGFoaFFDYUhUbDQ5UnB5OWVDdzVZRUt1V1RKcExySTlBZVIyTkwwSWFvWDdNdk1xTHJGZ0Z3b29DaUs2MG9XVDV2WU5HdTQzaUtuM1pWUXA3NEZnbnMwOXdHUUNDZl9KOGZ0VzV6Y25NWlBoWmJB?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796171460000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
+    "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c",
+    "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
+    "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
+    "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
+    "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
+    "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
+    "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
+    "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
+    "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
+    "6c3cbaf20dc86f6a89c3cdbd03a027b05b03f9bdad8f33ddf115b00a891c8465",
+    "5534042f954639d28cca27060b0177d2392c599989fab479353834be3aaf2418",
+    "d356ffa93a1d56116f341cd69790a35cffb4655208fc74ed8b8eae694b5691b0"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-koc94v",
    "domain": "거시",
    "domains": [
@@ -4292,211 +4585,6 @@
     "885be5a605a8022804b8f312a461706fe281feceb9aa359933fbc1ae66587ff0",
     "3ea3aa0d36f841ff9b882e4d45b12ff67aa7531164b1ebd176aaf393c40d8b55",
     "0458798ee9d2f1ee41f61ced86edbf15ae1b328fd948be2c738b435a3b1d1b38"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1c8kuv6",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
-   "representative": {
-    "id": "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
-    "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92bVhGV1RwQmQzVHJlSHR6TnRyLTFtd3lfeFpPWGp1b0RhM3l6M2lGcG1IN0c3SF9XOWhHbDRVazhYS3p3emlncFppa3BBZjF6SmREd0pxZXlSUdIBX0FVX3lxTE1QelBEeE53akJkMzZMTkdFeTFKUldjWmdJcENpbXUzRUN3TDV3Qi1fN0FQUlhIUVpJaXZyX3kwT0YtNzRRU3RzTW5RYnVUNl95cmdEMWxsTU1HSGNpcGJ3?oc=5",
-    "source": "경향신문",
-    "domain": "거시",
-    "published": 1796288340000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
-     "title": "원/달러 환율 장중 1,318원대‥2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2VnQ2eFFLRVo4UGlBTllnLW81ZmxkVmFYZS1ldmVSOUVMTDV1LVhTdzZ1aGVjM1lQS0N1ZG9sRkFGUnc1VjJ1cHlncmRXUF82OFZPT2hLNG9YTzZncEltVHVEelBQRF91bWNXbFJPYkVYTVJs0gF0QVVfeXFMTXNhOGh3ZndpeWpQcmltZGFKMktCWXNfWU0za2N2SWhxSEpOR3ZMUTd2UWVIbnVFNkQxSHltSlJ0VzZ3VVExTUFuemRTQmpqS1RtSU8xNjQ5ZkFFVWw3VTRDRFh6dW0zc3BnRDdRMW8tNmRpeHc?oc=5",
-     "source": "MBC",
-     "domain": "거시",
-     "published": 1796283638000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
-     "title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rb3lXT0xaaHRySkFwM2xNRVhSTm5BQ0FqTlFDV0N0SFNRR1d0X19jTkVPbzVIS1gwaHpwTkpjejdUNmZKRTFuYUFrSUVId2dtSmhfMGhEWUtqa0JXQV9HUXduaDJ2Y0o1QUJv0gFwQVVfeXFMTnBXM3dzUWhYSVdGSXVyektzNGUxUHp2aUZHY1doS2trWlBiMzBuZElxeThhMEdmOXhTTmppQVBSc01yOGZLOU9EVmItcHcxcGNTYlZ5UF9OVHZkOHYyd0RVbExvSHl2SkVZbUdoUGpjQg?oc=5",
-     "source": "머니투데이",
-     "domain": "거시",
-     "published": 1796282980000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
-     "title": "원·달러 환율, 4.9원 내린 1321.3원 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZngzOWFJYlZWNVBrbG55dVFkeUwxa2cyU1BmT3lzN0tmcWItdV9TZS0xUlBBWm5xN3ZtRmZzWkd1ZDdiZUJ6LTBFT3RSZXhEMnExZGZGbFVieDg3Q0lsWdIBeEFVX3lxTE93Mzl6WVJqRVEyNi0weXF4SVYzNE5JckhmNUpFNkE4SVkxaUM1TUpwU0xYZlQtUHA1cnNiY01YeHNxSkF5WllBbTFQaDk5N1RNZ3ZsZ3duYzdiOG9PYi1WbWhuUzZUeW1Ua004dlVxaV9WS1A0b19DMA?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796281865000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796611237196,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
-     "title": "원/달러 환율 장중 1,320원 밑으로…2년 2개월만 처음",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9teWZreFZBajBCUmF6RjBLY3lVVkl4YzNMRTJjQ19WN3lHME5KaV9GdjQ2X3pJLU1hbmlGd0RuX1psaDZxMDZtRXdsYzZHSU10NlZKenlQa0hYbU3SAWBBVV95cUxOcHJaNFIybVVwWUlyRmdFQk1ndGhKcUg2Wms2MjdMaDRjVVJVZnU2UnFyalRqaE5OTVB1ZHhGTnFLcUpYaGlvVjdsLWdnUEJaZWV0MUtMdWxXSUhfX0ZwSVo?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796280798000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
-     "title": "원·달러 환율, 4.9원 내린 1321.3원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnphaVVNdGVBenRuSFQ2eWx1dFJ4N095eklYeFBKSDNvOGk4UlAtYURQODVIYlNwdVpVN2NsU2hncEVjVXRRNmxfdFpkR3FKU2dkeTZnT1R6UkRjM3dxNW13UEhIbjgxcUpHVFJSWFRtX2FyNjlkQTRacGR4LTVPbElmTzVEZ9IBmgFBVV95cUxPNENndWRJejZ0MzRQMGNvS0RsNHpOZUtoeUJXX1dFU2VLMDFIMUhuaE8tckFkYUNaLXk1QlZGeFJGWmQ5MG1GYU9LWkszMjRjWkIyYjdSS01SbXRwYkJQcmRxRkpFMXREX2JRaDBTZWpmR01IZS1vTnNtMlBuWGNzSW5BTUJhZkpXUWs1R1pJSDhkNkZJZ19Rclp3?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796280480000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
-     "title": "[외환] 원/달러 환율 4.9원 내린 1,321.3원(15:30 기준가)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTVJabUp4RTUzNHVobU5jMVFGdi1zWkNFQk1fUXg4bVE0blVNSXdISlVPT3hwREVTMWt3QTJlOF9hLXNRNVdXV0JXSUJDRkhCVFZuQk5Lc1Z6aHfSAWBBVV95cUxQNG5RLWJNSjVWc0hONnQxUmotOWVjRDR1U09yaXNxMGxITklsa1V3MjI3eURVX1YxM2x1MTJvNEFHalBBTDhGVVc2Z1lqb1UtWUYzS0pibjl3VElUMXpiWFQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796279930000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796622514363,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
-     "title": "원·달러 환율, 0.3원 오른 1326.5원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjFvOXZfOGNyMWtndDl5TExqN3FLYnljOXFabjA1bk1zMnJzVVlCZzhjcXU3YlhhdmEyV29NUS16RVZHWTlNVTJvVTBRSVA5LVlNcnBxQ0o5dXdhMHZ1a3NOdWZBR25UUDJDYnpTTTg0cWltLUFqYlB1aVNwbDlWc21VVk03QdIBmgFBVV95cUxPYTZRbExTQXQtVXZ0SFpsZlhMeWZJdHRFQ085eThVYWNod3pPQzh3RG8teXh4ZF92ZjV1Sk0tVzJWYldKQ2QwX2dsaUNBZWt2SzNSdkxTdEFOU1RxTUx4dFR3T3NOYWw2NndPaVFlQ1VPQkJCaC1MWTNSYVpHNUdfTW5Na0xsQjFWdGhhV1hIZ3NLd3RoVTZuaUp3?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796257800000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6c3cbaf20dc86f6a89c3cdbd03a027b05b03f9bdad8f33ddf115b00a891c8465",
-     "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796194307000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "5534042f954639d28cca27060b0177d2392c599989fab479353834be3aaf2418",
-     "title": "원·달러 환율, 0.1원 오른 1326.2원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnJVQVNkZDJKU2ZiUF9IR1hfYnA1bEJUdnk4MjBSbWk0cXYxVVhLc0EyVXF4S2JxRWF3MEJ4M2l0TWNTU2tXQTRSNWxzWUxHUU1nclp1U0dEZXFtdEozb0tBYlpIdFRwTzFsNkhQY2E1NVVqbFZfMVlrVWFGQ1k4Q04xMVBXZ9IBmgFBVV95cUxNdk9ubTNIcWRSMzhST0Raa1pKNWxFNXJmZHVSYWQ1cjgwcFRIR2kwTjRndlVHcHZZeTI3cVJObC1IR1ZTelg3RHR3TzIyV1dsSUxrNHVSbXh1SmdGREV5WEo5R2lIVkZBekRYS2dqRTVJVng2WUlGV0FqYmFONmxuWHdFYm1PWU9WQ0R5YzFGeXBFUXR1cmJLS0xn?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796193840000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796586976866,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "d356ffa93a1d56116f341cd69790a35cffb4655208fc74ed8b8eae694b5691b0",
-     "title": "원·달러 환율, 9.7원 오른 1335.8원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTdUdGVwTm03bTA1VFV1RUE1VjhkTHlSNGVnLWdXdVgxMUVKWUpObW5OTGZ0SlRYc2FySjZEM283OXQ4dHZENlRONXlCYVFZSGt2R2x4SHJHVFlNcHk1blFiUDhSTTVNamNMTlNtbnJRVF8zeGhvd2lvRnhsUm9ITmNLZXhOUdIBmgFBVV95cUxNTjRIQVd6LWF4eV9XWVdvdmh0aGZqTjItbHI2MWNCT1ItTUxJUGFoaFFDYUhUbDQ5UnB5OWVDdzVZRUt1V1RKcExySTlBZVIyTkwwSWFvWDdNdk1xTHJGZ0Z3b29DaUs2MG9XVDV2WU5HdTQzaUtuM1pWUXA3NEZnbnMwOXdHUUNDZl9KOGZ0VzV6Y25NWlBoWmJB?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796171460000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1ca1bb0b600ee13b289f5e397f93e8d21148725cebbfa3282b038f4df379b38d",
-     "title": "원·달러 환율 소폭 상승‥원·엔 또 19년만 최저치",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWd1lEMHhtRTA1RzA3elc1S2Y1TjZWYXZILTc1MTIyMTdQUjRqS3U4M0pDVFV6Skl1UWw5dHJLQU5ZLXhpbTZhSGl3S0E3Z01MUHZ1eFZfdnJmOUlscC1jZWszTGtSYWRrbVB6ODJnMURNaEVJ0gF0QVVfeXFMUGJqU2FXZy1YeEtBNFJhU2w2eS10UXZta0VsVGxHcDZhZGZGQ3FuMDBBemZLaGJKLVRRMFBYVlpoM2xqM1g5WGduRDZHcnVsbFZ3S18tcEs2NWI4aVpaTVdFSzl5bEVGYkFFQkZrRDJMSm9pRTA?oc=5",
-     "source": "MBC",
-     "domain": "거시",
-     "published": 1796119577000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
-    "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
-    "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
-    "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
-    "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
-    "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
-    "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
-    "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
-    "6c3cbaf20dc86f6a89c3cdbd03a027b05b03f9bdad8f33ddf115b00a891c8465",
-    "5534042f954639d28cca27060b0177d2392c599989fab479353834be3aaf2418",
-    "d356ffa93a1d56116f341cd69790a35cffb4655208fc74ed8b8eae694b5691b0",
-    "1ca1bb0b600ee13b289f5e397f93e8d21148725cebbfa3282b038f4df379b38d"
    ],
    "method": "title_similarity"
   },
@@ -4955,19 +5043,19 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-hq7cjd",
+   "id": "cluster-14qof3t",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "원/달러 환율 소폭 상승…원/엔 또 19년만 최저치",
+   "title": "원·달러 환율 소폭 상승‥원·엔 또 19년만 최저치",
    "representative": {
-    "id": "f70b8fcb6e08c04056c062c9ff3b73b90bc0f18bc597cd5f04a5dd97a62862f4",
-    "title": "원/달러 환율 소폭 상승…원/엔 또 19년만 최저치",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IbGxOalMxY1B4cDVBc1U3QzBoVEJNNTR3cnR5N1B1eWxldnVDWXVyeklubzBsUUlYMmw0ZUl0dDB0Vnp5dm12Skh6cDRXVTlKSG9nU3lNRlRnbGfSAWBBVV95cUxOVGN6bzhmdmZDTlhKZEpWSHBMckhEam9yREJLV2pyTEpHeVRySlJkaldjLTdmWFA3eTF6dkgzdk1TQUF1MDBxdi1jN0ZFUEprdHV2SEVSY2dkeU96RjZIRlQ?oc=5",
-    "source": "연합뉴스",
+    "id": "1ca1bb0b600ee13b289f5e397f93e8d21148725cebbfa3282b038f4df379b38d",
+    "title": "원·달러 환율 소폭 상승‥원·엔 또 19년만 최저치",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWd1lEMHhtRTA1RzA3elc1S2Y1TjZWYXZILTc1MTIyMTdQUjRqS3U4M0pDVFV6Skl1UWw5dHJLQU5ZLXhpbTZhSGl3S0E3Z01MUHZ1eFZfdnJmOUlscC1jZWszTGtSYWRrbVB6ODJnMURNaEVJ0gF0QVVfeXFMUGJqU2FXZy1YeEtBNFJhU2w2eS10UXZta0VsVGxHcDZhZGZGQ3FuMDBBemZLaGJKLVRRMFBYVlpoM2xqM1g5WGduRDZHcnVsbFZ3S18tcEs2NWI4aVpaTVdFSzl5bEVGYkFFQkZrRDJMSm9pRTA?oc=5",
+    "source": "MBC",
     "domain": "거시",
-    "published": 1796107663000,
+    "published": 1796119577000,
     "kind": "news",
     "ticker": "",
     "label": "",
@@ -4978,7 +5066,35 @@
    },
    "related": [],
    "item_ids": [
-    "f70b8fcb6e08c04056c062c9ff3b73b90bc0f18bc597cd5f04a5dd97a62862f4"
+    "1ca1bb0b600ee13b289f5e397f93e8d21148725cebbfa3282b038f4df379b38d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-ohxrkl",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "국회의장 만난 정의선 회장 \"법안 통과 물꼬 터…정부·국회 감사\"",
+   "representative": {
+    "id": "599e9c8864ebb5199d31deaf45738aa44c98f5d483e651eb54f642a1ac90ab9a",
+    "title": "국회의장 만난 정의선 회장 \"법안 통과 물꼬 터…정부·국회 감사\"",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ya01yR2NHdjV4YWpwTkVyUTRqUjFmSU0xTVFJZEdDSFNUUm4zUks1RDdmYnFCVFE1ZG83aGNzck1KRlhhYUJLTlVlS2NqOGt5dE9sODlVcElvdw?oc=5",
+    "source": "한국경제",
+    "domain": "정치·정책",
+    "published": 1796709380000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796715216807,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "599e9c8864ebb5199d31deaf45738aa44c98f5d483e651eb54f642a1ac90ab9a"
    ],
    "method": "title_similarity"
   },
@@ -5147,6 +5263,34 @@
    "related": [],
    "item_ids": [
     "487488af00ebad0124e8def05655750b5fc768d45258184a5b8c9f4f7452807c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-4obsxc",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
+   "representative": {
+    "id": "d0280f81fa9427acde47fd2ddb295973dcbb1d751de499f452fc0aaf3c0e8931",
+    "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
+    "source": "한국경제",
+    "domain": "기업·주가",
+    "published": 1796694471000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796715216807,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "d0280f81fa9427acde47fd2ddb295973dcbb1d751de499f452fc0aaf3c0e8931"
    ],
    "method": "title_similarity"
   },
@@ -5741,9 +5885,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "4a64b244cef3981c11558578b41fb49af5826ccb56d1d6ddd322681fa3180049",
+     "title": "GE 버노바, AI 설비투자 정점 도달 전망...투자의견 '하향'-JP모건",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaNFpjZmJwT0RBQ04xUkdDTHlGTGJjYzNhUGRGR2VEUUVtQzhYaEZkMEttRXZoMVFZaVVsYjRVS0tYaFRBN2ZjNUFVRzJsajB3R1ZUaVRRXzVrM01mVkQ0TXJqRVAxc3hfb3JpYXlrbTRicGc?oc=5",
+     "source": "이데일리",
+     "domain": "기업·주가",
+     "published": 1796655885000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796715216807,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "8e63802d96206459572eb4fff7705a95142b561d6210704f36d7a05350c4a892"
+    "8e63802d96206459572eb4fff7705a95142b561d6210704f36d7a05350c4a892",
+    "4a64b244cef3981c11558578b41fb49af5826ccb56d1d6ddd322681fa3180049"
    ],
    "method": "title_similarity"
   },
@@ -15238,90 +15399,6 @@
     "92bb5867d428aa5d12129198faa97ca538f91ec36d7a2bec830c890a02990958"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1fqh1po",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "포항시, 260MW 규모 AI 데이터 센터 유치…\"3.2조원 투입\"",
-   "representative": {
-    "id": "3ed4f550b3b48242aed782fb06e971845764c33f71e2d80d83fbcd47199f1a30",
-    "title": "포항시, 260MW 규모 AI 데이터 센터 유치…\"3.2조원 투입\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMbG1OSXNWVG03Q0FTenhiaVBDQjFvcGJ6UkI3WVJoN1dydXVFVGlVdGI1ZnNaWUJZSGJMdXcwdzFZdFFDQ2x4YnR5M3NOZUtVLTdFaEZXWTZDNG5WcFBWR9IBeEFVX3lxTE13dzM1UDVZTVVhT2JIekh2cE9UMkpJSWx4cEhBNW1ua3ZyM1I1S2QwQ01CWUs4SldXZU1MS0hkMWxVdWhXTG5mUVg1UWI2Ny0ybXBNT0I3cEVqNk5wWFNLVkx5TFhqdDR2TjNkemhQNUZaXzlZWWtxVw?oc=5",
-    "source": "뉴시스",
-    "domain": "기업·주가",
-    "published": 1796108512000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "3ed4f550b3b48242aed782fb06e971845764c33f71e2d80d83fbcd47199f1a30"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1ggnuq5",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
-   "representative": {
-    "id": "d1d023650570cd3f14815f9078e55a8f7e9af39ab18f17f7598e3dad40452fb2",
-    "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JRzFHNVRFSDdrdGJ3WW4wWGRFTEZiRnZldFFlcUpVd0VLUXMyYmdhWkpsY2RUUUM4cjJrUDdMMjZDRm44aGJVeXA2UWNhd0szNTU2NG9aNkk0NVhy?oc=5",
-    "source": "뉴스핌",
-    "domain": "기업·주가",
-    "published": 1796108100000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796623134010,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "d1d023650570cd3f14815f9078e55a8f7e9af39ab18f17f7598e3dad40452fb2"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-sut27h",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "정부, 내년 첫 외평채 30억달러 발행 준비 착수…주관사 선정 완료",
-   "representative": {
-    "id": "93488c295d36b6054101c1e6ac1ad9647d9ebc860c9b093665f87376550e0190",
-    "title": "정부, 내년 첫 외평채 30억달러 발행 준비 착수…주관사 선정 완료",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PZ1NVTWM1MGtmN0p0cnpqajg4djVKdGwyUlJPeTdMeWEyVFoyai02X3NycDFNUGdXbVdQR3BqbTdiZW5BZTYxbXY0WHRLM1d2T1Z6SDk4RTZVWmQxY2NFWlhSNjRiMjIyb1RKZkdVbHc?oc=5",
-    "source": "연합인포맥스",
-    "domain": "정치·정책",
-    "published": 1796106155000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "93488c295d36b6054101c1e6ac1ad9647d9ebc860c9b093665f87376550e0190"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [
@@ -15359,12 +15436,12 @@
      "published": 1796697060000
     },
     {
-     "id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253",
-     "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-     "source": "조선비즈",
+     "id": "d0280f81fa9427acde47fd2ddb295973dcbb1d751de499f452fc0aaf3c0e8931",
+     "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
+     "source": "한국경제",
      "domain": "기업·주가",
-     "published": 1796686020000
+     "published": 1796694471000
     }
    ],
    "analysis_kind": "rule",
@@ -15384,12 +15461,12 @@
      "published": 1796697060000
     },
     {
-     "id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253",
-     "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-     "source": "조선비즈",
+     "id": "d0280f81fa9427acde47fd2ddb295973dcbb1d751de499f452fc0aaf3c0e8931",
+     "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
+     "source": "한국경제",
      "domain": "기업·주가",
-     "published": 1796686020000
+     "published": 1796694471000
     }
    ],
    "analysis_kind": "rule",
