@@ -35,16 +35,18 @@ test("빈 자료·구버전에도 버티는 정리", () => {
 test("자료 파일: 모델·출처 연결과 개수 규칙", () => {
   const t = normalizeTrends(data);
   const ids = new Set(t.sources.map((s) => s.id));
-  const has = (m) => assert.ok(t.models[m], `모델 없음: ${m}`);
+  // 자동 갱신 뒤에는 행·추천이 id 대신 {name, company, country}를 직접 담는다
+  const has = (m) => assert.ok(typeof m === "object" ? m.name && m.company && m.country : t.models[m], `모델 없음: ${JSON.stringify(m)}`);
+  const row = (r) => has(r.model ?? r);
   assert.equal(t.overall.rows.length, 10, "전체 TOP 10");
-  t.overall.rows.forEach((r) => has(r.model));
+  t.overall.rows.forEach(row);
   assert.ok(ids.has(t.overall.source));
   assert.ok(t.fields.length >= 10, "분야 10개 이상");
   assert.ok(t.fields.filter((f) => f.group === "design").length >= 4, "디자인 세부 분야");
   for (const f of t.fields) {
     assert.ok(f.rows.length >= 1 && f.rows.length <= 5, `${f.id} 1~5개`);
     assert.ok(ids.has(f.source), `${f.id} 출처`);
-    f.rows.forEach((r) => has(r.model));
+    f.rows.forEach(row);
   }
   for (const [id, m] of Object.entries(t.models)) assert.ok(m.name && m.company && m.country, `${id} 이름·기업·국가`);
   for (const s of Object.values(t.consumer.signals)) assert.ok(ids.has(s.source) && s.hi > s.lo);
@@ -93,6 +95,7 @@ test("리더보드: 같은 모델 묶기·공개만·회사 국가", () => {
 
 test("리더보드 반영: 순위·추천·소비자 신호가 바뀌고, 사람 확인 분야는 그대로", async () => {
   const raw = structuredClone(data);
+  raw.picks.find((p) => p.auto === "code").model = "fable52"; // 실제 파일은 봇이 바꿔 두므로 기준을 맞춘다
   const ui = JSON.stringify(raw.fields.find((f) => f.id === "ui"));
   const boards = await collectArena(async (u) => {
     if (u.includes("config=text&")) return board([["New Model X (Max)", "anthropic", 0, 1560], ["Open Y", "deepseek", "MIT", 1500], ["Gemini Z", "google", 0, 1490]]);

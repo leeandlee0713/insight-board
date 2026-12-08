@@ -150,6 +150,10 @@ export function deriveDesk({
             })),
           ],
           sources,
+          // 자동 원고가 '왜 오늘'을 새로 쓸 때 근거로 단 기사
+          why_sources: array(t.sources)
+            .filter((x) => safeURL(x?.url))
+            .slice(0, 4),
           scope: classifyScope(related.map((i) => i.title).join(" ")),
           analysis_kind: "editorial",
           evidence_type:

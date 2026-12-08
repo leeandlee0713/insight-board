@@ -32,7 +32,7 @@ async function load(path, fallback) {
   }
 }
 async function boot() {
-  const [market, items, events, editorial, desk, learning, roles, explain, facts, config, issues] = await Promise.all([
+  const [market, items, events, editorial, desk, learning, roles, explain, facts, config, issues, today] = await Promise.all([
     load("data/market.json", {}),
     load("data/items.json", []),
     load("data/events.json", { events: [] }),
@@ -44,6 +44,7 @@ async function boot() {
     load("data/facts.json", { facts: [] }),
     load("config.json", {}),
     load("data/issues.json", null),
+    load("data/today.json", null),
   ]);
   const cfg = normalizeConfig(config);
   const m = normalizeMarket(market);
@@ -57,6 +58,7 @@ async function boot() {
     desk: normalizeDesk(desk, { items, market, config, events, editorial }),
     events: normalizeEvents(events),
     roles,
+    today: today && today.headline ? today : null,
     issues: issues && array(issues.domestic).length ? issues : roles.aide?.issues || {},
     facts: new Map(array(facts.facts).map((f) => [f.id, f])),
     explain: new Map(array(explain.items).map((e) => [e.key, e])),
@@ -142,6 +144,11 @@ function rich(value) {
   }
   return out + esc(raw.slice(at));
 }
+/** 자동 원고의 근거 기사 링크 */
+function srcLinks(list) {
+  const s = array(list).filter((x) => safeURL(x?.url));
+  return s.length ? `<p class="src">근거 ${s.map((x) => link(x.url, x.source || x.title)).join(" · ")}</p>` : "";
+}
 function factLinks(ids) {
   const fs = [...new Set(array(ids))].map((id) => state.data.facts.get(id)).filter(Boolean);
   return fs.length ? `<p class="src">근거 ${fs.map((f) => link(f.url, f.source || f.id)).join(" · ")}</p>` : "";
@@ -157,18 +164,19 @@ function ago(v) {
   return min < 60 ? `${Math.max(1, min)}분 전` : min < 2880 ? `${Math.round(min / 60)}시간 전` : `${Math.round(min / 1440)}일 전`;
 }
 function renderEdition() {
-  const { m, roles } = state.data;
+  const { m, roles, today } = state.data;
   const now = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "short" }).format(new Date());
   const age = ago(m.updatedAt);
   const stale = timestamp(m.updatedAt) && Date.now() - timestamp(m.updatedAt) > 12 * 36e5;
-  $("#edition").innerHTML = `<b>${esc(now)}</b><br>시세 ${esc(KST(m.updatedAt))}${age ? ` <span class="${stale ? "stale" : ""}">(${esc(age)}${stale ? " · 갱신 지연" : ""})</span>` : ""} · 6시간마다 갱신 · 원고 ${esc(roles.reviewed_at || "—")}`;
+  $("#edition").innerHTML = `<b>${esc(now)}</b><br>시세 ${esc(KST(m.updatedAt))}${age ? ` <span class="${stale ? "stale" : ""}">(${esc(age)}${stale ? " · 갱신 지연" : ""})</span>` : ""} · 6시간마다 갱신 · 문구 ${esc(today ? KST(today.generated_at) : roles.reviewed_at || "—")}`;
 }
 
 /* ── 오늘 ─────────────────────────── */
 const THEMES = ["정치", "경제", "사회", "주식", "국제"];
 function renderToday() {
-  const { desk, cfg, roles } = state.data;
-  const t = roles.today || {};
+  const { desk, cfg, roles, today } = state.data;
+  const t = today || roles.today || {};
+  const qs = (th) => (today?.questions?.[th]?.length ? today.questions[th] : array(roles.today?.questions?.[th]));
   const kpis = cfg.indices;
   const latest = Math.max(0, ...kpis.map((k) => state.data.quotes.get(k.symbol)?.marketTime || 0));
   return `
@@ -177,7 +185,7 @@ function renderToday() {
       <p class="kicker">${X("regime", "오늘의 장세 한 문장")}</p>
       <h2>${esc(t.headline || "시장 자료를 확인하고 있습니다")}</h2>
       <p class="lede">${rich(t.summary || "")}</p>
-      ${factLinks(t.fact_ids)}
+      ${today ? srcLinks(today.sources) : factLinks(t.fact_ids)}
       ${glanceHTML()}
     </div>
     <div class="ticker">
@@ -204,7 +212,7 @@ function renderToday() {
         <h3>${X("talk", "누구와 이야기하나요")}</h3>
         <p class="small muted">주제를 누르면 흥미를 끄는 질문 3개가 나옵니다.</p>
         <div class="chips">${THEMES.map((th) => `<button type="button" class="chip" data-toggle="talk-${th}" aria-expanded="false">${th}</button>`).join("")}</div>
-        ${THEMES.map((th) => `<div class="panel talk" data-panel="talk-${th}" hidden><ol>${array(t.questions?.[th]).map((q) => `<li><p class="say">${esc(q.q)}</p><p class="small muted">${esc(q.hint || "")}</p>${factLinks(q.fact_ids)}</li>`).join("") || `<li class="muted">준비 중입니다.</li>`}</ol></div>`).join("")}
+        ${THEMES.map((th) => `<div class="panel talk" data-panel="talk-${th}" hidden><ol>${qs(th).map((q) => `<li><p class="say">${esc(q.q)}</p><p class="small muted">${esc(q.hint || "")}</p>${q.sources ? srcLinks(q.sources) : factLinks(q.fact_ids)}</li>`).join("") || `<li class="muted">준비 중입니다.</li>`}</ol></div>`).join("")}
       </div>
       <div class="card"><h3>${X("catalysts", "다가오는 일정")}</h3>${calendarHTML(4)}</div>
     </aside>
@@ -245,7 +253,7 @@ function topicHTML(t, i) {
     <summary><span class="idx">${String(i + 1).padStart(2, "0")}</span><span><h3>${esc(t.title)}</h3><p class="teaser">${esc(String(t.plain || "").split(/(?<=다\.)\s/)[0])}</p></span><span class="plus" aria-hidden="true">＋</span></summary>
     <div class="topic-body">
       <div>
-        <h4>${X("why_today", "왜 오늘인가")}</h4><p>${rich(t.why_today || "")}</p>
+        <h4>${X("why_today", "왜 오늘인가")}</h4><p>${rich(t.why_today || "")}</p>${srcLinks(t.why_sources)}
         ${t.today_note ? `<div class="note-today"><h4>${X("today_note", "오늘 새로 들어온 소식")}</h4><p>${rich(t.today_note)}</p></div>` : ""}
         <h4>쉽게 말하면 ${t.term ? `· ${X(t.term_plain ? `topicterm:${t.id}` : `termname:${t.term}`, t.term)}` : ""}</h4><p>${rich(t.plain)}</p>
         <h4>${X("think_about", "대화 전에 생각할 것")}</h4><ul>${array(t.think_about).map((v) => `<li>${rich(v)}</li>`).join("")}</ul>
