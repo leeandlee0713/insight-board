@@ -247,11 +247,14 @@ export function parseLoose(text) {
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** 모델 순서대로, 붐빔(429·503)·깨진 JSON은 한 번 더 기다렸다 다시 묻는다 */
-async function ask(system, payload, key, schema) {
+async function ask(system, payload, key, schema, accept = () => true) {
   for (const model of (process.env.GEMINI_COPY_MODELS || "gemini-3.5-flash,gemini-4-hydrogen,gemini-3.5-flash-lite").split(",")) {
     for (let attempt = 0; attempt < 2; attempt++) {
       try {
-        return { model: model.trim(), data: await callGemini(model.trim(), system, payload, key, schema) };
+        const data = await callGemini(model.trim(), system, payload, key, schema);
+        if (accept(data)) return { model: model.trim(), data };
+        console.log("자동 원고: 검증 통과 못 함", model.trim());
+        break; // 다음 모델로
       } catch (e) {
         const msg = String(e.message);
         console.log("자동 원고: 모델 실패", model.trim(), msg.slice(0, 100));
@@ -280,23 +283,27 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   // 1) 오늘의 장세 한 문장 + 질문
   let today = null, model = null;
   if (key && articles.length) {
-    const res = await ask(TODAY_SYSTEM, { today: dateLine(now), quotes: lines.map((l) => l.line), articles: articles.slice(0, 50).map(brief) }, key, TODAY_SCHEMA);
+    const res = await ask(TODAY_SYSTEM, { today: dateLine(now), quotes: lines.map((l) => l.line), articles: articles.slice(0, 50).map(brief) }, key, TODAY_SCHEMA, (d) => !!applyToday(d, lines, articles, now).headline);
     if (res) {
       today = applyToday(res.data, lines, articles, now);
       model = res.model;
     }
   }
-  if (!today?.headline) {
+  // 모든 모델이 실패하면 12시간 안에 쓴 직전 문장을 유지(규칙 문장보다 낫다)
+  if (!today?.headline && prevToday?.headline && !/rule/.test(prevToday.model || "") && now - Date.parse(prevToday.generated_at || 0) < 12 * 3600e3) {
+    console.log("자동 원고: 새 문장을 못 써서 직전 문장을 유지합니다.");
+    today = null;
+  } else if (!today?.headline) {
     const rule = ruleHeadline(lines);
     today = { ...(today || { questions: {} }), ...(rule || {}), sources: [] };
     model = today.headline ? (model ? `${model}+rule` : "rule") : model;
   }
-  if (today.headline) {
+  if (today?.headline) {
     // 질문이 비면 직전 질문을 유지
     if (!Object.keys(today.questions || {}).length && prevToday?.questions) today.questions = prevToday.questions;
     await fs.writeFile(new URL("data/today.json", root), JSON.stringify({ schema_version: 1, generated_at: new Date(now).toISOString(), model, ...today }, null, 1) + "\n");
     console.log(`자동 원고: 오늘 한 문장 (${model}) ${today.headline}`);
-  } else console.log("자동 원고: 시세가 없어 오늘 한 문장을 유지합니다.");
+  } else console.log("자동 원고: 오늘 한 문장을 그대로 둡니다.");
 
   // 2) 화두: 하루 한 번
   const day = KST_DAY(now);
