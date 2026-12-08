@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T04:31:36.829Z",
-  "evidence_signature": "1dt0vdc",
+  "generated_at": "2026-12-08T05:27:53.666Z",
+  "evidence_signature": "1goitc9",
   "mode": "mixed",
   "topics": [
     {
@@ -35,6 +35,21 @@
       "term_plain": "인공지능을 계산하고 키우는 데 필요한 슈퍼컴퓨터를 장기간 빌려 쓰기로 맺은 약속이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4",
+          "title": "데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aMlBodTBRckd5Z1ZaOVE0RFozYmhhZDY2el9Xbzk5X2dLVkMwanVZdFFXRlFlRGRQa2UtSEZpdFQyMDZ6TmR6ZjNzaDdEcjBwTVN2dndHVmtqbHlTX2lLM9IBeEFVX3lxTE9aQlF1c3ptLTJhdXd2QnhxSmloOUtFcnhzWmF4N05TenBHdjluUmJoN0pVOWMxRUpWS1Q5anc4UlYybmhOU1UyQ1FuMG1FcHdEdFlzdnhudTd0bVQ5MHVaVnFyS3c5MXlQNWQxUVowM0pFZld6WXZpbg?oc=5",
+          "source": "뉴시스",
+          "domain": "정치·정책",
+          "published": 1796707137000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796707526169,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "1e219db9d4642f4af064acbabb4af5c474d790a6a69c89821991f3a73fa5abdf",
           "title": "[미국 특징주] 메타도 AI 데이터센터 비밀유지협약 체결 않기로",
@@ -96,21 +111,6 @@
           "form": ""
         },
         {
-          "id": "97f3853e44ffa5f72ad648a9e421cd1246c2a188e1cf9865454fcbfad7ce0860",
-          "title": "[머니버스] 오픈AI발 악재에 \"아시아 시장 길들이려는 의심도\"…미 연준, 내년 초 공격적인 금리 인상 가능성은?",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54T3FndGlWS2lsbURUTHZPYmlHOFRRcTRmT2o5ck1jaFo2Y1ZFSHNhbnQ3VU5HTkdkMXptLVdwaUVGVzAyOGNaYmxJV1BydGZjRHRpWVdtd0dWRnhqNzRsUy11ZGVFM0dyYUHSAWZBVV95cUxNQndKdV8wUGVudmhKZTBiTnJMTE5QODhNeG9VVWNYaE51QjNLeUJRUlFQQWpmQW44UHpSeV9oT2N3V0pVekpGNy1jTVZZWHktTERYZTVpU3NLRlZoWWJEc1ZfUThTVVE?oc=5",
-          "source": "SBS",
-          "domain": "거시",
-          "published": 1796628396000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796648308633,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^IXIC",
           "title": "나스닥 23,826.035 pt · 전일 대비 -1.49%",
           "url": "https://finance.yahoo.com/quote/%5EIXIC/",
@@ -121,10 +121,10 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,242.98 pt · 전일 대비 0.36%",
+          "title": "코스피 5,293.08 pt · 전일 대비 1.32%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796702880000,
+          "published": 1796706320000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -139,14 +139,14 @@
       "refreshed_on": "2026-12-08",
       "facts": [
         {
+          "text": "데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지",
+          "type": "보도 제목",
+          "source_id": "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
+        },
+        {
           "text": "[미국 특징주] 메타도 AI 데이터센터 비밀유지협약 체결 않기로",
           "type": "보도 제목",
           "source_id": "1e219db9d4642f4af064acbabb4af5c474d790a6a69c89821991f3a73fa5abdf"
-        },
-        {
-          "text": "美선 ‘애물단지’된 데이터센터… 중남미선 “수백년 기다린 골드러시”",
-          "type": "보도 제목",
-          "source_id": "9546b4514dd259c02f03e74a5f9d5c981930c5479b9368fa29afc4961de5aba2"
         },
         {
           "text": "나스닥 23,826.035 pt · 전일 대비 -1.49%",
@@ -154,7 +154,7 @@
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,242.98 pt · 전일 대비 0.36%",
+          "text": "코스피 5,293.08 pt · 전일 대비 1.32%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -176,10 +176,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스핌은 메타도 AI 데이터센터 비밀유지협약 체결 않기로 했다고 전했다.",
+      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크로 메타도 비밀계약을 폐지했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "1e219db9d4642f4af064acbabb4af5c474d790a6a69c89821991f3a73fa5abdf"
+        "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
       ]
     },
     {
@@ -300,10 +300,10 @@
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,235,000 KRW · 전일 대비 0.08%",
+          "title": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796702881000,
+          "published": 1796706325000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -333,7 +333,7 @@
           "source_id": "quote:NVDA"
         },
         {
-          "text": "SK하이닉스 1,235,000 KRW · 전일 대비 0.08%",
+          "text": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -355,10 +355,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "문화일보는 엔비디아 쇼크·점도표·AI 실적 등이 연말 美증시 3대 고비라고 전했다.",
+      "today_note": "이데일리는 밴스가 젠슨 황은 수사받은 적이 없다고 밝혔다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94"
+        "d62861892f7a94fe07bff420c2e5c06f83c9466b5420f51af3c06da1e84f6cd9"
       ]
     },
     {
@@ -533,7 +533,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 월가가 연준의 금리 인상을 쉬운 선택으로 본다고 전했다.",
+      "today_note": "연합인포맥스는 월가가 연준 금리 인상은 쉬운 선택이며 진짜 문제는 그다음이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2"
@@ -647,19 +647,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.15 원 · 전일 대비 0.17%",
+          "title": "원/달러 1,318.56 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796704072000,
+          "published": 1796707522000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,242.98 pt · 전일 대비 0.36%",
+          "title": "코스피 5,293.08 pt · 전일 대비 1.32%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796702880000,
+          "published": 1796706320000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -684,12 +684,12 @@
           "source_id": "ac3d41bbe5e2516527da63c48cf2790999d3935a03e6d46854b72c892db2827c"
         },
         {
-          "text": "원/달러 1,318.15 원 · 전일 대비 0.17%",
+          "text": "원/달러 1,318.56 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
         {
-          "text": "코스피 5,242.98 pt · 전일 대비 0.36%",
+          "text": "코스피 5,293.08 pt · 전일 대비 1.32%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -711,7 +711,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "세계일보는 김진일 한은 금통위원이 고금리를 선호한다고 전했다.",
+      "today_note": "세계일보는 김진일 한은 금통위원이 서브프라임 모기지 실수 반복 안 되며 고금리 선호한다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "706a2dee0f6cd4d986d8a71b303ae4032161932ed41d29517fd1d1786cb0faa9"
@@ -826,19 +826,19 @@
         },
         {
           "id": "quote:005930.KS",
-          "title": "삼성전자 184,100 KRW · 전일 대비 -0.75%",
+          "title": "삼성전자 185,900 KRW · 전일 대비 0.22%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1796702881000,
+          "published": 1796706325000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,235,000 KRW · 전일 대비 0.08%",
+          "title": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796702881000,
+          "published": 1796706325000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -863,12 +863,12 @@
           "source_id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253"
         },
         {
-          "text": "삼성전자 184,100 KRW · 전일 대비 -0.75%",
+          "text": "삼성전자 185,900 KRW · 전일 대비 0.22%",
           "type": "최근 거래",
           "source_id": "quote:005930.KS"
         },
         {
-          "text": "SK하이닉스 1,235,000 KRW · 전일 대비 0.08%",
+          "text": "SK하이닉스 1,257,000 KRW · 전일 대비 1.86%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -890,10 +890,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스핌은 삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'라고 전했다.",
+      "today_note": "조선비즈는 번스타인이 삼성전자와 SK하이닉스의 목표가를 대폭 낮췄다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "b57d9f0c70586543937b4d89eef635b0761eaed1ba69b7ab38c1f48caa1fa236"
+        "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253"
       ]
     },
     {
@@ -989,19 +989,19 @@
         },
         {
           "id": "quote:CL=F",
-          "title": "WTI 유가 81.22 $ · 전일 대비 -0.45%",
+          "title": "WTI 유가 81.32 $ · 전일 대비 -0.33%",
           "url": "https://finance.yahoo.com/quote/CL%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796703479000,
+          "published": 1796706922000,
           "kind": "quote",
           "symbol": "CL=F"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,801.4 $ / oz · 전일 대비 0.44%",
+          "title": "금 3,801.5 $ / oz · 전일 대비 0.44%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796703473000,
+          "published": 1796706925000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1026,12 +1026,12 @@
           "source_id": "1495ec77344a4c8531ed0d6512ea47867fe3c26b2bee56a8ad6357b033a10722"
         },
         {
-          "text": "WTI 유가 81.22 $ · 전일 대비 -0.45%",
+          "text": "WTI 유가 81.32 $ · 전일 대비 -0.33%",
           "type": "최근 거래",
           "source_id": "quote:CL=F"
         },
         {
-          "text": "금 3,801.4 $ / oz · 전일 대비 0.44%",
+          "text": "금 3,801.5 $ / oz · 전일 대비 0.44%",
           "type": "최근 거래",
           "source_id": "quote:GC=F"
         }
@@ -1047,7 +1047,7 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스1은 이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"이라고 전했다.",
+      "today_note": "뉴스1은 이란 외무가 미국의 요구를 수용할 시 호르무즈를 개방한다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "4a82a82eda685a6e0012469488fde65a0d7dda9c5c5470c9ac6f826c3195279c"
@@ -1100,6 +1100,21 @@
           "form": ""
         },
         {
+          "id": "8a05eea0fe75a48859e656cb462da96ca518467252b82e1bee27de6fec00bd41",
+          "title": "통상교섭본부장 “미국 관세 15%가 핵심…25% 큰 염려 안해도 돼”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxMDBYcDJpampBa0VORkpUMEdWVmtfYnpEc0lZVUZSMTFGZzNpU0Nvem1sV1JNa19ibU4xRDVZdWpjQVR5Q3QyXzllUGNsbnVud0lRaHlTcGNXR2s?oc=5",
+          "source": "KBS",
+          "domain": "정치·정책",
+          "published": 1796627760000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796707526169,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "81dcaa590a266e78195cb8fb9d9034e9da8ee12c14cd26ed002c85f4d4cbe7bf",
           "title": "박정성 통상본부장 \"美301조 관세 25% 인상 크게 우려 안 해…15% 합의 유지될 것\"",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CMUlQbkRKeE5QLXBSN0Q3YUlyN3EtM3NWV1FMZ1htanREYjN3alNDY200ZVhIRDM5anhCRldwT0ZSYUhUWlA5TWNhcy1MQW1PdF9jQS1reDlBWlVqN3Zkeg?oc=5",
@@ -1145,35 +1160,20 @@
           "form": ""
         },
         {
-          "id": "8d525b181040547147e8bab40b7da9324be74edfb6865bb8b7ee46b1d6cbed5a",
-          "title": "박정성 \"美 25% 관세 크게 염려 안 해…15% 합의 유지가 핵심\"",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9seXdIWk8zb1JiU0xQR183Z1ZRY29BNmlBWVFRRG5DaWVPamxHUzU4MnhqaWxPcks4VXJvbWRLYnJhblNweVltRFNXZWlHZzBXTUpxSUNKcmdxSTZSM2htaNIBeEFVX3lxTE0yYkpLdGFBT3IyZy1qYW9wOVB1emRYQ1lzY211dnV1a2hLVzdFLW5iVTFDVlRSZHVVMENmTEJ5S0JaRUtzSUV1Z3BZZzZaVVRORFhxaE1XVGZqZ3o5cTJVVy0tQzdRLVM2cTROOC1aV1JaOTlEeXZXNg?oc=5",
-          "source": "뉴시스",
-          "domain": "정치·정책",
-          "published": 1796626800000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796648308633,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:005380.KS",
-          "title": "현대차 267,500 KRW · 전일 대비 -0.19%",
+          "title": "현대차 269,500 KRW · 전일 대비 0.56%",
           "url": "https://finance.yahoo.com/quote/005380.KS/",
           "source": "Yahoo Finance",
-          "published": 1796702878000,
+          "published": 1796706321000,
           "kind": "quote",
           "symbol": "005380.KS"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.15 원 · 전일 대비 0.17%",
+          "title": "원/달러 1,318.56 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796704072000,
+          "published": 1796707522000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1193,17 +1193,17 @@
           "source_id": "ef76bc442f974dd5d1f32e83347c7a8b5d6b97510aec404a9ce2c819d53cc99e"
         },
         {
-          "text": "박정성 통상본부장 \"美301조 관세 25% 인상 크게 우려 안 해…15% 합의 유지될 것\"",
+          "text": "통상교섭본부장 “미국 관세 15%가 핵심…25% 큰 염려 안해도 돼”",
           "type": "보도 제목",
-          "source_id": "81dcaa590a266e78195cb8fb9d9034e9da8ee12c14cd26ed002c85f4d4cbe7bf"
+          "source_id": "8a05eea0fe75a48859e656cb462da96ca518467252b82e1bee27de6fec00bd41"
         },
         {
-          "text": "현대차 267,500 KRW · 전일 대비 -0.19%",
+          "text": "현대차 269,500 KRW · 전일 대비 0.56%",
           "type": "최근 거래",
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,318.15 원 · 전일 대비 0.17%",
+          "text": "원/달러 1,318.56 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1337,16 +1337,16 @@
           "title": "S&P 500 7,222.54 pt · 전일 대비 -1.02%",
           "url": "https://finance.yahoo.com/quote/%5EGSPC/",
           "source": "Yahoo Finance",
-          "published": 1796677200000,
+          "published": 1796679459000,
           "kind": "quote",
           "symbol": "^GSPC"
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러 인덱스 104.69 pt · 전일 대비 0.05%",
+          "title": "달러 인덱스 104.765 pt · 전일 대비 0.12%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796703472000,
+          "published": 1796706924000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1376,7 +1376,7 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러 인덱스 104.69 pt · 전일 대비 0.05%",
+          "text": "달러 인덱스 104.765 pt · 전일 대비 0.12%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
@@ -1392,10 +1392,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "매일경메는 이번 주 청문회 줄줄이 격돌 소식을 전했다.",
+      "today_note": "중앙일보는 미국 변호인단이 젠슨 황 청문회는 노다지라고 말했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "9e3138e17f74aa263f3141702629f0a79eccd2801a4c35ff7cde6ec08c9fe88e"
+        "5002a2e4d89610d665ff757f2635f884804e4ff105374fe15a7fe6f4323e4124"
       ]
     },
     {
@@ -1505,19 +1505,19 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,242.98 pt · 전일 대비 0.36%",
+          "title": "코스피 5,293.08 pt · 전일 대비 1.32%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796702880000,
+          "published": 1796706320000,
           "kind": "quote",
           "symbol": "^KS11"
         },
         {
           "id": "quote:^KQ11",
-          "title": "코스닥 711.04 pt · 전일 대비 0.53%",
+          "title": "코스닥 722.44 pt · 전일 대비 2.14%",
           "url": "https://finance.yahoo.com/quote/%5EKQ11/",
           "source": "Yahoo Finance",
-          "published": 1796702880000,
+          "published": 1796706320000,
           "kind": "quote",
           "symbol": "^KQ11"
         },
@@ -1542,12 +1542,12 @@
           "source_id": "447fb72bd6525a53bc04b09d6bb185195750c068bbaaf11181f51aa822544b61"
         },
         {
-          "text": "코스피 5,242.98 pt · 전일 대비 0.36%",
+          "text": "코스피 5,293.08 pt · 전일 대비 1.32%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         },
         {
-          "text": "코스닥 711.04 pt · 전일 대비 0.53%",
+          "text": "코스닥 722.44 pt · 전일 대비 2.14%",
           "type": "최근 거래",
           "source_id": "quote:^KQ11"
         }
@@ -1569,7 +1569,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "헤럴드경제는 민주당이 조희대 탄핵 강행 수순을 밟고 있으며 사법부 반발과 여론 역풍이 부담이라고 전했다.",
+      "today_note": "헤럴드경제는 민주당이 조희대 탄핵을 강행하는 수순이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481"
@@ -1692,19 +1692,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,318.15 원 · 전일 대비 0.17%",
+          "title": "원/달러 1,318.56 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796704072000,
+          "published": 1796707522000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,801.4 $ / oz · 전일 대비 0.44%",
+          "title": "금 3,801.5 $ / oz · 전일 대비 0.44%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796703473000,
+          "published": 1796706925000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1734,7 +1734,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,318.15 원 · 전일 대비 0.17%",
+          "text": "원/달러 1,318.56 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1764,9 +1764,9 @@
     }
   ],
   "coverage": {
-    "from": "2026-12-01T04:41:00.000Z",
-    "to": "2026-12-08T03:51:29.000Z",
-    "news_count": 601,
+    "from": "2026-12-01T06:22:35.000Z",
+    "to": "2026-12-08T05:18:57.000Z",
+    "news_count": 602,
     "filing_count": 2,
     "quote_count": 93,
     "window_days": 7

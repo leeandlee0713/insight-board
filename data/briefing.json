@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612080428",
- "generated_at": "2026-12-08T04:28:01.625Z",
+ "briefing_id": "brf-202612080525",
+ "generated_at": "2026-12-08T05:25:26.169Z",
  "mode": "rule",
- "item_count": 136,
+ "item_count": 138,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -20,8 +20,8 @@
   {
    "symbol": "^KS11",
    "label": "코스피",
-   "price": 5242.98,
-   "changePct": 0.3644769811159909
+   "price": 5293.08,
+   "changePct": 1.3235232290043975
   },
   {
    "symbol": "^TNX",
@@ -32,32 +32,32 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 104.69,
-   "changePct": 0.04778345818350349
+   "price": 104.765,
+   "changePct": 0.11945777052817519
   },
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1318.15,
-   "changePct": 0.17022180560457567
+   "price": 1318.56,
+   "changePct": 0.20137895080072354
   },
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 81.22,
-   "changePct": -0.4534824788548275
+   "price": 81.32,
+   "changePct": -0.33091843364287943
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3801.4,
-   "changePct": 0.43859519545861314
+   "price": 3801.5,
+   "changePct": 0.441237342962042
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.62,
-   "changePct": 2.7610192196157346
+   "price": 5.629,
+   "changePct": 2.925583129398035
   },
   {
    "symbol": "^VIX",
@@ -68,14 +68,14 @@
   {
    "symbol": "^KQ11",
    "label": "코스닥",
-   "price": 711.04,
-   "changePct": 0.5330326982117217
+   "price": 722.44,
+   "changePct": 2.144864061791285
   },
   {
    "symbol": "^DJI",
    "label": "다우",
-   "price": 50420.6,
-   "changePct": -0.6701808005410204
+   "price": 50420.61,
+   "changePct": -0.6701611002956409
   },
   {
    "symbol": "^IRX",
@@ -98,38 +98,38 @@
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 89.6,
-   "changePct": -0.32261585450832353
+   "price": 89.72,
+   "changePct": -0.18911935788489265
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 47080.13,
-   "changePct": 1.4462313681923078
+   "price": 47364.89,
+   "changePct": 2.0598199212486845
   },
   {
    "symbol": "005930.KS",
    "label": "삼성전자",
-   "price": 184100,
-   "changePct": -0.7547169811320753
+   "price": 185900,
+   "changePct": 0.21563342318058343
   },
   {
    "symbol": "000660.KS",
    "label": "SK하이닉스",
-   "price": 1235000,
-   "changePct": 0.08103727714747766
+   "price": 1257000,
+   "changePct": 1.8638573743922304
   },
   {
    "symbol": "005380.KS",
    "label": "현대차",
-   "price": 267500,
-   "changePct": -0.1865671641791078
+   "price": 269500,
+   "changePct": 0.5597014925373234
   },
   {
    "symbol": "035420.KS",
    "label": "NAVER",
-   "price": 161300,
-   "changePct": 0
+   "price": 162100,
+   "changePct": 0.49597024178549276
   },
   {
    "symbol": "NVDA",
@@ -164,56 +164,56 @@
   {
    "symbol": "^N225",
    "label": "닛케이225",
-   "price": 59579.68,
-   "changePct": -0.07325882918686188
+   "price": 59827.06,
+   "changePct": 0.34164566897150195
   },
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 160.457,
-   "changePct": -0.17606413057893455
+   "price": 160.541,
+   "changePct": -0.12380582702700149
   },
   {
    "symbol": "000001.SS",
    "label": "상하이종합",
-   "price": 3632.994,
-   "changePct": 0.8990922790013567
+   "price": 3636.403,
+   "changePct": 0.9937703890062322
   },
   {
    "symbol": "^HSI",
    "label": "항셍",
-   "price": 22584.45,
-   "changePct": 1.0405873672422405
+   "price": 22569.27,
+   "changePct": 0.9726735541436327
   },
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.673,
-   "changePct": 0.043474427829037765
+   "price": 6.6739,
+   "changePct": 0.056967478478653355
   },
   {
    "symbol": "^TWII",
    "label": "가권지수",
-   "price": 38823.35,
-   "changePct": -0.16183406583780702
+   "price": 39084.57,
+   "changePct": 0.5099195490697594
   },
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 32.992,
-   "changePct": -0.1446701808124451
+   "price": 32.973,
+   "changePct": -0.2021765843819301
   },
   {
    "symbol": "^NSEI",
    "label": "니프티50",
-   "price": 25975.3,
-   "changePct": 0.20871249355958188
+   "price": 26103.35,
+   "changePct": 0.7027096999364213
   },
   {
    "symbol": "INR=X",
    "label": "달러/루피",
-   "price": 92.5825,
-   "changePct": -0.4200139551788218
+   "price": 92.5225,
+   "changePct": -0.4845488204361814
   },
   {
    "symbol": "^STOXX50E",
@@ -236,8 +236,8 @@
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.087,
-   "changePct": 0.447497442660616
+   "price": 1.0865,
+   "changePct": 0.40129344199704153
   },
   {
    "symbol": "^FTSE",
@@ -248,8 +248,8 @@
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.2988,
-   "changePct": 0.02188678330703464
+   "price": 1.2982,
+   "changePct": -0.02431981668523653
   },
   {
    "symbol": "^GSPTSE",
@@ -272,14 +272,14 @@
   {
    "symbol": "^AXJO",
    "label": "S&P/ASX200",
-   "price": 9148.7,
-   "changePct": 0.07219775442210974
+   "price": 9143.9,
+   "changePct": 0.019693404162368644
   },
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.656,
-   "changePct": -0.3995140633484162
+   "price": 0.6564,
+   "changePct": -0.33878205972850406
   },
   {
    "symbol": "IGV",
@@ -338,26 +338,26 @@
   {
    "symbol": "373220.KS",
    "label": "LG에너지솔루션",
-   "price": 325000,
-   "changePct": 7.615894039735105
+   "price": 327000,
+   "changePct": 8.278145695364248
   },
   {
    "symbol": "006400.KS",
    "label": "삼성SDI",
-   "price": 465500,
-   "changePct": 5.436013590033983
+   "price": 473500,
+   "changePct": 7.248018120045296
   },
   {
    "symbol": "300750.SZ",
    "label": "CATL",
-   "price": 204.3,
-   "changePct": -0.7288644458282922
+   "price": 204.16,
+   "changePct": -0.7968916557038908
   },
   {
    "symbol": "000270.KS",
    "label": "기아",
-   "price": 99900,
-   "changePct": -0.10000000000000009
+   "price": 100100,
+   "changePct": 0.09999999999998899
   },
   {
    "symbol": "TM",
@@ -374,26 +374,26 @@
   {
    "symbol": "009540.KS",
    "label": "HD한국조선해양",
-   "price": 256500,
-   "changePct": 1.7857142857142794
+   "price": 259500,
+   "changePct": 2.9761904761904656
   },
   {
    "symbol": "329180.KS",
    "label": "HD현대중공업",
-   "price": 254000,
-   "changePct": 0.7936507936507908
+   "price": 259250,
+   "changePct": 2.8769841269841168
   },
   {
    "symbol": "042660.KS",
    "label": "한화오션",
-   "price": 49800,
-   "changePct": 1.9447287615148356
+   "price": 50300,
+   "changePct": 2.9682702149437024
   },
   {
    "symbol": "010140.KS",
    "label": "삼성중공업",
-   "price": 15640,
-   "changePct": 2.088772845953013
+   "price": 15860,
+   "changePct": 3.5248041775456818
   },
   {
    "symbol": "ITA",
@@ -404,8 +404,8 @@
   {
    "symbol": "012450.KS",
    "label": "한화에어로스페이스",
-   "price": 710000,
-   "changePct": 0.14104372355430161
+   "price": 714000,
+   "changePct": 0.7052186177715081
   },
   {
    "symbol": "LMT",
@@ -446,8 +446,8 @@
   {
    "symbol": "000720.KS",
    "label": "현대건설",
-   "price": 80900,
-   "changePct": 0.12376237623761277
+   "price": 81500,
+   "changePct": 0.866336633663356
   },
   {
    "symbol": "XLE",
@@ -470,14 +470,14 @@
   {
    "symbol": "096770.KS",
    "label": "SK이노베이션",
-   "price": 98500,
-   "changePct": 1.6511867905056654
+   "price": 98900,
+   "changePct": 2.063983488132104
   },
   {
    "symbol": "010950.KS",
    "label": "S-Oil",
-   "price": 99900,
-   "changePct": -0.8928571428571397
+   "price": 99800,
+   "changePct": -0.9920634920634885
   },
   {
    "symbol": "XLB",
@@ -500,8 +500,8 @@
   {
    "symbol": "005490.KS",
    "label": "POSCO홀딩스",
-   "price": 288500,
-   "changePct": 8.052434456928847
+   "price": 290000,
+   "changePct": 8.614232209737827
   },
   {
    "symbol": "XLF",
@@ -524,14 +524,14 @@
   {
    "symbol": "105560.KS",
    "label": "KB금융",
-   "price": 154500,
-   "changePct": 3.482920294708647
+   "price": 153700,
+   "changePct": 2.9470864032149935
   },
   {
    "symbol": "055550.KS",
    "label": "신한지주",
-   "price": 91850,
-   "changePct": 3.4346846846846857
+   "price": 91000,
+   "changePct": 2.4774774774774855
   },
   {
    "symbol": "XBI",
@@ -554,20 +554,20 @@
   {
    "symbol": "207940.KS",
    "label": "삼성바이오로직스",
-   "price": 1333000,
-   "changePct": -0.37369207772794955
+   "price": 1362500,
+   "changePct": 1.8310911808669728
   },
   {
    "symbol": "068270.KS",
    "label": "셀트리온",
-   "price": 217000,
-   "changePct": -0.22988505747126853
+   "price": 218000,
+   "changePct": 0.22988505747125743
   }
  ],
  "market_regime": {
   "state": "neutral",
   "label": "중립 · 주요 지수 제한적 변동",
-  "summary": "코스피 +0.36% · S&P 500 -1.02%",
+  "summary": "코스피 +1.32% · S&P 500 -1.02%",
   "quote_symbols": [
    "^KS11",
    "^GSPC"
@@ -580,7 +580,7 @@
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "코스피 +0.36% · S&P 500 -1.02%",
+   "summary": "코스피 +1.32% · S&P 500 -1.02%",
    "sentiment": "neutral",
    "sources": [
     {
@@ -616,12 +616,12 @@
      "published": 1796701889000
     },
     {
-     "id": "130875b0d0e88c56ac656e0ae1ec177cefc815cf1a4b75f093507cad955fd330",
-     "title": "\"전쟁 끝나도 방산 호황 계속…군비지출 정점 아직 멀었다\"",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdzR5bmpjY1NmdC1HZlFIR2R5aFowRG5Jb2Yxdl8wQld2YVpMbDJGaC1UQmFlaUsycDRjUXpudlpSUzVxdjk5dmUxSkNhT1dnVlJwcEpqNVp2ckdqTExGbGw4X0pTVXMyLVZaU2ljclYtbHhCY2ppUlZWM3c1cFJaeA?oc=5",
-     "source": "이데일리",
+     "id": "487488af00ebad0124e8def05655750b5fc768d45258184a5b8c9f4f7452807c",
+     "title": "[논단]확장적 재정정책의 득과 실",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZXg0T3l4alJWbmVnVXRLOElsM3BBczRsWUlEUjhVbEo3WkFwcXpGbDdiLU4zNFVkc2lmdk5TUnZQX2MxUnJSd2FDOVRaZ2RHR0VfeHF0Y2dDVVBWTU5QSA?oc=5",
+     "source": "아시아경제",
      "domain": "정치·정책",
-     "published": 1796684139000
+     "published": 1796695200000
     }
    ],
    "analysis_kind": "rule"
@@ -1242,6 +1242,21 @@
      "form": ""
     },
     {
+     "id": "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
+     "title": "[속보]원·달러 환율, 8.3원 내린 1314.4원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zQzF4TTdWT0oyT0RGTGtKWS1OZzZEb2FueHYzY01nQW0zcXJwdmRESF9KWTBHUmp4elk4U0pJc1lXYk84ZnRFdVBITWc0NU92Q3BCdi0zcUk2VXF4ZDhYdNIBeEFVX3lxTFBwS1o3dTJzRTlzMDdtWUJETW1RV3lFNHVIWGxKNjhzVDVDQlFaQ1hocnNrNVA5OXBJUHczZTFoX1pwUzJGaUVGc3E1M1dwa3pwRjBjUGNGV05VNEhoSTZDdjBXODdaYTV0QUs5ZWh6UEJobHhLSHFtMA?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796625466000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796707526169,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
      "title": "[외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가)",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96emJhWEpiREh2WGwtU3lXdElTeEtxY1NHZnktNEdrQzZTYTZFd1lkcElNSWtyTUJpZnVKcXIyaS0ySllqUmJrZlA5X09zODNTTzE1cU9xZ0s1aEXSAWBBVV95cUxON3lFRllnVEEzZlVQOUQ1NkxiN2pVcFRqM1o4NFFnSzF1cnJMcVQ5YXpYbWl4SVRKMmc2bWRRWm85aWF0LXFVdHh1dnFReF9rVDgzU1hRc25qdWMwdFhDZU8?oc=5",
@@ -1371,6 +1386,7 @@
     "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
     "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
     "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
+    "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
     "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
     "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
     "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c",
@@ -1490,6 +1506,21 @@
    },
    "related": [
     {
+     "id": "8a05eea0fe75a48859e656cb462da96ca518467252b82e1bee27de6fec00bd41",
+     "title": "통상교섭본부장 “미국 관세 15%가 핵심…25% 큰 염려 안해도 돼”",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxMDBYcDJpampBa0VORkpUMEdWVmtfYnpEc0lZVUZSMTFGZzNpU0Nvem1sV1JNa19ibU4xRDVZdWpjQVR5Q3QyXzllUGNsbnVud0lRaHlTcGNXR2s?oc=5",
+     "source": "KBS",
+     "domain": "정치·정책",
+     "published": 1796627760000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796707526169,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "3662dcf9fef1686d994cb1b3895909e769857c672188cc14839feb51112457b8",
      "title": "통상본부장 \"미국 관세 15%가 핵심…25% 큰 염려 안해도 돼\"",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBubWlHNzNRX0JZLTRWcHZJdGZfaVZjbGZ0Z0pCbVp6SUhmM1h1OHV5bTc5ekc1R1g2cnB6Z2E3OGVHRFpGRS10andqaGsyZXphWTNSWVJnUnhXT2vSAWBBVV95cUxOLVlwSFBRYkFGdDhyby1FUTMwd25oRExOa211c3RUTExMS05ydVlaWHpPT3pLcENUSk92b0JnQksyY1N2WU5uTWNka1hWZHlBdVRiaVF1cEFPMFYxdkxBT0g?oc=5",
@@ -1507,6 +1538,7 @@
    ],
    "item_ids": [
     "ef76bc442f974dd5d1f32e83347c7a8b5d6b97510aec404a9ce2c819d53cc99e",
+    "8a05eea0fe75a48859e656cb462da96ca518467252b82e1bee27de6fec00bd41",
     "3662dcf9fef1686d994cb1b3895909e769857c672188cc14839feb51112457b8"
    ],
    "method": "title_similarity"
@@ -4951,30 +4983,30 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-omb0o0",
-   "domain": "기업·주가",
+   "id": "cluster-1fup64s",
+   "domain": "정치·정책",
    "domains": [
-    "기업·주가"
+    "정치·정책"
    ],
-   "title": "이번에도 역대 최대 실적...반가운 기록 행진 [자막뉴스]",
+   "title": "데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지",
    "representative": {
-    "id": "f9da6046b91aea8900c449a1f1965a615b54cc739d0b4baf368d735a99046a53",
-    "title": "이번에도 역대 최대 실적...반가운 기록 행진 [자막뉴스]",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSTdYRGRrQ21kZ0FzQ1NMdFdUNGlBQkhxR3hCbHpid0w1ak9mYXJkcVF1dEcxclI0Mk42djd1QVp3bGQyYlJZNjFvcVcxNVFRMnlUZWd4bjE0d05GNUE?oc=5",
-    "source": "YTN",
-    "domain": "기업·주가",
-    "published": 1796102040000,
+    "id": "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4",
+    "title": "데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aMlBodTBRckd5Z1ZaOVE0RFozYmhhZDY2el9Xbzk5X2dLVkMwanVZdFFXRlFlRGRQa2UtSEZpdFQyMDZ6TmR6ZjNzaDdEcjBwTVN2dndHVmtqbHlTX2lLM9IBeEFVX3lxTE9aQlF1c3ptLTJhdXd2QnhxSmloOUtFcnhzWmF4N05TenBHdjluUmJoN0pVOWMxRUpWS1Q5anc4UlYybmhOU1UyQ1FuMG1FcHdEdFlzdnhudTd0bVQ5MHVaVnFyS3c5MXlQNWQxUVowM0pFZld6WXZpbg?oc=5",
+    "source": "뉴시스",
+    "domain": "정치·정책",
+    "published": 1796707137000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796583101132,
+    "firstSeen": 1796707526169,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "f9da6046b91aea8900c449a1f1965a615b54cc739d0b4baf368d735a99046a53"
+    "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
    ],
    "method": "title_similarity"
   },
@@ -5003,6 +5035,34 @@
    "related": [],
    "item_ids": [
     "c769396c77a1c68be1e433c425f197e42ba6662b6a166e4c712354e380d76b65"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1lqyf6t",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "“다리를 다 막아야 속이 시원했냐”…부산서도 ‘마라톤 민폐’ 논란",
+   "representative": {
+    "id": "2991e3c9bf3d0a28e99612d7db73141d03bd9285bf0e15a1586c044b69b2fffd",
+    "title": "“다리를 다 막아야 속이 시원했냐”…부산서도 ‘마라톤 민폐’ 논란",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzSlVaelVtakJ5aXpoV3NTQXpLc2ROUnJEZUc5clVEcFBJWHVQaEotREdNVG5hSUdOQmFrdEV1ZW5aWXZnMlVGTFdEblMxUE56Wjg0QjNR?oc=5",
+    "source": "헤럴드경제",
+    "domain": "정치·정책",
+    "published": 1796699105000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796707526169,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "2991e3c9bf3d0a28e99612d7db73141d03bd9285bf0e15a1586c044b69b2fffd"
    ],
    "method": "title_similarity"
   },
@@ -5059,6 +5119,34 @@
    "related": [],
    "item_ids": [
     "1e219db9d4642f4af064acbabb4af5c474d790a6a69c89821991f3a73fa5abdf"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1kn79bv",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[논단]확장적 재정정책의 득과 실",
+   "representative": {
+    "id": "487488af00ebad0124e8def05655750b5fc768d45258184a5b8c9f4f7452807c",
+    "title": "[논단]확장적 재정정책의 득과 실",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZXg0T3l4alJWbmVnVXRLOElsM3BBczRsWUlEUjhVbEo3WkFwcXpGbDdiLU4zNFVkc2lmdk5TUnZQX2MxUnJSd2FDOVRaZ2RHR0VfeHF0Y2dDVVBWTU5QSA?oc=5",
+    "source": "아시아경제",
+    "domain": "정치·정책",
+    "published": 1796695200000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796707526169,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "487488af00ebad0124e8def05655750b5fc768d45258184a5b8c9f4f7452807c"
    ],
    "method": "title_similarity"
   },
@@ -15232,79 +15320,6 @@
    "related": [],
    "item_ids": [
     "93488c295d36b6054101c1e6ac1ad9647d9ebc860c9b093665f87376550e0190"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-mn0kv3",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "지방정부에 '30인 미만 사업장' 노동감독 권한 위임⋯8일부터 시행",
-   "representative": {
-    "id": "21d4db1a1d7225dc7d1d124fc367c442b0818e317f7d6842367f9dd296de9560",
-    "title": "지방정부에 '30인 미만 사업장' 노동감독 권한 위임⋯8일부터 시행",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rb215ZlZid19aRm5CSHY4c0hMTzFzUkZ1V2pkVnZiRThVMDd3RGNNWXBHSmlYd25QMXZlV3dUNlBCMTk2d3V1Wkh1cDdNMXZyOTZhSQ?oc=5",
-    "source": "이투데이",
-    "domain": "정치·정책",
-    "published": 1796100360000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796623501502,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "21d4db1a1d7225dc7d1d124fc367c442b0818e317f7d6842367f9dd296de9560"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-olkvro",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "모건스탠리 \"한은 내년 금리 2번 더 인상‥3.75%까지 올릴 것\"",
-   "representative": {
-    "id": "613a38f4e86b05a04941430a05551772b635d52a3ee06696f8b300d8c39c64bd",
-    "title": "모건스탠리 \"한은 내년 금리 2번 더 인상‥3.75%까지 올릴 것\"",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcU01LVg1TDFvZ21KVG9SaVJqLWx0NEN1Wk5pcDFiWlVyZDFoVWhoc29FTDBJeHVjMENSUjhSWGJSTzZET29jb0Q1Qm1jdTlrZnlUd21uRWRRODlBZzZUZVd3bFB5YnYtM1BjcjJfVGlIRnhW0gF0QVVfeXFMT3dDLW5idmdhRk1neGtjOUp5UHpTeHZqb0ZVNmdtTEtRX0ZzWE5ubFljdE5CRmdpcDBPVm1oOFgxVHdvT0wwS2kxQmJfWmdBMG1nNVBJeE9qMzZRTC1KdDlZM1JEMnVPRGlVTzRJOE5SOEJ6RHo?oc=5",
-    "source": "MBC",
-    "domain": "거시",
-    "published": 1796100344000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "9139b6609692e50a9f123ac9cfe168e2b6a1974c31ab04c5f6926b62b7c9432d",
-     "title": "한은 금리 인상을 “대담한 베팅”···블룸버그의 평가, 그 이유는?",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FSUhZZkF4REVwWmkwTEVubXc2ZmNmcmZGa0QzallHRjlHVHM0WUtQTmxIbXR5NENNbGNiZXNBS09YTTBGQWxqeXcyZTBIOUpzNGlMM0FibVQ4UdIBX0FVX3lxTE1sX1F2OTE2ZFdoX2RLS2dWWEVjVjl0X3NTTDBPaGZRTmFPUm03WkxEZ3RVN3dYRUVsVFcwemMzY0EtRnNhWmJnSTI1Rm9ZQzY5bEppMjVwMF94QnM4TXRj?oc=5",
-     "source": "경향신문",
-     "domain": "거시",
-     "published": 1796100060000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "613a38f4e86b05a04941430a05551772b635d52a3ee06696f8b300d8c39c64bd",
-    "9139b6609692e50a9f123ac9cfe168e2b6a1974c31ab04c5f6926b62b7c9432d"
    ],
    "method": "title_similarity"
   }
