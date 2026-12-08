@@ -19,6 +19,7 @@ test("숫자 검증: 근거에 있는 숫자만", () => {
   assert.ok(numbersOK("5,176선", "5176선"));
   assert.ok(!numbersOK("코스피가 3% 내렸다", "코스피 1.24% 내려"));
   assert.ok(numbersOK("숫자 없음", ""));
+  assert.ok(!numbersOK("25퍼센트 관세", "관세 25%"), "퍼센트 대신 %");
 });
 
 test("오늘 한 문장: 근거 기사가 있고 숫자가 맞을 때만", () => {
