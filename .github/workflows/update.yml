@@ -41,6 +41,11 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           FORCE_INSIGHT: ${{ inputs.force_insight && '1' || '' }}
         run: node scripts/collect.mjs
+      - name: 자동 원고 (오늘 한 문장·질문 매번, 화두 하루 한 번)
+        run: node scripts/auto-copy.mjs
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: 대화 화두 분석
         run: node scripts/build-desk.mjs
         env:
@@ -59,7 +64,7 @@ jobs:
         run: |
           git config user.name "insight-bot"
           git config user.email "insight-bot@users.noreply.github.com"
-          git add data/items.json data/market.json data/briefing.json data/status.json data/desk.json data/issues.json data/ai-trends.json state
+          git add data/items.json data/market.json data/briefing.json data/status.json data/desk.json data/issues.json data/ai-trends.json data/today.json data/editorial.json state
           git diff --cached --quiet && echo "변경 없음" && exit 0
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do

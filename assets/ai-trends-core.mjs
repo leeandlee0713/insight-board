@@ -221,7 +221,7 @@ export function applyArena(raw, boards, now = Date.now()) {
     }
   // 추천: auto 표시된 추천은 그 분야 1위로
   for (const p of arr(raw.picks)) {
-    if (!p.auto) continue;
+    if (!p.auto || !changed.includes(p.auto)) continue; // 이번에 받은 분야만
     const f = p.auto === "overall" ? raw.overall : arr(raw.fields).find((x) => x.id === p.auto);
     const top = f?.rows?.[0];
     if (!top || !top.name) continue;
