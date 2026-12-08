@@ -45,7 +45,7 @@ export function quoteLines(market, config) {
       symbol: x.symbol,
       label: x.label,
       changePct: x.changePct,
-      line: `${x.label} ${x.price.toLocaleString("en-US", { maximumFractionDigits: 2 })} (전일 대비 ${sign(x.changePct)}${x.changePct.toFixed(2)}%)`,
+      line: `${x.label} ${x.price.toLocaleString("en-US", { maximumFractionDigits: x.unit === "%" ? 3 : 2 })}${x.unit === "%" ? "%" : ""} (전일 대비 ${sign(x.changePct)}${x.changePct.toFixed(2)}%)`,
     }));
 }
 
@@ -70,6 +70,21 @@ export function recentArticles(items, now = Date.now(), hours = 36, limit = 60) 
     .slice(0, limit);
 }
 
+/** 지표 이름 뒤에 오르내림을 말했다면 실제 등락과 맞는가 */
+export function directionOK(text, lines) {
+  const t = String(text);
+  for (const l of lines) {
+    let at = t.indexOf(l.label);
+    while (at >= 0) {
+      const near = t.slice(at + l.label.length, at + l.label.length + 24).split(/[,.]|\s(?:과|와|고|며)\s/)[0];
+      if (/올랐|오른|오르|상승|뛰었|반등/.test(near) && l.changePct < 0) return false;
+      if (/내렸|내린|내리|하락|떨어|빠졌|급락/.test(near) && l.changePct > 0) return false;
+      at = t.indexOf(l.label, at + 1);
+    }
+  }
+  return true;
+}
+
 /* ── 1) 오늘의 장세 한 문장 + 대화 질문 ─────────────────── */
 export const TODAY_SYSTEM = `너는 아침 브리핑 편집자다. ${STYLE}
 시세 줄과 최근 기사 목록을 받는다.
@@ -92,7 +107,7 @@ export function applyToday(raw, lines, articles, now = Date.now()) {
     const s = srcs(raw.source_ids);
     const ev = quoteText + " " + s.map((a) => a.title).join(" ");
     const text = raw.headline + " " + raw.summary;
-    if (s.length && raw.headline.length <= 80 && raw.summary.length <= 260 && numbersOK(text, ev) && !/[!]/.test(text)) {
+    if (s.length && raw.headline.length <= 80 && raw.summary.length <= 260 && numbersOK(text, ev) && directionOK(text, lines) && !/[!]/.test(text)) {
       Object.assign(out, { headline: raw.headline.trim(), summary: raw.summary.trim(), sources: s.slice(0, 4).map(ref) });
     }
   }
@@ -182,7 +197,27 @@ export function applyTopics(editorial, review, articles, today = KST_DAY()) {
   return { topics, changes, refreshed };
 }
 
-async function callGemini(model, system, payload, key) {
+const S = (type, extra = {}) => ({ type, ...extra });
+const STR = S("STRING"), IDS = S("ARRAY", { items: STR });
+const Q = S("ARRAY", { items: S("OBJECT", { properties: { q: STR, hint: STR, source_ids: IDS }, required: ["q", "hint", "source_ids"] }) });
+export const TODAY_SCHEMA = S("OBJECT", {
+  properties: { headline: STR, summary: STR, source_ids: IDS, questions: S("OBJECT", { properties: { 정치: Q, 경제: Q, 사회: Q, 주식: Q, 국제: Q } }) },
+  required: ["headline", "summary", "source_ids", "questions"],
+});
+const ADD = S("OBJECT", {
+  properties: Object.fromEntries(
+    ["id", "title", "plain", "why_today", "judgment", "conversation_question", "term", "term_plain"].map((k) => [k, STR]).concat([["keywords", IDS], ["think_about", IDS], ["source_ids", IDS]]),
+  ),
+  required: ["id", "title", "keywords", "plain", "why_today", "think_about", "judgment", "conversation_question", "term", "term_plain", "source_ids"],
+});
+export const TOPICS_SCHEMA = S("OBJECT", {
+  properties: {
+    replace: S("ARRAY", { items: S("OBJECT", { properties: { remove: STR, add: ADD }, required: ["remove", "add"] }) }),
+    refresh: S("ARRAY", { items: S("OBJECT", { properties: { id: STR, why_today: STR, source_ids: IDS }, required: ["id", "why_today", "source_ids"] }) }),
+  },
+  required: ["replace", "refresh"],
+});
+async function callGemini(model, system, payload, key, schema) {
   const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: "POST",
     headers: { "content-type": "application/json", "x-goog-api-key": key },
@@ -190,7 +225,7 @@ async function callGemini(model, system, payload, key) {
     body: JSON.stringify({
       systemInstruction: { parts: [{ text: system }] },
       contents: [{ role: "user", parts: [{ text: JSON.stringify(payload) }] }],
-      generationConfig: { temperature: 0.3, maxOutputTokens: 12000, responseMimeType: "application/json" },
+      generationConfig: { temperature: 0.3, maxOutputTokens: 16000, responseMimeType: "application/json", ...(schema ? { responseSchema: schema } : {}) },
     }),
   });
   if (!r.ok) throw Error(`${model} HTTP ${r.status}`);
@@ -211,11 +246,11 @@ export function parseLoose(text) {
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** 모델 순서대로, 붐빔(429·503)·깨진 JSON은 한 번 더 기다렸다 다시 묻는다 */
-async function ask(system, payload, key) {
+async function ask(system, payload, key, schema) {
   for (const model of (process.env.GEMINI_COPY_MODELS || "gemini-4-hydrogen,gemini-3.5-flash,gemini-3.5-flash-lite").split(",")) {
     for (let attempt = 0; attempt < 2; attempt++) {
       try {
-        return { model: model.trim(), data: await callGemini(model.trim(), system, payload, key) };
+        return { model: model.trim(), data: await callGemini(model.trim(), system, payload, key, schema) };
       } catch (e) {
         const msg = String(e.message);
         console.log("자동 원고: 모델 실패", model.trim(), msg.slice(0, 100));
@@ -244,7 +279,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   // 1) 오늘의 장세 한 문장 + 질문
   let today = null, model = null;
   if (key && articles.length) {
-    const res = await ask(TODAY_SYSTEM, { today: dateLine(now), quotes: lines.map((l) => l.line), articles: articles.slice(0, 50).map(brief) }, key);
+    const res = await ask(TODAY_SYSTEM, { today: dateLine(now), quotes: lines.map((l) => l.line), articles: articles.slice(0, 50).map(brief) }, key, TODAY_SCHEMA);
     if (res) {
       today = applyToday(res.data, lines, articles, now);
       model = res.model;
@@ -273,7 +308,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       current: (editorial.topics || []).map((t) => ({ id: t.id, title: t.title, related_2d: relatedCount(t, recent2d) })),
       articles: recent2d.slice(0, 120).map(brief),
     };
-    const res = await ask(TOPICS_SYSTEM, payload, key);
+    const res = await ask(TOPICS_SYSTEM, payload, key, TOPICS_SCHEMA);
     if (res) {
       const next = applyTopics(editorial, res.data, recent2d, day);
       const out = {

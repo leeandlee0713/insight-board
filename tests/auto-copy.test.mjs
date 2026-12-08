@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLoose, numbersOK, applyToday, applyTopics, ruleHeadline, recentArticles, relatedCount, dateLine } from "../scripts/auto-copy.mjs";
+import { directionOK, parseLoose, numbersOK, applyToday, applyTopics, ruleHeadline, recentArticles, relatedCount, dateLine } from "../scripts/auto-copy.mjs";
 
 const now = Date.UTC(2026, 11, 8, 3);
 const arts = [
@@ -71,4 +71,12 @@ test("느슨한 JSON 읽기", () => {
   assert.deepEqual(parseLoose('```json\n{"a":1}\n```'), { a: 1 });
   assert.deepEqual(parseLoose('결과입니다 {"a":2} 끝'), { a: 2 });
   assert.throws(() => parseLoose("없음"));
+});
+
+test("오르내림 방향 검사", () => {
+  assert.ok(directionOK("코스피가 1.24% 내렸다", lines));
+  assert.ok(!directionOK("코스피는 올랐다", lines));
+  assert.ok(!directionOK("VIX 공포지수가 떨어졌다", lines));
+  assert.ok(directionOK("뉴욕 증시가 내렸고 코스피도 약했다", lines));
+  assert.equal(applyToday({ headline: "코스피가 반등했다", summary: "좋았다.", source_ids: ["a1"] }, lines, arts, now).headline, null);
 });
