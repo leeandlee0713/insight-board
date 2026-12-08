@@ -1,9 +1,153 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T04:17:39.633Z",
- "model": "rule",
- "questions": {},
- "headline": "VIX 공포지수 +7.34%, 오늘 가장 크게 움직인 지표",
- "summary": "세계 핵심 지표 10개 가운데 3개가 올랐다. 코스피는 전일 대비 -1.24%다.",
- "sources": []
+ "generated_at": "2026-12-08T04:19:14.420Z",
+ "model": "gemini-3.5-flash",
+ "headline": "미국 증시와 테슬라 주가가 내린 가운데 시장이 불안한 모습이다.",
+ "summary": "나스닥 지수가 23,826.04로 1.49% 내렸다. 테슬라와 스페이스X의 합병이 무산되었다는 소식이 나왔다.",
+ "sources": [
+  {
+   "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10.4%↓(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TX1BrUWRQeWpBOU1kRm1pT2pTcDBmRk1JRzRONmw5WGdRZzRrR0hYdHlhbHkyYVdEeDliU0dJMks2eUh5akt2VDhYRnEzdmxvbGNyYW5pV29MOGtMWHJRLdIBYEFVX3lxTE1TX1BrUWRQeWpBOU1kRm1pT2pTcDBmRk1JRzRONmw5WGdRZzRrR0hYdHlhbHkyYVdEeDliU0dJMks2eUh5akt2VDhYRnEzdmxvbGNyYW5pV29MOGtMWHJRLQ?oc=5",
+   "source": "연합뉴스",
+   "published": 1796681690000
+  },
+  {
+   "title": "테슬라·스페이스X 합병 무산…테슬라 향후 주가는?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMDJDQUg0UkNtSzVwcGw0VG5CUHB3UlpZWnZRQ1N3eUZrek9fekFnaDhROFhERHhkQlpKT3dkV1B1RG5MemJvLXpyVkJBQ1VlZmR3SGsyZ0FFZV9oalRUbC1YTERMVklacG9tc1B2dlRveFhYc2FqNHpLNWpzTDVjODIxNUJhYTFvSnVR?oc=5",
+   "source": "조선일보",
+   "published": 1796685300000
+  }
+ ],
+ "questions": {
+  "정치": [
+   {
+    "q": "한준호 후보자의 거짓말 논란에 대해 어떻게 생각하나?",
+    "hint": "인사청문회를 앞두고 여론의 관심이 몰리고 있다.",
+    "sources": [
+     {
+      "title": "한준호 사과에도 '거짓말 논란' 화수분...민주, 엄호 속 여론 주시",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VU3lFck9XZzhOYWNMU05vQkxzSHkzbDAwUzd2MXplSFZVMGs4WVVRMDcxV2dKd09UYlpoU3dUQXNLR09ETXNwTUpKeVBpaGxvc3NpNHpNYVp0cWlMUFE?oc=5",
+      "source": "YTN",
+      "published": 1796648400000
+     }
+    ]
+   },
+   {
+    "q": "청와대가 청문 정국 여론을 살펴보는 모습이 관심거리인가?",
+    "hint": "강금실 등 인사진형을 두고 야당의 공세가 이어지고 있다.",
+    "sources": [
+     {
+      "title": "靑, 강금실 등 청문 정국 여론 촉각…'野 집중포화' 한준호 소명 예의주시",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXNkNCOEgzMkc3Wmt0ZXNvMkNQNzVhUGtKYnpYY29LblllSEp4TzhyV3FwV0pNa3pwVGJYMW9yVXBmRkc5T3lEbXFMZVZVblFGY1BqOVk3bWRWQlU?oc=5",
+      "source": "뉴스1",
+      "published": 1796674500000
+     }
+    ]
+   }
+  ],
+  "경제": [
+   {
+    "q": "미 연준(미국 중앙은행)이 12월에 금리를 올릴 확률이 높은 것을 알고 있나?",
+    "hint": "금리 인상 확률이 94%로 나와 채권 투자자들의 고민이 깊어지고 있다.",
+    "sources": [
+     {
+      "title": "美 12월 금리 인상 확률 94%...채권 투자 어떻게 해야 될까",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVV9oc0tER0RtNDRSSl9yUjZqUXhhRU1QVEJNV2JrRUI5QW1VWVppaW5MbElCVmxfNDVQTTZhblI4UDZLRHc2X09fMWJBanlPdjRhR3ZMenRFMVZibFd2TldldkNQUXUwdi1EMDBwMGxJUllfOUxoeHhtTFpRd0MzWA?oc=5",
+      "source": "조선일보",
+      "published": 1796687760000
+     }
+    ]
+   },
+   {
+    "q": "원·달러 환율이 장중에 1,314.4원까지 내린 것에 관심이 있나?",
+    "hint": "장중에 2년 2개월 만에 가장 낮은 수치를 기록했다.",
+    "sources": [
+     {
+      "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+      "source": "MBC",
+      "published": 1796630951000
+     }
+    ]
+   }
+  ],
+  "사회": [
+   {
+    "q": "경찰이 현대차의 중국산 부품 관련 고발 사건을 수사하는 것을 들었나?",
+    "hint": "부품을 국산으로 속였다는 의혹 사건이 서초경찰서에 배당되었다.",
+    "sources": [
+     {
+      "title": "경찰, '중국산 부품 국산둔갑 의혹' 현대차 고발건 서초서 배당",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41LWFWbzJZci1PeVRjYzZTSk9FSWRlMnJmRzBJTmNjNlZxLWVmSWJQX0RhRFdhMFhfemRaNFRmdnJFWENnT2lmUnBXM0pWNFhyalg5TmZ6NjJYR0HSAWBBVV95cUxQclRWMkgtX3lKa2tKSjVFdl9DNFlBNllzYTBUcEJoTDBQT2Z6LWw5dkszeWl5WWRNdUFHa0NHSV9YZHFiTmpkUDBJUHpMemk0Ym5tVGV0dUU3M3BrYjhoa1M?oc=5",
+      "source": "연합뉴스",
+      "published": 1796632311000
+     }
+    ]
+   },
+   {
+    "q": "정부가 공공기관 시험의 AI 부정행위 방지를 평가에 넣는 정책을 어떻게 보나?",
+    "hint": "공정한 채용 시험 환경을 만들기 위해 성과 평가에 반영한다.",
+    "sources": [
+     {
+      "title": "정부, 공공기관 채용시험 AI 부정행위 방지 성과 경영평가 반영",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zM2pKY2FyOEw5RzZrSUhmbHlnVHgzOElHRGxIMG1oaktqRnBIVHRFQnZONVNGVVpkUnJtYW1DT29OWlIzVVhtbG1FWm1nV3prakxKZy0wOGtNRmtzUzdPNFktTW4xX19JODg2dk5iX0Q?oc=5",
+      "source": "연합인포맥스",
+      "published": 1796630434000
+     }
+    ]
+   }
+  ],
+  "주식": [
+   {
+    "q": "테슬라와 스페이스X의 합병이 깨진 소식을 접했나?",
+    "hint": "기업가치에 대한 의견 차이를 좁히지 못해 주가가 크게 떨어졌다.",
+    "sources": [
+     {
+      "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
+      "source": "한국경제",
+      "published": 1796680058000
+     }
+    ]
+   },
+   {
+    "q": "노무라가 삼성전자의 목표가를 낮춘 것에 대해 어떻게 생각하나?",
+    "hint": "증권사가 삼성전자의 예상 주가를 내리면서 눈길을 끌고 있다.",
+    "sources": [
+     {
+      "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCT3hlSXBRU3JpMzloR0JaaEFCNi1jLTlnT195VnIyNjVhd0VhRkJpMXIxamMwaUJlZ05BQXlvLTZQMFQyRVV4UjBPM200QnhIT1E?oc=5",
+      "source": "매일경제",
+      "published": 1796676724000
+     }
+    ]
+   }
+  ],
+  "국제": [
+   {
+    "q": "중국이 내년 경제정책에서 기술 자립에 집중한다는 이야기를 아는가?",
+    "hint": "내수 부양보다 자체 기술을 키우는 데 힘을 싣는 정책이 논의되고 있다.",
+    "sources": [
+     {
+      "title": "내년 경제정책 짜는 중국… 내수 부양보다 기술 자립 힘 싣나",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOXlYcEJPamRRemdJandEMU5UZGcydXVTaW95MkRjTXdwX0V6dEVXUU5qeG56UGVGYm84aDZPd3QwU3JoM01hTFlkZXVJVmdEQlAwU1E1ODRkRDFtaDRxTVJTQXRpUzhid3pDdnRfQzE3UUxzdkdXRjVXSW53UDFLcGRQMVA5SWxxLU43N2w4RGpETUJWeTRaZHRmYmI1UdIBsgFBVV95cUxNWDRlNk9xSWdlaXV2QnlvUHRZNEpJNTBlR2hfR1lSbVhxREI4amVtSEJuRnpJSnB0ekRhVGItZVRWTkJMS3o2TFppUHBrVElIQVVxa1hYRWp0MmktTW81SmdWUlVVRWZwSkRRcWhSbEdaamZ1WEkwWlJwTUZ5S1dRVE5iazVTeG9QRXFwclFPNzljdFgtTzQzRzdXU0xuZVZkRXpNMEIzM21UUXg0d1NZZjB3?oc=5",
+      "source": "조선비즈",
+      "published": 1796628060000
+     }
+    ]
+   },
+   {
+    "q": "데이터센터(자료 처리 시설)가 중남미에서 큰 기회로 평가받는 사실을 알고 있나?",
+    "hint": "미국에서는 부담이 되기도 하지만 중남미에서는 새로운 투자로 각광받는다.",
+    "sources": [
+     {
+      "title": "美선 ‘애물단지’된 데이터센터… 중남미선 “수백년 기다린 골드러시”",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHBoRUkwNXJNaGxjazBwZVBDZHQ0MDdxR2c5ZXJZLWhMUEFnNVNrTy1JUFI4QzhrTXVUcUZVOXpCaEdzdFZEckFyQ1IwUnBiOWhiV1ZJVDd0MGZLQzlKa09nRVdoaW5IZGxUaE01VUxKY2lZa1FFZ2RuLXFQcDRFT3g4VQ?oc=5",
+      "source": "조선일보",
+      "published": 1796677383000
+     }
+    ]
+   }
+  ]
+ }
 }
