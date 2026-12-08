@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T10:37:33.888Z",
-  "evidence_signature": "1n6aq6d",
+  "generated_at": "2026-12-08T13:31:33.526Z",
+  "evidence_signature": "bm8z0b",
   "mode": "gemini",
   "topics": [
     {
@@ -124,7 +124,7 @@
           "title": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796711440000,
+          "published": 1796727940000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -176,7 +176,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크와 메타의 비밀계약 폐지를 전했다.",
+      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크로 메타도 비밀계약을 폐지했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
@@ -214,6 +214,21 @@
       "term_plain": "미국 상장기업이 분기마다(석 달마다) 금융 당국에 내는 실적 보고서다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd",
+          "title": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrT1c3QkNZbnlHMVFVNHBHSTBUamNzXzZfUVNodXhuVzBCaGJIaWdwdThzelBuejFXUVVHUkYyTzhkSFJjRFI4eUFPeU9NWDlMeXM4TGUzYXd3QkJHZVhPYWl0NGxKSWlS0gFuQVVfeXFMTmxQb2NvdU9RSXBEWGdZRklmQWlpVUQ0WllnQnltR2ZuWWJwWS01UjRUZGdMZXZoYnBLMjdIYlJPeGZYWjZLcVQ4RDY5NlQ4ZzBZRDFsQVY3N1JLV0xwSGk0c3ozWUdtM29PV0hPWlE?oc=5",
+          "source": "머니투데이",
+          "domain": "기업·주가",
+          "published": 1796714283000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796736645256,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94",
           "title": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
@@ -275,21 +290,6 @@
           "form": ""
         },
         {
-          "id": "9cbaca865262d119208279a14af41f55f0793a499ba6c407d1bf9bc5c3856af4",
-          "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQUdKSGNSdVluYXZVOVRQNHdVOGpPRjFHQ3lVdDhHQU9VZXVvbWN3aFZ4TExfbkRBVE91M3E1XzQ2TS11ejNGY012MzlQbDNReUlFdDJDMWpsZw?oc=5",
-          "source": "한국경제",
-          "domain": "기업·주가",
-          "published": 1796544015000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796545785000,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:NVDA",
           "title": "엔비디아 130.87 USD · 전일 대비 -5.72%",
           "url": "https://finance.yahoo.com/quote/NVDA/",
@@ -318,14 +318,14 @@
       "refreshed_on": "2026-12-08",
       "facts": [
         {
+          "text": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
+          "type": "보도 제목",
+          "source_id": "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd"
+        },
+        {
           "text": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
           "type": "보도 제목",
           "source_id": "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94"
-        },
-        {
-          "text": "밴스 \"젠슨 황, 수사받은 적 없어\"…복귀 개입 논란엔 \"여론재판 안 해\"",
-          "type": "보도 제목",
-          "source_id": "d62861892f7a94fe07bff420c2e5c06f83c9466b5420f51af3c06da1e84f6cd9"
         },
         {
           "text": "엔비디아 130.87 USD · 전일 대비 -5.72%",
@@ -355,10 +355,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "문화일보는 엔비디아 쇼크, 점도표, AI 실적이 연말 미국 증시의 3대 고비라고 전했다.",
+      "today_note": "머니투데이는 엔비디아 Q-10 제출 연기와 주가 추가 급락 부를 4가지 경우를 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94"
+        "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd"
       ]
     },
     {
@@ -533,7 +533,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스1은 트럼프 연준 기준금리 인상 시 불쾌할 것이라고 전했다",
+      "today_note": "뉴스1은 트럼프 연준 기준금리 인상 시 불쾌할 것이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b"
@@ -647,10 +647,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.29 원 · 전일 대비 0.33%",
+          "title": "원/달러 1,318.59 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796726141000,
+          "published": 1796736644000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -659,7 +659,7 @@
           "title": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796711440000,
+          "published": 1796727940000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -684,7 +684,7 @@
           "source_id": "ac3d41bbe5e2516527da63c48cf2790999d3935a03e6d46854b72c892db2827c"
         },
         {
-          "text": "원/달러 1,320.29 원 · 전일 대비 0.33%",
+          "text": "원/달러 1,318.59 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
@@ -711,10 +711,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "세계일보는 김진일 한은 금통위원 서브프라임 모기지 실수 반복 안 돼 고금리 선호라고 전했다",
+      "today_note": "매일경제는 한은 금통위원 높은 불확실성 아래 양날의 검 점도표 개선 필요성 검토라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "706a2dee0f6cd4d986d8a71b303ae4032161932ed41d29517fd1d1786cb0faa9"
+        "ac3d41bbe5e2516527da63c48cf2790999d3935a03e6d46854b72c892db2827c"
       ]
     },
     {
@@ -890,7 +890,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스핌은 삼성전자와 SK하이닉스의 국내 투자 확대가 코스닥 장비기업 수주에 호재가 된다고 전했다.",
+      "today_note": "뉴스핌은 삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "b57d9f0c70586543937b4d89eef635b0761eaed1ba69b7ab38c1f48caa1fa236"
@@ -989,19 +989,19 @@
         },
         {
           "id": "quote:CL=F",
-          "title": "WTI 유가 81.88 $ · 전일 대비 0.36%",
+          "title": "WTI 유가 82.57 $ · 전일 대비 1.20%",
           "url": "https://finance.yahoo.com/quote/CL%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796725544000,
+          "published": 1796736041000,
           "kind": "quote",
           "symbol": "CL=F"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,806.1 $ / oz · 전일 대비 0.56%",
+          "title": "금 3,791.7 $ / oz · 전일 대비 0.18%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796725544000,
+          "published": 1796736034000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1026,12 +1026,12 @@
           "source_id": "1495ec77344a4c8531ed0d6512ea47867fe3c26b2bee56a8ad6357b033a10722"
         },
         {
-          "text": "WTI 유가 81.88 $ · 전일 대비 0.36%",
+          "text": "WTI 유가 82.57 $ · 전일 대비 1.20%",
           "type": "최근 거래",
           "source_id": "quote:CL=F"
         },
         {
-          "text": "금 3,806.1 $ / oz · 전일 대비 0.56%",
+          "text": "금 3,791.7 $ / oz · 전일 대비 0.18%",
           "type": "최근 거래",
           "source_id": "quote:GC=F"
         }
@@ -1047,7 +1047,7 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스1은 이란 외무가 미국의 요구를 수용할 시 호르무즈를 개방하겠다고 전했다.",
+      "today_note": "뉴스1은 이란 외무 \"전쟁·외교 모두 준비돼…美 요구 수용시 호르무즈 개방\"이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "4a82a82eda685a6e0012469488fde65a0d7dda9c5c5470c9ac6f826c3195279c"
@@ -1170,10 +1170,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.29 원 · 전일 대비 0.33%",
+          "title": "원/달러 1,318.59 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796726141000,
+          "published": 1796736644000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1203,7 +1203,7 @@
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,320.29 원 · 전일 대비 0.33%",
+          "text": "원/달러 1,318.59 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1348,10 +1348,10 @@
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러 인덱스 104.761 pt · 전일 대비 0.12%",
+          "title": "달러 인덱스 104.855 pt · 전일 대비 0.21%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796725545000,
+          "published": 1796736042000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1381,7 +1381,7 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러 인덱스 104.761 pt · 전일 대비 0.12%",
+          "text": "달러 인덱스 104.855 pt · 전일 대비 0.21%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
@@ -1397,7 +1397,7 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 젠슨 황 청문회는 노다지라며 미국주주 집단소송 변호인단이 쾌재를 불렀다고 전했다.",
+      "today_note": "연합뉴스는 미국 주주 집단소송 변호인단이 젠슨 황 청문회는 노다지라고 말했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
@@ -1433,6 +1433,21 @@
       "term_plain": "대통령이나 판사 등 고위 공무원이 법을 어겼을 때 파면해 달라고 의회가 요구하는 안건이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "d04d2a6671b53785e2a8102af0d64d322faf3662dc89408de314d07db3b3e367",
+          "title": "\"조희대 탄핵 부당\" 법원장들 한목소리…여야 공방 격화",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HSVAxbDRXcE1OZ0dnM1J6VDVvR1B3UXo1QU5vNnBJSzB5c2FDN2NKRXdFYmVzcFFDcVJUZEJfbTVyVlZGcFRyQV9ncG1YWFhxTWc?oc=5",
+          "source": "JTBC",
+          "domain": "정치·정책",
+          "published": 1796558710000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796736645256,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481",
           "title": "민주당, 조희대 탄핵 강행 수순…사법부 반발·여론 역풍은 부담",
@@ -1494,26 +1509,11 @@
           "form": ""
         },
         {
-          "id": "1dd913341fc3f32a1ae58f80c5e0e7b2202a054618fb62ce85380d111642a115",
-          "title": "계엄 2년…코스피, 2360→5340선 뛰었지만 '반도체 쏠림'은 과제",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01QmgtbjI2aWFId2NVRzJ5d2xMRTNueUd2amxZZTB6TVJ6N1lNY0pkNEwwTlQtdFhOSnYwRC05NTlrd19PN2ZoUTkxRi0zMVhvV0dwQ040NEpfaW83bjVFT2NoWFcyV2xuekZic2pCWi1SY3k0T0Z2btIBeEFVX3lxTE01QmgtbjI2aWFId2NVRzJ5d2xMRTNueUd2amxZZTB6TVJ6N1lNY0pkNEwwTlQtdFhOSnYwRC05NTlrd19PN2ZoUTkxRi0zMVhvV0dwQ040NEpfaW83bjVFT2NoWFcyV2xuekZic2pCWi1SY3k0T0Z2bg?oc=5",
-          "source": "뉴시스",
-          "domain": "기업·주가",
-          "published": 1796263371000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796574653521,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^KS11",
           "title": "코스피 5,328.41 pt · 전일 대비 2.00%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796711440000,
+          "published": 1796727940000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -1522,7 +1522,7 @@
           "title": "코스닥 729.53 pt · 전일 대비 3.15%",
           "url": "https://finance.yahoo.com/quote/%5EKQ11/",
           "source": "Yahoo Finance",
-          "published": 1796711560000,
+          "published": 1796727940000,
           "kind": "quote",
           "symbol": "^KQ11"
         },
@@ -1537,14 +1537,14 @@
       "refreshed_on": "2026-12-08",
       "facts": [
         {
+          "text": "\"조희대 탄핵 부당\" 법원장들 한목소리…여야 공방 격화",
+          "type": "보도 제목",
+          "source_id": "d04d2a6671b53785e2a8102af0d64d322faf3662dc89408de314d07db3b3e367"
+        },
+        {
           "text": "민주당, 조희대 탄핵 강행 수순…사법부 반발·여론 역풍은 부담",
           "type": "보도 제목",
           "source_id": "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481"
-        },
-        {
-          "text": "한준호 후보자 논란 확산...'조희대 탄핵' 공방 가열",
-          "type": "보도 제목",
-          "source_id": "447fb72bd6525a53bc04b09d6bb185195750c068bbaaf11181f51aa822544b61"
         },
         {
           "text": "코스피 5,328.41 pt · 전일 대비 2.00%",
@@ -1574,10 +1574,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "헤럴드경제는 민주당이 조희대 탄핵 강행 수순을 밟고 있다고 전했다.",
+      "today_note": "JTBC는 조희대 탄핵 부당 법원장들 한목소리 여야 공방 격화라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481"
+        "d04d2a6671b53785e2a8102af0d64d322faf3662dc89408de314d07db3b3e367"
       ]
     },
     {
@@ -1688,28 +1688,28 @@
         },
         {
           "id": "quote:^VIX",
-          "title": "VIX 공포지수 22.26 pt · 전일 대비 -4.30%",
+          "title": "VIX 공포지수 22.22 pt · 전일 대비 -4.47%",
           "url": "https://finance.yahoo.com/quote/%5EVIX/",
           "source": "Yahoo Finance",
-          "published": 1796725231000,
+          "published": 1796735731000,
           "kind": "quote",
           "symbol": "^VIX"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.29 원 · 전일 대비 0.33%",
+          "title": "원/달러 1,318.59 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796726141000,
+          "published": 1796736644000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,806.1 $ / oz · 전일 대비 0.56%",
+          "title": "금 3,791.7 $ / oz · 전일 대비 0.18%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796725544000,
+          "published": 1796736034000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1734,12 +1734,12 @@
           "source_id": "8ac0043465c81b50f55db2c0a643f24bf0df1c5e3d5a11251f67f29d8c2050dd"
         },
         {
-          "text": "VIX 공포지수 22.26 pt · 전일 대비 -4.30%",
+          "text": "VIX 공포지수 22.22 pt · 전일 대비 -4.47%",
           "type": "최근 거래",
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,320.29 원 · 전일 대비 0.33%",
+          "text": "원/달러 1,318.59 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1761,7 +1761,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "매일경제는 원/달러 환율이 5.8원 오른 1,320.2원을 기록했다고 전했다.",
+      "today_note": "매일경제는 원/달러 환율 5.8원 오른 1,320.2원 미국 FOMC 경계감이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789"
@@ -1769,8 +1769,8 @@
     }
   ],
   "coverage": {
-    "from": "2026-12-01T10:40:00.000Z",
-    "to": "2026-12-08T08:52:00.000Z",
+    "from": "2026-12-01T13:47:00.000Z",
+    "to": "2026-12-08T11:10:00.000Z",
     "news_count": 616,
     "filing_count": 2,
     "quote_count": 93,

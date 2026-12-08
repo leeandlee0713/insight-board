@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612081035",
- "generated_at": "2026-12-08T10:35:47.407Z",
+ "briefing_id": "brf-202612081330",
+ "generated_at": "2026-12-08T13:30:45.256Z",
  "mode": "rule",
- "item_count": 144,
+ "item_count": 125,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -32,38 +32,38 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 104.761,
-   "changePct": 0.11563514053645196
+   "price": 104.855,
+   "changePct": 0.20546694534178123
   },
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1320.29,
-   "changePct": 0.33284690492103586
+   "price": 1318.59,
+   "changePct": 0.2036587419126379
   },
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 81.88,
-   "changePct": 0.35544021954403426
+   "price": 82.57,
+   "changePct": 1.2011321315064771
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3806.1,
-   "changePct": 0.5627761281199017
+   "price": 3791.7,
+   "changePct": 0.18230688762570502
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.6205,
-   "changePct": 2.770161659048087
+   "price": 5.581,
+   "changePct": 2.047908943892418
   },
   {
    "symbol": "^VIX",
    "label": "VIX 공포지수",
-   "price": 22.26,
-   "changePct": -4.299227081004664
+   "price": 22.22,
+   "changePct": -4.471196124884269
   },
   {
    "symbol": "^KQ11",
@@ -98,14 +98,14 @@
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 90.07,
-   "changePct": 0.2002454239334206
+   "price": 90.9,
+   "changePct": 1.1235961922454685
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 47504.89,
-   "changePct": 0.2140275472858999
+   "price": 47430.83,
+   "changePct": 0.05779413889042129
   },
   {
    "symbol": "005930.KS",
@@ -170,8 +170,8 @@
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 160.565,
-   "changePct": -0.10887488315503013
+   "price": 160.652,
+   "changePct": -0.05475021161911453
   },
   {
    "symbol": "000001.SS",
@@ -188,8 +188,8 @@
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6602,
-   "changePct": -0.1484267369658565
+   "price": 6.6618,
+   "changePct": -0.12443909136647946
   },
   {
    "symbol": "^TWII",
@@ -200,8 +200,8 @@
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 32.939,
-   "changePct": -0.3050827802431155
+   "price": 32.928,
+   "changePct": -0.3383759612570425
   },
   {
    "symbol": "^NSEI",
@@ -218,38 +218,38 @@
   {
    "symbol": "^STOXX50E",
    "label": "유로스톡스50",
-   "price": 6218.57,
-   "changePct": 0.4876852075336613
+   "price": 6212.11,
+   "changePct": 0.3832961845845473
   },
   {
    "symbol": "^GDAXI",
    "label": "DAX(독일)",
-   "price": 25839.45,
-   "changePct": 0.1553938778760866
+   "price": 25822.37,
+   "changePct": 0.0891906836349543
   },
   {
    "symbol": "^FCHI",
    "label": "CAC40(프랑스)",
-   "price": 8373.78,
-   "changePct": 0.32383861982210327
+   "price": 8352.67,
+   "changePct": 0.07092580944678684
   },
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0858,
-   "changePct": 0.3366078410680151
+   "price": 1.0848,
+   "changePct": 0.24419983974079962
   },
   {
    "symbol": "^FTSE",
    "label": "FTSE100",
-   "price": 10978.9,
-   "changePct": 0.01821652109286198
+   "price": 10961.01,
+   "changePct": -0.14476209184307587
   },
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.3004,
-   "changePct": 0.14510438328647624
+   "price": 1.2988,
+   "changePct": 0.02188678330703464
   },
   {
    "symbol": "^GSPTSE",
@@ -260,14 +260,14 @@
   {
    "symbol": "^BVSP",
    "label": "보베스파",
-   "price": 168866.78,
-   "changePct": -0.8328508089379572
+   "price": 167640.17,
+   "changePct": -0.7265066590867342
   },
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.6884,
-   "changePct": -0.2140151375676802
+   "price": 5.7737,
+   "changePct": 1.2823185430394402
   },
   {
    "symbol": "^AXJO",
@@ -278,8 +278,8 @@
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.658,
-   "changePct": -0.09585404524886654
+   "price": 0.6576,
+   "changePct": -0.1565860488687787
   },
   {
    "symbol": "IGV",
@@ -422,8 +422,8 @@
   {
    "symbol": "RHM.DE",
    "label": "라인메탈",
-   "price": 768.4,
-   "changePct": -1.2466232990989479
+   "price": 764.3,
+   "changePct": -1.7735478754572154
   },
   {
    "symbol": "PAVE",
@@ -628,9 +628,17 @@
   },
   {
    "domain": "기업·주가",
-   "summary": "FOMC·브로드컴 실적, 반도체 주가 가른다",
+   "summary": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "8dfe8ed733fd10c98c38ec8e324adf5ad0429165264a5f9c341b533d87b41af1",
+     "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc2tBamVRUmstQ25uQ3lVdk5sX0JTc3llaF9sSXdUN2xpS1lmSFNoZVFxTHVmd3BDRGo0UEYtS0dmdkdqZlBfS0hOc0JicXB1Ym9PZlFhYWwtZUpBX2lMOTBhNEhLS1k?oc=5",
+     "source": "연합뉴스TV",
+     "domain": "기업·주가",
+     "published": 1796728200000
+    },
     {
      "id": "39bcb6c1d1525a89d6a2a442a6edb13e992a41f6113eccf33ce2a56db91b4d0d",
      "title": "FOMC·브로드컴 실적, 반도체 주가 가른다",
@@ -638,14 +646,6 @@
      "source": "매일경제",
      "domain": "기업·주가",
      "published": 1796632903000
-    },
-    {
-     "id": "f2411349432a4f4288314d969080ad939005d290c263aac2c5c33218eff14679",
-     "title": "[뉴욕 주간 프리뷰] AI 불안 속 연준 점도표와 브로드컴 실적 초점",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96RzgyUFlBcU5sZDdGWC1YaExqWEQ3SmlZcWVXcmVxNDkxMm1xX3NQSUtUUDZYanpmTjNzMVdRRHl3Z0Nsa1RXTTAwUXI3cnZCS240V0hvTE9VSll6?oc=5",
-     "source": "뉴스핌",
-     "domain": "기업·주가",
-     "published": 1796608140000
     }
    ],
    "analysis_kind": "rule"
@@ -748,6 +748,34 @@
  ],
  "policy_issues": [],
  "clustered_signals": [
+  {
+   "id": "cluster-ebhsrb",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
+   "representative": {
+    "id": "8dfe8ed733fd10c98c38ec8e324adf5ad0429165264a5f9c341b533d87b41af1",
+    "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc2tBamVRUmstQ25uQ3lVdk5sX0JTc3llaF9sSXdUN2xpS1lmSFNoZVFxTHVmd3BDRGo0UEYtS0dmdkdqZlBfS0hOc0JicXB1Ym9PZlFhYWwtZUpBX2lMOTBhNEhLS1k?oc=5",
+    "source": "연합뉴스TV",
+    "domain": "기업·주가",
+    "published": 1796728200000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796736645256,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8dfe8ed733fd10c98c38ec8e324adf5ad0429165264a5f9c341b533d87b41af1"
+   ],
+   "method": "title_similarity"
+  },
   {
    "id": "cluster-1vkzk7o",
    "domain": "거시",
@@ -5118,47 +5146,30 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-geeilp",
-   "domain": "기업·주가",
+   "id": "cluster-1xd6n12",
+   "domain": "정치·정책",
    "domains": [
-    "기업·주가"
+    "정치·정책"
    ],
-   "title": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리·반도체 실적·네 마녀의 날, 다 몰렸다 [투자360]",
+   "title": "정부 \"내년 국고채 219.8조 발행\"…상반기 55~60% 공급",
    "representative": {
-    "id": "ecf90c7c9c0ae35efbcdd9645454ec78cd7207ba0dcfa5f5c12cea77e8fdf7dc",
-    "title": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리·반도체 실적·네 마녀의 날, 다 몰렸다 [투자360]",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XMUVFS3B2VndxZGFDNjdETy1YeUUwVmVPMkZCcnEyZU5HanBhZnZoSlVMc04zSHd4dzBkREd4Yzh1di0ycGNld1V6VmFXN0tyMFpMemlNOA?oc=5",
-    "source": "헤럴드경제",
-    "domain": "기업·주가",
-    "published": 1796121600000,
+    "id": "8d7b51d1e822c972b07bb58361bf2419669fe8b1ab75f67e296c0ccee28e2335",
+    "title": "정부 \"내년 국고채 219.8조 발행\"…상반기 55~60% 공급",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtdlpFX0FYbnZVclg5UzBUS2ppR1JxVU1PcDFFUzQtWGlMejZmS2NQd3FCcGZBNUxVMXBqZFpfN0kyMndtb0hiRE54UEFQTU5rZVh4OFNHOGdNQQ?oc=5",
+    "source": "한국경제",
+    "domain": "정치·정책",
+    "published": 1796727891000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796574653521,
+    "firstSeen": 1796736645256,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [
-    {
-     "id": "e27b254fc7fab1dcf7288b6b8d746f5d9f97568fb153b2628dc9d6269788fff8",
-     "title": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리·반도체 실적·네 마녀의 날, 다 몰렸다 [투자360]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nQUNMQ0pnWFYxbkIwcm1FWUlXSUc0OHRxc2UxTk9UT3QzTWtMY1F4a2hRemRmWnZiT2hKaklSb2tLNkItTlR4ZTRpRjhGMjBjMGN4TjVB?oc=5",
-     "source": "헤럴드경제",
-     "domain": "기업·주가",
-     "published": 1796121600000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796597315408,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
+   "related": [],
    "item_ids": [
-    "ecf90c7c9c0ae35efbcdd9645454ec78cd7207ba0dcfa5f5c12cea77e8fdf7dc",
-    "e27b254fc7fab1dcf7288b6b8d746f5d9f97568fb153b2628dc9d6269788fff8"
+    "8d7b51d1e822c972b07bb58361bf2419669fe8b1ab75f67e296c0ccee28e2335"
    ],
    "method": "title_similarity"
   },
@@ -5187,6 +5198,34 @@
    "related": [],
    "item_ids": [
     "d7e04c303f13960f832b745e4f86b8d1d20eb03c1a87754e72c47352f86746e3"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1r8w70p",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
+   "representative": {
+    "id": "5a96b7c7ecea0e82bccc42425987f5bf29840ddc4fa1ebd30485db194dc20f2e",
+    "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bi1CUFZOVHVoMEZXTHJpemFwMjFia1h4U3ZZSDZrVHR2RlJickFidTVFQ2tyd3NLbWo3OWZJNVRXekVsQ2FINWg3ejNIamZUZTZxa2JWeWh3aldTazRJS1dCb19LZGowQnhFdkMydGlCcTlySlHSAWZBVV95cUxNRENQbDhWSHB4R0hYY2NSVnl3cFBzb3U4MVRNRkZxUGx0RHBERGpwdWE2RDlnRUptTTAzUkdWaHphMVRaclFNLVpZVFhjUlcyaWhfSFZJMld3UGZrZ2FsT0xSWTVVQnc?oc=5",
+    "source": "동아일보",
+    "domain": "기업·주가",
+    "published": 1796717760000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796736645256,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "5a96b7c7ecea0e82bccc42425987f5bf29840ddc4fa1ebd30485db194dc20f2e"
    ],
    "method": "title_similarity"
   },
@@ -5260,6 +5299,34 @@
    "item_ids": [
     "db973060bdefc5172a5e58485572cdab15bd45e6bc382fb7585239d9e13e4832",
     "66fae6d0e6569c67162a9b9fd94edf482b3f8ee3aac549202220e3e22f4f348c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1oh5ey3",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
+   "representative": {
+    "id": "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd",
+    "title": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrT1c3QkNZbnlHMVFVNHBHSTBUamNzXzZfUVNodXhuVzBCaGJIaWdwdThzelBuejFXUVVHUkYyTzhkSFJjRFI4eUFPeU9NWDlMeXM4TGUzYXd3QkJHZVhPYWl0NGxKSWlS0gFuQVVfeXFMTmxQb2NvdU9RSXBEWGdZRklmQWlpVUQ0WllnQnltR2ZuWWJwWS01UjRUZGdMZXZoYnBLMjdIYlJPeGZYWjZLcVQ4RDY5NlQ4ZzBZRDFsQVY3N1JLV0xwSGk0c3ozWUdtM29PV0hPWlE?oc=5",
+    "source": "머니투데이",
+    "domain": "기업·주가",
+    "published": 1796714283000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796736645256,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd"
    ],
    "method": "title_similarity"
   },
@@ -8366,6 +8433,51 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-12f558x",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "\"조희대 탄핵 부당\" 법원장들 한목소리…여야 공방 격화",
+   "representative": {
+    "id": "d04d2a6671b53785e2a8102af0d64d322faf3662dc89408de314d07db3b3e367",
+    "title": "\"조희대 탄핵 부당\" 법원장들 한목소리…여야 공방 격화",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HSVAxbDRXcE1OZ0dnM1J6VDVvR1B3UXo1QU5vNnBJSzB5c2FDN2NKRXdFYmVzcFFDcVJUZEJfbTVyVlZGcFRyQV9ncG1YWFhxTWc?oc=5",
+    "source": "JTBC",
+    "domain": "정치·정책",
+    "published": 1796558710000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796736645256,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "9bd8ca70aab664d8689d3b33b281d93ee9c388cb0e5bbfbc5871cbf390246946",
+     "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mWWxFVGhWeldBV2YtRndEYWJheUlVTHA1dTVXWEVndG5qbWg0RnpkeEZaWVBLVWh4Q09MeVoxeUNhbVB1bkZsc3hFTVdiNTlzaWlhWV91Sm9MTDBNUTdITGphZE5OVUtkMllOMVBKSG9HS2JsOVlKdtIBeEFVX3lxTFBHWFlzbWZGbVFEdFE0MkRlODJRWm5jdjUwQldNUjdEQ1luNklDVXc1T3RjNTFqT1VXODhaSkc0bXNzejZOSnktZnFpMU1UV3JlVGpCNm9DR0xvVkJZS1Q0R0F3bkNVNklJVTVxQ3BGRTZXT3Q5S2FPNw?oc=5",
+     "source": "MBC",
+     "domain": "정치·정책",
+     "published": 1796399597000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796623134010,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "d04d2a6671b53785e2a8102af0d64d322faf3662dc89408de314d07db3b3e367",
+    "9bd8ca70aab664d8689d3b33b281d93ee9c388cb0e5bbfbc5871cbf390246946"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1rquljw",
    "domain": "정치·정책",
    "domains": [
@@ -10024,6 +10136,34 @@
    "related": [],
    "item_ids": [
     "348b26605ed033b36f3b0f24474166345298f4a38ae346616ff7122d435424a1"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-16lizo5",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[人터뷰+] “트럼프, 방북 가능성도... 한반도 평화논의 서둘러야”",
+   "representative": {
+    "id": "152b7ceb8661c8a671b41b340a1e78200a2befd6bf2f1fa13a6b0ce2d219efe8",
+    "title": "[人터뷰+] “트럼프, 방북 가능성도... 한반도 평화논의 서둘러야”",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5MUlqMzZqQVY3RE5OazNGLWw5S09aR2hTV2hsM1h3LTc2UnNtSGdYRTRvOFpaeEhsUFJQQldtR1dYVTltT1JKczYwUVU5RmtSaFHSAVNBVV95cUxPMzFOSm1uaXdSQXJEVjkzX1VuU0F5SC1YQzVTV3lObkhuN1FNZjBFRktOdHNrS2xSazNFeGsta0pOMnZTVDJCUldiOVVNSU5Hb1pqQQ?oc=5",
+    "source": "서울경제",
+    "domain": "정치·정책",
+    "published": 1796511600000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796736645256,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "152b7ceb8661c8a671b41b340a1e78200a2befd6bf2f1fa13a6b0ce2d219efe8"
    ],
    "method": "title_similarity"
   },
@@ -12187,34 +12327,6 @@
    "related": [],
    "item_ids": [
     "6407270449847927063ad3f113588a880567358811fc2105d38c345d9e61cdfd"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1f0dwss",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
-   "representative": {
-    "id": "9bd8ca70aab664d8689d3b33b281d93ee9c388cb0e5bbfbc5871cbf390246946",
-    "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mWWxFVGhWeldBV2YtRndEYWJheUlVTHA1dTVXWEVndG5qbWg0RnpkeEZaWVBLVWh4Q09MeVoxeUNhbVB1bkZsc3hFTVdiNTlzaWlhWV91Sm9MTDBNUTdITGphZE5OVUtkMllOMVBKSG9HS2JsOVlKdtIBeEFVX3lxTFBHWFlzbWZGbVFEdFE0MkRlODJRWm5jdjUwQldNUjdEQ1luNklDVXc1T3RjNTFqT1VXODhaSkc0bXNzejZOSnktZnFpMU1UV3JlVGpCNm9DR0xvVkJZS1Q0R0F3bkNVNklJVTVxQ3BGRTZXT3Q5S2FPNw?oc=5",
-    "source": "MBC",
-    "domain": "정치·정책",
-    "published": 1796399597000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796623134010,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "9bd8ca70aab664d8689d3b33b281d93ee9c388cb0e5bbfbc5871cbf390246946"
    ],
    "method": "title_similarity"
   },
@@ -15491,110 +15603,9 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [
-    {
-     "id": "31dd1488772d7bce9bad0b1b59b73eb2c17eb2e29ed5838a8e094b11161547a6",
-     "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rN0pSTnhaOC0wRDZiX1NOLVFRWDE1VjNMN0pCQmdxby1xanZBcWo3SEt0NHJDcW0zX1JHYnAwUklhaVZDWW9NU2hhSTZ3dW9zbUZJTw?oc=5",
-     "source": "JTBC",
-     "domain": "정치·정책",
-     "published": 1796128260000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796726147407,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "2e77b1c70781e262506a63f576c64ca21a35de0e8189951aff487566067ceccf",
-    "31dd1488772d7bce9bad0b1b59b73eb2c17eb2e29ed5838a8e094b11161547a6"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-rdcbfj",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "\"변치 않는 전략 협력\"...방중 첫날 정상회담까지",
-   "representative": {
-    "id": "92cc0f3244a1a14856c039ece8f8a478b528934d6561758d4af57046cff88c8b",
-    "title": "\"변치 않는 전략 협력\"...방중 첫날 정상회담까지",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zeXVnc25oQkpzT2ZrcDdHSjVfdElZNEF2WlgtWkkydXBEZzBfdF80ZTBCVXdybjNzdFVnYWY5UGNRcGg2eWtNOFNDcFQyT3JQWXBMemZXNE1WLUd0Y0E?oc=5",
-    "source": "YTN",
-    "domain": "정치·정책",
-    "published": 1796129100000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796623134010,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
    "related": [],
    "item_ids": [
-    "92cc0f3244a1a14856c039ece8f8a478b528934d6561758d4af57046cff88c8b"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-18w58ke",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
-   "representative": {
-    "id": "8bd243e698d4e3e51d50817b0acb4a88df5d49cb221c8b9fe033559a50cc71b3",
-    "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QbFFyd2JZNjZrY0FvM2laSHJ1dk91XzJQaUxwQW1UWnc2a3BpREFFendhaGVCM3R5ekNjSXA5UDIxb0Rhc0JnZWRpMjc0Tzh6VFJ0QVE1b0R2UQ?oc=5",
-    "source": "한국경제",
-    "domain": "기업·주가",
-    "published": 1796127185000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796648308633,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "8bd243e698d4e3e51d50817b0acb4a88df5d49cb221c8b9fe033559a50cc71b3"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-z768go",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "[속보]시진핑, 김정은과 정상회담서 북한에 대한 “확고한 지지” 약속",
-   "representative": {
-    "id": "5896ca31a084f0a6aeefbca41fd951df862db39d95c003457e1c5717d229418d",
-    "title": "[속보]시진핑, 김정은과 정상회담서 북한에 대한 “확고한 지지” 약속",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84bktYN1JuekJyM0RfcUtOU3E3dk9qLUV6bl9CMmk2MjM1clFkMlY1ZjNsLWMxREpId05DbGs4MFRHRXhVZ19IZzNtdVA4ZzZ0Mnk2enNwcy1Td9IBX0FVX3lxTE9zZ0xlWVV3Y2w3YTFZOGkxNzB5V2c2T0xERmRPb1Jocnhnc2Q0bzRHQ0RyZXVtdGtGdHN4Rkx4NU96c2JTZDBGNDhXR3llaG1obVFETnlhbVdsQXZpeDRZ?oc=5",
-    "source": "경향신문",
-    "domain": "정치·정책",
-    "published": 1796125560000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796623134010,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "5896ca31a084f0a6aeefbca41fd951df862db39d95c003457e1c5717d229418d"
+    "2e77b1c70781e262506a63f576c64ca21a35de0e8189951aff487566067ceccf"
    ],
    "method": "title_similarity"
   }
@@ -15697,9 +15708,17 @@
   },
   {
    "symbol": "NVDA",
-   "driver_tag": "실적 예상하회",
-   "summary": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
+   "driver_tag": "",
+   "summary": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
    "sources": [
+    {
+     "id": "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd",
+     "title": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrT1c3QkNZbnlHMVFVNHBHSTBUamNzXzZfUVNodXhuVzBCaGJIaWdwdThzelBuejFXUVVHUkYyTzhkSFJjRFI4eUFPeU9NWDlMeXM4TGUzYXd3QkJHZVhPYWl0NGxKSWlS0gFuQVVfeXFMTmxQb2NvdU9RSXBEWGdZRklmQWlpVUQ0WllnQnltR2ZuWWJwWS01UjRUZGdMZXZoYnBLMjdIYlJPeGZYWjZLcVQ4RDY5NlQ4ZzBZRDFsQVY3N1JLV0xwSGk0c3ozWUdtM29PV0hPWlE?oc=5",
+     "source": "머니투데이",
+     "domain": "기업·주가",
+     "published": 1796714283000
+    },
     {
      "id": "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94",
      "title": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
@@ -15731,8 +15750,16 @@
   {
    "symbol": "TSLA",
    "driver_tag": "",
-   "summary": "합병 무산 테슬라, 주가 300달러 깨질까…목표주가 줄하향",
+   "summary": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
    "sources": [
+    {
+     "id": "5a96b7c7ecea0e82bccc42425987f5bf29840ddc4fa1ebd30485db194dc20f2e",
+     "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bi1CUFZOVHVoMEZXTHJpemFwMjFia1h4U3ZZSDZrVHR2RlJickFidTVFQ2tyd3NLbWo3OWZJNVRXekVsQ2FINWg3ejNIamZUZTZxa2JWeWh3aldTazRJS1dCb19LZGowQnhFdkMydGlCcTlySlHSAWZBVV95cUxNRENQbDhWSHB4R0hYY2NSVnl3cFBzb3U4MVRNRkZxUGx0RHBERGpwdWE2RDlnRUptTTAzUkdWaHphMVRaclFNLVpZVFhjUlcyaWhfSFZJMld3UGZrZ2FsT0xSWTVVQnc?oc=5",
+     "source": "동아일보",
+     "domain": "기업·주가",
+     "published": 1796717760000
+    },
     {
      "id": "d4f11a7e1f32db852cba4228872e040ff8227e1e471a97e96d668df321b2c89d",
      "title": "합병 무산 테슬라, 주가 300달러 깨질까…목표주가 줄하향",
@@ -15740,14 +15767,6 @@
      "source": "머니투데이",
      "domain": "기업·주가",
      "published": 1796689729000
-    },
-    {
-     "id": "7ed5acbc989ebe2d3a55e71a5cddeed9f3f616502ee136ec4527ba682bd93171",
-     "title": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑ |",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQndHTnQzQ0oyTjlZV1dGamw5WV84TTJNeG1fR0dfdTd2VnllZkJrU1JXbGtwLWV3X1pVY1dCZzRmZTFBN0pHcjdwZDlfYk9PbDBhVThLeFRKRGwxZS1IdEo0WUd2SWVBbTRhUlBmaU5uUFAw?oc=5",
-     "source": "연합인포맥스",
-     "domain": "기업·주가",
-     "published": 1796686501000
     }
    ],
    "analysis_kind": "rule",
