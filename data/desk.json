@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:38:13.644Z",
-  "evidence_signature": "f8g648",
-  "mode": "mixed",
+  "generated_at": "2026-12-08T10:21:25.692Z",
+  "evidence_signature": "1abf8ck",
+  "mode": "gemini",
   "topics": [
     {
       "id": "ai-payback",
@@ -176,7 +176,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크 메타도 비밀계약 폐지라고 전했다.",
+      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
@@ -355,10 +355,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "문화일보는 엔비디아 쇼크·점도표·AI 실적 연말 美증시 3대 고비 넘길까 박석현의 미장 돋보기라고 전했다.",
+      "today_note": "이데일리는 밴스 \"젠슨 황, 수사받은 적 없어\"…복귀 개입 논란엔 \"여론재판 안 해\"라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94"
+        "d62861892f7a94fe07bff420c2e5c06f83c9466b5420f51af3c06da1e84f6cd9"
       ]
     },
     {
@@ -393,6 +393,21 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
+          "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
+          "source": "매일경제",
+          "domain": "거시",
+          "published": 1796714728000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796724926761,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b",
           "title": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mS0t2SXVqM0c5TDlseVkwRDNuZnlsV0lZaFBBTXpEOGVXT18zdnNtV3lyYm80Vm5DUjdTTmZleEJITmNVUm1fTWdsVGNDcjVkU09DNUlJQy0?oc=5",
@@ -423,6 +438,21 @@
           "form": ""
         },
         {
+          "id": "deea383efa2295ce45012d0bd10c2aa6a5205ac3a9573fd788972bbef6d9e356",
+          "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\"",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zd2pqU1p3YkZRQ01uN3BOWko1anNmSEFoRnJJWDZVbkNkcmtZTGVJSm1HaHBlRUlqaVY4dTRoR2hfTUpFUkpYMW1JZ0xveF9kY0ZpRUJFVHpOZGhUQ0JBWGUzV29LaURHbzBGbVZ4c0o?oc=5",
+          "source": "연합인포맥스",
+          "domain": "거시",
+          "published": 1796690883000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796724926761,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "39bcb6c1d1525a89d6a2a442a6edb13e992a41f6113eccf33ce2a56db91b4d0d",
           "title": "FOMC·브로드컴 실적, 반도체 주가 가른다",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95U2xEYThscEhJRkt0WmltX0RPUFlMMWtwSnN0Tzl1Ym5teDNqRWt2eFZyXzBmVkhwNzNIR3JLV2ttZVhXOVRMMGM0cHA4WDlZS1E?oc=5",
@@ -433,36 +463,6 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1796693353730,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "e954ba45bc4afe94a08fadd768f1be7531e74606359d212c24c36a7731a23a62",
-          "title": "트럼프 압박·증시 불안에도…\"연준 연속 금리인상\" 전망 제기",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UYzNISllRVmdpUDJmOVpDd1ZVZzFyU2Flb0NCdGU5NHFDLW0yWllZWkozbU01Ml9TbXlUZ0N5ekN4UlRyemJaQjl0NjVrUFZBLU1mX2pUUUNMeHPSAWBBVV95cUxNWHRHZFpxcFJDSktvVl9xMmx0ZWt1QmMtNHFYbEd6UVdRRkxaTUVvd3NEd0dEazRWS2QwVmdGcDl3enlYUkh0eFNObENMQkc2OGZndUFHVnJ1bHFOR3A3QVc?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1796631269000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796648308633,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "018ac79c0af2ea82c2873833d06d5e6dd9e6b0096c8a8fa7619f2d22c558c2b0",
-          "title": "[머니버스] 오픈AI발 악재에 \"아시아 시장 길들이려는 의심도\"…미 연준, 내년 초 공격적인 금리 인상 가능성은?",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2NiWHJnZ3I5R3B5VGRVZ1FET3k5REZvVlRlMTBMazN4YWJtbW9ZaTVkY0plNWpXMnhUOElxUHpwWHg5S0VuLUVFTWpNUE5fVFVTcGFNOW1OTVJnT0JON1RoT1JFaWFpcVFBVnJ2YWw2SFVTXzQyMGxXWWJXLUxHajVZdXBxeHNja0QyVThTX3lfZ01yQm1R0gFmQVVfeXFMTUJ3SnVfMFBlbnZoSmUwYk5yTExOUDg4TXhvVVVjWGhOdUIzS3lCUVJRUEFqZkFuOFB6UnlfaE9jd1dKVXpKRjctY01WWVh5LUxEWGU1aVNzS0ZWaFliRHNWX1E4U1VR?oc=5",
-          "source": "SBS",
-          "domain": "거시",
-          "published": 1796628396000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796629726107,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -496,14 +496,14 @@
       "refreshed_on": "2026-12-08",
       "facts": [
         {
+          "text": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+          "type": "보도 제목",
+          "source_id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789"
+        },
+        {
           "text": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
           "type": "보도 제목",
           "source_id": "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b"
-        },
-        {
-          "text": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
-          "type": "보도 제목",
-          "source_id": "5606bac01499c59a399eb25ba02b4d9b47374c779dbbe7058d17d0881c95f3b2"
         },
         {
           "text": "미 국채 10년 5.004 % · 전일 대비 -1.80bp",
@@ -530,7 +530,7 @@
           "published": 1796613691000
         }
       ],
-      "scope": "international",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
       "today_note": "뉴스1은 트럼프가 연준 기준금리 인상 시 불쾌할 것이라고 말했다고 전했다.",
@@ -647,10 +647,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.55 원 · 전일 대비 0.35%",
+          "title": "원/달러 1,320.65 원 · 전일 대비 0.36%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796715215000,
+          "published": 1796724922000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -684,7 +684,7 @@
           "source_id": "ac3d41bbe5e2516527da63c48cf2790999d3935a03e6d46854b72c892db2827c"
         },
         {
-          "text": "원/달러 1,320.55 원 · 전일 대비 0.35%",
+          "text": "원/달러 1,320.65 원 · 전일 대비 0.36%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         },
@@ -711,7 +711,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "세계일보는 김진일 한은 금통위원이 서브프라임 모기지 실수 반복 안 돼 고금리 선호라고 말했다고 전했다.",
+      "today_note": "세계일보는 김진일 한은 금통위원이 서브프라임 모기지 실수 반복 안 된다고 말했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "706a2dee0f6cd4d986d8a71b303ae4032161932ed41d29517fd1d1786cb0faa9"
@@ -780,6 +780,21 @@
           "form": ""
         },
         {
+          "id": "7a86e5d9a314bb48a5b7aac8dc7bca12b4cc116daf6e5db22547b0540f830d59",
+          "title": "中매체 \"SK하이닉스 美공장 계획 철회, 대중국 기술통제 부작용\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WenZfM3YzMnJxTkJPS2dkOFVaYmlES0RjNUFQbFJ5VEFYN2JuNWItSTZYLXRVbDZnYkdzS0poV2hGcXRXbjJ3Z1BiTVFsR1NRd0JzQVVTQW53NzTSAWBBVV95cUxNRzdvZWhObndUV0V2c1AwMjRhWEZvVFAwejlvTXBwUTI3NnAxM19GSm9FMkNSQVZybTY4SFRJb0wzc3NSaUkxVnpRUnNuSXpSeENFX08yX2tmYm5iMTh6b2I?oc=5",
+          "source": "연합뉴스",
+          "domain": "기업·주가",
+          "published": 1796693736000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796724926761,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253",
           "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
@@ -805,21 +820,6 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1796693353730,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "48e105dcf067586ba4eb77e295d2f0218753e77ffc886dd5829ad12db3a0f866",
-          "title": "삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wVHdFOWQtdVdJSDMxX3owVW1ITlJHZXo1cFBhQy12aFJwOUh3QkJRcEVxRVZkWGRkaV96amlWSUs0WkNTME81UVBqbmdMZw?oc=5",
-          "source": "전자신문",
-          "domain": "기업·주가",
-          "published": 1796628660000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796648308633,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -887,7 +887,7 @@
           "published": 1796686020000
         }
       ],
-      "scope": "domestic",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
       "today_note": "뉴스핌은 삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'라고 전했다.",
@@ -989,19 +989,19 @@
         },
         {
           "id": "quote:CL=F",
-          "title": "WTI 유가 81.15 $ · 전일 대비 -0.54%",
+          "title": "WTI 유가 81.93 $ · 전일 대비 0.42%",
           "url": "https://finance.yahoo.com/quote/CL%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796714609000,
+          "published": 1796724324000,
           "kind": "quote",
           "symbol": "CL=F"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,812.5 $ / oz · 전일 대비 0.73%",
+          "title": "금 3,807.5 $ / oz · 전일 대비 0.60%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796714614000,
+          "published": 1796724316000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1026,12 +1026,12 @@
           "source_id": "1495ec77344a4c8531ed0d6512ea47867fe3c26b2bee56a8ad6357b033a10722"
         },
         {
-          "text": "WTI 유가 81.15 $ · 전일 대비 -0.54%",
+          "text": "WTI 유가 81.93 $ · 전일 대비 0.42%",
           "type": "최근 거래",
           "source_id": "quote:CL=F"
         },
         {
-          "text": "금 3,812.5 $ / oz · 전일 대비 0.73%",
+          "text": "금 3,807.5 $ / oz · 전일 대비 0.60%",
           "type": "최근 거래",
           "source_id": "quote:GC=F"
         }
@@ -1170,10 +1170,10 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.55 원 · 전일 대비 0.35%",
+          "title": "원/달러 1,320.65 원 · 전일 대비 0.36%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796715215000,
+          "published": 1796724922000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1203,7 +1203,7 @@
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,320.55 원 · 전일 대비 0.35%",
+          "text": "원/달러 1,320.65 원 · 전일 대비 0.36%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1223,8 +1223,13 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 통상본부장이 미국 관세 15%가 핵심이며 25%는 큰 염려를 안 해도 된다고 말했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "3662dcf9fef1686d994cb1b3895909e769857c672188cc14839feb51112457b8"
+      ]
     },
     {
       "id": "us-congress",
@@ -1343,10 +1348,10 @@
         },
         {
           "id": "quote:DX-Y.NYB",
-          "title": "달러 인덱스 104.646 pt · 전일 대비 0.01%",
+          "title": "달러 인덱스 104.813 pt · 전일 대비 0.17%",
           "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
           "source": "Yahoo Finance",
-          "published": 1796714607000,
+          "published": 1796724325000,
           "kind": "quote",
           "symbol": "DX-Y.NYB"
         },
@@ -1376,7 +1381,7 @@
           "source_id": "quote:^GSPC"
         },
         {
-          "text": "달러 인덱스 104.646 pt · 전일 대비 0.01%",
+          "text": "달러 인덱스 104.813 pt · 전일 대비 0.17%",
           "type": "최근 거래",
           "source_id": "quote:DX-Y.NYB"
         }
@@ -1392,10 +1397,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "매일경제는 한준호는 스펙냥이 강금실은 친중 이번 주 청문회 줄줄이 격돌이라고 전했다.",
+      "today_note": "연합뉴스는 엔비디아 시총 증발로 인한 주주 집단소송 변호인단이 젠슨 황 청문회를 노다지로 평가했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "9e3138e17f74aa263f3141702629f0a79eccd2801a4c35ff7cde6ec08c9fe88e"
+        "dfc6bb7a25e83ff60797e96b358db46794564f9779e3ba0c8bce23f5750d816e"
       ]
     },
     {
@@ -1569,7 +1574,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "헤럴드경제는 민주당이 조희대 탄핵 강행 수순을 밟고 있다고 전했다.",
+      "today_note": "헤럴드경제는 민주당이 조희대 탄핵을 강행하는 수순을 밟고 있다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "9ff7570fe2b3290553d90438a87663d2b4574a1e743bc28e036d1f8d692dc481"
@@ -1606,6 +1611,36 @@
       "term_plain": "주식 시장이 앞으로 얼마나 흔들릴지 나타내는 지수로, 높아질수록 투자자의 불안이 크다는 뜻이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
+          "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
+          "source": "매일경제",
+          "domain": "거시",
+          "published": 1796714728000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796724926761,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "8ac0043465c81b50f55db2c0a643f24bf0df1c5e3d5a11251f67f29d8c2050dd",
+          "title": "원·달러 환율, 5.8원 오른 1320.2원 마감",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dzRkZkE1N1J1TlpNTFhaSWQxZHZfWlEzRTlwbGNkTjNZd0FUQjYzb0FpVGhxWTk1UkxJWVVxRFpfRXJscWhsTzNSY1FKeFdSMHFMOFQwQm5kOGFfSGFoatIBeEFVX3lxTE51dFByd2xobFRhcjN6SF9zQmVqaHJPb0hSR2ZOQWhQUmdOZ283dVBjb2l6aWFjcEkxUDdTcXZvUS1vOVhic3RHYzhxMWxUcU1PR2FFZUhDMjNqeGFXd2pNYzNkNEhxSzF2aWhUejEzNHVaUHIxUTBRSg?oc=5",
+          "source": "뉴시스",
+          "domain": "거시",
+          "published": 1796713807000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796724926761,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
           "title": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
@@ -1652,59 +1687,29 @@
           "form": ""
         },
         {
-          "id": "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
-          "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EV3RFZjF4MExGN25nWVBxSjRxQTMzU2FRQjJ5eFY3Qm1yQkN2OHR5REJoTk1CZjFkVllvSnBUN0pCRFktS0FzeFM0bDlPWEkxT3I3dVZMc0h1ZHNhbUNqd3lBSjBfWUllSXhtWHBrZTJhVWY40gF0QVVfeXFMTkRXdEVmMXgwTEY3bmdZUHFKNHFBMzNTYVFCMnl4VjdCbXJCQ3Y4dHlEQmhOTUJmMWRWWW9KcFQ3SkJEWS1LQXN4UzRsOU9YSTFPcjd1VkxzSHVkc2FtQ2p3eUFKMF9ZSWVJeG1YcGtlMmFVZjg?oc=5",
-          "source": "연합인포맥스",
-          "domain": "거시",
-          "published": 1796687465000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796693353730,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "a0ad938570dca3be165870463d257acaa13cd4adf40c5a685cf4a1f330e4fcac",
-          "title": "밀린 국제 금값…국내 금시세는?",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UYzJRMWV6RDVSbEt1bzNVVG9Ra3NNRTJkaTNQZmtqSW84eWhzN1hzdndDZTZETkFKMktDM3lFbnpuVERnXzVuSUFPUVd0WmV6R085RkZZNHc5dDhqVW11OEpGUGwwUTI5cVVrTzFVNmdzUXNa?oc=5",
-          "source": "이투데이",
-          "domain": "거시",
-          "published": 1796683980000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796693353730,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^VIX",
-          "title": "VIX 공포지수 23.26 pt · 전일 대비 7.34%",
+          "title": "VIX 공포지수 22.23 pt · 전일 대비 -4.43%",
           "url": "https://finance.yahoo.com/quote/%5EVIX/",
           "source": "Yahoo Finance",
-          "published": 1796678101000,
+          "published": 1796724016000,
           "kind": "quote",
           "symbol": "^VIX"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.55 원 · 전일 대비 0.35%",
+          "title": "원/달러 1,320.65 원 · 전일 대비 0.36%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796715215000,
+          "published": 1796724922000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,812.5 $ / oz · 전일 대비 0.73%",
+          "title": "금 3,807.5 $ / oz · 전일 대비 0.60%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796714614000,
+          "published": 1796724316000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1719,22 +1724,22 @@
       "refreshed_on": "2026-12-08",
       "facts": [
         {
-          "text": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
+          "text": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
           "type": "보도 제목",
-          "source_id": "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9"
+          "source_id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789"
         },
         {
-          "text": "원·달러 환율, 2원 내린 1312.4원",
+          "text": "원·달러 환율, 5.8원 오른 1320.2원 마감",
           "type": "보도 제목",
-          "source_id": "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6"
+          "source_id": "8ac0043465c81b50f55db2c0a643f24bf0df1c5e3d5a11251f67f29d8c2050dd"
         },
         {
-          "text": "VIX 공포지수 23.26 pt · 전일 대비 7.34%",
+          "text": "VIX 공포지수 22.23 pt · 전일 대비 -4.43%",
           "type": "최근 거래",
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,320.55 원 · 전일 대비 0.35%",
+          "text": "원/달러 1,320.65 원 · 전일 대비 0.36%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1753,20 +1758,20 @@
           "published": 1796630951000
         }
       ],
-      "scope": "domestic",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "조선비즈는 원·달러 환율이 5.8원 오른 1320.2원이라고 전했다.",
+      "today_note": "매일경제는 원/달러 환율이 5.8원 오른 1,320.2원을 기록했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9"
+        "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-12-01T08:29:26.000Z",
-    "to": "2026-12-08T07:02:31.000Z",
-    "news_count": 606,
+    "from": "2026-12-01T10:40:00.000Z",
+    "to": "2026-12-08T08:52:00.000Z",
+    "news_count": 611,
     "filing_count": 2,
     "quote_count": 93,
     "window_days": 7
@@ -1780,7 +1785,7 @@
         "^VIX",
         "DX-Y.NYB"
       ],
-      "observed": true,
+      "observed": false,
       "plain": "주식이 내리고 달러와 변동성이 오르면 투자자가 위험을 줄이는지 살펴볼 이유가 생긴다. 서로 다른 거래 시점의 수치일 수 있다.",
       "action": "같은 시간대의 움직임인지 먼저 확인하고, 감당할 손실과 빚을 이용한 투자 규모를 다시 점검한다.",
       "complete": true
@@ -1811,7 +1816,7 @@
       "complete": true
     }
   ],
-  "accepted_topics": 9,
+  "accepted_topics": 10,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
