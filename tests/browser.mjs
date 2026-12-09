@@ -115,6 +115,18 @@ try {
 
   // 4) 트레이더 섹터, 학생 분야·국가·금융
   await visit(p, "trader");
+  assert.equal(await p.locator(".fg .fg-gauge").count(), 1, "공포·탐욕 나침반");
+  assert.equal(await p.locator(".fg-zone.on").count(), 1, "지금 구간 하나");
+  assert.match(await p.locator(".fg-score").textContent(), /^\d{1,3}$/);
+  assert.ok((await p.locator(".fg-hist li").count()) >= 3, "과거 값 비교");
+  assert.match(await p.locator(".board", { hasText: "호주달러 동향" }).textContent(), /\d\.\d{4}\$/, "호주달러 보드");
+  await p.locator('[data-x="board:aud"]').click();
+  assert.match(await p.locator("#drawer-in").textContent(), /원자재/);
+  await p.keyboard.press("Escape");
+  await p.locator('[data-x="fear_greed"]').click();
+  assert.match(await p.locator("#drawer-in").textContent(), /공포·탐욕/);
+  await p.keyboard.press("Escape");
+  checks += 4;
   assert.equal(await p.locator(".sector-chips .chip").count(), 11);
   await p.locator(".sector-chips .chip").nth(1).click();
   assert.ok(await p.locator('[data-panel="sector-semis"]').isVisible());

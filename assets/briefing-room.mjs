@@ -120,7 +120,22 @@ export function deriveDesk({
           source: "배경 지식",
           kind: "background",
         }));
+      // 자동으로 바뀐 화두는 배경 자료가 없으므로, 관련 기사를 못 찾으면 화두를 고를 때 쓴 기사를 출처로 남긴다.
+      const picked = related.length
+        ? []
+        : array(t.sources)
+            .filter((s) => safeURL(s?.url) && s.title)
+            .slice(0, 3)
+            .map((s, i) => ({
+              id: `ref:${t.id}:${i}`,
+              title: s.title,
+              url: s.url,
+              source: s.source || "기사",
+              published: s.published,
+              kind: "news",
+            }));
       const sources = [
+        ...picked,
         ...related.map((i) => ({
           ...i,
           kind: i.kind === "filing" ? "filing" : "news",

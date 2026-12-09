@@ -32,7 +32,7 @@ async function load(path, fallback) {
   }
 }
 async function boot() {
-  const [market, items, events, editorial, desk, learning, roles, explain, facts, config, issues, today] = await Promise.all([
+  const [market, items, events, editorial, desk, learning, roles, explain, facts, config, issues, today, fearGreed] = await Promise.all([
     load("data/market.json", {}),
     load("data/items.json", []),
     load("data/events.json", { events: [] }),
@@ -45,6 +45,7 @@ async function boot() {
     load("config.json", {}),
     load("data/issues.json", null),
     load("data/today.json", null),
+    load("data/fear-greed.json", null),
   ]);
   const cfg = normalizeConfig(config);
   const m = normalizeMarket(market);
@@ -59,6 +60,7 @@ async function boot() {
     events: normalizeEvents(events),
     roles,
     today: today && today.headline ? today : null,
+    fg: fearGreed && number(fearGreed.score) !== null ? fearGreed : null,
     issues: issues && array(issues.domestic).length ? issues : roles.aide?.issues || {},
     facts: new Map(array(facts.facts).map((f) => [f.id, f])),
     explain: new Map(array(explain.items).map((e) => [e.key, e])),
@@ -290,13 +292,14 @@ function calendarHTML(limit = 7, cls = "") {
 const TILES = [
   ["주식", ["^GSPC", "^IXIC", "^DJI", "^KS11", "^KQ11"]],
   ["금리", ["^IRX", "^FVX", "^TNX", "^TYX"]],
-  ["환율 · 달러", ["DX-Y.NYB", "KRW=X"]],
+  ["환율 · 달러", ["DX-Y.NYB", "KRW=X", "AUDUSD=X", "AUDCNY=X"]],
   ["원자재", ["CL=F", "BZ=F", "GC=F", "HG=F"]],
   ["위험 선호", ["^VIX", "BTC-USD"]],
 ];
 const q$ = (s) => number(state.data.quotes.get(s)?.price);
 /** 보드 6개: 값과 구간 번호(0부터). 구간 문구는 roles.trader.boards[].levels 순서와 맞춘다. sev는 막대 색(1 안심 ~ 3 경계). */
 function boardValues() {
+  const aud = q$("AUDUSD=X"), audCny = q$("AUDCNY=X"), audM = monthPct("AUDUSD=X"), cuM = monthPct("HG=F");
   const vix = q$("^VIX"), tnx = q$("^TNX"), irx = q$("^IRX"), hg = q$("HG=F"), gc = q$("GC=F"), oil = q$("CL=F");
   const spread = tnx !== null && irx !== null ? (tnx - irx) * 100 : null;
   const dxy = monthPct("DX-Y.NYB"), btc = monthPct("BTC-USD"), ndx = monthPct("^IXIC");
@@ -309,8 +312,71 @@ function boardValues() {
     { id: "dollar", name: "달러 힘 (1개월)", sym: "DX-Y.NYB", value: dxy === null ? "—" : sgn(dxy), idx: pick(dxy, (v) => (v > 1 ? 0 : v >= -1 ? 1 : 2)), sev: [3, 1, 2] },
     { id: "credit", name: "위험 선호 (비트코인·나스닥 1개월)", value: btc === null || ndx === null ? "—" : `${sgn(btc)} · ${sgn(ndx)}`, idx: btc === null || ndx === null ? -1 : btc > 0 && ndx > 0 ? 0 : btc < 0 && ndx < 0 ? 2 : 1, sev: [1, 2, 3] },
     { id: "copper_gold", name: "구리/금 비율 (1개월 차이)", value: hg !== null && gc ? `${((hg / gc) * 1000).toFixed(2)}` : "—", idx: pick(cgGap, (v) => (v > 2 ? 0 : v >= -2 ? 1 : 2)), sev: [1, 2, 3] },
+    { id: "aud", name: "호주달러 동향 (1개월)", sym: "AUDUSD=X", value: aud === null ? "—" : `${aud.toFixed(4)}$`, idx: pick(audM, (v) => (v > 1 ? 0 : v >= -1 ? 1 : 2)), sev: [1, 2, 3],
+      note: [audM !== null ? `1개월 ${sgn(audM)}` : "", audCny !== null ? `위안 기준 ${audCny.toFixed(3)}` : "", cuM !== null ? `구리 1개월 ${sgn(cuM)}` : ""].filter(Boolean).join(" · "),
+      alert: audM !== null && cuM !== null && audM < -1 && cuM < -2 ? `호주달러(${sgn(audM)})와 구리(${sgn(cuM)})가 한 달 동안 함께 약했습니다.` : "" },
     { id: "oil", name: "WTI 유가", sym: "CL=F", value: oil === null ? "—" : `${oil.toFixed(2)}$`, idx: pick(oil, (v) => (v < 70 ? 0 : v < 90 ? 1 : 2)), sev: [1, 2, 3] },
   ];
+}
+/** 공포·탐욕 나침반: CNN Fear & Greed 0~100 반원 게이지 */
+const FG_ZONES = [
+  ["extreme fear", "극단적 공포", 0, 25],
+  ["fear", "공포", 25, 45],
+  ["neutral", "중립", 45, 56],
+  ["greed", "탐욕", 56, 76],
+  ["extreme greed", "극단적 탐욕", 76, 100],
+];
+const fgZone = (v) => FG_ZONES.find((z) => v < z[3]) || FG_ZONES[4];
+const FG_PART_ZONE = { "extreme fear": "극단적 공포", fear: "공포", neutral: "중립", greed: "탐욕", "extreme greed": "극단적 탐욕" };
+function gaugeSVG(score) {
+  const cx = 160, cy = 160, R = 148, r = 100, rl = 124;
+  const pt = (v, rad) => {
+    const a = Math.PI * (1 - v / 100);
+    return [(cx + rad * Math.cos(a)).toFixed(1), (cy - rad * Math.sin(a)).toFixed(1)];
+  };
+  const arc = (a, b) => {
+    const [x1, y1] = pt(a, R), [x2, y2] = pt(b, R), [x3, y3] = pt(b, r), [x4, y4] = pt(a, r);
+    return `M${x1},${y1} A${R},${R} 0 0 1 ${x2},${y2} L${x3},${y3} A${r},${r} 0 0 0 ${x4},${y4} Z`;
+  };
+  const cur = fgZone(score)[0];
+  const zones = FG_ZONES.map(([id, name, a, b]) => {
+    const [lx, ly] = pt((a + b) / 2, rl);
+    const words = name.split(" ");
+    const text = words.length > 1 ? words.map((w, i) => `<tspan x="${lx}" dy="${i ? 14 : -3}">${w}</tspan>`).join("") : name;
+    return `<path class="fg-zone${id === cur ? " on" : ""}" d="${arc(a + 0.6, b - 0.6)}"/><text class="fg-zl${id === cur ? " on" : ""}" x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="middle">${text}</text>`;
+  }).join("");
+  const ticks = [0, 25, 50, 75, 100].map((v) => {
+    const [x, y] = pt(v, r - 12);
+    return `<text class="fg-tick" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle">${v}</text>`;
+  }).join("");
+  const [nx, ny] = pt(score, r + 6), [bx1, by1] = pt(score - 50, 7), [bx2, by2] = pt(score + 50, 7);
+  return `<svg class="fg-gauge" viewBox="0 0 320 172" role="img" aria-label="공포·탐욕 지수 ${score}, ${fgZone(score)[1]}">${zones}${ticks}<path class="fg-needle" d="M${nx},${ny} L${bx1},${by1} L${bx2},${by2} Z"/><circle class="fg-hub" cx="${cx}" cy="${cy}" r="38"/><text class="fg-score" x="${cx}" y="${cy - 6}" text-anchor="middle" dominant-baseline="middle">${Math.round(score)}</text></svg>`;
+}
+function fearGreedHTML() {
+  const fg = state.data.fg;
+  if (!fg) return "";
+  const score = number(fg.score);
+  const z = fgZone(score);
+  const prev = fg.previous || {};
+  const row = (name, v) => {
+    if (number(v) === null) return "";
+    const d = score - v;
+    return `<li><span>${esc(name)}</span><span class="num">${Math.round(v)}</span><span class="small muted">${esc(fgZone(v)[1])}</span><span class="num small ${dir(d)}">${arrow(d)}${d > 0 ? "+" : ""}${d.toFixed(0)}</span></li>`;
+  };
+  const parts = array(fg.parts).filter((p) => number(p.score) !== null);
+  const stale = Date.now() - (timestamp(fg.fetched_at) || 0) > 24 * 36e5;
+  return `<div class="fg">
+    <div class="fg-dial">
+      <p class="kicker">${X("fear_greed", "공포·탐욕 나침반")}</p>
+      ${gaugeSVG(score)}
+      <p class="fg-now">지금 <b>${esc(z[1])}</b> 구간</p>
+    </div>
+    <div class="fg-side">
+      <ul class="fg-hist" aria-label="과거 값과 지금의 차이"><li class="fg-hist-h"><span>시점</span><span>값</span><span>구간</span><span>지금과 차이</span></li>${row("전일 종가", prev.close)}${row("1주 전", prev.week)}${row("1개월 전", prev.month)}${row("1년 전", prev.year)}</ul>
+      ${parts.length ? `<details class="fg-parts"><summary>지수를 이루는 7가지 신호</summary><ul>${parts.map((p) => `<li><span>${esc(p.name)}</span><span class="bar fg-bar" aria-hidden="true"><i style="width:${Math.max(0, Math.min(100, p.score)).toFixed(0)}%"></i></span><span class="num">${Math.round(p.score)}</span><span class="small muted">${esc(FG_PART_ZONE[p.zone] || "")}</span></li>`).join("")}</ul></details>` : ""}
+      <p class="small muted">기준 ${esc(KST(fg.as_of))} · 수집 ${esc(KST(fg.fetched_at))}${stale ? ` <span class="stale">· 갱신 지연</span>` : ""} · ${link(fg.source?.url, "CNN Fear & Greed")}</p>
+    </div>
+  </div>`;
 }
 function boardsHTML() {
   const text = new Map(array(state.data.roles.trader?.boards).map((b) => [b.id, b]));
@@ -319,8 +385,8 @@ function boardsHTML() {
       const lv = array(text.get(b.id)?.levels);
       const cur = lv[b.idx];
       const sev = b.idx < 0 ? 0 : b.sev[b.idx];
-      return `<div class="board sev-${sev}"><p class="kicker">${X(`board:${b.id}`, b.name)}</p><p class="big num">${esc(b.value)}</p>${b.sym ? `<p>${chg(b.sym)} ${spark(b.sym, 120, 28)}</p>` : ""}
-        <ol class="zones">${lv.map((l, i) => `<li class="${i === b.idx ? `on sev-${b.sev[i]}` : ""}">${esc(l.range)}</li>`).join("")}</ol>${cur ? `<p class="small"><b>지금</b> ${esc(cur.read)}</p>` : `<p class="small muted">자료가 모자랍니다.</p>`}</div>`;
+      return `<div class="board sev-${sev}"><p class="kicker">${X(`board:${b.id}`, b.name)}</p><p class="big num">${esc(b.value)}</p>${b.sym ? `<p>${chg(b.sym)} ${spark(b.sym, 120, 28)}</p>` : ""}${b.note ? `<p class="small muted board-note">${esc(b.note)}</p>` : ""}
+        <ol class="zones">${lv.map((l, i) => `<li class="${i === b.idx ? `on sev-${b.sev[i]}` : ""}">${esc(l.range)}</li>`).join("")}</ol>${cur ? `<p class="small"><b>지금</b> ${esc(cur.read)}</p>` : `<p class="small muted">자료가 모자랍니다.</p>`}${b.alert ? `<p class="small"><b>함께 볼 것</b> ${esc(b.alert)}</p>` : ""}</div>`;
     })
     .join("")}</div>`;
 }
@@ -331,6 +397,7 @@ function renderTrader() {
   const now = tr.now || {};
   return `
   ${head(X("boards", "시장 온도 보드"), "지금 속한 구간을 표시합니다")}
+  ${fearGreedHTML()}
   ${boardsHTML()}
   <section class="section">
     ${head(X("tiles", "자산별 시세"), X("change", "전일 대비"))}
