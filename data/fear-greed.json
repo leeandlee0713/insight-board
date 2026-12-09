@@ -3,15 +3,15 @@
   "name": "CNN Business Fear & Greed Index",
   "url": "https://edition.cnn.com/markets/fear-and-greed"
  },
- "score": 30.7,
+ "score": 30.6,
  "zone": "fear",
- "as_of": "2026-12-08T23:59:59.000Z",
- "fetched_at": "2026-12-09T04:13:22.216Z",
+ "as_of": "2026-12-09T01:00:00.000Z",
+ "fetched_at": "2026-12-09T08:02:13.098Z",
  "previous": {
-  "close": 32,
-  "week": 32.5,
-  "month": 24.4,
-  "year": 40.8
+  "close": 30.7,
+  "week": 43.2,
+  "month": 31.5,
+  "year": 40.9
  },
  "parts": [
   {
@@ -53,15 +53,11 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 18,
+   "score": 17.6,
    "zone": "extreme fear"
   }
  ],
  "series": [
-  [
-   1789516800000,
-   27
-  ],
   [
    1789603200000,
    29.5
@@ -295,8 +291,12 @@
    31.3
   ],
   [
-   1796774399000,
-   30.7
+   1796688000000,
+   30.6
+  ],
+  [
+   1796778000000,
+   30.6
   ]
  ]
 }

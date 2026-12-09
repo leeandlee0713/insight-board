@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612090410",
- "generated_at": "2026-12-09T04:10:46.031Z",
- "mode": "gemini",
- "item_count": 104,
+ "briefing_id": "brf-202612090759",
+ "generated_at": "2026-12-09T07:59:54.416Z",
+ "mode": "rule",
+ "item_count": 119,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -20,8 +20,8 @@
   {
    "symbol": "^KS11",
    "label": "코스피",
-   "price": 5276.34,
-   "changePct": -0.9772174949581158
+   "price": 5260.88,
+   "changePct": -1.2673603245574094
   },
   {
    "symbol": "^TNX",
@@ -32,32 +32,32 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 104.747,
-   "changePct": 0.006685255273319868
+   "price": 104.768,
+   "changePct": 0.026734902426572837
   },
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1318.07,
-   "changePct": 0.484866262504724
+   "price": 1320.13,
+   "changePct": 0.6419131754158647
   },
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 82.34,
-   "changePct": 0.06075961102975924
+   "price": 82.72,
+   "changePct": 0.5225411103276789
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3801.9,
-   "changePct": 0.12640968687427367
+   "price": 3794,
+   "changePct": -0.0816438222991156
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.607,
-   "changePct": 1.89913569637159
+   "price": 5.6285,
+   "changePct": 2.2898671779967072
   },
   {
    "symbol": "^VIX",
@@ -68,8 +68,8 @@
   {
    "symbol": "^KQ11",
    "label": "코스닥",
-   "price": 727.52,
-   "changePct": -0.27552386004072726
+   "price": 724.63,
+   "changePct": -0.6716693076497027
   },
   {
    "symbol": "^DJI",
@@ -98,50 +98,50 @@
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 88.48,
-   "changePct": -2.5013774104683195
+   "price": 88.75,
+   "changePct": -2.203856749311295
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 47410.28,
-   "changePct": 0.01444284882119451
+   "price": 48217.99,
+   "changePct": 1.9461284183028615
   },
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6592,
-   "changePct": 0.18238105724337483
+   "price": 0.6588,
+   "changePct": 0.12159077747564417
   },
   {
    "symbol": "AUDCNY=X",
    "label": "호주달러/위안",
-   "price": 4.3842,
-   "changePct": -0.01810789235623389
+   "price": 4.3959,
+   "changePct": 0.24871117102123197
   },
   {
    "symbol": "005930.KS",
    "label": "삼성전자",
-   "price": 182200,
-   "changePct": -2.566844919786093
+   "price": 182400,
+   "changePct": -2.4598930481283476
   },
   {
    "symbol": "000660.KS",
    "label": "SK하이닉스",
-   "price": 1241000,
-   "changePct": -2.2834645669291387
+   "price": 1229000,
+   "changePct": -3.22834645669291
   },
   {
    "symbol": "005380.KS",
    "label": "현대차",
-   "price": 277000,
-   "changePct": 2.402957486136792
+   "price": 274500,
+   "changePct": 1.4787430683918634
   },
   {
    "symbol": "035420.KS",
    "label": "NAVER",
-   "price": 164000,
-   "changePct": 0.6752608962553808
+   "price": 163700,
+   "changePct": 0.49109883364026885
   },
   {
    "symbol": "NVDA",
@@ -170,62 +170,62 @@
   {
    "symbol": "^RUT",
    "label": "러셀2000(중소형주)",
-   "price": 2716.49,
-   "changePct": -0.3218045153196014
+   "price": 2716.495,
+   "changePct": -0.3216210465869951
   },
   {
    "symbol": "^N225",
    "label": "닛케이225",
-   "price": 59349.72,
-   "changePct": -1.1041200128411144
+   "price": 59354.99,
+   "changePct": -1.0953384838375713
   },
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 160.899,
-   "changePct": 0.3536407360900995
+   "price": 161.213,
+   "changePct": 0.5494843596746568
   },
   {
    "symbol": "000001.SS",
    "label": "상하이종합",
-   "price": 3639.59,
-   "changePct": 1.0822828960715292
+   "price": 3635.071,
+   "changePct": -0.12429874036921085
   },
   {
    "symbol": "^HSI",
    "label": "항셍",
-   "price": 22324.15,
-   "changePct": -1.0137522026239965
+   "price": 22417.73,
+   "changePct": -0.5988144303514464
   },
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6737,
-   "changePct": 0.11400931270599823
+   "price": 6.6754,
+   "changePct": 0.13951148029391902
   },
   {
    "symbol": "^TWII",
    "label": "가권지수",
-   "price": 38556.7,
-   "changePct": -1.0778424630111139
+   "price": 38633.29,
+   "changePct": -0.8813409977467601
   },
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 33.014,
-   "changePct": 0.14924467614223502
+   "price": 33.025,
+   "changePct": 0.18261360118727588
   },
   {
    "symbol": "^NSEI",
    "label": "니프티50",
-   "price": 26010.7,
-   "changePct": 0.2905316171167627
+   "price": 25875.05,
+   "changePct": -0.23249969745232635
   },
   {
    "symbol": "INR=X",
    "label": "달러/루피",
-   "price": 92.56,
-   "changePct": -0.18042426196644978
+   "price": 92.49,
+   "changePct": -0.2559144337648922
   },
   {
    "symbol": "^STOXX50E",
@@ -236,8 +236,8 @@
   {
    "symbol": "^GDAXI",
    "label": "DAX(독일)",
-   "price": 25759,
-   "changePct": -0.1564355704084197
+   "price": 25758.99,
+   "changePct": -0.15647433106078523
   },
   {
    "symbol": "^FCHI",
@@ -248,26 +248,26 @@
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0865,
-   "changePct": -0.05938183072616843
+   "price": 1.0867,
+   "changePct": -0.04098503032685663
   },
   {
    "symbol": "^FTSE",
    "label": "FTSE100",
-   "price": 10951.7,
-   "changePct": -0.2295765628566926
+   "price": 10951.74,
+   "changePct": -0.22921216126264854
   },
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.3017,
-   "changePct": 0.1436935566307751
+   "price": 1.3025,
+   "changePct": 0.20523996121346588
   },
   {
    "symbol": "^GSPTSE",
    "label": "S&P/TSX",
-   "price": 35425.1,
-   "changePct": 0.3597882942093289
+   "price": 35425.11,
+   "changePct": 0.3598166243448331
   },
   {
    "symbol": "^BVSP",
@@ -278,14 +278,14 @@
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.7107,
-   "changePct": 0.3920295531080642
+   "price": 5.7125,
+   "changePct": 0.4236728986166227
   },
   {
    "symbol": "^AXJO",
    "label": "S&P/ASX200",
-   "price": 9103.1,
-   "changePct": -0.35793039894242984
+   "price": 9084.4,
+   "changePct": -0.5626196478290546
   },
   {
    "symbol": "IGV",
@@ -344,26 +344,26 @@
   {
    "symbol": "373220.KS",
    "label": "LG에너지솔루션",
-   "price": 337500,
-   "changePct": 3.527607361963181
+   "price": 332500,
+   "changePct": 1.9938650306748462
   },
   {
    "symbol": "006400.KS",
    "label": "삼성SDI",
-   "price": 473000,
-   "changePct": -0.31612223393044925
+   "price": 463000,
+   "changePct": -2.423603793466811
   },
   {
    "symbol": "300750.SZ",
    "label": "CATL",
-   "price": 200.23,
-   "changePct": -0.5068322981366502
+   "price": 199.58,
+   "changePct": -0.8298136645962684
   },
   {
    "symbol": "000270.KS",
    "label": "기아",
-   "price": 98200,
-   "changePct": -2.2885572139303534
+   "price": 98000,
+   "changePct": -2.487562189054726
   },
   {
    "symbol": "TM",
@@ -380,14 +380,14 @@
   {
    "symbol": "009540.KS",
    "label": "HD한국조선해양",
-   "price": 254000,
-   "changePct": -2.3076923076923106
+   "price": 255000,
+   "changePct": -1.9230769230769273
   },
   {
    "symbol": "329180.KS",
    "label": "HD현대중공업",
-   "price": 263500,
-   "changePct": 1.151631477927073
+   "price": 264000,
+   "changePct": 1.3435700575815668
   },
   {
    "symbol": "042660.KS",
@@ -398,8 +398,8 @@
   {
    "symbol": "010140.KS",
    "label": "삼성중공업",
-   "price": 15720,
-   "changePct": -1.5654351909830888
+   "price": 15790,
+   "changePct": -1.1271133375078235
   },
   {
    "symbol": "ITA",
@@ -410,8 +410,8 @@
   {
    "symbol": "012450.KS",
    "label": "한화에어로스페이스",
-   "price": 712000,
-   "changePct": -0.5586592178770999
+   "price": 716000,
+   "changePct": 0
   },
   {
    "symbol": "LMT",
@@ -452,8 +452,8 @@
   {
    "symbol": "000720.KS",
    "label": "현대건설",
-   "price": 78900,
-   "changePct": -3.663003663003661
+   "price": 79400,
+   "changePct": -3.0525030525030528
   },
   {
    "symbol": "XLE",
@@ -476,14 +476,14 @@
   {
    "symbol": "096770.KS",
    "label": "SK이노베이션",
-   "price": 98900,
-   "changePct": -0.20181634712411745
+   "price": 99600,
+   "changePct": 0.5045408678102881
   },
   {
    "symbol": "010950.KS",
    "label": "S-Oil",
-   "price": 102600,
-   "changePct": 1.7857142857142794
+   "price": 103600,
+   "changePct": 2.777777777777768
   },
   {
    "symbol": "XLB",
@@ -530,14 +530,14 @@
   {
    "symbol": "105560.KS",
    "label": "KB금융",
-   "price": 154200,
-   "changePct": -0.3232062055591456
+   "price": 154100,
+   "changePct": -0.3878474466709747
   },
   {
    "symbol": "055550.KS",
    "label": "신한지주",
-   "price": 92500,
-   "changePct": 1.4254385964912242
+   "price": 92700,
+   "changePct": 1.6447368421052655
   },
   {
    "symbol": "XBI",
@@ -560,490 +560,105 @@
   {
    "symbol": "207940.KS",
    "label": "삼성바이오로직스",
-   "price": 1432000,
-   "changePct": 4.985337243401755
+   "price": 1430000,
+   "changePct": 4.8387096774193505
   },
   {
    "symbol": "068270.KS",
    "label": "셀트리온",
-   "price": 222500,
-   "changePct": 1.3667425968109326
+   "price": 222000,
+   "changePct": 1.1389521640091216
   }
  ],
  "market_regime": {
-  "state": "mixed",
-  "label": "연준 금리 결정 앞둔 경계감 및 기술주 차별화",
-  "summary": "FOMC 기준금리 결정을 앞두고 추가 긴축 경계감이 지속되는 가운데, 미국 증시는 소프트웨어와 대형 기술주 위주로 선별 상승했으나 한국 및 아시아 증시는 반도체 약세와 환율 변동성으로 하락세를 보이며 혼조 양상을 띠고 있습니다.",
-  "sources": [
-   {
-    "id": "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
-    "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-    "source": "뉴시스",
-    "domain": "거시",
-    "published": 1796785114000
-   },
-   {
-    "id": "caa33709466d0edb32eae7280444a29fb2a5ccb3e3cfd96eac826846c47a7602",
-    "title": "고용 쇼크에 트럼프 압박까지...내일 새벽 연준 금리 결정",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPN3ptM3VJMUhSSkVfbzVid0habzZaOHZ3dHpRVkEtV3Q2VWZYaTRCa1NieTdZeFBZbWlKUldkdnV1RXRZNFd1TlNzeU9MN1pkM3BHRDhXVDdRbGVKZHc?oc=5",
-    "source": "YTN",
-    "domain": "거시",
-    "published": 1796777580000
-   },
-   {
-    "id": "842bddea9ce9a37802745286380b00d316fe60e0bd7a425ca8cd4198054d0581",
-    "title": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzdwdWRWV2hYX1lMVEhyOWw3OUVySUtNREs4R2xOUE40ZUY2MDVyUkw5REhfaHhnUEw5NjJ1WjQydkFiVEUzUWVINDNzUQ?oc=5",
-    "source": "전자신문",
-    "domain": "거시",
-    "published": 1796777462000
-   },
-   {
-    "id": "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242",
-    "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTtIBYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTg?oc=5",
-    "source": "연합뉴스",
-    "domain": "거시",
-    "published": 1796771370000
-   },
-   {
-    "id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
-    "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
-    "source": "매일경제",
-    "domain": "거시",
-    "published": 1796714728000
-   },
-   {
-    "id": "3113b2dd78827728b96a271443b9541e938bb79eca1a774bb3e99c00c422c52b",
-    "title": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mS0t2SXVqM0c5TDlseVkwRDNuZnlsV0lZaFBBTXpEOGVXT18zdnNtV3lyYm80Vm5DUjdTTmZleEJITmNVUm1fTWdsVGNDcjVkU09DNUlJQy0?oc=5",
-    "source": "뉴스1",
-    "domain": "거시",
-    "published": 1796692745000
-   },
-   {
-    "id": "7ed5acbc989ebe2d3a55e71a5cddeed9f3f616502ee136ec4527ba682bd93171",
-    "title": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑ |",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQndHTnQzQ0oyTjlZV1dGamw5WV84TTJNeG1fR0dfdTd2VnllZkJrU1JXbGtwLWV3X1pVY1dCZzRmZTFBN0pHcjdwZDlfYk9PbDBhVThLeFRKRGwxZS1IdEo0WUd2SWVBbTRhUlBmaU5uUFAw?oc=5",
-    "source": "연합인포맥스",
-    "domain": "기업·주가",
-    "published": 1796686501000
-   }
-  ],
+  "state": "neutral",
+  "label": "중립 · 주요 지수 제한적 변동",
+  "summary": "코스피 -1.27% · S&P 500 +0.48%",
   "quote_symbols": [
-   "^GSPC",
-   "^IXIC",
    "^KS11",
-   "005930.KS",
-   "000660.KS",
-   "MSFT",
-   "TSLA"
+   "^GSPC"
   ],
-  "analysis_kind": "gemini"
+  "sources": [],
+  "analysis_kind": "rule"
  },
- "synthesis_kind": "gemini",
- "synthesis_conclusion": [
-  {
-   "text": "미국 FOMC 금리 결정을 앞두고 추가 긴축 우려가 지속되는 가운데 아시아 반도체주는 약세를 보이고 미 빅테크주는 실적과 테마에 따라 차별화되고 있습니다.",
-   "sources": [
-    {
-     "id": "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
-     "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796785114000
-    },
-    {
-     "id": "842bddea9ce9a37802745286380b00d316fe60e0bd7a425ca8cd4198054d0581",
-     "title": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzdwdWRWV2hYX1lMVEhyOWw3OUVySUtNREs4R2xOUE40ZUY2MDVyUkw5REhfaHhnUEw5NjJ1WjQydkFiVEUzUWVINDNzUQ?oc=5",
-     "source": "전자신문",
-     "domain": "거시",
-     "published": 1796777462000
-    },
-    {
-     "id": "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242",
-     "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTtIBYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTg?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796771370000
-    },
-    {
-     "id": "7ed5acbc989ebe2d3a55e71a5cddeed9f3f616502ee136ec4527ba682bd93171",
-     "title": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑ |",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQndHTnQzQ0oyTjlZV1dGamw5WV84TTJNeG1fR0dfdTd2VnllZkJrU1JXbGtwLWV3X1pVY1dCZzRmZTFBN0pHcjdwZDlfYk9PbDBhVThLeFRKRGwxZS1IdEo0WUd2SWVBbTRhUlBmaU5uUFAw?oc=5",
-     "source": "연합인포맥스",
-     "domain": "기업·주가",
-     "published": 1796686501000
-    }
-   ],
-   "quote_symbols": [
-    "005930.KS",
-    "MSFT",
-    "NVDA"
-   ]
-  },
-  {
-   "text": "테슬라는 스페이스X와의 합병 협상이 기업가치 이견으로 공식 결렬된 여파로 주가 변동성이 확대되었습니다.",
-   "sources": [
-    {
-     "id": "5a96b7c7ecea0e82bccc42425987f5bf29840ddc4fa1ebd30485db194dc20f2e",
-     "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bi1CUFZOVHVoMEZXTHJpemFwMjFia1h4U3ZZSDZrVHR2RlJickFidTVFQ2tyd3NLbWo3OWZJNVRXekVsQ2FINWg3ejNIamZUZTZxa2JWeWh3aldTazRJS1dCb19LZGowQnhFdkMydGlCcTlySlHSAWZBVV95cUxNRENQbDhWSHB4R0hYY2NSVnl3cFBzb3U4MVRNRkZxUGx0RHBERGpwdWE2RDlnRUptTTAzUkdWaHphMVRaclFNLVpZVFhjUlcyaWhfSFZJMld3UGZrZ2FsT0xSWTVVQnc?oc=5",
-     "source": "동아일보",
-     "domain": "기업·주가",
-     "published": 1796717760000
-    },
-    {
-     "id": "d4f11a7e1f32db852cba4228872e040ff8227e1e471a97e96d668df321b2c89d",
-     "title": "합병 무산 테슬라, 주가 300달러 깨질까…목표주가 줄하향",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93S2x3WFZxLWsyUWZ3TG4yRl94Yy1jNkR1QjBoUG9uOE5pOGFVeTNKd254T1NNQUhOcDB4VU9Xb0F4MUlzTlotMTROQ1pSeDh3LXBubmdKa25TcDhpRklxc2I1QXpuN2U00gFuQVVfeXFMT3BoRTlvOVFwNUtyVUVVMEhrd1g2Y25fNFBVSnFxWEw3Yy1oS0xhVFhLSjlKZGo4dENIX1RwU1R6cGxDWUE2bmM3RVBPQWVHem1DTHNmdlo0cUY3SzRGcUVPNDQzTkJxWVFSODc1eWc?oc=5",
-     "source": "머니투데이",
-     "domain": "기업·주가",
-     "published": 1796689729000
-    },
-    {
-     "id": "b08b5646efa4478ff89972023900c561cea0d555ef254926db5bb4bcc4d14910",
-     "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
-     "source": "한국경제",
-     "domain": "기업·주가",
-     "published": 1796680058000
-    },
-    {
-     "id": "de39ed4eeaebf9f2de4524cf811dd9501064f9bf9459e26f2bff1db2e5f29730",
-     "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 주가 10% 급락(종합)",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jdkRMUHk3NkhxNTU2TFZIMEFJRFVNN3d0UVpaVkQteFNyWmg2enBkOWhTRE5uMW44MGc2QTRHZEwwdmtKZUhrS0NJMXVaRkp3UUdiU0ltdVY?oc=5",
-     "source": "뉴스1",
-     "domain": "기업·주가",
-     "published": 1796679239000
-    },
-    {
-     "id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
-     "title": "테슬라 수시공시 (8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-     "source": "SEC EDGAR",
-     "domain": "기업·주가",
-     "published": 1796601600000
-    }
-   ],
-   "quote_symbols": [
-    "TSLA"
-   ]
-  },
-  {
-   "text": "국내 시장에서는 반도체 목표주가 하향과 외인 수급 부담이 상단을 제약하나 비반도체 및 완성차 등 실적 개선 기대 종목으로의 수급 분산이 관찰됩니다.",
-   "sources": [
-    {
-     "id": "669a5cc7d3fff784dfcdef5bf6b88904f67a26f146f41dd1298119b3eaecf10e",
-     "title": "'하락 출발' 코스피, 비반도체 강세에 2% 반등 마감‥코스닥 3% 상승",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5md0hZdFdWM3ZjaEYwNm9ZUEdmV3BULXo4cnJXbDZYMXE0c0FEQ05tNzhhNF9aaHFFWVVPMkk2eVBBY2dpVFBBTndGeWxXb1VFbTY4ZVE4c3RuZGFXeDY3WTdSNG5ZM0ZwdUJfMTJBVWxyMEhl0gF0QVVfeXFMTnljSWN5T3pJeUxPSVF0VFhBWmgxUWVkOUw5RjcybUExczNJY2x2dFFnb2NwTG1tOExrUkQ4bjZNay1mdUNQdHhEb1J6Yy0zbkkta1J0cEpOUHV6eDU3X0QydG5yVFhHM2wyWmtaUEd4bDBqczU?oc=5",
-     "source": "MBC",
-     "domain": "기업·주가",
-     "published": 1796713487000
-    },
-    {
-     "id": "e1668101fc1679f11a55dd4b00d7b84910ef34bc860fa97922c06bdf9a1173d7",
-     "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5",
-     "source": "머니투데이",
-     "domain": "기업·주가",
-     "published": 1796713351000
-    },
-    {
-     "id": "4d9620b9f99f11375c690b3766a338b971166b2d4e506f84536f7d6034d5d53f",
-     "title": "녹십자·신세계·에쓰오일…반도체 흔들릴 때 '실적 반등주' 주목",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FclRPazZlYjJBdHRES0hvOHdLY3lYX0dXeGRROVpWRFRiWWd6UVAya2p5UGljMmdKSl92Qnh3N3JxM1FDT3NJWjFUbW1KSFBYQU1oTV9Hdmhidw?oc=5",
-     "source": "한국경제",
-     "domain": "기업·주가",
-     "published": 1796713078000
-    },
-    {
-     "id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253",
-     "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-     "source": "조선비즈",
-     "domain": "기업·주가",
-     "published": 1796686020000
-    },
-    {
-     "id": "1a582542a01b6e42cefeabb518c46e397588dcc953faeaafaa6bf2484b22b118",
-     "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCT3hlSXBRU3JpMzloR0JaaEFCNi1jLTlnT195VnIyNjVhd0VhRkJpMXIxamMwaUJlZ05BQXlvLTZQMFQyRVV4UjBPM200QnhIT1E?oc=5",
-     "source": "매일경제",
-     "domain": "거시",
-     "published": 1796676724000
-    }
-   ],
-   "quote_symbols": [
-    "^KS11",
-    "005380.KS",
-    "005930.KS"
-   ]
-  }
- ],
+ "synthesis_kind": "rule",
+ "synthesis_conclusion": [],
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "연준 기준금리 인상 가능성과 고용 지표, 환율 변동성 경계가 겹치며 글로벌 긴축 불확실성이 지속되고 있습니다.",
+   "summary": "코스피 -1.27% · S&P 500 +0.48%",
    "sentiment": "neutral",
    "sources": [
     {
-     "id": "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
-     "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-     "source": "뉴시스",
+     "id": "e7bba181ec24219ed6703ffe40bc1853868793bd44096fd0220a1318722bfafb",
+     "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
+     "source": "MBC",
      "domain": "거시",
-     "published": 1796785114000
+     "published": 1796799800000
     },
     {
-     "id": "caa33709466d0edb32eae7280444a29fb2a5ccb3e3cfd96eac826846c47a7602",
-     "title": "고용 쇼크에 트럼프 압박까지...내일 새벽 연준 금리 결정",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPN3ptM3VJMUhSSkVfbzVid0habzZaOHZ3dHpRVkEtV3Q2VWZYaTRCa1NieTdZeFBZbWlKUldkdnV1RXRZNFd1TlNzeU9MN1pkM3BHRDhXVDdRbGVKZHc?oc=5",
-     "source": "YTN",
+     "id": "578f7701c43ce8063beaaf8cf14f4b1688c3fd17f9e3c55205b3714f3ad19b33",
+     "title": "S&P500 선물, FOMC 금리 결정 대기 속 하락…美 국채금리↓ |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Eakx1bGtCbmthTEhuOFVMSVk3LWswZVFSeEpseUNwakIzUkRJMUFvbm5ES1ZOUnB3X2ZHd2RqNkxRbE5rTXRmcUd6SmhxRmU5cWJ1SURFUTA5UW1rVlRJOHNyVmpnOHVja0FLS2hZTzBQQ0Rk?oc=5",
+     "source": "연합인포맥스",
      "domain": "거시",
-     "published": 1796777580000
-    },
-    {
-     "id": "842bddea9ce9a37802745286380b00d316fe60e0bd7a425ca8cd4198054d0581",
-     "title": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzdwdWRWV2hYX1lMVEhyOWw3OUVySUtNREs4R2xOUE40ZUY2MDVyUkw5REhfaHhnUEw5NjJ1WjQydkFiVEUzUWVINDNzUQ?oc=5",
-     "source": "전자신문",
-     "domain": "거시",
-     "published": 1796777462000
-    },
-    {
-     "id": "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242",
-     "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTtIBYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTg?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796771370000
-    },
-    {
-     "id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
-     "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
-     "source": "매일경제",
-     "domain": "거시",
-     "published": 1796714728000
+     "published": 1796786448000
     }
    ],
-   "analysis_kind": "gemini"
+   "analysis_kind": "rule"
   },
   {
    "domain": "정치·정책",
-   "summary": "미국의 대한국 무역·관세 압박에 대한 비판과 국내 세제 개편 및 인사청문회 대립 등 대내외 정책 리스크가 이어지고 있습니다.",
-   "sentiment": "mixed",
+   "summary": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
+   "sentiment": "neutral",
    "sources": [
     {
-     "id": "416b298015fe9cb2a39d7d88821ce45d6ff688c65dec272b074cb2b165216f1a",
-     "title": "앤디김 “美 무역정책 착취적…韓 등 동맹국 괴롭혀”",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRDFINklPdE5la2ZIQV9jYngzMUMwQ2V6OGZPWXo0VnNSRHBYWkdzR3B6TVNOdTlEY0lBOUtSRlA5bE5WNERVYWNnODRNLTE4?oc=5",
-     "source": "문화일보",
+     "id": "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de",
+     "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPY3p2cUlqa3pVejVxNTFWNVluaXkwT3lsejZ2NkJCTTFldDg4eHRHbERrR2l1Zng1cFI3a0pfSE16YkVBT3IwRGJSVnVZRVlkckE?oc=5",
+     "source": "매일경제",
      "domain": "정치·정책",
-     "published": 1796785385000
+     "published": 1796798232000
     },
     {
-     "id": "131a8cd2572968af782a9d20785aec55f9916ed447831e7aae7315a67d6780f3",
-     "title": "한준호 인사청문회 D-1…野 “파도 파도 거짓, 의원직 사퇴해야”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16YllPdUp6dW5ac0R5T2F1N3ZyWWd1OXpMSTVKX0hvTEVIX0Ryd3I4NWxpMU83S3FremEtT1ZqMHZtYzNneXRXWGU5Z0JtOS16dEZnMExn?oc=5",
-     "source": "헤럴드경제",
+     "id": "7f775b6d3aa132b2f16bbae4e096c8a6425c1c209fabb2b395ec3202c239523f",
+     "title": "EU, 中 의존도 50% 넘으면 불공정 무역 조사없이 관세 부과",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kRk5ONzd3Rl9mbmZsLVV0bVF1c0pWQ1B6eW1XWEtTQm5tWHNMUndiV09WVE1jckxHVTVtalNBa3ZnU1NjSEV6R1JVc29xTlJiM0E?oc=5",
+     "source": "매일경제",
      "domain": "정치·정책",
-     "published": 1796783197000
-    },
-    {
-     "id": "2e395beffc8c4d551678fd6559cb2268dfcd82a192924f3a1510a19035df410f",
-     "title": "앤디 김 “한국에 투자 요구하며 관세로 발목…美 대한국 정책 착취적”",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kWEJHS3RyZTRVWGlOS01NR21udWFyUnBQeGxRcU81NXZzcnNld3FZNlZkT0tITGVVMUdhdzBKYjl6ZmZ0VjBCQ3M5MXU4anhR?oc=5",
-     "source": "세계일보",
-     "domain": "정치·정책",
-     "published": 1796780592000
-    },
-    {
-     "id": "21d940f1f84f95de7aa3faeca15161ef137554c60f138adc9c99bdf5fa2e37cf",
-     "title": "종부세서만 5년간 10.5조…개정세법으로 세수 11.7조 는다",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwMWNTMTJQSFBXZmtWeExmMXZZc0FVOVVMS0p3SktoWkVkVDRnZUFUblVMUG9WSzA1My04SVZ6X3hCaXJNVFlnSGJ1MzVrYmNqd25lQVhB?oc=5",
-     "source": "헤럴드경제",
-     "domain": "정치·정책",
-     "published": 1796779639000
-    },
-    {
-     "id": "5ac3c77796e8da149a8cd1186026aaa815339f666f293144c7d65e108ee888d1",
-     "title": "앤디 김 \"美, 투자 요구하며 관세 부과...韓에 착취적 정책\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZNHJ1QlRkc1hhNGVLeE0tcUNIcndwdkQxYmxSUU1VVTF1dExTUDdJRnpzUjA2aXlid19XN2JXM3g1Yk9BTS0tYXZhSEhaT21XcmFNOQ?oc=5",
-     "source": "이투데이",
-     "domain": "정치·정책",
-     "published": 1796776980000
+     "published": 1796793033000
     }
    ],
-   "analysis_kind": "gemini"
+   "analysis_kind": "rule"
   },
   {
    "domain": "기업·주가",
-   "summary": "테슬라 합병 무산과 엔비디아 공시 지연 우려 등 기술주 악재 속에 마이크로소프트 급등과 현대차 신차 기대 등 종목별 차별화가 뚜렷합니다.",
-   "sentiment": "mixed",
+   "summary": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
+   "sentiment": "neutral",
    "sources": [
     {
-     "id": "9f727f3e06fd30e8b04c93955f4fd612bed12babc54a7afea3974c19f3443494",
-     "title": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PdmduVlFzUGtjRkJZTTNBTThIZTJBRlNwcElMNGVHZ004LTVhN1Y0Y2FoR29CcDZLWG5wbHZUUkFORHFfOUN1TnJKcWNJTHl2T1FvUi01elI4Vk5FTThtWkloOW9rYVBDdjNIVm9DajVXR3BYOU5tUTgzOXNNSUU?oc=5",
-     "source": "조선일보",
+     "id": "8dfe8ed733fd10c98c38ec8e324adf5ad0429165264a5f9c341b533d87b41af1",
+     "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc2tBamVRUmstQ25uQ3lVdk5sX0JTc3llaF9sSXdUN2xpS1lmSFNoZVFxTHVmd3BDRGo0UEYtS0dmdkdqZlBfS0hOc0JicXB1Ym9PZlFhYWwtZUpBX2lMOTBhNEhLS1k?oc=5",
+     "source": "연합뉴스TV",
      "domain": "기업·주가",
-     "published": 1796778179000
+     "published": 1796728200000
     },
     {
-     "id": "5a96b7c7ecea0e82bccc42425987f5bf29840ddc4fa1ebd30485db194dc20f2e",
-     "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bi1CUFZOVHVoMEZXTHJpemFwMjFia1h4U3ZZSDZrVHR2RlJickFidTVFQ2tyd3NLbWo3OWZJNVRXekVsQ2FINWg3ejNIamZUZTZxa2JWeWh3aldTazRJS1dCb19LZGowQnhFdkMydGlCcTlySlHSAWZBVV95cUxNRENQbDhWSHB4R0hYY2NSVnl3cFBzb3U4MVRNRkZxUGx0RHBERGpwdWE2RDlnRUptTTAzUkdWaHphMVRaclFNLVpZVFhjUlcyaWhfSFZJMld3UGZrZ2FsT0xSWTVVQnc?oc=5",
-     "source": "동아일보",
+     "id": "ffa910e28f195c4fc03ab2aa87e44e611ad93ff268636d8b1bce37aea8561a7c",
+     "title": "[속보] 코스피 1.27% 내린 5,260선 마감",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Kclo5b3BIRTUwNDdId1hOTC1rTkNqeWJlSjIwa212RlQ5LThxRVcxMF9SMEoteXp3eU5tUDVmSl9GT2x3MVBsMzhGb3FjaHNybDBOb0pHeUN1QnRfX2V2NzRjY0dhb3FyR05vVzlKYw?oc=5",
+     "source": "YTN",
      "domain": "기업·주가",
-     "published": 1796717760000
-    },
-    {
-     "id": "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd",
-     "title": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrT1c3QkNZbnlHMVFVNHBHSTBUamNzXzZfUVNodXhuVzBCaGJIaWdwdThzelBuejFXUVVHUkYyTzhkSFJjRFI4eUFPeU9NWDlMeXM4TGUzYXd3QkJHZVhPYWl0NGxKSWlS0gFuQVVfeXFMTmxQb2NvdU9RSXBEWGdZRklmQWlpVUQ0WllnQnltR2ZuWWJwWS01UjRUZGdMZXZoYnBLMjdIYlJPeGZYWjZLcVQ4RDY5NlQ4ZzBZRDFsQVY3N1JLV0xwSGk0c3ozWUdtM29PV0hPWlE?oc=5",
-     "source": "머니투데이",
-     "domain": "기업·주가",
-     "published": 1796714283000
-    },
-    {
-     "id": "b08b5646efa4478ff89972023900c561cea0d555ef254926db5bb4bcc4d14910",
-     "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
-     "source": "한국경제",
-     "domain": "기업·주가",
-     "published": 1796680058000
-    },
-    {
-     "id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
-     "title": "테슬라 수시공시 (8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-     "source": "SEC EDGAR",
-     "domain": "기업·주가",
-     "published": 1796601600000
+     "published": 1796798220000
     }
    ],
-   "analysis_kind": "gemini"
+   "analysis_kind": "rule"
   }
  ],
- "cross_insights": [
-  {
-   "id": "cross-vta99t",
-   "title": "연준 금리 인상 경계와 기술주 밸류에이션 차별화",
-   "domains": [
-    "거시",
-    "기업·주가"
-   ],
-   "trigger": "FOMC 기준금리 인상 가능성 및 긴축 기조 장기화 전망 대두",
-   "channel": "국채 금리 부담이 고밸류에이션 기술주 전반의 할인율을 자극하는 가운데 개별 실적과 모멘텀에 따른 분극화 촉발",
-   "impact": "반도체주가 하락 압력을 받는 반면 견고한 소프트웨어 및 현금흐름 보유 기업으로 수급이 이동할 가능성",
-   "summary": "금리 인상 불확실성 속에서 엔비디아와 국내 메모리 반도체는 조정을 받는 반면 마이크로소프트 등 대형 소프트웨어주는 차별적 강세를 보이고 있습니다.",
-   "affected_tickers": [
-    "005930.KS",
-    "000660.KS",
-    "NVDA",
-    "MSFT"
-   ],
-   "sentiment": "mixed",
-   "sources": [
-    {
-     "id": "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
-     "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796785114000
-    },
-    {
-     "id": "842bddea9ce9a37802745286380b00d316fe60e0bd7a425ca8cd4198054d0581",
-     "title": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzdwdWRWV2hYX1lMVEhyOWw3OUVySUtNREs4R2xOUE40ZUY2MDVyUkw5REhfaHhnUEw5NjJ1WjQydkFiVEUzUWVINDNzUQ?oc=5",
-     "source": "전자신문",
-     "domain": "거시",
-     "published": 1796777462000
-    },
-    {
-     "id": "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242",
-     "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTtIBYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTg?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796771370000
-    },
-    {
-     "id": "7ed5acbc989ebe2d3a55e71a5cddeed9f3f616502ee136ec4527ba682bd93171",
-     "title": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑ |",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQndHTnQzQ0oyTjlZV1dGamw5WV84TTJNeG1fR0dfdTd2VnllZkJrU1JXbGtwLWV3X1pVY1dCZzRmZTFBN0pHcjdwZDlfYk9PbDBhVThLeFRKRGwxZS1IdEo0WUd2SWVBbTRhUlBmaU5uUFAw?oc=5",
-     "source": "연합인포맥스",
-     "domain": "기업·주가",
-     "published": 1796686501000
-    }
-   ],
-   "analysis_kind": "gemini"
-  }
- ],
- "top_insights": [
-  {
-   "id": "cross-vta99t",
-   "title": "연준 금리 인상 경계와 기술주 밸류에이션 차별화",
-   "domains": [
-    "거시",
-    "기업·주가"
-   ],
-   "trigger": "FOMC 기준금리 인상 가능성 및 긴축 기조 장기화 전망 대두",
-   "channel": "국채 금리 부담이 고밸류에이션 기술주 전반의 할인율을 자극하는 가운데 개별 실적과 모멘텀에 따른 분극화 촉발",
-   "impact": "반도체주가 하락 압력을 받는 반면 견고한 소프트웨어 및 현금흐름 보유 기업으로 수급이 이동할 가능성",
-   "summary": "금리 인상 불확실성 속에서 엔비디아와 국내 메모리 반도체는 조정을 받는 반면 마이크로소프트 등 대형 소프트웨어주는 차별적 강세를 보이고 있습니다.",
-   "affected_tickers": [
-    "005930.KS",
-    "000660.KS",
-    "NVDA",
-    "MSFT"
-   ],
-   "sentiment": "mixed",
-   "sources": [
-    {
-     "id": "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
-     "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796785114000
-    },
-    {
-     "id": "842bddea9ce9a37802745286380b00d316fe60e0bd7a425ca8cd4198054d0581",
-     "title": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzdwdWRWV2hYX1lMVEhyOWw3OUVySUtNREs4R2xOUE40ZUY2MDVyUkw5REhfaHhnUEw5NjJ1WjQydkFiVEUzUWVINDNzUQ?oc=5",
-     "source": "전자신문",
-     "domain": "거시",
-     "published": 1796777462000
-    },
-    {
-     "id": "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242",
-     "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTtIBYEFVX3lxTE9XWHQxNjZWdmYyS0E3dDhoUGw3YzVSREg3aXV3SU9FeDRMd2JRN3RwQUtKWFIzY3p2RHUtcEoxVWpTYmx3TTI1dVlnMUVoQXl2TVNEalZnUTZYUXA4cEFDTg?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796771370000
-    },
-    {
-     "id": "7ed5acbc989ebe2d3a55e71a5cddeed9f3f616502ee136ec4527ba682bd93171",
-     "title": "[뉴욕마켓워치] AI 불안에 기름 부은 테슬라…주식·달러↓채권↑ |",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQndHTnQzQ0oyTjlZV1dGamw5WV84TTJNeG1fR0dfdTd2VnllZkJrU1JXbGtwLWV3X1pVY1dCZzRmZTFBN0pHcjdwZDlfYk9PbDBhVThLeFRKRGwxZS1IdEo0WUd2SWVBbTRhUlBmaU5uUFAw?oc=5",
-     "source": "연합인포맥스",
-     "domain": "기업·주가",
-     "published": 1796686501000
-    }
-   ],
-   "analysis_kind": "gemini"
-  }
- ],
+ "cross_insights": [],
+ "top_insights": [],
  "upcoming_events": [
   {
    "id": "fomc-2026-12",
@@ -1137,152 +752,266 @@
    "status": "scheduled"
   }
  ],
- "policy_issues": [
-  {
-   "id": "policy-cr0es1",
-   "label": "미국 무역 관세 압박 논란",
-   "stage": "statement",
-   "summary": "앤디 김 의원이 미국의 대규모 투자 요구와 관세 부과 병행 조치를 착취적이라고 비판하며 동맹국 부담을 지적했습니다.",
-   "beneficiaries": [],
-   "adversely_affected": [
-    "국내 수출 대기업",
-    "자동차",
-    "반도체"
-   ],
-   "sources": [
-    {
-     "id": "416b298015fe9cb2a39d7d88821ce45d6ff688c65dec272b074cb2b165216f1a",
-     "title": "앤디김 “美 무역정책 착취적…韓 등 동맹국 괴롭혀”",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRDFINklPdE5la2ZIQV9jYngzMUMwQ2V6OGZPWXo0VnNSRHBYWkdzR3B6TVNOdTlEY0lBOUtSRlA5bE5WNERVYWNnODRNLTE4?oc=5",
-     "source": "문화일보",
-     "domain": "정치·정책",
-     "published": 1796785385000
-    },
-    {
-     "id": "2e395beffc8c4d551678fd6559cb2268dfcd82a192924f3a1510a19035df410f",
-     "title": "앤디 김 “한국에 투자 요구하며 관세로 발목…美 대한국 정책 착취적”",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kWEJHS3RyZTRVWGlOS01NR21udWFyUnBQeGxRcU81NXZzcnNld3FZNlZkT0tITGVVMUdhdzBKYjl6ZmZ0VjBCQ3M5MXU4anhR?oc=5",
-     "source": "세계일보",
-     "domain": "정치·정책",
-     "published": 1796780592000
-    },
-    {
-     "id": "5ac3c77796e8da149a8cd1186026aaa815339f666f293144c7d65e108ee888d1",
-     "title": "앤디 김 \"美, 투자 요구하며 관세 부과...韓에 착취적 정책\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZNHJ1QlRkc1hhNGVLeE0tcUNIcndwdkQxYmxSUU1VVTF1dExTUDdJRnpzUjA2aXlid19XN2JXM3g1Yk9BTS0tYXZhSEhaT21XcmFNOQ?oc=5",
-     "source": "이투데이",
-     "domain": "정치·정책",
-     "published": 1796776980000
-    },
-    {
-     "id": "a7aafa0a646cf525c9ab10ed0d6679d16452c3b11ea8e64674a523950e1f269c",
-     "title": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1icTVzdVo3Nkcyb3pRSUdWbk1YZko1by1Sa3ZiVFVoNWY3SHp1aDk3TDY1SkpTYjdQUmMzcktPQlFIWnhpd2FGZWJIeEFUMUM5dExYdnJxbktJRWPSAWBBVV95cUxOVElfeDdZWjdYSzZFeE5Gd2N5ckJXUWJicWI2Yi1hbVhQX3doa0FSRjZxRmo4cUJmMEpCd3lhYy1na1kzbHFfRmtWSnVNLXBJUzZpRGJVcHdlZ2h6ZFNxM20?oc=5",
-     "source": "연합뉴스",
-     "domain": "정치·정책",
-     "published": 1796772612000
-    }
-   ],
-   "analysis_kind": "gemini",
-   "note": ""
-  },
-  {
-   "id": "policy-1ckkqb3",
-   "label": "세법 개정안(종부세 개편)",
-   "stage": "passed",
-   "summary": "개정 세법 및 실거주 중심 종부세 개편에 따라 향후 5년간 세수가 11.7조 원 증가할 것으로 추산되었습니다.",
-   "beneficiaries": [
-    "정부 재정"
-   ],
-   "adversely_affected": [
-    "다주택자",
-    "부동산 시장"
-   ],
-   "sources": [
-    {
-     "id": "21d940f1f84f95de7aa3faeca15161ef137554c60f138adc9c99bdf5fa2e37cf",
-     "title": "종부세서만 5년간 10.5조…개정세법으로 세수 11.7조 는다",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwMWNTMTJQSFBXZmtWeExmMXZZc0FVOVVMS0p3SktoWkVkVDRnZUFUblVMUG9WSzA1My04SVZ6X3hCaXJNVFlnSGJ1MzVrYmNqd25lQVhB?oc=5",
-     "source": "헤럴드경제",
-     "domain": "정치·정책",
-     "published": 1796779639000
-    },
-    {
-     "id": "2d48984abb384957267d2e098abc594fae9a230c11cd273dd7143bc626bf9d79",
-     "title": "실거주 중심 세제개편에…“5년간 세수 11조7427억원 늘어”",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IeFRGdWVrNThONjNzMXAtVDN4a3E1MThnMDNQUFdEU2s5QnBfQWszWF9lZG81LWdNeVlYSklRbkhobmNLUTZCQ2VBQWFfcmxxcGpWZQ?oc=5",
-     "source": "매일경제",
-     "domain": "정치·정책",
-     "published": 1796713617000
-    }
-   ],
-   "analysis_kind": "gemini",
-   "note": ""
-  },
-  {
-   "id": "policy-967lf9",
-   "label": "유가연동보조금 연장",
-   "stage": "statement",
-   "summary": "정부가 경유 유가연동보조금을 내년 3월까지 연장하여 민생 안정 및 물가 부담 완화를 추진하겠다고 밝혔습니다.",
-   "beneficiaries": [
-    "운수업",
-    "물류업"
-   ],
-   "adversely_affected": [],
-   "sources": [
-    {
-     "id": "40528f6246730eacd4e115381db600f6c70107d2410765b99e23de243299abef",
-     "title": "이형일 “유가연동보조금 내년 3월까지 연장…일자리·서민금융·주거에 역점”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zblN3NG16d1I5dTl6WUw1ZkFOTXZsZEg3T2Z3SDZwQXRUNUFob0kxUTRnZ2R0UDEtMEM5X2tOa1hHYkVXNFhsdjQ2b0Rmem1qQnNpOE9n?oc=5",
-     "source": "중앙일보",
-     "domain": "정치·정책",
-     "published": 1796776996000
-    },
-    {
-     "id": "76d6192e6181cfd6b6816634e450dfa52b919ada5f8c6935bf5226df83f5cda8",
-     "title": "정부, 16.4조 투자 '현장 애로' 뚫는다…경유 보조금 내년 3월까지 연장",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rMDhSdHAxRnFRN1pjSkJ2Tlp3dDJ5NGdtTlJUbTFNWkh5SkFCXzdJX0FSbkp2V01mMWp1NzNjcy1RVjA1eVUyOTNCUVBRRjdaUFlRVWFCMkVBU1pW?oc=5",
-     "source": "뉴스핌",
-     "domain": "정치·정책",
-     "published": 1796775420000
-    },
-    {
-     "id": "69efe4525258922de4eeeb20a75a1926cc7034221fe4253c1682a9bb36e8bb1c",
-     "title": "이형일 \"내년 경제정책, 민생안정·양극화 방점…구조적 격차 완화\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vUG4yUmZ4eS1jYnUxT25ybS1Kd1lDZTZNQ0lUdThyR3V1UzFVcEo2eS0yQmwxUEpQY2J2U016Wmd2czB4ME4wVUhoN2VrSWk2MWp2TA?oc=5",
-     "source": "이투데이",
-     "domain": "정치·정책",
-     "published": 1796773680000
-    }
-   ],
-   "analysis_kind": "gemini",
-   "note": ""
-  }
- ],
+ "policy_issues": [],
  "clustered_signals": [
   {
-   "id": "cluster-17mafeg",
+   "id": "cluster-1ufqrxs",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
+   "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
    "representative": {
-    "id": "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
-    "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
-    "source": "뉴시스",
+    "id": "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c",
+    "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41M3hTSEVUUUwyU0pOQXVPYzFSMGNDODlaZ2Y2RlVtcnpvWGJYdV95aGNnUUNpVG1uM0dsMWZYU2kwYVFzZXJtMTRuSV9qOUFiLXc?oc=5",
+    "source": "매일경제",
     "domain": "거시",
-    "published": 1796785114000,
+    "published": 1796800402000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796788797531,
+    "firstSeen": 1796803194416,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "3eabfabd598207de3d0473b43a640c0af22ceb08bd22785803cb2945692cbfe5",
+     "title": "원/달러 환율, 0.3원 내린 1319.9원 마감",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVhXZnI3cFdmMmhOZlAtMUtXcjIxeUhhTFlNUkl0WU5IaTlLem5WSG1xM2V1WXlPWDNUTUs2V1FQVjgtN0s2OENQTm01QXBwVXpQUFY5X2dhRGc4Z29aXzRjWV9kb3VDeW9V0gFwQVVfeXFMTmNRNnNEamdwUkpRZU43dm82bkx0YWR6UWkyZkJ4V19TUHcwLUZLVkZOSUEzc2p4SWRKOGg2NTV3YWNTSG10R0lLUGdsbEhlbHpXX0tyX0F4VUNLMzlBdklQT19pMGlmdXFpLTVNaWdqZA?oc=5",
+     "source": "머니투데이",
+     "domain": "거시",
+     "published": 1796798134000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796803194416,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
+     "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
+     "source": "매일경제",
+     "domain": "거시",
+     "published": 1796714728000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796724926761,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "8ac0043465c81b50f55db2c0a643f24bf0df1c5e3d5a11251f67f29d8c2050dd",
+     "title": "원·달러 환율, 5.8원 오른 1320.2원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dzRkZkE1N1J1TlpNTFhaSWQxZHZfWlEzRTlwbGNkTjNZd0FUQjYzb0FpVGhxWTk1UkxJWVVxRFpfRXJscWhsTzNSY1FKeFdSMHFMOFQwQm5kOGFfSGFoatIBeEFVX3lxTE51dFByd2xobFRhcjN6SF9zQmVqaHJPb0hSR2ZOQWhQUmdOZ283dVBjb2l6aWFjcEkxUDdTcXZvUS1vOVhic3RHYzhxMWxUcU1PR2FFZUhDMjNqeGFXd2pNYzNkNEhxSzF2aWhUejEzNHVaUHIxUTBRSg?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796713807000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796724926761,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "387a9678afa51c6f17052c03eb1eb9b2ac4f252e53141b4fe63ef9fe4444de66",
+     "title": "원·달러 환율 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEV2xmSDlHT3RxRk5FbjgyWG9sRm9wMmRCSG1qT3FzNUJtLVRQN2RQdkJ5a0FBYmdQWmpIMU5DNFgxOEdneDMzV2toYTN5RFY1ZXFrM1dKSkQ1VjTSAWBBVV95cUxPY2tTVG91eWhGTG1VY2w1b0JGT3gyMTZVUVVXNVJWWXpXWHhBVGNDZm44ejR4M3JacE4yMXU3cHE1b21hb29EeTZfUVlYbmRUYk5oSHhXLTVUWkZzNTgxTVU?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796711963000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796788797531,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
+     "title": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOXVSSmRMRXlYUENTanl6STlhUU5LTllGTG55VkRjSTNRQm5xdjExWWcyUWxpN0Fyd1RaeUw1bXdkTlY0SlRjZC1JTEhrNmtId2hGejl6U1VmWGREMUtZRFJjUVZoRG5IZEJhb1NJMWFPZTBIS0ZvQW4wSFA2dWYxTVVIVXI0d9IBmgFBVV95cUxQN2k5ckFFaUV0WVdJZ0IxWTBIM0EzVk5XV19SM1FNc2RyVHQ4QVhJelBOQmpLWF9TLVlCS1FGOENvR01iVHFhX1Bqc2U5T2hqelh3OXpaYlNDdVRsdlpVSFo0OXptNUMzaVNhMG1wTDYydnM2YmFvbkh1RXlpdVE3UTBPWktoN1Y4WEtoY2FZSXlkWTJUdDZZeTRn?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796711700000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796715216807,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
+     "title": "원·달러 환율, 2원 내린 1312.4원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHVRSUtKc3dsQVJrVkFYR1piSHVuTGwtRjhjM2IyOG9zeXUxSm9OSTA0TXg5VDh4V0NTeElhem85VklxS2dpTElOWkdLV3lmYUdyRUxyR0NkMHpFdFNwUFZSOHhTcUIxcUtFQS00N000WmxaTnN5RFJlQjg1MjlLYzdwMUNBUdIBmgFBVV95cUxPaTZJcElwTkpmOVBzR0pIZnF3dEM3VXAwR1J0d0U4YzlnQW44RmRNN2kzV2VaU2FBaWxxcC1zRkZKNVktbGROWWhTZWo4TkEtSlpOM2IySEs0Vlg3dUE5RHNLRVA4SnNyZ01OZllSSnBKWXdKQzc1T3VBazF0d2VudGktTlZ1N0d4c2ZDQTBBOFZUUm1VbVE5NFFn?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796689020000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796693353730,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
+     "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796688251000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796703671461,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
+     "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EV3RFZjF4MExGN25nWVBxSjRxQTMzU2FRQjJ5eFY3Qm1yQkN2OHR5REJoTk1CZjFkVllvSnBUN0pCRFktS0FzeFM0bDlPWEkxT3I3dVZMc0h1ZHNhbUNqd3lBSjBfWUllSXhtWHBrZTJhVWY40gF0QVVfeXFMTkRXdEVmMXgwTEY3bmdZUHFKNHFBMzNTYVFCMnl4VjdCbXJCQ3Y4dHlEQmhOTUJmMWRWWW9KcFQ3SkJEWS1LQXN4UzRsOU9YSTFPcjd1VkxzSHVkc2FtQ2p3eUFKMF9ZSWVJeG1YcGtlMmFVZjg?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796687465000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796693353730,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a5d7a955b496c9858e3a71b47e2eec48897204129b484a1c3807798e24d3f705",
+     "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pSXZDSUxSRkg5YUdZY2dNYWNQQjAwOG56WkVtUnYtX1ZOVC1Tano0NDk5b2dLSkRxUUFXd3FCd2lOZlZhcGlqS2ZlaWFnMUhIaWwzZk5VN1p4TGM2S1g4bGhuX0dqakpaQy1kUFRsa2fSAXRBVV95cUxORFd0RWYxeDBMRjduZ1lQcUo0cUEzM1NhUUIyeXhWN0JtckJDdjh0eURCaE5NQmYxZFZZb0pwVDdKQkRZLUtBc3hTNGw5T1hJMU9yN3VWTHNIdWRzYW1Dand5QUowX1lJZUl4bVhwa2UyYVVmOA?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796687152000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796789446031,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
+     "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+     "source": "MBC",
+     "domain": "거시",
+     "published": 1796630951000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
+     "title": "코스피, 장 내내 혼조세...원·달러 환율, 장중 2년여 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ec2lSaUlVaTB5RjNLX3BZU29wYVhNYkNZVHk4S3FSMXdPLTQ2akNNYkp0S2wxSTVEOUdWS3dheFFWR21WamhJbkVDM29Mc3lLTmtsUzY4RGctTmhhQ2RnUmdIRHB1RXUtTnN3NXBPSQ?oc=5",
+     "source": "YTN",
+     "domain": "거시",
+     "published": 1796629380000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c",
+    "3eabfabd598207de3d0473b43a640c0af22ceb08bd22785803cb2945692cbfe5",
+    "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
+    "8ac0043465c81b50f55db2c0a643f24bf0df1c5e3d5a11251f67f29d8c2050dd",
+    "387a9678afa51c6f17052c03eb1eb9b2ac4f252e53141b4fe63ef9fe4444de66",
+    "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
+    "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
+    "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
+    "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
+    "a5d7a955b496c9858e3a71b47e2eec48897204129b484a1c3807798e24d3f705",
+    "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
+    "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1vjul5",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+   "representative": {
+    "id": "e7bba181ec24219ed6703ffe40bc1853868793bd44096fd0220a1318722bfafb",
+    "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
+    "source": "MBC",
+    "domain": "거시",
+    "published": 1796799800000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "578f7701c43ce8063beaaf8cf14f4b1688c3fd17f9e3c55205b3714f3ad19b33",
+     "title": "S&P500 선물, FOMC 금리 결정 대기 속 하락…美 국채금리↓ |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Eakx1bGtCbmthTEhuOFVMSVk3LWswZVFSeEpseUNwakIzUkRJMUFvbm5ES1ZOUnB3X2ZHd2RqNkxRbE5rTXRmcUd6SmhxRmU5cWJ1SURFUTA5UW1rVlRJOHNyVmpnOHVja0FLS2hZTzBQQ0Rk?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796786448000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796803194416,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
+     "title": "美연준, 기준금리 0.25%p 인상 전망…시장은 추가 긴축 주목",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rNm12eUM2VmRSR1VrWmN2RjctMFBwTWtZcDk1ZXdzM3g3bHhzajE0a3RtT0Y4ck5JVzNyR0JTUE80ZmhMdTZMaXo2dEE3THdfVWVBMGF5eXpHbnVkYkRYcdIBeEFVX3lxTE8tOWhEU2JfRTRTeFFZdVY5elR2T0NzQ2lwRlhuMGs1c3pBYjhMd2wtaE8zcjdTeGxtcHJsNTBLZ1ByZ0lINnEwZVNTWlBST25RZFl3U256QXFKZnFXWXh1OW5HUXdyMm8xLXM3cGQwMGQzVVQ3WW1PeA?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796785114000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796788797531,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "5e28416c708a8a8d148939583d06195fff41231fe965c20ae5d4b80745714332",
      "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
@@ -1294,6 +1023,21 @@
      "ticker": "",
      "label": "",
      "firstSeen": 1796788797531,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "5e71a98b0c66c542583fd078dc7220e2ef1eb6c689cf096885fc3da0f4a2dac2",
+     "title": "트럼프, 연준 또 압박…\"美 금리, 세계 최저여야\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xazlBaVhOX2Q3ekdJWTdWV1VnZkFTMmgzWEdlYW10RVFhQXRsblZlNElWSU9HTHNNbmhzOW1pczZjd1g4eV9YcHU0RF92RVpRM2RuV2xnaE1BUjh6aUJOWWo1dm9wWmM?oc=5",
+     "source": "연합뉴스TV",
+     "domain": "거시",
+     "published": 1796781480000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796803194416,
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
@@ -1447,41 +1191,14 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
-    },
-    {
-     "id": "4b0e7b234c919b40ee87ea5726479efa91499b1bae5e473dbf1fc8b5e07be345",
-     "title": "코인 폭락에 금 날았다…연준 '금리 인상 속도'에 쏠린 눈",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQ3Bkb19CWE9DWmZFSVhUc1B0a3J1bno0ZmgzQ3I0c1BSQ29OMTJkVURlOG5MMTMxdzRjOWhlMzNORUhRQnFJLV9TVldqMm13UTh5VGJIRlF3WmZ2TzdXRUdvNkRQazRNNXlwOE1lcE1fZGc?oc=5",
-     "source": "이데일리",
-     "domain": "거시",
-     "published": 1796622317000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "606514a42c5c7ca6da4a739ddf958608700c863742a41ab23dbf4173411173ea",
-     "title": "코인 폭락에 금 날았다…연준 '금리 인상 속도'에 쏠린 눈",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR1hnc1VWN3puTWlTRnkwOXMtMWRPcW1tYjJmZmdCalJlLXVVdHpKS3lENERtd0IyRTljTnBpcUFnXzhCckliU2JOeWpoMkNnbTd4Rk9FZVIzVEN6RnRVcDRjSEN2YnNKb3hUVEtBdGpsV2dBdGhqQmJWOFZDOWFmUQ?oc=5",
-     "source": "이데일리",
-     "domain": "거시",
-     "published": 1796622317000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796666658792,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
     }
    ],
    "item_ids": [
+    "e7bba181ec24219ed6703ffe40bc1853868793bd44096fd0220a1318722bfafb",
+    "578f7701c43ce8063beaaf8cf14f4b1688c3fd17f9e3c55205b3714f3ad19b33",
     "10ca6a7cd483488ba4a0e729510a0a958faee83382970f4870e61ecbd4833b7e",
     "5e28416c708a8a8d148939583d06195fff41231fe965c20ae5d4b80745714332",
+    "5e71a98b0c66c542583fd078dc7220e2ef1eb6c689cf096885fc3da0f4a2dac2",
     "caa33709466d0edb32eae7280444a29fb2a5ccb3e3cfd96eac826846c47a7602",
     "00b850b429a91ff256e716c2cfe72607ad542a9167e6d2b613542f302aff4d70",
     "3d25cc9538fff5d540e1f008037d4711a05395c6637998effc3f33d2021f57cf",
@@ -1491,9 +1208,112 @@
     "deea383efa2295ce45012d0bd10c2aa6a5205ac3a9573fd788972bbef6d9e356",
     "e954ba45bc4afe94a08fadd768f1be7531e74606359d212c24c36a7731a23a62",
     "018ac79c0af2ea82c2873833d06d5e6dd9e6b0096c8a8fa7619f2d22c558c2b0",
-    "97f3853e44ffa5f72ad648a9e421cd1246c2a188e1cf9865454fcbfad7ce0860",
-    "4b0e7b234c919b40ee87ea5726479efa91499b1bae5e473dbf1fc8b5e07be345",
-    "606514a42c5c7ca6da4a739ddf958608700c863742a41ab23dbf4173411173ea"
+    "97f3853e44ffa5f72ad648a9e421cd1246c2a188e1cf9865454fcbfad7ce0860"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1pp0esm",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
+   "representative": {
+    "id": "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de",
+    "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPY3p2cUlqa3pVejVxNTFWNVluaXkwT3lsejZ2NkJCTTFldDg4eHRHbERrR2l1Zng1cFI3a0pfSE16YkVBT3IwRGJSVnVZRVlkckE?oc=5",
+    "source": "매일경제",
+    "domain": "정치·정책",
+    "published": 1796798232000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "05346468ff333c54314b122b13eff472f2b78a5d1a2a2f5bcdaf3fb6938b825d",
+     "title": "앤디 김 \"미, 한국에 착취적 정책...투자 요구하며 관세로 발목\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUhXQ1kxRkJINWNZOW05R1F2T3ZtdXNBcjFhMWNLMDd1aXBLVmRacnVfdGJ2ZjlHUS1Qd3ZwODF5TmZyMUIzNHhDWXpuQ29QaHdtbnRSTl9Eenk0OEE?oc=5",
+     "source": "YTN",
+     "domain": "정치·정책",
+     "published": 1796776200000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796779909144,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "04e0a8a1510aef5eca874f64e6cb6a03b371316e5ba561dbb464b7268f397474",
+     "title": "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlUGY2ek1hMnAxODZ2U0NSSzFIQUJycS1aQl8yNTJBY2Q3RmZtbGpCbG0zdGVGSkdaVGZtTXVROTA3Mlk0Y1RDSjRBenN4OTJET1JoQkRWMWxPbFk?oc=5",
+     "source": "KBS",
+     "domain": "정치·정책",
+     "published": 1796774220000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796779909144,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a7aafa0a646cf525c9ab10ed0d6679d16452c3b11ea8e64674a523950e1f269c",
+     "title": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1icTVzdVo3Nkcyb3pRSUdWbk1YZko1by1Sa3ZiVFVoNWY3SHp1aDk3TDY1SkpTYjdQUmMzcktPQlFIWnhpd2FGZWJIeEFUMUM5dExYdnJxbktJRWPSAWBBVV95cUxOVElfeDdZWjdYSzZFeE5Gd2N5ckJXUWJicWI2Yi1hbVhQX3doa0FSRjZxRmo4cUJmMEpCd3lhYy1na1kzbHFfRmtWSnVNLXBJUzZpRGJVcHdlZ2h6ZFNxM20?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1796772612000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796779909144,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de",
+    "05346468ff333c54314b122b13eff472f2b78a5d1a2a2f5bcdaf3fb6938b825d",
+    "04e0a8a1510aef5eca874f64e6cb6a03b371316e5ba561dbb464b7268f397474",
+    "a7aafa0a646cf525c9ab10ed0d6679d16452c3b11ea8e64674a523950e1f269c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1love63",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "EU, 中 의존도 50% 넘으면 불공정 무역 조사없이 관세 부과",
+   "representative": {
+    "id": "7f775b6d3aa132b2f16bbae4e096c8a6425c1c209fabb2b395ec3202c239523f",
+    "title": "EU, 中 의존도 50% 넘으면 불공정 무역 조사없이 관세 부과",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kRk5ONzd3Rl9mbmZsLVV0bVF1c0pWQ1B6eW1XWEtTQm5tWHNMUndiV09WVE1jckxHVTVtalNBa3ZnU1NjSEV6R1JVc29xTlJiM0E?oc=5",
+    "source": "매일경제",
+    "domain": "정치·정책",
+    "published": 1796793033000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "7f775b6d3aa132b2f16bbae4e096c8a6425c1c209fabb2b395ec3202c239523f"
    ],
    "method": "title_similarity"
   },
@@ -1562,59 +1382,11 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
-    },
-    {
-     "id": "05346468ff333c54314b122b13eff472f2b78a5d1a2a2f5bcdaf3fb6938b825d",
-     "title": "앤디 김 \"미, 한국에 착취적 정책...투자 요구하며 관세로 발목\"",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUhXQ1kxRkJINWNZOW05R1F2T3ZtdXNBcjFhMWNLMDd1aXBLVmRacnVfdGJ2ZjlHUS1Qd3ZwODF5TmZyMUIzNHhDWXpuQ29QaHdtbnRSTl9Eenk0OEE?oc=5",
-     "source": "YTN",
-     "domain": "정치·정책",
-     "published": 1796776200000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796779909144,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "04e0a8a1510aef5eca874f64e6cb6a03b371316e5ba561dbb464b7268f397474",
-     "title": "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlUGY2ek1hMnAxODZ2U0NSSzFIQUJycS1aQl8yNTJBY2Q3RmZtbGpCbG0zdGVGSkdaVGZtTXVROTA3Mlk0Y1RDSjRBenN4OTJET1JoQkRWMWxPbFk?oc=5",
-     "source": "KBS",
-     "domain": "정치·정책",
-     "published": 1796774220000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796779909144,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "a7aafa0a646cf525c9ab10ed0d6679d16452c3b11ea8e64674a523950e1f269c",
-     "title": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1icTVzdVo3Nkcyb3pRSUdWbk1YZko1by1Sa3ZiVFVoNWY3SHp1aDk3TDY1SkpTYjdQUmMzcktPQlFIWnhpd2FGZWJIeEFUMUM5dExYdnJxbktJRWPSAWBBVV95cUxOVElfeDdZWjdYSzZFeE5Gd2N5ckJXUWJicWI2Yi1hbVhQX3doa0FSRjZxRmo4cUJmMEpCd3lhYy1na1kzbHFfRmtWSnVNLXBJUzZpRGJVcHdlZ2h6ZFNxM20?oc=5",
-     "source": "연합뉴스",
-     "domain": "정치·정책",
-     "published": 1796772612000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796779909144,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
     }
    ],
    "item_ids": [
     "2e395beffc8c4d551678fd6559cb2268dfcd82a192924f3a1510a19035df410f",
-    "5ac3c77796e8da149a8cd1186026aaa815339f666f293144c7d65e108ee888d1",
-    "05346468ff333c54314b122b13eff472f2b78a5d1a2a2f5bcdaf3fb6938b825d",
-    "04e0a8a1510aef5eca874f64e6cb6a03b371316e5ba561dbb464b7268f397474",
-    "a7aafa0a646cf525c9ab10ed0d6679d16452c3b11ea8e64674a523950e1f269c"
+    "5ac3c77796e8da149a8cd1186026aaa815339f666f293144c7d65e108ee888d1"
    ],
    "method": "title_similarity"
   },
@@ -1696,9 +1468,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "db6976f824c35670875e633b638d7859a53af2c79dfd8962b29c005113ef4983",
+     "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796771370000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796803194416,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242"
+    "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242",
+    "db6976f824c35670875e633b638d7859a53af2c79dfd8962b29c005113ef4983"
    ],
    "method": "title_similarity"
   },
@@ -1811,291 +1600,6 @@
    "related": [],
    "item_ids": [
     "8dfe8ed733fd10c98c38ec8e324adf5ad0429165264a5f9c341b533d87b41af1"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1vkzk7o",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-   "representative": {
-    "id": "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
-    "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
-    "source": "매일경제",
-    "domain": "거시",
-    "published": 1796714728000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796724926761,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "8ac0043465c81b50f55db2c0a643f24bf0df1c5e3d5a11251f67f29d8c2050dd",
-     "title": "원·달러 환율, 5.8원 오른 1320.2원 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dzRkZkE1N1J1TlpNTFhaSWQxZHZfWlEzRTlwbGNkTjNZd0FUQjYzb0FpVGhxWTk1UkxJWVVxRFpfRXJscWhsTzNSY1FKeFdSMHFMOFQwQm5kOGFfSGFoatIBeEFVX3lxTE51dFByd2xobFRhcjN6SF9zQmVqaHJPb0hSR2ZOQWhQUmdOZ283dVBjb2l6aWFjcEkxUDdTcXZvUS1vOVhic3RHYzhxMWxUcU1PR2FFZUhDMjNqeGFXd2pNYzNkNEhxSzF2aWhUejEzNHVaUHIxUTBRSg?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796713807000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796724926761,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "387a9678afa51c6f17052c03eb1eb9b2ac4f252e53141b4fe63ef9fe4444de66",
-     "title": "원·달러 환율 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEV2xmSDlHT3RxRk5FbjgyWG9sRm9wMmRCSG1qT3FzNUJtLVRQN2RQdkJ5a0FBYmdQWmpIMU5DNFgxOEdneDMzV2toYTN5RFY1ZXFrM1dKSkQ1VjTSAWBBVV95cUxPY2tTVG91eWhGTG1VY2w1b0JGT3gyMTZVUVVXNVJWWXpXWHhBVGNDZm44ejR4M3JacE4yMXU3cHE1b21hb29EeTZfUVlYbmRUYk5oSHhXLTVUWkZzNTgxTVU?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796711963000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796788797531,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
-     "title": "[속보] 원·달러 환율, 5.8원 오른 1320.2원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOXVSSmRMRXlYUENTanl6STlhUU5LTllGTG55VkRjSTNRQm5xdjExWWcyUWxpN0Fyd1RaeUw1bXdkTlY0SlRjZC1JTEhrNmtId2hGejl6U1VmWGREMUtZRFJjUVZoRG5IZEJhb1NJMWFPZTBIS0ZvQW4wSFA2dWYxTVVIVXI0d9IBmgFBVV95cUxQN2k5ckFFaUV0WVdJZ0IxWTBIM0EzVk5XV19SM1FNc2RyVHQ4QVhJelBOQmpLWF9TLVlCS1FGOENvR01iVHFhX1Bqc2U5T2hqelh3OXpaYlNDdVRsdlpVSFo0OXptNUMzaVNhMG1wTDYydnM2YmFvbkh1RXlpdVE3UTBPWktoN1Y4WEtoY2FZSXlkWTJUdDZZeTRn?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796711700000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796715216807,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
-     "title": "원·달러 환율, 2원 내린 1312.4원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHVRSUtKc3dsQVJrVkFYR1piSHVuTGwtRjhjM2IyOG9zeXUxSm9OSTA0TXg5VDh4V0NTeElhem85VklxS2dpTElOWkdLV3lmYUdyRUxyR0NkMHpFdFNwUFZSOHhTcUIxcUtFQS00N000WmxaTnN5RFJlQjg1MjlLYzdwMUNBUdIBmgFBVV95cUxPaTZJcElwTkpmOVBzR0pIZnF3dEM3VXAwR1J0d0U4YzlnQW44RmRNN2kzV2VaU2FBaWxxcC1zRkZKNVktbGROWWhTZWo4TkEtSlpOM2IySEs0Vlg3dUE5RHNLRVA4SnNyZ01OZllSSnBKWXdKQzc1T3VBazF0d2VudGktTlZ1N0d4c2ZDQTBBOFZUUm1VbVE5NFFn?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796689020000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796693353730,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
-     "title": "iM證 “반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입”",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796688251000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796703671461,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
-     "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EV3RFZjF4MExGN25nWVBxSjRxQTMzU2FRQjJ5eFY3Qm1yQkN2OHR5REJoTk1CZjFkVllvSnBUN0pCRFktS0FzeFM0bDlPWEkxT3I3dVZMc0h1ZHNhbUNqd3lBSjBfWUllSXhtWHBrZTJhVWY40gF0QVVfeXFMTkRXdEVmMXgwTEY3bmdZUHFKNHFBMzNTYVFCMnl4VjdCbXJCQ3Y4dHlEQmhOTUJmMWRWWW9KcFQ3SkJEWS1LQXN4UzRsOU9YSTFPcjd1VkxzSHVkc2FtQ2p3eUFKMF9ZSWVJeG1YcGtlMmFVZjg?oc=5",
-     "source": "연합인포맥스",
-     "domain": "거시",
-     "published": 1796687465000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796693353730,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "a5d7a955b496c9858e3a71b47e2eec48897204129b484a1c3807798e24d3f705",
-     "title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pSXZDSUxSRkg5YUdZY2dNYWNQQjAwOG56WkVtUnYtX1ZOVC1Tano0NDk5b2dLSkRxUUFXd3FCd2lOZlZhcGlqS2ZlaWFnMUhIaWwzZk5VN1p4TGM2S1g4bGhuX0dqakpaQy1kUFRsa2fSAXRBVV95cUxORFd0RWYxeDBMRjduZ1lQcUo0cUEzM1NhUUIyeXhWN0JtckJDdjh0eURCaE5NQmYxZFZZb0pwVDdKQkRZLUtBc3hTNGw5T1hJMU9yN3VWTHNIdWRzYW1Dand5QUowX1lJZUl4bVhwa2UyYVVmOA?oc=5",
-     "source": "연합인포맥스",
-     "domain": "거시",
-     "published": 1796687152000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796789446031,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
-     "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
-     "source": "MBC",
-     "domain": "거시",
-     "published": 1796630951000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
-     "title": "코스피, 장 내내 혼조세...원·달러 환율, 장중 2년여 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ec2lSaUlVaTB5RjNLX3BZU29wYVhNYkNZVHk4S3FSMXdPLTQ2akNNYkp0S2wxSTVEOUdWS3dheFFWR21WamhJbkVDM29Mc3lLTmtsUzY4RGctTmhhQ2RnUmdIRHB1RXUtTnN3NXBPSQ?oc=5",
-     "source": "YTN",
-     "domain": "거시",
-     "published": 1796629380000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
-     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUdIBYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796627093000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
-     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ha3NnWm5OOVhIT1E2S2lRT0lOMUhVSG5Wb19FeVBUdlNfYWhoYXhGUTFLS1VUVlEwblc3VzFYU0dhM25hUURkT2dqVjJOWnJOUjlfeXZ3dHpLTjDSAWBBVV95cUxNbkRET0tPS1hUUHk0eGk1YXZXM211bkJqYV9hbmRqZnBKMXZXYmtvQUM2bnVNbGpLT2lzQndraU1heFNyMGR6V0h6UkVjTGpIT0JUMFZfdk1SM2hlaU00VVE?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796627093000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796665163992,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
-     "title": "원·달러 환율, 8.3원 내린 1314.4원… 2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU9Ia1Y2RGZTZk9BOXk3MXN4aXZFNlVUMGVfemVKcjF0V1NfWmkwaE1fZ0dHaWdXSkNOaHhjeXUwNjE1RVV5TVdVZWNnZ2R3WHR3bWlpV1hRa24tMzBOSkFfVGttYWVLTWZlZU5odUZ3MUZRWlNzc2hqY1hJYVcycHlUdTZJUdIBmgFBVV95cUxNUzVydmhleDduR0l5QkRkNHRxQVpuSlgwNXQ3ZXZ0TXRiNzJSR0FybUJZd0VLSTRyYkpUYW1pUGFiM2dJNlhkVWVHdlpMRHV3VFgxOWtOY0VVaHBWWEN3b29BWkZEdVZHcE1LVHV3bk9UYUJHY3Z6TVpnejdiOU15SVFmUnJIdzdRUUk1T1g4b2kyc3hsaTRWTG13?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796626560000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
-     "title": "[속보]원·달러 환율, 8.3원 내린 1314.4원 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zQzF4TTdWT0oyT0RGTGtKWS1OZzZEb2FueHYzY01nQW0zcXJwdmRESF9KWTBHUmp4elk4U0pJc1lXYk84ZnRFdVBITWc0NU92Q3BCdi0zcUk2VXF4ZDhYdNIBeEFVX3lxTFBwS1o3dTJzRTlzMDdtWUJETW1RV3lFNHVIWGxKNjhzVDVDQlFaQ1hocnNrNVA5OXBJUHczZTFoX1pwUzJGaUVGc3E1M1dwa3pwRjBjUGNGV05VNEhoSTZDdjBXODdaYTV0QUs5ZWh6UEJobHhLSHFtMA?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796625466000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796707526169,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
-     "title": "[외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96emJhWEpiREh2WGwtU3lXdElTeEtxY1NHZnktNEdrQzZTYTZFd1lkcElNSWtyTUJpZnVKcXIyaS0ySllqUmJrZlA5X09zODNTTzE1cU9xZ0s1aEXSAWBBVV95cUxON3lFRllnVEEzZlVQOUQ1NkxiN2pVcFRqM1o4NFFnSzF1cnJMcVQ5YXpYbWl4SVRKMmc2bWRRWm85aWF0LXFVdHh1dnFReF9rVDgzU1hRc25qdWMwdFhDZU8?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796625278000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796648308633,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
-     "title": "원·달러 환율, 5.2원 내린 1317.5원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtldw?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796602980000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796605855354,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c",
-     "title": "원·달러 환율, 5.2원 내린 1317.5원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtld9IBmgFBVV95cUxPYVBmcWV4aHE4M01yUmk5dEcyc2RRbEJLYmswbDdHQWhDYVJkZERNaGwxQkt5V0FyMnFQdy1WUllnS2tEcjJHUG9tS3kzMUJqXzZfaVM5QkYxMkFMVXhFVlpXSEdIcEttVlJSRUhMMHViN0ttakpLYjR4NTJtZ245RGxsTDRrSm9OTEktZEZxeE9BTGZRR1NMaHFn?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796602980000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796611237196,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "a3a3cd8d3d12fbd78e91f5c182100da536e6dc67bf76128cb543be5eb521b789",
-    "8ac0043465c81b50f55db2c0a643f24bf0df1c5e3d5a11251f67f29d8c2050dd",
-    "387a9678afa51c6f17052c03eb1eb9b2ac4f252e53141b4fe63ef9fe4444de66",
-    "98dd7667bf4ab565be54a0292a471922fa9792b3005c15248223307950e456a9",
-    "2536f035cfa8c1a38688f8088557f6fc1ca1f25dc6ed1ebe6537ac424ae91fa6",
-    "7a9f05d7b80058738f602887920fa13a8d6504e31a444c3d0b2f197b51ac07ad",
-    "1e6e719e9700cac6ad4a499e1683cf302703310bc78ca61f3f6a7a8a59410d21",
-    "a5d7a955b496c9858e3a71b47e2eec48897204129b484a1c3807798e24d3f705",
-    "1370160bcd295c503d839d02af3a953d497dc68e01888f215c6965ea3db69bd1",
-    "bc837d0fab91fc312174a6b222af386122dbcde1547550d1eaf01287ea0d08a5",
-    "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
-    "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
-    "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
-    "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
-    "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
-    "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
-    "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c"
    ],
    "method": "title_similarity"
   },
@@ -2268,6 +1772,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1jsmg39",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "65세 정년연장 앞두고...당정, 청년의무 고용비율 확대 ‘진통’",
+   "representative": {
+    "id": "7e6fc2e6bd32c84394577b7b4f4589e6e4ea78597b1002cb0e1eb711dc8d5807",
+    "title": "65세 정년연장 앞두고...당정, 청년의무 고용비율 확대 ‘진통’",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fUUhkOEc4T0t1Mk5nYlBjMV9sNEdFQUl3YzJudUd2WDExdENvM3ZWZHRyQ0VEN2tJcWIyYzVzR09QSVlvUjdJaU9JSHJERlBsTmc?oc=5",
+    "source": "매일경제",
+    "domain": "정치·정책",
+    "published": 1796635502000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "7e6fc2e6bd32c84394577b7b4f4589e6e4ea78597b1002cb0e1eb711dc8d5807"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-wds42z",
    "domain": "기업·주가",
    "domains": [
@@ -2353,6 +1885,307 @@
     "ef76bc442f974dd5d1f32e83347c7a8b5d6b97510aec404a9ce2c819d53cc99e",
     "8a05eea0fe75a48859e656cb462da96ca518467252b82e1bee27de6fec00bd41",
     "3662dcf9fef1686d994cb1b3895909e769857c672188cc14839feb51112457b8"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1s6ww83",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+   "representative": {
+    "id": "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
+    "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUdIBYEFVX3lxTE1uRERPS09LWFRQeTR4aTVhdlczbXVuQmphX2FuZGpmcEoxdldia29BQzZudU1saktPaXNCd2tpTWF4U3IwZHpXSHpSRWNMakhPQlQwVl92TVIzaGVpTTRVUQ?oc=5",
+    "source": "연합뉴스",
+    "domain": "거시",
+    "published": 1796627093000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796648308633,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
+     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ha3NnWm5OOVhIT1E2S2lRT0lOMUhVSG5Wb19FeVBUdlNfYWhoYXhGUTFLS1VUVlEwblc3VzFYU0dhM25hUURkT2dqVjJOWnJOUjlfeXZ3dHpLTjDSAWBBVV95cUxNbkRET0tPS1hUUHk0eGk1YXZXM211bkJqYV9hbmRqZnBKMXZXYmtvQUM2bnVNbGpLT2lzQndraU1heFNyMGR6V0h6UkVjTGpIT0JUMFZfdk1SM2hlaU00VVE?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796627093000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796665163992,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
+     "title": "원·달러 환율, 8.3원 내린 1314.4원… 2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU9Ia1Y2RGZTZk9BOXk3MXN4aXZFNlVUMGVfemVKcjF0V1NfWmkwaE1fZ0dHaWdXSkNOaHhjeXUwNjE1RVV5TVdVZWNnZ2R3WHR3bWlpV1hRa24tMzBOSkFfVGttYWVLTWZlZU5odUZ3MUZRWlNzc2hqY1hJYVcycHlUdTZJUdIBmgFBVV95cUxNUzVydmhleDduR0l5QkRkNHRxQVpuSlgwNXQ3ZXZ0TXRiNzJSR0FybUJZd0VLSTRyYkpUYW1pUGFiM2dJNlhkVWVHdlpMRHV3VFgxOWtOY0VVaHBWWEN3b29BWkZEdVZHcE1LVHV3bk9UYUJHY3Z6TVpnejdiOU15SVFmUnJIdzdRUUk1T1g4b2kyc3hsaTRWTG13?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796626560000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
+     "title": "[속보]원·달러 환율, 8.3원 내린 1314.4원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zQzF4TTdWT0oyT0RGTGtKWS1OZzZEb2FueHYzY01nQW0zcXJwdmRESF9KWTBHUmp4elk4U0pJc1lXYk84ZnRFdVBITWc0NU92Q3BCdi0zcUk2VXF4ZDhYdNIBeEFVX3lxTFBwS1o3dTJzRTlzMDdtWUJETW1RV3lFNHVIWGxKNjhzVDVDQlFaQ1hocnNrNVA5OXBJUHczZTFoX1pwUzJGaUVGc3E1M1dwa3pwRjBjUGNGV05VNEhoSTZDdjBXODdaYTV0QUs5ZWh6UEJobHhLSHFtMA?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796625466000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796707526169,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
+     "title": "[외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96emJhWEpiREh2WGwtU3lXdElTeEtxY1NHZnktNEdrQzZTYTZFd1lkcElNSWtyTUJpZnVKcXIyaS0ySllqUmJrZlA5X09zODNTTzE1cU9xZ0s1aEXSAWBBVV95cUxON3lFRllnVEEzZlVQOUQ1NkxiN2pVcFRqM1o4NFFnSzF1cnJMcVQ5YXpYbWl4SVRKMmc2bWRRWm85aWF0LXFVdHh1dnFReF9rVDgzU1hRc25qdWMwdFhDZU8?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796625278000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
+     "title": "원·달러 환율, 5.2원 내린 1317.5원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtldw?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796602980000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796605855354,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c",
+     "title": "원·달러 환율, 5.2원 내린 1317.5원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0ZaU21LN28zRF9wUnhMdlJTdkNDSDZPTVJ2V0M1S1djUFBjLVFmd250ejFySlo2NmFvS2IxUXZoNU1fYmE3aEhSdkhPbDlKbzFjbUc2N3J6NTFVWVVyNkxyb21jUHMxcWRuUUxFQV9GS0NHQWtOaDR4THVVYXQyQUsyRUtld9IBmgFBVV95cUxPYVBmcWV4aHE4M01yUmk5dEcyc2RRbEJLYmswbDdHQWhDYVJkZERNaGwxQkt5V0FyMnFQdy1WUllnS2tEcjJHUG9tS3kzMUJqXzZfaVM5QkYxMkFMVXhFVlpXSEdIcEttVlJSRUhMMHViN0ttakpLYjR4NTJtZ245RGxsTDRrSm9OTEktZEZxeE9BTGZRR1NMaHFn?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796602980000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796611237196,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
+     "title": "원·달러 환율 10원 가량 급등, 미국·",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZUhSLXlZSklVSnk2dTBRcmgtZXFoWE1DREZNNjQ0MGRMdGwyVnJGVHh2WGVnQU5GM3NrX0RzZExqVDVKeG9rVUlYUkJpYXJaR3A1WkdYMDhHT19EN3FYbG9SaEpHdTQt?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796532754000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796564414221,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
+     "title": "[환율마감] 원·달러 네고 우위에 134",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xaVZFQ0YtejVwazkwd3Jkd1RHV1pkUHc4SjlUQlZ5VHdQVG1oWXZURWRELWdod0JTTFM5VFRLaEZSQXoxNVhSWGpGMVV6QUNXTy1rOTkwSmF5ODViT0hrdXhhT3hYaWtL?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796524898000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796545785000,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
+     "title": "연고점 뚫은 원·달러 환율, 어디까지",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OcFZTaUpTTExKSnhlOURwdVV6MGJYaDV5WU1zUHZDS01NM29jYl9wbTdmMWVMYm5mTzVJUUdILTM0Y0R0Uy11VjJzbFVyZUl1djM5ZkVyZlNHZlN3LUFnbkdxdjNMdnFV?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796518086000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796536834219,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
+     "title": "씨티, 원·달러 환율 장기 전망 1250",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNWXdNeWlQRXdYd0M0d1NFR0NJWlFDRkJJMzBZWGJoSUVPV3NrLW16X0JFb0ZvWi11RUJMRE5DeU8tcThrWnlXS0g4R3hib3gtell1dUxQZ3p4bndFTGFFOG9IUHVKRUM5?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796517108000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796559952078,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4",
+     "title": "[환율마감] 원·달러 6거래일째 하락",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0waFJRZFdkd0hZbTlySFlDWkRHWEtBVzJzMU9xQjFtV2dMa2J1dl9oLV8zYWl6elM5NWdIODJwcVdTeU1mN3A1OXhwd1V5bVZhRXZqdEhacjlsbHZZV2ZORXRGNXdHTlRq?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796516371000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796529496247,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
+     "title": "한은 신뉴스심리지수, 원·달러 환율",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTM1V05WNzhFMHlHWUVOSFd5dWdFMWpscHRPcHYtRl96UlVEbDJUNWp4UkpkZFY4N2hVX0xuM0c5cXItUTNKc0tWbDQ1RGFFc01rWUhhZ2ljcE1fLW5vdXIzMXItMlAx?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796511306000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796545785000,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
+     "title": "[환율마감] 원·달러 6개월만 가장 큰",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FUnY0c3pZaGpHYkx0ME1jUTZGR3RmMElnT01sQlcyQ3E3WXRjQXE3dDRubVg1WGlINkJZRG1VcWF1VzdzbnN0YVZpTVhOMUYwOUpPaC1JVE4tbTJyZUN4NFFBcS1hbldx?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796496857000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796509203948,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
+     "title": "1410원대 원·달러 환율, 10개월만에",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TDlSRkJGUThSTG1VczdIYWx6eWthMmR3d0RVRlV4Y1BUUDlfX0VGaDJLLU5CMlJXSV9uVlFERWdLTV9WYUI2V2djUzVhbU43M3NuVm1ETFFSMGNUVGk4NDJTbi1pbXIt?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796494660000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796516343602,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
+     "title": "[환율마감] 원·달러 소폭 상승, 주가",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYY1lwaHJreTcydDJNaV84ellDLUJGM3NwRjN5b0pUbllxOF91UFFJREZDM3FRandLVFpueGtRN21OVXNaa2xjZkU4M3dfVFVKT0hMNGtxaXpaM1RSbE95TUZoWGRhNzhY?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796492995000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796533482339,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
+     "title": "[환율마감] 원·달러 20원 넘게 급락",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TbTNqeExHY0lhdmxhcVVTX0s1M254NndvaVhUOVZzZngxdXF3YkQ3cmF3Y1pUMlozWmtkeWg2S0dNdHM2UVJYU0hkTmNHZ1RZWFcxNnJJQ1RfYW1nZkZlTEQ0b2N0RlUt?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796492900000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796509203948,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4",
+     "title": "[환율마감] 위험선호 회복⋯원·달러",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1X2dTd205Wi0wTk1uc1c0VjFHbm9sMWtUME1idFdzZ3JNQ0hXM005cldOMy01blNsR2dEOV85QjBVYklwTWd0dG5zUmc2RWZDV19hbjdMeEFobnRONktyZjllQkpTRnpf?oc=5",
+     "source": "이투데이",
+     "domain": "거시",
+     "published": 1796492858000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796509203948,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "3741535479c2c422b2aeddae1eed8733b6dd67a25e2d9ee07074042ac27d248f",
+    "ff8deb6ce9c4f03eb71825cc16219d59a380eec511b4a6b21513d6a342742a5d",
+    "1ddfe3aec5f26331d70e5e62c66009fe301ed6e1c900307485597660980606ad",
+    "e231c83045660b1a50243744dbefd0bcf747e4770d0ecefbabaaee26ab821110",
+    "4a1a2d7277a0955baf0db1da80ad653d666813f000df28490e64d7f5f69eb26e",
+    "4281e44fe932e55ade064b64c4f7c849243ccdb6435efb130ff6f58a1f5f8115",
+    "414e2d8b518be9596428be41bdc6c93f6276d76ab77a3bf9e0c955c50363462c",
+    "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
+    "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
+    "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
+    "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
+    "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4",
+    "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
+    "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
+    "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
+    "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
+    "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
+    "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4"
    ],
    "method": "title_similarity"
   },
@@ -2486,28 +2319,58 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-1jvom6s",
+   "id": "cluster-vgtab2",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세 |",
+   "title": "코인 폭락에 금 날았다…연준 '금리 인상 속도'에 쏠린 눈",
    "representative": {
-    "id": "b9b2a95de83be413399a396a14198700b4e4987041f43150458fa28ef784a673",
-    "title": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세 |",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oWWNUU0VxbDlvZmJ4QUVPZ1RQb3Y1MzhlMjVCYnlyU09HZGY5QW93cW9GY3lyR1U4SElBNGVGS2FqZ2tNTV9DMjlQTURmUmQ0dEdOVUJncmtsNDZUVmh6WmE3ZTZKVEc5TENobS1Uc1JRR0ND?oc=5",
-    "source": "연합인포맥스",
+    "id": "4b0e7b234c919b40ee87ea5726479efa91499b1bae5e473dbf1fc8b5e07be345",
+    "title": "코인 폭락에 금 날았다…연준 '금리 인상 속도'에 쏠린 눈",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQ3Bkb19CWE9DWmZFSVhUc1B0a3J1bno0ZmgzQ3I0c1BSQ29OMTJkVURlOG5MMTMxdzRjOWhlMzNORUhRQnFJLV9TVldqMm13UTh5VGJIRlF3WmZ2TzdXRUdvNkRQazRNNXlwOE1lcE1fZGc?oc=5",
+    "source": "이데일리",
     "domain": "거시",
-    "published": 1796612257000,
+    "published": 1796622317000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796616808484,
+    "firstSeen": 1796648308633,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "606514a42c5c7ca6da4a739ddf958608700c863742a41ab23dbf4173411173ea",
+     "title": "코인 폭락에 금 날았다…연준 '금리 인상 속도'에 쏠린 눈",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR1hnc1VWN3puTWlTRnkwOXMtMWRPcW1tYjJmZmdCalJlLXVVdHpKS3lENERtd0IyRTljTnBpcUFnXzhCckliU2JOeWpoMkNnbTd4Rk9FZVIzVEN6RnRVcDRjSEN2YnNKb3hUVEtBdGpsV2dBdGhqQmJWOFZDOWFmUQ?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1796622317000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796666658792,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "b9b2a95de83be413399a396a14198700b4e4987041f43150458fa28ef784a673",
+     "title": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세 |",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oWWNUU0VxbDlvZmJ4QUVPZ1RQb3Y1MzhlMjVCYnlyU09HZGY5QW93cW9GY3lyR1U4SElBNGVGS2FqZ2tNTV9DMjlQTURmUmQ0dEdOVUJncmtsNDZUVmh6WmE3ZTZKVEc5TENobS1Uc1JRR0ND?oc=5",
+     "source": "연합인포맥스",
+     "domain": "거시",
+     "published": 1796612257000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796616808484,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "fbcfa06ba6fa0adc5b5230c4ab32842f84349638b0d26d0a9ca71439097552fc",
      "title": "트럼프 \"금리 높은 건 연준 탓…대폭 내려야\" FOMC 앞두고 압박",
@@ -2762,69 +2625,11 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
-    },
-    {
-     "id": "d6adc0f8273b2644cf8184b340f7ff4d8e0c29f6a9bbf99a352aeedab3067466",
-     "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDUXQ4eDJ2bmNwQ2FxaUQwMmNkZmZOcXpteTFYUURpb2x0TENnMktqNVczTnZ2bWFadFJBQUhMbUhKZTRVa2pvSGRvUHdPYk40cjBiQ0ktNEh2TUZhT0E?oc=5",
-     "source": "YTN",
-     "domain": "거시",
-     "published": 1796447580000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796491254289,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "008135ee5ef27fea7580ed23536fd3f08ab8e1ef0c9a183be5a50e5d726db570",
-     "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqMVZLTW1jRWVaMjhiRFE1aDM0SzNoVEZKRjJib1VXVnotOE5oZ0dpM05jMFJIQ0wxdXdIcXQ0cWJncEpOTS1oZmstNm0xS3k5QkpKRXNpcGVMdlFZcm1FSXJJZFlWT2dUT0JUSFpTbTRLMnBBSUpiSXBaSQ?oc=5",
-     "source": "JTBC",
-     "domain": "거시",
-     "published": 1796445500000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796491254289,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "00ada45a2efa659b77fd9edc96f90d28e77777fbce12b5c9d4844c4faa7800ed",
-     "title": "[속보] 트럼프 “연준 사고방식 바꿔야”...금리인하 노골적 압박",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HVk1Jc3R4OExDWFlUT1k3RnB0bmhzaUFrTW5PN3FnQmo1dFFmWUdGd2FWYjVvbmxqTE4tcFFRNHBYRGpZbEhTa3FsMjBQbjFQ?oc=5",
-     "source": "문화일보",
-     "domain": "거시",
-     "published": 1796442933000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796491496473,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "4d95cb683738d588e4f46a99db39ab26d85e1e01bd7fd697b21eff6edc39922d",
-     "title": "트럼프, 연준에 금리인하 압박 “美 성장률 20%도 가능”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wclJZZGtoYi05ZkNSaGJOMjBPcHBBOFZKRU9EWGREenZkTERUNEJ4ZG9IMTNUZjdwMVZKUDBLaFhndE5MMDZReXNqTTZoNFNUVzQ0NE5B?oc=5",
-     "source": "헤럴드경제",
-     "domain": "거시",
-     "published": 1796439799000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796491254289,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
     }
    ],
    "item_ids": [
+    "4b0e7b234c919b40ee87ea5726479efa91499b1bae5e473dbf1fc8b5e07be345",
+    "606514a42c5c7ca6da4a739ddf958608700c863742a41ab23dbf4173411173ea",
     "b9b2a95de83be413399a396a14198700b4e4987041f43150458fa28ef784a673",
     "fbcfa06ba6fa0adc5b5230c4ab32842f84349638b0d26d0a9ca71439097552fc",
     "3dc2ffc70be61b8fb521f0c7de171a51ee136d0bfcf8602b15f99763d2b70c46",
@@ -2842,11 +2647,7 @@
     "c97f232b0c33842bbf5ffbbad657df1c1bcdb64450f2c9fad4a3f557f3e38cef",
     "9fa758037cf5a634109c530a611904d60ff90bbba2e139c49911a5657781e0ba",
     "9660e71dc6572b1dff5a0f5e6d9b6feac5c8859400484b03aad56a9f335cdd87",
-    "d5bcaad3d2c8589497e951719d3677096ee72db19595ac6a6cdbd113c90da861",
-    "d6adc0f8273b2644cf8184b340f7ff4d8e0c29f6a9bbf99a352aeedab3067466",
-    "008135ee5ef27fea7580ed23536fd3f08ab8e1ef0c9a183be5a50e5d726db570",
-    "00ada45a2efa659b77fd9edc96f90d28e77777fbce12b5c9d4844c4faa7800ed",
-    "4d95cb683738d588e4f46a99db39ab26d85e1e01bd7fd697b21eff6edc39922d"
+    "d5bcaad3d2c8589497e951719d3677096ee72db19595ac6a6cdbd113c90da861"
    ],
    "method": "title_similarity"
   },
@@ -3434,323 +3235,6 @@
     "ca74f838c2a94b2424bc96b581b9747a577ca331bd72d5ff78bc81c8bf8cc43e",
     "1cb373060b3309521bfddfa8be50bcc9b520e530b4ecf02549e90899c4abdc43",
     "b7c277ddaa341ebb1f0bea97b6ebb6baf186938f2c56b9136e563c1f4abdfc50"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-a0l25x",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "원·달러 환율 10원 가량 급등, 미국·",
-   "representative": {
-    "id": "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
-    "title": "원·달러 환율 10원 가량 급등, 미국·",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZUhSLXlZSklVSnk2dTBRcmgtZXFoWE1DREZNNjQ0MGRMdGwyVnJGVHh2WGVnQU5GM3NrX0RzZExqVDVKeG9rVUlYUkJpYXJaR3A1WkdYMDhHT19EN3FYbG9SaEpHdTQt?oc=5",
-    "source": "이투데이",
-    "domain": "거시",
-    "published": 1796532754000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796564414221,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
-     "title": "[환율마감] 원·달러 네고 우위에 134",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xaVZFQ0YtejVwazkwd3Jkd1RHV1pkUHc4SjlUQlZ5VHdQVG1oWXZURWRELWdod0JTTFM5VFRLaEZSQXoxNVhSWGpGMVV6QUNXTy1rOTkwSmF5ODViT0hrdXhhT3hYaWtL?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796524898000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796545785000,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
-     "title": "연고점 뚫은 원·달러 환율, 어디까지",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OcFZTaUpTTExKSnhlOURwdVV6MGJYaDV5WU1zUHZDS01NM29jYl9wbTdmMWVMYm5mTzVJUUdILTM0Y0R0Uy11VjJzbFVyZUl1djM5ZkVyZlNHZlN3LUFnbkdxdjNMdnFV?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796518086000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796536834219,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
-     "title": "씨티, 원·달러 환율 장기 전망 1250",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNWXdNeWlQRXdYd0M0d1NFR0NJWlFDRkJJMzBZWGJoSUVPV3NrLW16X0JFb0ZvWi11RUJMRE5DeU8tcThrWnlXS0g4R3hib3gtell1dUxQZ3p4bndFTGFFOG9IUHVKRUM5?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796517108000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796559952078,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4",
-     "title": "[환율마감] 원·달러 6거래일째 하락",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0waFJRZFdkd0hZbTlySFlDWkRHWEtBVzJzMU9xQjFtV2dMa2J1dl9oLV8zYWl6elM5NWdIODJwcVdTeU1mN3A1OXhwd1V5bVZhRXZqdEhacjlsbHZZV2ZORXRGNXdHTlRq?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796516371000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796529496247,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
-     "title": "한은 신뉴스심리지수, 원·달러 환율",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZTM1V05WNzhFMHlHWUVOSFd5dWdFMWpscHRPcHYtRl96UlVEbDJUNWp4UkpkZFY4N2hVX0xuM0c5cXItUTNKc0tWbDQ1RGFFc01rWUhhZ2ljcE1fLW5vdXIzMXItMlAx?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796511306000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796545785000,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
-     "title": "[환율마감] 원·달러 6개월만 가장 큰",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FUnY0c3pZaGpHYkx0ME1jUTZGR3RmMElnT01sQlcyQ3E3WXRjQXE3dDRubVg1WGlINkJZRG1VcWF1VzdzbnN0YVZpTVhOMUYwOUpPaC1JVE4tbTJyZUN4NFFBcS1hbldx?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796496857000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796509203948,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
-     "title": "1410원대 원·달러 환율, 10개월만에",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TDlSRkJGUThSTG1VczdIYWx6eWthMmR3d0RVRlV4Y1BUUDlfX0VGaDJLLU5CMlJXSV9uVlFERWdLTV9WYUI2V2djUzVhbU43M3NuVm1ETFFSMGNUVGk4NDJTbi1pbXIt?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796494660000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796516343602,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
-     "title": "[환율마감] 원·달러 소폭 상승, 주가",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYY1lwaHJreTcydDJNaV84ellDLUJGM3NwRjN5b0pUbllxOF91UFFJREZDM3FRandLVFpueGtRN21OVXNaa2xjZkU4M3dfVFVKT0hMNGtxaXpaM1RSbE95TUZoWGRhNzhY?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796492995000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796533482339,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
-     "title": "[환율마감] 원·달러 20원 넘게 급락",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TbTNqeExHY0lhdmxhcVVTX0s1M254NndvaVhUOVZzZngxdXF3YkQ3cmF3Y1pUMlozWmtkeWg2S0dNdHM2UVJYU0hkTmNHZ1RZWFcxNnJJQ1RfYW1nZkZlTEQ0b2N0RlUt?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796492900000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796509203948,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4",
-     "title": "[환율마감] 위험선호 회복⋯원·달러",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1X2dTd205Wi0wTk1uc1c0VjFHbm9sMWtUME1idFdzZ3JNQ0hXM005cldOMy01blNsR2dEOV85QjBVYklwTWd0dG5zUmc2RWZDV19hbjdMeEFobnRONktyZjllQkpTRnpf?oc=5",
-     "source": "이투데이",
-     "domain": "거시",
-     "published": 1796492858000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796509203948,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
-     "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDeTE1UUdNVGhQbVd5T0pmUU5yb2cxNzluOUlwRUFtcF9CMkJnLXdUbW9INFg4VmpreTdxRUhrcm5SWDg2UzQ4MUs5UlZ6b3lZY0w3VEFIc0VQSWvSAWBBVV95cUxNZ2ZTRTN6TGdPRWRKS3YxSnRlR1dNVDdYVmxEUnBCWXRreVdoQldlNHpycl95V05VY3JqZTl0aElxM2JDMWZLM2NzXzFXbEllM2FhaERyb2MybzZBaFFhelk?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368520000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVYzaWM0Mk5UQlpReHBxaEZyNmhLU09zZmxRVGlrME1ma1hPdm9Nei16MnNwYkRrUS1jVlhXemY5RWNITThrWUhELTA5UGh5enNCbk5UN3Rvblk1eUk3b1VwWFlUbWRCcXBvNzh3QUE3aTYzeE9odGtsT3JrRFFhQWp6Z2Z1eFdFbzJV?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LdIBYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796616808484,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02V1FfeUplRGFFOGtyZExaVkN2S3oyb043NUxMZVJDdlRQcGtkUE5xNW1wYl9KZGNRNldyMlZlLUVyb1dQUWZ4ZjZvN18xQjRDMVE?oc=5",
-     "source": "매일경제",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "a96dc9d5ee3ee44da0d5b38e526dd92166c9ad7881c2ca3600a4dd654f70ea7c",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbk1Pcm40dFVBRXdzRzdZelNnREt1MDg5aUFoM2d1aGlVVUtBS3FNTHFudndaVWg2OG45aGV4eXVRNUFaVmpkN21NMTZaRERKVmE2ZlFCOGNEakE?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796715216807,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "5a823e6040f9b6d91abd860f3da9e1fbca393f1213a5246a52766b29657304f1",
-     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbk1Pcm40dFVBRXdzRzdZelNnREt1MDg5aUFoM2d1aGlVVUtBS3FNTHFudndaVWg2OG45aGV4eXVRNUFaVmpkN21NMTZaRERKVmE2ZlFCOGNEakHSAWBBVV95cUxNWGNzdUZuUE15bVhQc0tRX3lhRUcyTW5TUDVzN2tGOU1nRkpUZGtyZlF3aGhvRlZ5QmlCbXRuUzF0NUxsb0pFVFViNF9NSVAxc0ZGbzBTajlDN1hRYkpmdy0?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796368115000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796788797531,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
-     "title": "원·달러 환율, 1.4원 오른 1322.7원 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qSGVRODMwUXNCN1FkRURmOTlzek9WYkNPZG80ZkxoNFo0Y3hwMWFmQTdreGRYSFhqbnBGZXY2ZHc2ODVzMEhyOTlDNk9IeTctbVd2THdZdEFmekp2THJrVtIBeEFVX3lxTE03WS1DZFB4b3owWEZKM3RDcGxKOC1ZUzBqYTUwVHk4aTZLNmI5Skw0Y2VrQ3p0QnVrc1JFeEVwUTlwV1F0RU9NQ213VnZnVFE4RWx2SlhMa1NSWUtTU0ZMZFdZVGhmTngwWkJNaG1paFV0OEtDcTJnMw?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796367731000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796611237196,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226",
-     "title": "원·달러 환율, 1.4원 오른 1322.7원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXVXTlBmVTI1NnROdjhvVWdGZjUtVjRYQmVCQTVJalJwamttR3dneVRTaDVEQmd5MFMzXzlnVnBnY3JhZ1EzQWJYNFVzUlVGTGhvZkJpb2hXQU5UTXc1X3oxQy1IM29qcFpoVlp2RzkyNUluR0tVT1pLTUlGVHdCSDAzN2tod9IBmgFBVV95cUxQbklpZ3I2TWFDU1VFWWdjUkE4Z0NhUGktWkJKVnNuNDUyZ1NfOVptUWVPVmZaRE5KRWl0LXVRRTdSWVJBZE8tckpNTDlMUS1mUUhPVjRwTUE4dUpMaUE0RnkzbFlITDVKUl9xb1VlS2ZKcm01QW9wM21XUF9qTkptR0xwQVZVd3I0ckhnT0hsZWNkMXJ3YzlVSm53?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796366040000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "f56d0da4c86bf5394506d6cc121bb80c48d76c6dc6edf96d89d3bcf56c50c1fb",
-    "b938cd82ea9940232008046299ffaf6f74e00c8988035dab26fbe36e9abdd049",
-    "d54b6e6e105b1294191d2d258da72456acd64a98bc22385742e56f3cfdba489f",
-    "6a6c082fe65ccd36fa019a439d03c1db35373b7e4508d85fe39175a56f54a2bc",
-    "de52a49c83f23dbc3275efb37ab96bfb4878c4b85bab32e908714ac2de6f60a4",
-    "a3a492e23035f26aa4a2c1caa754e95cc3a31bf1b24b0fede39f5a93fe45b400",
-    "f06f8612064b31b43f98c3e1a0255feddb319b132f134017033326a5c4d1075f",
-    "88cf970f567c46a8c64e9996ad668a8553e65d8a9a23fca2c5716088c5d071b0",
-    "c8e85a25d23b1228ba4cb1ada2ee6a5103ff7180b840f07df7b8ff448a7f75a6",
-    "9f1b2e85863608a03797dcdde50ff7b14a67b52d04fa447e6df4560a59bcdeca",
-    "79eb4d5542c6755cbe45916faa5f58f41fa24a06971a648a9367821bce6614c4",
-    "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
-    "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
-    "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
-    "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
-    "a96dc9d5ee3ee44da0d5b38e526dd92166c9ad7881c2ca3600a4dd654f70ea7c",
-    "5a823e6040f9b6d91abd860f3da9e1fbca393f1213a5246a52766b29657304f1",
-    "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
-    "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226"
    ],
    "method": "title_similarity"
   },
@@ -4781,19 +4265,19 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-1hs4ph7",
-   "domain": "기업·주가",
+   "id": "cluster-x9f19c",
+   "domain": "거시",
    "domains": [
-    "기업·주가"
+    "거시"
    ],
-   "title": "내년 평택·용인 아파트 입주 물량 증가… 반도체 실적이 부동산 최대 변수",
+   "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
    "representative": {
-    "id": "1f9330fe2c373b774b07dd85045445aeda83b533a7f70ea3c630cdbe087e778d",
-    "title": "내년 평택·용인 아파트 입주 물량 증가… 반도체 실적이 부동산 최대 변수",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vdHRmU0lfbzZYcGhOX3NGdU5PbHhDdkV2dFNqUGpQMG53cVZoRGtUZFJGdFVVbXlTVjdRbmpmSEF1YTBDTXRVbHRUOFlHM09udzY3MktuejZLRzlvSjNwaHlCS2lCNXlfR3JGVzdmMDgwVUVtc1HSAWZBVV95cUxOdmVOQmNTTHJnQVVDa29nV0NFaWRMZVRYTGY3Y2RKdFc2eXJvMTZLZHkyXzVlVW1tVERaWmp3YnhQWlZNNUlXdDkxc2pBZE42OU40Z1ZWYXNRNHkxcExEcXFockYteUE?oc=5",
-    "source": "동아일보",
-    "domain": "기업·주가",
-    "published": 1796443860000,
+    "id": "d6adc0f8273b2644cf8184b340f7ff4d8e0c29f6a9bbf99a352aeedab3067466",
+    "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDUXQ4eDJ2bmNwQ2FxaUQwMmNkZmZOcXpteTFYUURpb2x0TENnMktqNVczTnZ2bWFadFJBQUhMbUhKZTRVa2pvSGRvUHdPYk40cjBiQ0ktNEh2TUZhT0E?oc=5",
+    "source": "YTN",
+    "domain": "거시",
+    "published": 1796447580000,
     "kind": "news",
     "ticker": "",
     "label": "",
@@ -4804,78 +4288,65 @@
    },
    "related": [
     {
-     "id": "af9e597c5be0b67533e3ae27a13f7957b742250d5fca42ddd764ab55b64bc10d",
-     "title": "내년 평택·용인 아파트 입주 물량 증가… 반도체 실적이 부동산 최대 변수",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUEIyV3VuV2pIdmZlSFZPeGJzQ0l3NnBURmRkbXZRVUVsRWpXR1Q1ZnZzV1RuYm9QaWU1QTE0VG9wbENNZ0kyZGFEa2JGU08tZGZYQTAwTHRqTWx5TkIyYVRCUkZnUGw0SmtB0gFmQVVfeXFMTnZlTkJjU0xyZ0FVQ2tvZ1dDRWlkTGVUWExmN2NkSnRXNnlybzE2S2R5Ml81ZVVtbVREWlpqd2J4UFpWTTVJV3Q5MXNqQWRONjlONGdWVmFzUTR5MXBMRHFxaHJGLXlB?oc=5",
-     "source": "동아일보",
-     "domain": "기업·주가",
-     "published": 1796443860000,
+     "id": "008135ee5ef27fea7580ed23536fd3f08ab8e1ef0c9a183be5a50e5d726db570",
+     "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqMVZLTW1jRWVaMjhiRFE1aDM0SzNoVEZKRjJib1VXVnotOE5oZ0dpM05jMFJIQ0wxdXdIcXQ0cWJncEpOTS1oZmstNm0xS3k5QkpKRXNpcGVMdlFZcm1FSXJJZFlWT2dUT0JUSFpTbTRLMnBBSUpiSXBaSQ?oc=5",
+     "source": "JTBC",
+     "domain": "거시",
+     "published": 1796445500000,
      "kind": "news",
      "ticker": "",
      "label": "",
-     "firstSeen": 1796502268079,
+     "firstSeen": 1796491254289,
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
-    }
-   ],
-   "item_ids": [
-    "1f9330fe2c373b774b07dd85045445aeda83b533a7f70ea3c630cdbe087e778d",
-    "af9e597c5be0b67533e3ae27a13f7957b742250d5fca42ddd764ab55b64bc10d"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1knq3ub",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "[외환] 美 고용 쇼크에 떨어진 달러…1,310원대로 하락",
-   "representative": {
-    "id": "066000ac9cf9e4922ce449e379efed4537cef55c40ca23cac8fc600c9efad891",
-    "title": "[외환] 美 고용 쇼크에 떨어진 달러…1,310원대로 하락",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01MXVsR2FBNjdNSmJpSkFRamkzdUhZOUNhWHVPR3lKaEdiTnFBb3BmUWsybnNkQU1HUFQtZ2VWdzlWZVVRb1pNSmNUV2lYbGhJeXQzM014UEJvM2M2aFdIdUcxeGtaaVVfd1YzTzhEQUpqQ3hC0gF0QVVfeXFMTTUxdWxHYUE2N01KYmlKQVFqaTN1SFk5Q2FYdU9HeUpoR2JOcUFvcGZRazJuc2RBTUdQVC1nZVZ3OVZlVVFvWk1KY1RXaVhsaEl5dDMzTXhQQm8zYzZoV0h1RzF4a1ppVV93VjNPOERBSmpDeEI?oc=5",
-    "source": "연합인포맥스",
-    "domain": "거시",
-    "published": 1796431306000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796491254289,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "066000ac9cf9e4922ce449e379efed4537cef55c40ca23cac8fc600c9efad891"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1p8ag8s",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
-   "representative": {
-    "id": "7d6f93af02cf062ef1e54c0f35efaf8557e2c7c29b7c92c7d21b1413c9e0ee7e",
-    "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pUGYtMzBEZFhEVmhyeUxvekFPYUZUeDFfZlRxOXc1dGxyTmk3dFREaGFjZXBRWEpnTVN1WTZqMjFraFp6X0tNcHktZkMwbEp5ZWc4dXpTNnNDc0JINmdHR1ZpOVgyY1lVN1Nr?oc=5",
-    "source": "서울경제TV",
-    "domain": "거시",
-    "published": 1796431215000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796494778282,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
+    },
+    {
+     "id": "00ada45a2efa659b77fd9edc96f90d28e77777fbce12b5c9d4844c4faa7800ed",
+     "title": "[속보] 트럼프 “연준 사고방식 바꿔야”...금리인하 노골적 압박",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HVk1Jc3R4OExDWFlUT1k3RnB0bmhzaUFrTW5PN3FnQmo1dFFmWUdGd2FWYjVvbmxqTE4tcFFRNHBYRGpZbEhTa3FsMjBQbjFQ?oc=5",
+     "source": "문화일보",
+     "domain": "거시",
+     "published": 1796442933000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796491496473,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "4d95cb683738d588e4f46a99db39ab26d85e1e01bd7fd697b21eff6edc39922d",
+     "title": "트럼프, 연준에 금리인하 압박 “美 성장률 20%도 가능”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wclJZZGtoYi05ZkNSaGJOMjBPcHBBOFZKRU9EWGREenZkTERUNEJ4ZG9IMTNUZjdwMVZKUDBLaFhndE5MMDZReXNqTTZoNFNUVzQ0NE5B?oc=5",
+     "source": "헤럴드경제",
+     "domain": "거시",
+     "published": 1796439799000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796491254289,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "7d6f93af02cf062ef1e54c0f35efaf8557e2c7c29b7c92c7d21b1413c9e0ee7e",
+     "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pUGYtMzBEZFhEVmhyeUxvekFPYUZUeDFfZlRxOXc1dGxyTmk3dFREaGFjZXBRWEpnTVN1WTZqMjFraFp6X0tNcHktZkMwbEp5ZWc4dXpTNnNDc0JINmdHR1ZpOVgyY1lVN1Nr?oc=5",
+     "source": "서울경제TV",
+     "domain": "거시",
+     "published": 1796431215000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796494778282,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "07655a9bcb3d7cc23a65406cce8654905d3832e08c647963251a4086adf8a02c",
      "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
@@ -5058,6 +4529,10 @@
     }
    ],
    "item_ids": [
+    "d6adc0f8273b2644cf8184b340f7ff4d8e0c29f6a9bbf99a352aeedab3067466",
+    "008135ee5ef27fea7580ed23536fd3f08ab8e1ef0c9a183be5a50e5d726db570",
+    "00ada45a2efa659b77fd9edc96f90d28e77777fbce12b5c9d4844c4faa7800ed",
+    "4d95cb683738d588e4f46a99db39ab26d85e1e01bd7fd697b21eff6edc39922d",
     "7d6f93af02cf062ef1e54c0f35efaf8557e2c7c29b7c92c7d21b1413c9e0ee7e",
     "07655a9bcb3d7cc23a65406cce8654905d3832e08c647963251a4086adf8a02c",
     "7d4bb9a605fbd4f16500242b00c8f01d5b5cc8a43ac857bf4b2a3670b5ed2c84",
@@ -5071,6 +4546,79 @@
     "56afe3763ae6944af8c00e52b6dac3081fe5f35d16af8a566291507e67c33210",
     "b54068502ceef0fd5374e18c0fcecf2e8173800efc1dc24d58240a136dc8cf49",
     "435e32dfa0b8d1c43b0b58ccd08613a813c7bb4737f635a8b85c2378554050cc"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1hs4ph7",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "내년 평택·용인 아파트 입주 물량 증가… 반도체 실적이 부동산 최대 변수",
+   "representative": {
+    "id": "1f9330fe2c373b774b07dd85045445aeda83b533a7f70ea3c630cdbe087e778d",
+    "title": "내년 평택·용인 아파트 입주 물량 증가… 반도체 실적이 부동산 최대 변수",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vdHRmU0lfbzZYcGhOX3NGdU5PbHhDdkV2dFNqUGpQMG53cVZoRGtUZFJGdFVVbXlTVjdRbmpmSEF1YTBDTXRVbHRUOFlHM09udzY3MktuejZLRzlvSjNwaHlCS2lCNXlfR3JGVzdmMDgwVUVtc1HSAWZBVV95cUxOdmVOQmNTTHJnQVVDa29nV0NFaWRMZVRYTGY3Y2RKdFc2eXJvMTZLZHkyXzVlVW1tVERaWmp3YnhQWlZNNUlXdDkxc2pBZE42OU40Z1ZWYXNRNHkxcExEcXFockYteUE?oc=5",
+    "source": "동아일보",
+    "domain": "기업·주가",
+    "published": 1796443860000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796491254289,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "af9e597c5be0b67533e3ae27a13f7957b742250d5fca42ddd764ab55b64bc10d",
+     "title": "내년 평택·용인 아파트 입주 물량 증가… 반도체 실적이 부동산 최대 변수",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nUEIyV3VuV2pIdmZlSFZPeGJzQ0l3NnBURmRkbXZRVUVsRWpXR1Q1ZnZzV1RuYm9QaWU1QTE0VG9wbENNZ0kyZGFEa2JGU08tZGZYQTAwTHRqTWx5TkIyYVRCUkZnUGw0SmtB0gFmQVVfeXFMTnZlTkJjU0xyZ0FVQ2tvZ1dDRWlkTGVUWExmN2NkSnRXNnlybzE2S2R5Ml81ZVVtbVREWlpqd2J4UFpWTTVJV3Q5MXNqQWRONjlONGdWVmFzUTR5MXBMRHFxaHJGLXlB?oc=5",
+     "source": "동아일보",
+     "domain": "기업·주가",
+     "published": 1796443860000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796502268079,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "1f9330fe2c373b774b07dd85045445aeda83b533a7f70ea3c630cdbe087e778d",
+    "af9e597c5be0b67533e3ae27a13f7957b742250d5fca42ddd764ab55b64bc10d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1knq3ub",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "[외환] 美 고용 쇼크에 떨어진 달러…1,310원대로 하락",
+   "representative": {
+    "id": "066000ac9cf9e4922ce449e379efed4537cef55c40ca23cac8fc600c9efad891",
+    "title": "[외환] 美 고용 쇼크에 떨어진 달러…1,310원대로 하락",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01MXVsR2FBNjdNSmJpSkFRamkzdUhZOUNhWHVPR3lKaEdiTnFBb3BmUWsybnNkQU1HUFQtZ2VWdzlWZVVRb1pNSmNUV2lYbGhJeXQzM014UEJvM2M2aFdIdUcxeGtaaVVfd1YzTzhEQUpqQ3hC0gF0QVVfeXFMTTUxdWxHYUE2N01KYmlKQVFqaTN1SFk5Q2FYdU9HeUpoR2JOcUFvcGZRazJuc2RBTUdQVC1nZVZ3OVZlVVFvWk1KY1RXaVhsaEl5dDMzTXhQQm8zYzZoV0h1RzF4a1ppVV93VjNPOERBSmpDeEI?oc=5",
+    "source": "연합인포맥스",
+    "domain": "거시",
+    "published": 1796431306000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796491254289,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "066000ac9cf9e4922ce449e379efed4537cef55c40ca23cac8fc600c9efad891"
    ],
    "method": "title_similarity"
   },
@@ -5243,6 +4791,307 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1m00p88",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
+   "representative": {
+    "id": "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
+    "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDeTE1UUdNVGhQbVd5T0pmUU5yb2cxNzluOUlwRUFtcF9CMkJnLXdUbW9INFg4VmpreTdxRUhrcm5SWDg2UzQ4MUs5UlZ6b3lZY0w3VEFIc0VQSWvSAWBBVV95cUxNZ2ZTRTN6TGdPRWRKS3YxSnRlR1dNVDdYVmxEUnBCWXRreVdoQldlNHpycl95V05VY3JqZTl0aElxM2JDMWZLM2NzXzFXbEllM2FhaERyb2MybzZBaFFhelk?oc=5",
+    "source": "연합뉴스",
+    "domain": "거시",
+    "published": 1796368520000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796574653521,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVYzaWM0Mk5UQlpReHBxaEZyNmhLU09zZmxRVGlrME1ma1hPdm9Nei16MnNwYkRrUS1jVlhXemY5RWNITThrWUhELTA5UGh5enNCbk5UN3Rvblk1eUk3b1VwWFlUbWRCcXBvNzh3QUE3aTYzeE9odGtsT3JrRFFhQWp6Z2Z1eFdFbzJV?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LdIBYEFVX3lxTE1YY3N1Rm5QTXltWFBzS1FfeWFFRzJNblNQNXM3a0Y5TWdGSlRka3JmUXdoaG9GVnlCaUJtdG5TMXQ1TGxvSkVUVWI0X01JUDFzRkZvMFNqOUM3WFFiSmZ3LQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796616808484,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02V1FfeUplRGFFOGtyZExaVkN2S3oyb043NUxMZVJDdlRQcGtkUE5xNW1wYl9KZGNRNldyMlZlLUVyb1dQUWZ4ZjZvN18xQjRDMVE?oc=5",
+     "source": "매일경제",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a96dc9d5ee3ee44da0d5b38e526dd92166c9ad7881c2ca3600a4dd654f70ea7c",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbk1Pcm40dFVBRXdzRzdZelNnREt1MDg5aUFoM2d1aGlVVUtBS3FNTHFudndaVWg2OG45aGV4eXVRNUFaVmpkN21NMTZaRERKVmE2ZlFCOGNEakE?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796715216807,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "5a823e6040f9b6d91abd860f3da9e1fbca393f1213a5246a52766b29657304f1",
+     "title": "원/달러 환율, 장중 한때 1,314원까지 떨어져…2년2개월만 최저",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbk1Pcm40dFVBRXdzRzdZelNnREt1MDg5aUFoM2d1aGlVVUtBS3FNTHFudndaVWg2OG45aGV4eXVRNUFaVmpkN21NMTZaRERKVmE2ZlFCOGNEakHSAWBBVV95cUxNWGNzdUZuUE15bVhQc0tRX3lhRUcyTW5TUDVzN2tGOU1nRkpUZGtyZlF3aGhvRlZ5QmlCbXRuUzF0NUxsb0pFVFViNF9NSVAxc0ZGbzBTajlDN1hRYkpmdy0?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796368115000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796788797531,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
+     "title": "원·달러 환율, 1.4원 오른 1322.7원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qSGVRODMwUXNCN1FkRURmOTlzek9WYkNPZG80ZkxoNFo0Y3hwMWFmQTdreGRYSFhqbnBGZXY2ZHc2ODVzMEhyOTlDNk9IeTctbVd2THdZdEFmekp2THJrVtIBeEFVX3lxTE03WS1DZFB4b3owWEZKM3RDcGxKOC1ZUzBqYTUwVHk4aTZLNmI5Skw0Y2VrQ3p0QnVrc1JFeEVwUTlwV1F0RU9NQ213VnZnVFE4RWx2SlhMa1NSWUtTU0ZMZFdZVGhmTngwWkJNaG1paFV0OEtDcTJnMw?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796367731000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796611237196,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226",
+     "title": "원·달러 환율, 1.4원 오른 1322.7원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXVXTlBmVTI1NnROdjhvVWdGZjUtVjRYQmVCQTVJalJwamttR3dneVRTaDVEQmd5MFMzXzlnVnBnY3JhZ1EzQWJYNFVzUlVGTGhvZkJpb2hXQU5UTXc1X3oxQy1IM29qcFpoVlp2RzkyNUluR0tVT1pLTUlGVHdCSDAzN2tod9IBmgFBVV95cUxQbklpZ3I2TWFDU1VFWWdjUkE4Z0NhUGktWkJKVnNuNDUyZ1NfOVptUWVPVmZaRE5KRWl0LXVRRTdSWVJBZE8tckpNTDlMUS1mUUhPVjRwTUE4dUpMaUE0RnkzbFlITDVKUl9xb1VlS2ZKcm01QW9wM21XUF9qTkptR0xwQVZVd3I0ckhnT0hsZWNkMXJ3YzlVSm53?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796366040000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
+     "title": "원·달러 환율, 4.8원 내린 1316.5원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWldDWGV2NzdoYW44Ujc0N2U4V0JTMlA2elFaN1lJWUVmMDJ4b0tHV3pVaXdZVnB0ZFhpV1NGQ1pWRHpnNGdmR05fV1JaU092UTZWaUpualF6N2xWUlkzRkxWeFZVRVFYYWozWndEUkp4a2JobmRiUXBocG41d21YUE80X2RSUdIBmgFBVV95cUxPWGJyU3ZzaTUyZ2NxazFJZUFDdk8wdUN5aU5GWWhWeEdKZVFBVUp2VG1tMmp3OGJScFFsa3FrSElaY2N1NVdlQVVMRXZEd2tVUG5tM1I0V1NFWjNjRXpOOEo2aUpqd1VsaXMwQ1hFS3JsRGpuczVXVjAzeEtjcjRtZXhSSFJmTUdVRC16Q29nQUZCclQtaUtBVE9B?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796343660000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c",
+     "title": "19년 만에 최저 엔·원 환율…iM證 “800원 위협, 원·달러는 내년 1200원대”",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHNwYktGUnRETDdaTS04cHJxeENmY0NyUWxvaVlNbEFxVUJ3czY4UDRiMDNMbkRYUjAtQS0yRFZqZE5LeGdXbDdmRkppdTc2OEtJNktUVXRvOE1XY3V1Vy1IVTRqS2FaTVUwanRfZFRITmRRWmdlRGFLZ2lYbkgweFJFSk9rTWZ30gGcAUFVX3lxTE1hb2xZaVRTV1pTZWFZdFRwUUo3cm1oYTNkZ19FV1FHMmZ2Y3d4NlhOZ1YzNUpPMU5jWEhoMEptbzItOXBIU2lZZ1B3R3EzNkRnTHZCTXNpMWsxX3pVRFo5RlJiWl9oNkNzVFFxRVFrYVFTWTFJNlBwdmhOQno0TmYzZXRZaUhrNFFBbU1hSnYyQS1lN2FxZHZBUFluUQ?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796340420000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
+     "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92bVhGV1RwQmQzVHJlSHR6TnRyLTFtd3lfeFpPWGp1b0RhM3l6M2lGcG1IN0c3SF9XOWhHbDRVazhYS3p3emlncFppa3BBZjF6SmREd0pxZXlSUdIBX0FVX3lxTE1QelBEeE53akJkMzZMTkdFeTFKUldjWmdJcENpbXUzRUN3TDV3Qi1fN0FQUlhIUVpJaXZyX3kwT0YtNzRRU3RzTW5RYnVUNl95cmdEMWxsTU1HSGNpcGJ3?oc=5",
+     "source": "경향신문",
+     "domain": "거시",
+     "published": 1796288340000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
+     "title": "원/달러 환율 장중 1,318원대‥2년 2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2VnQ2eFFLRVo4UGlBTllnLW81ZmxkVmFYZS1ldmVSOUVMTDV1LVhTdzZ1aGVjM1lQS0N1ZG9sRkFGUnc1VjJ1cHlncmRXUF82OFZPT2hLNG9YTzZncEltVHVEelBQRF91bWNXbFJPYkVYTVJs0gF0QVVfeXFMTXNhOGh3ZndpeWpQcmltZGFKMktCWXNfWU0za2N2SWhxSEpOR3ZMUTd2UWVIbnVFNkQxSHltSlJ0VzZ3VVExTUFuemRTQmpqS1RtSU8xNjQ5ZkFFVWw3VTRDRFh6dW0zc3BnRDdRMW8tNmRpeHc?oc=5",
+     "source": "MBC",
+     "domain": "거시",
+     "published": 1796283638000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
+     "title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rb3lXT0xaaHRySkFwM2xNRVhSTm5BQ0FqTlFDV0N0SFNRR1d0X19jTkVPbzVIS1gwaHpwTkpjejdUNmZKRTFuYUFrSUVId2dtSmhfMGhEWUtqa0JXQV9HUXduaDJ2Y0o1QUJv0gFwQVVfeXFMTnBXM3dzUWhYSVdGSXVyektzNGUxUHp2aUZHY1doS2trWlBiMzBuZElxeThhMEdmOXhTTmppQVBSc01yOGZLOU9EVmItcHcxcGNTYlZ5UF9OVHZkOHYyd0RVbExvSHl2SkVZbUdoUGpjQg?oc=5",
+     "source": "머니투데이",
+     "domain": "거시",
+     "published": 1796282980000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796629726107,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
+     "title": "원·달러 환율, 4.9원 내린 1321.3원 마감",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZngzOWFJYlZWNVBrbG55dVFkeUwxa2cyU1BmT3lzN0tmcWItdV9TZS0xUlBBWm5xN3ZtRmZzWkd1ZDdiZUJ6LTBFT3RSZXhEMnExZGZGbFVieDg3Q0lsWdIBeEFVX3lxTE93Mzl6WVJqRVEyNi0weXF4SVYzNE5JckhmNUpFNkE4SVkxaUM1TUpwU0xYZlQtUHA1cnNiY01YeHNxSkF5WllBbTFQaDk5N1RNZ3ZsZ3duYzdiOG9PYi1WbWhuUzZUeW1Ua004dlVxaV9WS1A0b19DMA?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1796281865000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796611237196,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
+     "title": "원/달러 환율 장중 1,320원 밑으로…2년 2개월만 처음",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9teWZreFZBajBCUmF6RjBLY3lVVkl4YzNMRTJjQ19WN3lHME5KaV9GdjQ2X3pJLU1hbmlGd0RuX1psaDZxMDZtRXdsYzZHSU10NlZKenlQa0hYbU3SAWBBVV95cUxOcHJaNFIybVVwWUlyRmdFQk1ndGhKcUg2Wms2MjdMaDRjVVJVZnU2UnFyalRqaE5OTVB1ZHhGTnFLcUpYaGlvVjdsLWdnUEJaZWV0MUtMdWxXSUhfX0ZwSVo?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796280798000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
+     "title": "원·달러 환율, 4.9원 내린 1321.3원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnphaVVNdGVBenRuSFQ2eWx1dFJ4N095eklYeFBKSDNvOGk4UlAtYURQODVIYlNwdVpVN2NsU2hncEVjVXRRNmxfdFpkR3FKU2dkeTZnT1R6UkRjM3dxNW13UEhIbjgxcUpHVFJSWFRtX2FyNjlkQTRacGR4LTVPbElmTzVEZ9IBmgFBVV95cUxPNENndWRJejZ0MzRQMGNvS0RsNHpOZUtoeUJXX1dFU2VLMDFIMUhuaE8tckFkYUNaLXk1QlZGeFJGWmQ5MG1GYU9LWkszMjRjWkIyYjdSS01SbXRwYkJQcmRxRkpFMXREX2JRaDBTZWpmR01IZS1vTnNtMlBuWGNzSW5BTUJhZkpXUWs1R1pJSDhkNkZJZ19Rclp3?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796280480000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
+     "title": "[외환] 원/달러 환율 4.9원 내린 1,321.3원(15:30 기준가)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTVJabUp4RTUzNHVobU5jMVFGdi1zWkNFQk1fUXg4bVE0blVNSXdISlVPT3hwREVTMWt3QTJlOF9hLXNRNVdXV0JXSUJDRkhCVFZuQk5Lc1Z6aHfSAWBBVV95cUxQNG5RLWJNSjVWc0hONnQxUmotOWVjRDR1U09yaXNxMGxITklsa1V3MjI3eURVX1YxM2x1MTJvNEFHalBBTDhGVVc2Z1lqb1UtWUYzS0pibjl3VElUMXpiWFQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "거시",
+     "published": 1796279930000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796622514363,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
+     "title": "원·달러 환율, 0.3원 오른 1326.5원",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjFvOXZfOGNyMWtndDl5TExqN3FLYnljOXFabjA1bk1zMnJzVVlCZzhjcXU3YlhhdmEyV29NUS16RVZHWTlNVTJvVTBRSVA5LVlNcnBxQ0o5dXdhMHZ1a3NOdWZBR25UUDJDYnpTTTg0cWltLUFqYlB1aVNwbDlWc21VVk03QdIBmgFBVV95cUxPYTZRbExTQXQtVXZ0SFpsZlhMeWZJdHRFQ085eThVYWNod3pPQzh3RG8teXh4ZF92ZjV1Sk0tVzJWYldKQ2QwX2dsaUNBZWt2SzNSdkxTdEFOU1RxTUx4dFR3T3NOYWw2NndPaVFlQ1VPQkJCaC1MWTNSYVpHNUdfTW5Na0xsQjFWdGhhV1hIZ3NLd3RoVTZuaUp3?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796257800000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796574653521,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "d52d2b6fcbefaceca91b191d5e2bda5da9bccc0e18e36a4cf9e46b7130e63cad",
+    "6bf549da901896b8a75c8b6936bb00b1a7f5b7cb14dfcda3a8011b771de7323b",
+    "46909089787234e9afadf977b19b56b25f86d6460fde12ce1f081a669d06cb89",
+    "6d8e4664e5b0c50da3b927946dd8c61487b7a8bd2fccccff79a46698269bc095",
+    "a96dc9d5ee3ee44da0d5b38e526dd92166c9ad7881c2ca3600a4dd654f70ea7c",
+    "5a823e6040f9b6d91abd860f3da9e1fbca393f1213a5246a52766b29657304f1",
+    "2124f31af8127731e8836c7a414dbf8afd618ad3de2e7a78b3de59deec0abf51",
+    "09250149d9946ffb9dd68d81068eca64bed2c6658d83479778021eac499e5226",
+    "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
+    "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c",
+    "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
+    "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
+    "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
+    "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
+    "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
+    "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
+    "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
+    "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-17ibkg2",
    "domain": "기업·주가",
    "domains": [
@@ -5379,211 +5228,6 @@
    "related": [],
    "item_ids": [
     "5a423254e0f48c0ac3089b3bf80c726d7bf94f8244a9a6bd55541f1646a6a79f"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-5o84q7",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "원·달러 환율, 4.8원 내린 1316.5원",
-   "representative": {
-    "id": "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
-    "title": "원·달러 환율, 4.8원 내린 1316.5원",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWldDWGV2NzdoYW44Ujc0N2U4V0JTMlA2elFaN1lJWUVmMDJ4b0tHV3pVaXdZVnB0ZFhpV1NGQ1pWRHpnNGdmR05fV1JaU092UTZWaUpualF6N2xWUlkzRkxWeFZVRVFYYWozWndEUkp4a2JobmRiUXBocG41d21YUE80X2RSUdIBmgFBVV95cUxPWGJyU3ZzaTUyZ2NxazFJZUFDdk8wdUN5aU5GWWhWeEdKZVFBVUp2VG1tMmp3OGJScFFsa3FrSElaY2N1NVdlQVVMRXZEd2tVUG5tM1I0V1NFWjNjRXpOOEo2aUpqd1VsaXMwQ1hFS3JsRGpuczVXVjAzeEtjcjRtZXhSSFJmTUdVRC16Q29nQUZCclQtaUtBVE9B?oc=5",
-    "source": "조선비즈",
-    "domain": "거시",
-    "published": 1796343660000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c",
-     "title": "19년 만에 최저 엔·원 환율…iM證 “800원 위협, 원·달러는 내년 1200원대”",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSHNwYktGUnRETDdaTS04cHJxeENmY0NyUWxvaVlNbEFxVUJ3czY4UDRiMDNMbkRYUjAtQS0yRFZqZE5LeGdXbDdmRkppdTc2OEtJNktUVXRvOE1XY3V1Vy1IVTRqS2FaTVUwanRfZFRITmRRWmdlRGFLZ2lYbkgweFJFSk9rTWZ30gGcAUFVX3lxTE1hb2xZaVRTV1pTZWFZdFRwUUo3cm1oYTNkZ19FV1FHMmZ2Y3d4NlhOZ1YzNUpPMU5jWEhoMEptbzItOXBIU2lZZ1B3R3EzNkRnTHZCTXNpMWsxX3pVRFo5RlJiWl9oNkNzVFFxRVFrYVFTWTFJNlBwdmhOQno0TmYzZXRZaUhrNFFBbU1hSnYyQS1lN2FxZHZBUFluUQ?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796340420000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
-     "title": "원·달러 환율, 장중 1310원대, 엔화 820원대까지 떨어져",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92bVhGV1RwQmQzVHJlSHR6TnRyLTFtd3lfeFpPWGp1b0RhM3l6M2lGcG1IN0c3SF9XOWhHbDRVazhYS3p3emlncFppa3BBZjF6SmREd0pxZXlSUdIBX0FVX3lxTE1QelBEeE53akJkMzZMTkdFeTFKUldjWmdJcENpbXUzRUN3TDV3Qi1fN0FQUlhIUVpJaXZyX3kwT0YtNzRRU3RzTW5RYnVUNl95cmdEMWxsTU1HSGNpcGJ3?oc=5",
-     "source": "경향신문",
-     "domain": "거시",
-     "published": 1796288340000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
-     "title": "원/달러 환율 장중 1,318원대‥2년 2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2VnQ2eFFLRVo4UGlBTllnLW81ZmxkVmFYZS1ldmVSOUVMTDV1LVhTdzZ1aGVjM1lQS0N1ZG9sRkFGUnc1VjJ1cHlncmRXUF82OFZPT2hLNG9YTzZncEltVHVEelBQRF91bWNXbFJPYkVYTVJs0gF0QVVfeXFMTXNhOGh3ZndpeWpQcmltZGFKMktCWXNfWU0za2N2SWhxSEpOR3ZMUTd2UWVIbnVFNkQxSHltSlJ0VzZ3VVExTUFuemRTQmpqS1RtSU8xNjQ5ZkFFVWw3VTRDRFh6dW0zc3BnRDdRMW8tNmRpeHc?oc=5",
-     "source": "MBC",
-     "domain": "거시",
-     "published": 1796283638000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
-     "title": "원/달러 환율 장중 1310원대로 내려와…2년2개월 만에 최저",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rb3lXT0xaaHRySkFwM2xNRVhSTm5BQ0FqTlFDV0N0SFNRR1d0X19jTkVPbzVIS1gwaHpwTkpjejdUNmZKRTFuYUFrSUVId2dtSmhfMGhEWUtqa0JXQV9HUXduaDJ2Y0o1QUJv0gFwQVVfeXFMTnBXM3dzUWhYSVdGSXVyektzNGUxUHp2aUZHY1doS2trWlBiMzBuZElxeThhMEdmOXhTTmppQVBSc01yOGZLOU9EVmItcHcxcGNTYlZ5UF9OVHZkOHYyd0RVbExvSHl2SkVZbUdoUGpjQg?oc=5",
-     "source": "머니투데이",
-     "domain": "거시",
-     "published": 1796282980000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796629726107,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
-     "title": "원·달러 환율, 4.9원 내린 1321.3원 마감",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZngzOWFJYlZWNVBrbG55dVFkeUwxa2cyU1BmT3lzN0tmcWItdV9TZS0xUlBBWm5xN3ZtRmZzWkd1ZDdiZUJ6LTBFT3RSZXhEMnExZGZGbFVieDg3Q0lsWdIBeEFVX3lxTE93Mzl6WVJqRVEyNi0weXF4SVYzNE5JckhmNUpFNkE4SVkxaUM1TUpwU0xYZlQtUHA1cnNiY01YeHNxSkF5WllBbTFQaDk5N1RNZ3ZsZ3duYzdiOG9PYi1WbWhuUzZUeW1Ua004dlVxaV9WS1A0b19DMA?oc=5",
-     "source": "뉴시스",
-     "domain": "거시",
-     "published": 1796281865000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796611237196,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
-     "title": "원/달러 환율 장중 1,320원 밑으로…2년 2개월만 처음",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9teWZreFZBajBCUmF6RjBLY3lVVkl4YzNMRTJjQ19WN3lHME5KaV9GdjQ2X3pJLU1hbmlGd0RuX1psaDZxMDZtRXdsYzZHSU10NlZKenlQa0hYbU3SAWBBVV95cUxOcHJaNFIybVVwWUlyRmdFQk1ndGhKcUg2Wms2MjdMaDRjVVJVZnU2UnFyalRqaE5OTVB1ZHhGTnFLcUpYaGlvVjdsLWdnUEJaZWV0MUtMdWxXSUhfX0ZwSVo?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796280798000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
-     "title": "원·달러 환율, 4.9원 내린 1321.3원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnphaVVNdGVBenRuSFQ2eWx1dFJ4N095eklYeFBKSDNvOGk4UlAtYURQODVIYlNwdVpVN2NsU2hncEVjVXRRNmxfdFpkR3FKU2dkeTZnT1R6UkRjM3dxNW13UEhIbjgxcUpHVFJSWFRtX2FyNjlkQTRacGR4LTVPbElmTzVEZ9IBmgFBVV95cUxPNENndWRJejZ0MzRQMGNvS0RsNHpOZUtoeUJXX1dFU2VLMDFIMUhuaE8tckFkYUNaLXk1QlZGeFJGWmQ5MG1GYU9LWkszMjRjWkIyYjdSS01SbXRwYkJQcmRxRkpFMXREX2JRaDBTZWpmR01IZS1vTnNtMlBuWGNzSW5BTUJhZkpXUWs1R1pJSDhkNkZJZ19Rclp3?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796280480000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
-     "title": "[외환] 원/달러 환율 4.9원 내린 1,321.3원(15:30 기준가)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTVJabUp4RTUzNHVobU5jMVFGdi1zWkNFQk1fUXg4bVE0blVNSXdISlVPT3hwREVTMWt3QTJlOF9hLXNRNVdXV0JXSUJDRkhCVFZuQk5Lc1Z6aHfSAWBBVV95cUxQNG5RLWJNSjVWc0hONnQxUmotOWVjRDR1U09yaXNxMGxITklsa1V3MjI3eURVX1YxM2x1MTJvNEFHalBBTDhGVVc2Z1lqb1UtWUYzS0pibjl3VElUMXpiWFQ?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796279930000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796622514363,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
-     "title": "원·달러 환율, 0.3원 오른 1326.5원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjFvOXZfOGNyMWtndDl5TExqN3FLYnljOXFabjA1bk1zMnJzVVlCZzhjcXU3YlhhdmEyV29NUS16RVZHWTlNVTJvVTBRSVA5LVlNcnBxQ0o5dXdhMHZ1a3NOdWZBR25UUDJDYnpTTTg0cWltLUFqYlB1aVNwbDlWc21VVk03QdIBmgFBVV95cUxPYTZRbExTQXQtVXZ0SFpsZlhMeWZJdHRFQ085eThVYWNod3pPQzh3RG8teXh4ZF92ZjV1Sk0tVzJWYldKQ2QwX2dsaUNBZWt2SzNSdkxTdEFOU1RxTUx4dFR3T3NOYWw2NndPaVFlQ1VPQkJCaC1MWTNSYVpHNUdfTW5Na0xsQjFWdGhhV1hIZ3NLd3RoVTZuaUp3?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796257800000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "6c3cbaf20dc86f6a89c3cdbd03a027b05b03f9bdad8f33ddf115b00a891c8465",
-     "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1796194307000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "5534042f954639d28cca27060b0177d2392c599989fab479353834be3aaf2418",
-     "title": "원·달러 환율, 0.1원 오른 1326.2원",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnJVQVNkZDJKU2ZiUF9IR1hfYnA1bEJUdnk4MjBSbWk0cXYxVVhLc0EyVXF4S2JxRWF3MEJ4M2l0TWNTU2tXQTRSNWxzWUxHUU1nclp1U0dEZXFtdEozb0tBYlpIdFRwTzFsNkhQY2E1NVVqbFZfMVlrVWFGQ1k4Q04xMVBXZ9IBmgFBVV95cUxNdk9ubTNIcWRSMzhST0Raa1pKNWxFNXJmZHVSYWQ1cjgwcFRIR2kwTjRndlVHcHZZeTI3cVJObC1IR1ZTelg3RHR3TzIyV1dsSUxrNHVSbXh1SmdGREV5WEo5R2lIVkZBekRYS2dqRTVJVng2WUlGV0FqYmFONmxuWHdFYm1PWU9WQ0R5YzFGeXBFUXR1cmJLS0xn?oc=5",
-     "source": "조선비즈",
-     "domain": "거시",
-     "published": 1796193840000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796586976866,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "1c7b5e9780444348949899191ada22327b2ad365c0a240530499c838781b5714",
-    "359dc03446bac5546d026192dcae186880d55e5ef8624d3280e5a7de6804e11c",
-    "a962b376bae0ac7216f33f480ca1fb173686bd8f1082d02dacb296856072efe4",
-    "8644bcf9916491f985276be6873b58f53dfa33a3960bdb830fd9f1026a30c0e9",
-    "b34cb7eca753e872c1bfd4f1665fb615422f7a5e1d4970b6b054236820fb0d8e",
-    "34c3cf064234f8c806aa7d40ab86e5bf79324ce73478d38f623b6eea0f5bad12",
-    "4c0d71353b0b5e7b74c7185866f1b8812fb0aa727ad5758629368c3fb6b4b68d",
-    "32c34d35593cf824573d427fadc126889bd8412a2dfaf9cee60d37caa667e2ff",
-    "53cfe67302175cccda86fd2448afd1841a7176db02fb1ba1d1bee9a0571bfc12",
-    "290ef67685499a81828b44830cc9c8b3f52352b5d31f4fb186bd90ddcc2076e7",
-    "6c3cbaf20dc86f6a89c3cdbd03a027b05b03f9bdad8f33ddf115b00a891c8465",
-    "5534042f954639d28cca27060b0177d2392c599989fab479353834be3aaf2418"
    ],
    "method": "title_similarity"
   },
@@ -5851,86 +5495,58 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-1ejb1h1",
+   "id": "cluster-v02yvg",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "돈 풀어도 중국만 배불린다…세계 제조업 30% 장악한 中의 역습 [차이나 워치]",
+   "representative": {
+    "id": "f5c3c0e5e5137566fda29a09c3ffeaf99ebe369c6f71f41ad56969566ca4721f",
+    "title": "돈 풀어도 중국만 배불린다…세계 제조업 30% 장악한 中의 역습 [차이나 워치]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGcnlCWkI3LTNZQ1hJMldOU01JaHNhY3N4UkNTdllVZHBpTHpqb1c2R09Mc0l4cF9TSEctaHQ1QjU1MGxjWXFENGNvcFZTM1NvYnJUeVFoOHNSdw?oc=5",
+    "source": "한국경제",
+    "domain": "정치·정책",
+    "published": 1796799768000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f5c3c0e5e5137566fda29a09c3ffeaf99ebe369c6f71f41ad56969566ca4721f"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1e1o1lx",
    "domain": "기업·주가",
    "domains": [
     "기업·주가"
    ],
-   "title": "AI 반도체 하락에 베팅했던 마이클 버리, 일시적 매수로 전환",
+   "title": "[속보] 코스피 1.27% 내린 5,260선 마감",
    "representative": {
-    "id": "7d5b4846cf0093e52e8d8f0e155f81d9b36640f8c329cc133e83e606ae1e4306",
-    "title": "AI 반도체 하락에 베팅했던 마이클 버리, 일시적 매수로 전환",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NcHhQY2s0UFVQWW5GQmRFM3ZFSXBORHdGaXU1el9xSnI1WmVIa0ZWQ256ZjNZWHVxN2l1NVNYTDRsY0Q0UVpKdTNmTGE5RU9WRkQ1dlZveGdjaXFOcGFXWWEzRXJiamlO?oc=5",
-    "source": "동아일보",
+    "id": "ffa910e28f195c4fc03ab2aa87e44e611ad93ff268636d8b1bce37aea8561a7c",
+    "title": "[속보] 코스피 1.27% 내린 5,260선 마감",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Kclo5b3BIRTUwNDdId1hOTC1rTkNqeWJlSjIwa212RlQ5LThxRVcxMF9SMEoteXp3eU5tUDVmSl9GT2x3MVBsMzhGb3FjaHNybDBOb0pHeUN1QnRfX2V2NzRjY0dhb3FyR05vVzlKYw?oc=5",
+    "source": "YTN",
     "domain": "기업·주가",
-    "published": 1796197212000,
+    "published": 1796798220000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1796616808484,
+    "firstSeen": 1796803194416,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "7d5b4846cf0093e52e8d8f0e155f81d9b36640f8c329cc133e83e606ae1e4306"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1dsad19",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "범정부 '정년연장·상생고용 추진단' 가동…단장 李부총리",
-   "representative": {
-    "id": "8bc4407f4f7c7587dd4b5b48d25dbce4957c4ab95eec2dcc8adfc53fb7347c5b",
-    "title": "범정부 '정년연장·상생고용 추진단' 가동…단장 李부총리",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXSTRrY3dkeGdkUl9SSWt3OTVTaWlxaTRtM2d5RmY2X0JiTmQ2bm9QcnFRYm9xTzBUcVhlTWNmOTBGVjVua21NWnFtTUQteVJfZ1BMUg?oc=5",
-    "source": "이투데이",
-    "domain": "정치·정책",
-    "published": 1796195040000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796590260383,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "8bc4407f4f7c7587dd4b5b48d25dbce4957c4ab95eec2dcc8adfc53fb7347c5b"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-ssge28",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "'대미 적자' 싱가포르, 美관세에 \"잘못되고 틀렸다\" 강력 반발",
-   "representative": {
-    "id": "2337f0e4287b235c031093295eee8ce82f525a9b15bfc54d173976b02d20bfee",
-    "title": "'대미 적자' 싱가포르, 美관세에 \"잘못되고 틀렸다\" 강력 반발",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rX1VZMHBpdWo5UHdoZmxLMWRGaFdDNVJNdHVKaWdPZDU2OV9CM3pIRDUwVzhpdzNLWU45ZWZtdXhrcjlIVnRMSW1YcVFzMmNCTGpXamNpc3llUVnSAWBBVV95cUxPNzNfb1N4a0NQbUJjWkZpSHdBdVdTWHQxa1BQOUtPVFZLTGtOM2xEMTRrZFR2eXJUYmk0WmphS2RVSWZOSjFfbWU1OWM5ZmdiamZWNTFSMmZqcjY2bnpsMkw?oc=5",
-    "source": "연합뉴스",
-    "domain": "정치·정책",
-    "published": 1796194653000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "2337f0e4287b235c031093295eee8ce82f525a9b15bfc54d173976b02d20bfee"
+    "ffa910e28f195c4fc03ab2aa87e44e611ad93ff268636d8b1bce37aea8561a7c"
    ],
    "method": "title_similarity"
   },
@@ -6164,6 +5780,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-gb9wnw",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "민주 원로 “한준호, 결정적 한 방 없어…사과·반성하면 장관 결격사유 아냐”",
+   "representative": {
+    "id": "9fa7a6af0fd11da9c83ae655558fa2066bd326bfa590d7bdf6160e9b48f38115",
+    "title": "민주 원로 “한준호, 결정적 한 방 없어…사과·반성하면 장관 결격사유 아냐”",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VT045bjVoTHZKLW9HVXA4U2tnbFZkbkdpYkNvRVluUmM0cUczSzdfd2xRMWhqNXRoRHJsaDJYcXJXNmxxU1ZEZ01OaFQ4RW5YbllpX2F3?oc=5",
+    "source": "매일경제",
+    "domain": "정치·정책",
+    "published": 1796781815000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "9fa7a6af0fd11da9c83ae655558fa2066bd326bfa590d7bdf6160e9b48f38115"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-181f2oe",
    "domain": "거시",
    "domains": [
@@ -6197,6 +5841,21 @@
      "ticker": "",
      "label": "",
      "firstSeen": 1796648308633,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "00be2bc5f3a1ac8aacd5cd56d20072d8b0eda5ae4fc9126edc5e29b9fcd45cac",
+     "title": "[경제 포커스] 한은 금통위원 “불확실성 커져 기준금리 전망 ‘점도표’는 양날의 검”",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjlJN19ULVE2LTlYM1A2UXo0SE5ZaTNScXN2TXlRZGs3V1dob1BJNVpUYUpKN2hMMTIxb0ZJdzdZaW9fVlRwSm5wdndmWnMyell2c2hDNEVBVXI3VDAzRl9laVVFWlR2TEIyQks3cGZSVmZHcjdNQUhuR2xxTzQyOVkwVzRRd9IBmgFBVV95cUxOYkpFZlpaeG50VGgzcmZZOU9USzctWktkRDV1dkFEVzFaTUFCSF9UV0VWTDd6aHFrZDhxbjdLNVVkc3BsbGRmUEh0SnpSTU10SHNVbzJhUzBqbnY4RE5NRzVIUWlwZEVkU19CUU9jY0FHMXBMRmFOTjJQNnYyN1FfZzBENUNKdUo4dlNnT0lQU093RWQzNTBJVk5n?oc=5",
+     "source": "조선비즈",
+     "domain": "거시",
+     "published": 1796626380000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796803194416,
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
@@ -6250,6 +5909,7 @@
    "item_ids": [
     "83bfebee6f19ad94918617d2f9acea69811372e780a8235029dc444440262089",
     "706a2dee0f6cd4d986d8a71b303ae4032161932ed41d29517fd1d1786cb0faa9",
+    "00be2bc5f3a1ac8aacd5cd56d20072d8b0eda5ae4fc9126edc5e29b9fcd45cac",
     "0947cad2bd57b3185a7db4524d5ae2fd7a54d418bcfbe7ebc7f6404b4d9ced53",
     "e3de39194919ca0e78b99bd065c98216fbce0f2aa79181764c06472dfd9bc69f",
     "f74c55656577d6a3d998f9ad5d9a20ebd582c26ff7c9d4899a22ceaf177c4d76"
@@ -6420,6 +6080,21 @@
    },
    "related": [
     {
+     "id": "2ac714c99a93b17a0092792250e36bf71cfb343a1fec2be037f2dc430a031649",
+     "title": "삼성전자, ‘데이터센터 냉각’ 미국 업체 19조 원에 인수",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ucU01NUdBTW1iLWk2SVpTSTlpU203cUxoYzNkckx1TGtJLUpwMkVXY3pWblBFZ0JsTUtpWE1xWVBobllTcEVBVUJaVVBhajdyckdESUhELVBzNy1ZQU5iSWdqRVN4QQ?oc=5",
+     "source": "KBS",
+     "domain": "기업·주가",
+     "published": 1796775420000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796803194416,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "72121c6d8810754c3a915b54dac2ced4772b7cb5fd84c9233ceff21133deddc4",
      "title": "삼성전자, 미 모덱서스 19조원에 인수…AI 냉각시장서 승부수(종합)",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUW5HVVVaM1J0c1ltNjZfY2kwNEExNjE1a3dBRWZSbF9EQWdGZnhGc2dnSTRyeERPX3F5MW52T0FMckF2QTJvUTJ6eXR6QVNnbFdTS3AzdmRQNmPSAWBBVV95cUxOa1lTc0tsN0tRYmxscmNTcFd6aWRpY3AtRGVtd3JNQ3ViekxqZTBUbUZJM0cydjhtMmxta0xBZWxOSXcwSFlvNnFvOFRqMWIyRnlwVnBHSHB1UW9xRWF1LWY?oc=5",
@@ -6437,6 +6112,7 @@
    ],
    "item_ids": [
     "35b50029f19785f3c7ea98839e01eaedf5693613263c0fb11e21767d07d8f6d3",
+    "2ac714c99a93b17a0092792250e36bf71cfb343a1fec2be037f2dc430a031649",
     "72121c6d8810754c3a915b54dac2ced4772b7cb5fd84c9233ceff21133deddc4"
    ],
    "method": "title_similarity"
@@ -6466,6 +6142,34 @@
    "related": [],
    "item_ids": [
     "40528f6246730eacd4e115381db600f6c70107d2410765b99e23de243299abef"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1wof2m4",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "美 0.25% 금리 인상 확률 95%…시장 눈길은 ‘내년 금리 점도표’로",
+   "representative": {
+    "id": "5e49450f4dfa9482afef10b8020e5e88621cc1fe67b3b065a3d87a86e78b0a67",
+    "title": "美 0.25% 금리 인상 확률 95%…시장 눈길은 ‘내년 금리 점도표’로",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SRlZQcUJWVVNDSG5QblRSMERUR0NBNF9SdWVYTXhHazhGWGVfWkZNa1ZoX1hQdVhwRXRKbmpTUElEMXVfWjhIVlBhTzBRTGI4U1E?oc=5",
+    "source": "매일경제",
+    "domain": "거시",
+    "published": 1796776905000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "5e49450f4dfa9482afef10b8020e5e88621cc1fe67b3b065a3d87a86e78b0a67"
    ],
    "method": "title_similarity"
   },
@@ -6634,6 +6338,34 @@
    "related": [],
    "item_ids": [
     "58fc2758de782e8cd7b43d6b1621d1ca696a36c0fe8bd889724c3207911763b8"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-65kyht",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "美 금리 인상 확실… \"채권 투자, 단기채 위주로 해야\"",
+   "representative": {
+    "id": "dbdc7caa6c5fde73635d6696853feba5e24cb2dcb9ac10c61e60ace8bc5869be",
+    "title": "美 금리 인상 확실… \"채권 투자, 단기채 위주로 해야\"",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQXzRJTnlhZnc1NXZLQTJZSnh0enZBMkxJeDBwSF84dFV5R2VQWXBiLVotT25XbndNdHlBRl9oaWRKSGRqWXJ0am5MZnV6SXBGR2JZOTBXUEtjZVFBbzFuYVlZQ1ZYRkRWdm5hbnZUQVctRlQ5WllfMzBqU0E2TVdOdA?oc=5",
+    "source": "조선일보",
+    "domain": "거시",
+    "published": 1796744100000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "dbdc7caa6c5fde73635d6696853feba5e24cb2dcb9ac10c61e60ace8bc5869be"
    ],
    "method": "title_similarity"
   },
@@ -6907,6 +6639,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-ttv0li",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[마감시황]코스피, 2% 올라 5328.41 마감…외국인·개인 매도에도 기관 순매수",
+   "representative": {
+    "id": "4d38b30558688f9700563d8f291f2b600fe60b611357abff2362a034f397cb0a",
+    "title": "[마감시황]코스피, 2% 올라 5328.41 마감…외국인·개인 매도에도 기관 순매수",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NMWNINGw3M0dtd0RUSUQ5M0wtMlY4M2l2SGxNQk1hb0t4UGp0TDhHQTBIMnZqN3BXYkQ3a2x1WEdUMVpLUkY5TUsxN2RQei1ST0VzWVVRSGpuMDN3emMyVXAxcTBlRENPMzc2UWd5Vi15c2tMRGNISVJsaE0wZw?oc=5",
+    "source": "서울신문",
+    "domain": "기업·주가",
+    "published": 1796713680000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4d38b30558688f9700563d8f291f2b600fe60b611357abff2362a034f397cb0a"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-m0w0cr",
    "domain": "정치·정책",
    "domains": [
@@ -7043,6 +6803,34 @@
    "related": [],
    "item_ids": [
     "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-k00td8",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "조각투자 발행법 또 밀리나…발행법·거래소 인가 해 넘길 위기",
+   "representative": {
+    "id": "8f430fea2eb181a68bc93235d0acd50292a9fdde72f2b19b7444ee5671159e78",
+    "title": "조각투자 발행법 또 밀리나…발행법·거래소 인가 해 넘길 위기",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4MTRQN1REMExGQ0xZdDZpT2ZEM3REQTdQR0JJbXE2VnJUZnZpRldtNkN2MDNsV1ZVMkdQVlFUMHRWYl9Na05nWXlFNHNaZw?oc=5",
+    "source": "전자신문",
+    "domain": "정치·정책",
+    "published": 1796706298000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8f430fea2eb181a68bc93235d0acd50292a9fdde72f2b19b7444ee5671159e78"
    ],
    "method": "title_similarity"
   },
@@ -7295,6 +7083,34 @@
    "related": [],
    "item_ids": [
     "d4f11a7e1f32db852cba4228872e040ff8227e1e471a97e96d668df321b2c89d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-e9axrm",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "SK하이닉스, ‘자체 연산 HBM’ 설계 검토… 전력효율·발열 문제 잡는다",
+   "representative": {
+    "id": "56cb54367c65c839a481ce6aa1b67d691c5e54d3aa7b61abd5b3f2bd38691e29",
+    "title": "SK하이닉스, ‘자체 연산 HBM’ 설계 검토… 전력효율·발열 문제 잡는다",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUJ3WEpsMzBfSUNvQU1XYlpVYzB3QjJIdjBpUzFadjFVaUtrRnNLOUJlaklad1hrWHY4REVSNzZzRnl3dzVzNnpzUXd0Tm02Sll6ajU4RGstU3djdFhKaWV3X3o0MEFkdFJPUFhtQ2VaeS0xd195dzRwdS0ybEVScXJ30gGWAUFVX3lxTE10Y2VEUkVZV2t6SVA2UjJpZ1poZkhyZDJPX1dpT2lGZVhra29zTEd5djVwbUpNb01CZGxJM3dYekhjQ1FFUEplMjNsN1hKN2ZJTnZKeDhfeDFfWk5Pa0lycHI5LXJqXzB2SHJoZEQ3TDVyblV4Tlk3Y3dkSkJrNnVsSU5VX1Y3Y1o2OWJxWjc3dnhyRzMwdw?oc=5",
+    "source": "조선비즈",
+    "domain": "기업·주가",
+    "published": 1796689500000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1796803194416,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "56cb54367c65c839a481ce6aa1b67d691c5e54d3aa7b61abd5b3f2bd38691e29"
    ],
    "method": "title_similarity"
   },
@@ -9605,11 +9421,27 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
+    },
+    {
+     "id": "e4ac711450cd9e6bee461cd12d7922d72e21104170f5c8ab6b6eed64fe6552ba",
+     "title": "野 \"학력논란에 인종비하\"…與 \"악의적 낙인찍기\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wYUdlWm9yS2pZZlROS0JFd0ZpOEI3MEVMTDlEUHlRYUw3TlFLNVZWczN6c1lHLVhnRmNTLVU0TWlySXZYNV9lSkpKZ0FMQVZaSmg4Uk05bS1oS2FKT0pveWg4MmdZQ00?oc=5",
+     "source": "연합뉴스TV",
+     "domain": "정치·정책",
+     "published": 1796588280000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1796803194416,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
     }
    ],
    "item_ids": [
     "fd20c4e55cc1d028a2b1b7feea3d01e90da80d73d2d750def75915da9d966b9e",
-    "4dafd34522e83ebff032de4b7a16ab609f0104d518635adf3c78c2d9bf79a0e6"
+    "4dafd34522e83ebff032de4b7a16ab609f0104d518635adf3c78c2d9bf79a0e6",
+    "e4ac711450cd9e6bee461cd12d7922d72e21104170f5c8ab6b6eed64fe6552ba"
    ],
    "method": "title_similarity"
   },
@@ -16380,468 +16212,14 @@
     "6b3995bb34f5c8b0a1f61beb2b87887300fba88c44ffb1571c02fe10052cfebf"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-14xubqj",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "정부, 與 정년연장 법안에 \"존중\"…'범정부 추진단' 꾸린다",
-   "representative": {
-    "id": "19ee42296e9eeb8afe7d14578420c88d98097a6b491661c759fb8e8378691633",
-    "title": "정부, 與 정년연장 법안에 \"존중\"…'범정부 추진단' 꾸린다",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aOGNvWldNVm1vYW5vV0hVSG1XalAtTlpVMDJ3MzViMC1zUmswb2g3UFVXa0taMW05Q2VrbmpOcjRiTGNOWklaeTNkdzRaUlk1dDV2YU1NRVM1aGfSAWBBVV95cUxQVTVqRjl6dTl3OFFuYXpNRzY0NTN6RjM1QV9yQ19nZWJyQ1FaNnYwM05CV2tseEJUcEZhWjNZbmpWYko3dy1IeEw1TVI5enhGbkNuTnRYaUZlMEVZRzhCZ3k?oc=5",
-    "source": "연합뉴스",
-    "domain": "정치·정책",
-    "published": 1796197615000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "19ee42296e9eeb8afe7d14578420c88d98097a6b491661c759fb8e8378691633"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1b0uo6a",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "충북도, 사회연대경제 정책수립 용역 착수…내년 7월 완료",
-   "representative": {
-    "id": "58c4a4b26e2a72ad621d51031cb251a68ae21494243d2040f831c80e6a9ff668",
-    "title": "충북도, 사회연대경제 정책수립 용역 착수…내년 7월 완료",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZnRwMXRTSDUwTHNSY0NtaDBZRXdXX0VmZjFWN2ViWGpQUGNRWDFXMEI1dGw2ZHNwbEpLY3V4WjBWU1R3T2E4NWdlNTZvUzQtQVp5cFNiRlpCdGfSAWBBVV95cUxOay1YTHpNdnpSYV9pSjVMYW1NeTM0SUx0NTRxNm1QY0dJekNya1puOVVlSDl4cTVYVGxNM05xS1BiTlVudWtjZjJHdWF5NzVCR3NPYjIwUF9ySnh0WDR2cnk?oc=5",
-    "source": "연합뉴스",
-    "domain": "정치·정책",
-    "published": 1796197433000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "58c4a4b26e2a72ad621d51031cb251a68ae21494243d2040f831c80e6a9ff668"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1vkzs1a",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "ESG 공시 의무화 물꼬 트이나… 자산 10조 대기업 107곳 ‘발등의 불’",
-   "representative": {
-    "id": "aa84e43dd1674cd0d8aa3c226d1c6fd5e70aa01fcb1a86683d4336306084a26e",
-    "title": "ESG 공시 의무화 물꼬 트이나… 자산 10조 대기업 107곳 ‘발등의 불’",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGswRE9MV3RzVmxVaWRCUXZiaXU1XzF4c2xhc3hYTDJycm5RZnJrWnEyak9ZXzdZc0xyR3FGMmZhSXZoaFRDbTk0UXZ4djN6ai1nNUtGU3hSRnczSmtRNmVwYzVOZ0tkNXo3Um9BcklBajlZZElQQVdtYV9iZ2FSTkRjZlJ0ZXNy0gGcAUFVX3lxTE4zN1RMd3Y3QjB4VTNKWGdXM0plTEhYSDNPbTZrcXBtTTM2cTNIei1QUzB1REFRaW82cWlTSExScnl0N2lheHAybTl3LWlnVTlRVW1NcHc3emtQX2RWZEJZcGRwdnRpeXBlUWxPek5XdkFMb0ZlaE5reFp1allkdHJhTGJHbl9Wam5JY0RBU0lGTzNsanJKZ0NnbzI1Ng?oc=5",
-    "source": "조선비즈",
-    "domain": "정치·정책",
-    "published": 1796196120000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "aa84e43dd1674cd0d8aa3c226d1c6fd5e70aa01fcb1a86683d4336306084a26e"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-jwk2cg",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "정부 \"與 정년연장 법안 발의 결정 존중\"…경제부총리 주도 추진단 출범",
-   "representative": {
-    "id": "7a7ed8c80f7c9d7b8701ecbf1866c6a3b87fa807cc21da8b9906e9ef553009e8",
-    "title": "정부 \"與 정년연장 법안 발의 결정 존중\"…경제부총리 주도 추진단 출범",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ycnJVb0N1VmN0OHE4NUxnWGFVcDlhY2diUkFTa3JrS0F1dTIzeUl2QWJ5SFRadjUxY3UtQkpfQzJPcFMtbGJWZEgweFdTdVczZ09aY0VERWcwcEhuS3VzWtIBeEFVX3lxTE5xU3AzQWlNMkJ4NGdyb1pUa1BZM2wyMlJ6ZFp4aGZLMWtoTDh5UVYxSnI2ZlZYc0pqTzd1aGhEWG1NSnFOMUl3czBBbjFWOHRIYWJDV3hDV3FvY0NOcnFuT1JGdmcyR3k2QlR3ZFpXQ1BOZGdPR1BLLQ?oc=5",
-    "source": "뉴시스",
-    "domain": "정치·정책",
-    "published": 1796196037000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "abfda0c70179b11c67bfc966222cddb8087e430f1e5600ac0989e1e3cdc96144",
-     "title": "정부 \"정년연장 법안 발의 존중\"…경제부총리 주재 추진단 출범",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ib19qRTNwajg2TzhjdTlzQnJ2Q2xQa1ZDLXlLeDc5dUFZb2VOek9IQ2pkNlJxX3NtZURDeGtpRmM1ZDVpY3BqNFcxbG5kbDRMNU5kTTM0NHRZcDZrLUUxck96LS1UN3lERHk2UXZjMlU?oc=5",
-     "source": "연합인포맥스",
-     "domain": "정치·정책",
-     "published": 1796194612000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796574653521,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "7a7ed8c80f7c9d7b8701ecbf1866c6a3b87fa807cc21da8b9906e9ef553009e8",
-    "abfda0c70179b11c67bfc966222cddb8087e430f1e5600ac0989e1e3cdc96144"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1s7zvi9",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "코스피 5거래일 연속 상승 마감…외국인 순매수 이어가",
-   "representative": {
-    "id": "5759bc9cf0852382cc72a87ed80f62e1a91065a46838f551a22979d05f1ff23d",
-    "title": "코스피 5거래일 연속 상승 마감…외국인 순매수 이어가",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rcF9IUWxwZkRsN0dDRlBsYWdvOHpqbXFXMFBnZVFvSFgzWUNmc3BmVlBRV2s2XzZ4eHVzTlNiR3Z6b1VsNEI1LUhBUnl3X0J5YnhFOGJKejVLSmRwYXR4Ry05RE95Zw?oc=5",
-    "source": "KBS",
-    "domain": "기업·주가",
-    "published": 1796195820000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "27e1a1431e39770a9f2d71dcf5e07417e9743c401b331d11ac11a0fdac4c7395",
-     "title": "코스피 5거래일 연속 상승 마감…외국인 순매수 이어가",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BOG83Q19FRXVQY0R3ODByWXlzWko5Z1ZSWVBmZHBDRld5SFR0a1BBdXloSWZpMU5FbXBTTnlvQzdPNmg3N1d0bFlzRnVMazczUjhGcXJKZF80bFk?oc=5",
-     "source": "KBS",
-     "domain": "기업·주가",
-     "published": 1796195820000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1796623134010,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "5759bc9cf0852382cc72a87ed80f62e1a91065a46838f551a22979d05f1ff23d",
-    "27e1a1431e39770a9f2d71dcf5e07417e9743c401b331d11ac11a0fdac4c7395"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1myvw75",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "외국인 1조 샀다…코스피, 5300선 마감",
-   "representative": {
-    "id": "3df1ed823b8008f9d2e47db53c29c0167657ecc29f16fde4cfa516a5916bd963",
-    "title": "외국인 1조 샀다…코스피, 5300선 마감",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wZW1pSmRyZDlaVVhvUTRKaXhSejA2enU4V2lrdzBQeUU4cm9DM0NyUm1mek9TTGhpZVRuMDFyQlhPeV81VWJMRS01dVFKZw?oc=5",
-    "source": "전자신문",
-    "domain": "기업·주가",
-    "published": 1796195643000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "3df1ed823b8008f9d2e47db53c29c0167657ecc29f16fde4cfa516a5916bd963"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-v94pm9",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "'韓 과잉생산 지적' 美무역대표, 현대차 보스턴다이내믹스 찾는다",
-   "representative": {
-    "id": "5811cc9fd126d435068894cd8fcf0ab946efdf8c1078c59a560572bc246a443e",
-    "title": "'韓 과잉생산 지적' 美무역대표, 현대차 보스턴다이내믹스 찾는다",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1N0oxeDIyczBLcWpFZXFIZEg3TlFJMVFCNjRQQzZ4Z1pmVHB5ZmNPMkotUzZVaDBtS21tZkRhTXYxMWZ6TGRLMHlzemtpck1vSDZ5REtmQXFUTHROTlZqWmZXVnl2cjRQb1dPUC1zdGMtOWc?oc=5",
-    "source": "이데일리",
-    "domain": "정치·정책",
-    "published": 1796194869000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "5811cc9fd126d435068894cd8fcf0ab946efdf8c1078c59a560572bc246a443e"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-c2t9ww",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "정부, '정년연장 추진단' 출범…65세 연장 후속과제 본격 논의",
-   "representative": {
-    "id": "6eb5cc56201e2b098ef5d1fc9b879be59284c8ebb3f9b1e21f0c2a0ad6fd561a",
-    "title": "정부, '정년연장 추진단' 출범…65세 연장 후속과제 본격 논의",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdldkek1xR2ZpMTVUSjVkUklJZEJseFZ0eVZoa1FaWFk1dFBfTy1pRHZYRGJtUWkweUZOSkpON1pEZFN6djZXQXpySlFGdy1MVUdzZVpScWJsUklHZlBGcnlKTWxZdTBZVW5aS2pNQ2Y4XzBmRXNJbDJ0dVFtU1V4Yw?oc=5",
-    "source": "이데일리",
-    "domain": "정치·정책",
-    "published": 1796194025000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796588932698,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "6eb5cc56201e2b098ef5d1fc9b879be59284c8ebb3f9b1e21f0c2a0ad6fd561a"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1mm6lc6",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "노사 합의 불발에도 ‘정년 65세’ 간다…정부, 범정부 추진단 가동",
-   "representative": {
-    "id": "9ab1abc0104a337f846928a44c6c32a78935da19eb66b77e85a6cbd7c050b20f",
-    "title": "노사 합의 불발에도 ‘정년 65세’ 간다…정부, 범정부 추진단 가동",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tOG53RlV3S2stYVN5OHJ2eXdpRkFfQzFWem1jOHJFM0wwTnVfVUJLeW40Mkp4clpNUWFSdWJxcHpRSG1vb1pEQXNkSmt1NldPWGkwY3dB?oc=5",
-    "source": "헤럴드경제",
-    "domain": "정치·정책",
-    "published": 1796193836000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "9ab1abc0104a337f846928a44c6c32a78935da19eb66b77e85a6cbd7c050b20f"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1q1qrp",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "[증시-마감] 코스피, 강세 출발 후 5,400선 반납…차익실현에 뒷걸음",
-   "representative": {
-    "id": "cc1663826981d4111c4a0598a6dca4c69b808b173cd1184ef9997c6bcd3fec2b",
-    "title": "[증시-마감] 코스피, 강세 출발 후 5,400선 반납…차익실현에 뒷걸음",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKbXR2Z3B3bmNVeFAxTEROZFNPZWR0aEdsQ3ozdUhlRVBGeEVqTEU1RHNpazQ0NFVNSV9Cc2xLcVhZODl4VURRckJOcG90X1J6R3RiTEtuZXlGQlZqWFplVEp6SWZvMDZ3S1dZVVJZZDc?oc=5",
-    "source": "연합인포맥스",
-    "domain": "기업·주가",
-    "published": 1796193673000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796579274000,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "cc1663826981d4111c4a0598a6dca4c69b808b173cd1184ef9997c6bcd3fec2b"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1fcwct0",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "속보 코스피, 5300선 마감...5거래일 연속 상승세",
-   "representative": {
-    "id": "8e25a1d5436a0ea781574342e64e3c82a3149e7a924f42afe2e67cdde6931039",
-    "title": "속보 코스피, 5300선 마감...5거래일 연속 상승세",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aSF9mRjU4NjAzV1pKWG9oaldmbGRwOE1pWXhkODhGNzNzYlFzZFBzY0dmY3RvVDhlVTNkaVViN3VfcGhNOG1XTTJuZjJhVE53dEdnWWQwc1hNUWF2OGc?oc=5",
-    "source": "YTN",
-    "domain": "기업·주가",
-    "published": 1796193660000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "8e25a1d5436a0ea781574342e64e3c82a3149e7a924f42afe2e67cdde6931039"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-12bx422",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "[단독]적자기업도 생산세액공제 혜택 받나…정부 \"직접환급·제3자 양도 검토\"",
-   "representative": {
-    "id": "6d4ebd5d5cebc5defc2975440a4bbe26590e894a8dca0dd7322b6b18aa36b56a",
-    "title": "[단독]적자기업도 생산세액공제 혜택 받나…정부 \"직접환급·제3자 양도 검토\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkUV9jVVlEemQtX3ZiRzVxZk5TdnVTOF90cXBjUWphaHVEZVNDamY4WVlCdnFsb1FUbGFUdEV0d2NGQlZGcHExVGVWbTBOWjFJano2SEI4Mk0wRWpma2RHTtIBeEFVX3lxTFBfMjdDWUtUQ215TmZlcENNX0RWTDl2b3M1X1pELVptMjdQS1lEbWJMUHhVVkNMMjVBUzIwYTlwR0lzTUNqZ3RrNnoyNWtKWGxqd1lUNFlXWDdaMWdKUHgzZXdWamMzM1pSY1JXVmhOMWkwbFZPMV9NTA?oc=5",
-    "source": "뉴시스",
-    "domain": "정치·정책",
-    "published": 1796191200000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "6d4ebd5d5cebc5defc2975440a4bbe26590e894a8dca0dd7322b6b18aa36b56a"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1dvshn2",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "與의원들 \"SNS 과몰입, 아이들에 맡길 문제 아냐\"…관련 입법 촉구",
-   "representative": {
-    "id": "0127f4a168e8ce8b64bbab1ca03017be3d0ac31ceed054a5c0092ef5fe4c4700",
-    "title": "與의원들 \"SNS 과몰입, 아이들에 맡길 문제 아냐\"…관련 입법 촉구",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBcGR6N0kwWlBSbWlYQUoyVVotODhtYWhSaGxkdnJmbGMyMGlqaDZNN0hfaVNiZU9TbWFoei1wbElVT0Z0bmd4WGREcmxCdWZiSHlYWEY4MjJOZw?oc=5",
-    "source": "뉴스1",
-    "domain": "정치·정책",
-    "published": 1796191170000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796611237196,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "0127f4a168e8ce8b64bbab1ca03017be3d0ac31ceed054a5c0092ef5fe4c4700"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-qim6o1",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "이준형 서울시의회 기획경제위원장 “사회연대경제 정책, 현장 중심으로 재정립해야”",
-   "representative": {
-    "id": "ebfb1071eb92e422cf7cd4be2b87bb460c45c90c70e4e4b47cafe322ace2a435",
-    "title": "이준형 서울시의회 기획경제위원장 “사회연대경제 정책, 현장 중심으로 재정립해야”",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGRHBmT21WWVZtWTg4Y2w1d0UwMTdYMHRYWnFmMHVUUm4zNndZd0Y0b2VmUnlWbkZ0RUlQVXE3cUJCd2YtY21tT2NoNkdEVUxR?oc=5",
-    "source": "문화일보",
-    "domain": "정치·정책",
-    "published": 1796188989000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "ebfb1071eb92e422cf7cd4be2b87bb460c45c90c70e4e4b47cafe322ace2a435"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-6k6szq",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "성북구, 사회적경제 정책 기반 우수상…제도·행정 추진체계 높은 평가",
-   "representative": {
-    "id": "8855fe553cd7e48b59116a10fc9c12565e7b5b8832201709ca335d99171ea0d8",
-    "title": "성북구, 사회적경제 정책 기반 우수상…제도·행정 추진체계 높은 평가",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BYXpmTjd1clpfN0RUa0pfM0xUS3JGNnFZQkgwVFg2Vm85MkRJN0l0amhFcEZwRXpPeGlYdUdNUGl3bWJxX1l1eVRoZ3gxS0R5TC1uOXJR?oc=5",
-    "source": "헤럴드경제",
-    "domain": "정치·정책",
-    "published": 1796188593000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1796574653521,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "8855fe553cd7e48b59116a10fc9c12565e7b5b8832201709ca335d99171ea0d8"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [],
  "stock_insights": [
   {
    "symbol": "005930.KS",
-   "driver_tag": "M&A 및 목표가 ",
-   "summary": "미국 AI 냉각 업체 모덱서스를 19조 원에 인수했으나 외국계 증권사의 목표주가 하향 리포트가 겹치며 약세를 보였습니다.",
+   "driver_tag": "",
+   "summary": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
    "sources": [
     {
      "id": "35b50029f19785f3c7ea98839e01eaedf5693613263c0fb11e21767d07d8f6d3",
@@ -16852,37 +16230,21 @@
      "published": 1796777112000
     },
     {
-     "id": "72121c6d8810754c3a915b54dac2ced4772b7cb5fd84c9233ceff21133deddc4",
-     "title": "삼성전자, 미 모덱서스 19조원에 인수…AI 냉각시장서 승부수(종합)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUW5HVVVaM1J0c1ltNjZfY2kwNEExNjE1a3dBRWZSbF9EQWdGZnhGc2dnSTRyeERPX3F5MW52T0FMckF2QTJvUTJ6eXR6QVNnbFdTS3AzdmRQNmPSAWBBVV95cUxOa1lTc0tsN0tRYmxscmNTcFd6aWRpY3AtRGVtd3JNQ3ViekxqZTBUbUZJM0cydjhtMmxta0xBZWxOSXcwSFlvNnFvOFRqMWIyRnlwVnBHSHB1UW9xRWF1LWY?oc=5",
-     "source": "연합뉴스",
+     "id": "2ac714c99a93b17a0092792250e36bf71cfb343a1fec2be037f2dc430a031649",
+     "title": "삼성전자, ‘데이터센터 냉각’ 미국 업체 19조 원에 인수",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ucU01NUdBTW1iLWk2SVpTSTlpU203cUxoYzNkckx1TGtJLUpwMkVXY3pWblBFZ0JsTUtpWE1xWVBobllTcEVBVUJaVVBhajdyckdESUhELVBzNy1ZQU5iSWdqRVN4QQ?oc=5",
+     "source": "KBS",
      "domain": "기업·주가",
-     "published": 1796772586000
-    },
-    {
-     "id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253",
-     "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-     "source": "조선비즈",
-     "domain": "기업·주가",
-     "published": 1796686020000
-    },
-    {
-     "id": "1a582542a01b6e42cefeabb518c46e397588dcc953faeaafaa6bf2484b22b118",
-     "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCT3hlSXBRU3JpMzloR0JaaEFCNi1jLTlnT195VnIyNjVhd0VhRkJpMXIxamMwaUJlZ05BQXlvLTZQMFQyRVV4UjBPM200QnhIT1E?oc=5",
-     "source": "매일경제",
-     "domain": "거시",
-     "published": 1796676724000
+     "published": 1796775420000
     }
    ],
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "note": ""
   },
   {
    "symbol": "000660.KS",
-   "driver_tag": "외인 매도·목표가",
-   "summary": "중국 공장 매각설을 공식 일축했으나 번스타인 등의 목표가 하향과 투자 심리 위축으로 하락했습니다.",
+   "driver_tag": "",
+   "summary": "SK하이닉스, 中 충칭공장 지분 매각설 일축…\"매각 계획 없다\"",
    "sources": [
     {
      "id": "c799a091876f38dc10303a384a2f117e8a697f23263f16803a0fca4b989f14df",
@@ -16893,29 +16255,21 @@
      "published": 1796716740000
     },
     {
-     "id": "d0280f81fa9427acde47fd2ddb295973dcbb1d751de499f452fc0aaf3c0e8931",
-     "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
-     "source": "한국경제",
+     "id": "b57d9f0c70586543937b4d89eef635b0761eaed1ba69b7ab38c1f48caa1fa236",
+     "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
+     "source": "뉴스핌",
      "domain": "기업·주가",
-     "published": 1796694471000
-    },
-    {
-     "id": "fb818f01ff797afa3eac443952b7b0304ff106a77cd43e44a696fad05eba3253",
-     "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-     "source": "조선비즈",
-     "domain": "기업·주가",
-     "published": 1796686020000
+     "published": 1796697060000
     }
    ],
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "note": ""
   },
   {
    "symbol": "005380.KS",
-   "driver_tag": "신차 디자인 공개",
-   "summary": "외관과 실내 디자인을 대폭 개선한 신형 싼타페 공개 및 입법 지원 기대감에 힘입어 상승세를 나타냈습니다.",
+   "driver_tag": "",
+   "summary": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질",
    "sources": [
     {
      "id": "9f727f3e06fd30e8b04c93955f4fd612bed12babc54a7afea3974c19f3443494",
@@ -16932,17 +16286,9 @@
      "source": "조선비즈",
      "domain": "기업·주가",
      "published": 1796774880000
-    },
-    {
-     "id": "599e9c8864ebb5199d31deaf45738aa44c98f5d483e651eb54f642a1ac90ab9a",
-     "title": "국회의장 만난 정의선 회장 \"법안 통과 물꼬 터…정부·국회 감사\"",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ya01yR2NHdjV4YWpwTkVyUTRqUjFmSU0xTVFJZEdDSFNUUm4zUks1RDdmYnFCVFE1ZG83aGNzck1KRlhhYUJLTlVlS2NqOGt5dE9sODlVcElvdw?oc=5",
-     "source": "한국경제",
-     "domain": "정치·정책",
-     "published": 1796709380000
     }
    ],
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "note": ""
   },
   {
@@ -16955,8 +16301,8 @@
   },
   {
    "symbol": "NVDA",
-   "driver_tag": "10-Q 지연 우려",
-   "summary": "분기보고서(10-Q) 제출 연기 우려 및 최고경영자 발언 논란이 주가 상단을 제약하고 있습니다.",
+   "driver_tag": "",
+   "summary": "\"기억 안 난다\"는 젠슨 황…엔비디아 주가 하락 어디까지",
    "sources": [
     {
      "id": "75fbb851b7e6bcbfb1fab2d3cfe79416e676e47f20dbcf740d7553d063c38f54",
@@ -16973,17 +16319,9 @@
      "source": "머니투데이",
      "domain": "기업·주가",
      "published": 1796714283000
-    },
-    {
-     "id": "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94",
-     "title": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5SnlNaUlBMGduYy0xanhuWGs2REdsRkxmSzM1eEsyQ3k3dmNSa0JYT3F3RDRfbFFIY2VqVUxISmVQUERERjljQzBaS0cyY3dC?oc=5",
-     "source": "문화일보",
-     "domain": "기업·주가",
-     "published": 1796688890000
     }
    ],
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "note": ""
   },
   {
@@ -17004,9 +16342,17 @@
   },
   {
    "symbol": "TSLA",
-   "driver_tag": "합병 협상 결렬",
-   "summary": "스페이스X와의 합병 논의가 기업가치 이견으로 공식 결렬되었다는 8-K 공시 후 주가가 급락했습니다.",
+   "driver_tag": "",
+   "summary": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다?",
    "sources": [
+    {
+     "id": "58fc2758de782e8cd7b43d6b1621d1ca696a36c0fe8bd889724c3207911763b8",
+     "title": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다?",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jM01XdkxBa2NVbFdyV1RreUNrMEs3cloxM3ZxR0ZwODhYZE1RbFZPVjNxc2NET0JVQzJSQVRheE1TaEdrZlZqNXc3V3NFdWtXU3NySEdhTXAxZw?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가",
+     "published": 1796744425000
+    },
     {
      "id": "5a96b7c7ecea0e82bccc42425987f5bf29840ddc4fa1ebd30485db194dc20f2e",
      "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
@@ -17014,33 +16360,9 @@
      "source": "동아일보",
      "domain": "기업·주가",
      "published": 1796717760000
-    },
-    {
-     "id": "d4f11a7e1f32db852cba4228872e040ff8227e1e471a97e96d668df321b2c89d",
-     "title": "합병 무산 테슬라, 주가 300달러 깨질까…목표주가 줄하향",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93S2x3WFZxLWsyUWZ3TG4yRl94Yy1jNkR1QjBoUG9uOE5pOGFVeTNKd254T1NNQUhOcDB4VU9Xb0F4MUlzTlotMTROQ1pSeDh3LXBubmdKa25TcDhpRklxc2I1QXpuN2U00gFuQVVfeXFMT3BoRTlvOVFwNUtyVUVVMEhrd1g2Y25fNFBVSnFxWEw3Yy1oS0xhVFhLSjlKZGo4dENIX1RwU1R6cGxDWUE2bmM3RVBPQWVHem1DTHNmdlo0cUY3SzRGcUVPNDQzTkJxWVFSODc1eWc?oc=5",
-     "source": "머니투데이",
-     "domain": "기업·주가",
-     "published": 1796689729000
-    },
-    {
-     "id": "b08b5646efa4478ff89972023900c561cea0d555ef254926db5bb4bcc4d14910",
-     "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UTnB2MkEzb1RBcmNDT2R2TkxZUWxzd2xCMXBEOTFSZ1pNVGVaLXpXUHhvQUJITGd3VkZYUTlmaDBfNGtwUXdBOUd3VGRPN1B0YndKSHFhdlFUUQ?oc=5",
-     "source": "한국경제",
-     "domain": "기업·주가",
-     "published": 1796680058000
-    },
-    {
-     "id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
-     "title": "테슬라 수시공시 (8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-     "source": "SEC EDGAR",
-     "domain": "기업·주가",
-     "published": 1796601600000
     }
    ],
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "note": ""
   }
  ],
@@ -17048,10 +16370,10 @@
   {
    "item_id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
    "ticker": "TSLA",
-   "summary": "테슬라는 스페이스X와의 합병 협상이 기업가치 등에 대한 이견으로 합의에 이르지 못해 공식 종료되었으며 특별위원회를 해산했다고 공시했습니다.",
-   "sentiment": "negative",
+   "summary": "테슬라 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
@@ -17066,10 +16388,10 @@
   {
    "item_id": "3d224f416c7f694f2d92a5cc9584cb4ef5c4bd7bc6d03405b423b36a2601558e",
    "ticker": "TSLA",
-   "summary": "테슬라는 정기 주주총회 결과 일론 머스크를 비롯한 이사 3인의 재선임과 경영진 보상안 승인 안건이 가결되었다고 보고했습니다.",
-   "sentiment": "neutral",
+   "summary": "테슬라 8-K · 8-K",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "3d224f416c7f694f2d92a5cc9584cb4ef5c4bd7bc6d03405b423b36a2601558e",
@@ -17084,10 +16406,10 @@
   {
    "item_id": "7cfc5e2b5482ada1c30c6267ca122bca70242dd95c4d5ffbcfcfdff539e5a4cd",
    "ticker": "NVDA",
-   "summary": "엔비디아는 이사회가 젠슨 황을 사장 겸 최고경영자로 즉시 복귀시키기로 결정했다고 공시했습니다.",
-   "sentiment": "positive",
+   "summary": "엔비디아 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "7cfc5e2b5482ada1c30c6267ca122bca70242dd95c4d5ffbcfcfdff539e5a4cd",
@@ -17102,10 +16424,10 @@
   {
    "item_id": "b06471bb76458a2c63c09118ca1415c864351e79ad4326f37ea3770ac3407456",
    "ticker": "NVDA",
-   "summary": "엔비디아는 2026년 10월 25일로 마감된 분기 실적 발표 자료 및 CFO 논평을 제출했습니다.",
-   "sentiment": "neutral",
+   "summary": "엔비디아 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "b06471bb76458a2c63c09118ca1415c864351e79ad4326f37ea3770ac3407456",
@@ -17120,10 +16442,10 @@
   {
    "item_id": "e46e223f505c7fec781cddd8e4de9afcc2a3493a596fc43b49d078119cb58f73",
    "ticker": "NVDA",
-   "summary": "엔비디아는 젠슨 황의 사임 및 콜렛 크레스 CFO의 임시 CEO 선임, 하비 존스의 이사회 의장 선임을 보고했습니다.",
-   "sentiment": "negative",
+   "summary": "엔비디아 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "e46e223f505c7fec781cddd8e4de9afcc2a3493a596fc43b49d078119cb58f73",
@@ -17138,10 +16460,10 @@
   {
    "item_id": "bfc22d56245c2f933d5cdd267de4e49f7327ba4bcad91e3117d9f6c3cc202225",
    "ticker": "AAPL",
-   "summary": "애플은 복수 트랜치의 고정 및 변동금리 선순위 무담보 채권 총 75억 달러의 발행 및 매각을 완료했다고 공시했습니다.",
-   "sentiment": "neutral",
+   "summary": "애플 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "bfc22d56245c2f933d5cdd267de4e49f7327ba4bcad91e3117d9f6c3cc202225",
@@ -17156,10 +16478,10 @@
   {
    "item_id": "689311fbb3c520d335545caa5a8a3bb5e1fe9d79d7c07433ff3a0423a757468f",
    "ticker": "MSFT",
-   "summary": "마이크로소프트는 엠마 웜슬리 사외이사가 차기 연례 주총에서 재선임에 나서지 않기로 결정했다고 밝혔습니다.",
-   "sentiment": "neutral",
+   "summary": "마이크로소프트 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "689311fbb3c520d335545caa5a8a3bb5e1fe9d79d7c07433ff3a0423a757468f",
@@ -17174,10 +16496,10 @@
   {
    "item_id": "8fc6eca334daaff1cc14b5e4504e1b5d6d23fa28cff2ddd87aa3740d8df330d5",
    "ticker": "MSFT",
-   "summary": "마이크로소프트는 총 195억 달러 규모의 복수 트랜치 선순위 무담보 채권 인수계약을 체결했다고 공시했습니다.",
-   "sentiment": "neutral",
+   "summary": "마이크로소프트 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "8fc6eca334daaff1cc14b5e4504e1b5d6d23fa28cff2ddd87aa3740d8df330d5",
@@ -17192,10 +16514,10 @@
   {
    "item_id": "58614811a639dc08fd39fcf3cc99d3654865d71afb5e491acee329efe4d791af",
    "ticker": "AAPL",
-   "summary": "애플은 2026 회계연도 연차보고서(Form 10-K)를 통해 연간 실적과 재무상태 및 위험 요인을 공시했습니다.",
-   "sentiment": "neutral",
+   "summary": "애플 연차보고서 (10-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "58614811a639dc08fd39fcf3cc99d3654865d71afb5e491acee329efe4d791af",
@@ -17210,10 +16532,10 @@
   {
    "item_id": "633158a863d5d5777569d900b3010df11ffa353d094285f2ae84c48421c7755e",
    "ticker": "AAPL",
-   "summary": "애플은 2026년 9월 26일 종료된 4분기 실적 발표 보도자료를 수시보고서로 제출했습니다.",
-   "sentiment": "neutral",
+   "summary": "애플 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "633158a863d5d5777569d900b3010df11ffa353d094285f2ae84c48421c7755e",
@@ -17228,10 +16550,10 @@
   {
    "item_id": "4b0a3d9e5460052b73faa160e5a8ff5630570f3f5f21cbb2c84a4a838dc83520",
    "ticker": "MSFT",
-   "summary": "마이크로소프트는 사업 부문 개편에 따라 과거 3개년 연결 재무제표를 새로운 사업 부문 구조에 맞추어 재작성해 제출했습니다.",
-   "sentiment": "neutral",
+   "summary": "마이크로소프트 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "4b0a3d9e5460052b73faa160e5a8ff5630570f3f5f21cbb2c84a4a838dc83520",
@@ -17246,10 +16568,10 @@
   {
    "item_id": "049d1a9065596b53d97f2b5ac0b7497276b0d39a4832a0023cdcf8cec42fb517",
    "ticker": "MSFT",
-   "summary": "마이크로소프트는 2026년 9월 30일 종료된 분기의 실적 및 재무 정보를 담은 분기보고서(Form 10-Q)를 공시했습니다.",
-   "sentiment": "neutral",
+   "summary": "마이크로소프트 분기보고서 (10-Q)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "049d1a9065596b53d97f2b5ac0b7497276b0d39a4832a0023cdcf8cec42fb517",
@@ -17264,10 +16586,10 @@
   {
    "item_id": "48d5d954a0ecb9785c528908c71784dbe5a91431fc310ce526ee684fb6bff699",
    "ticker": "MSFT",
-   "summary": "마이크로소프트는 2026년 9월 30일 마감된 회계연도 1분기 실적 보도자료를 8-K로 공시했습니다.",
-   "sentiment": "neutral",
+   "summary": "마이크로소프트 수시공시 (8-K)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "48d5d954a0ecb9785c528908c71784dbe5a91431fc310ce526ee684fb6bff699",
@@ -17281,8 +16603,8 @@
   }
  ],
  "analysis_status": {
-  "accepted_sections": 13,
-  "reason": "validated"
+  "accepted_sections": 0,
+  "reason": "ai_request_failed"
  },
  "content_policy_version": 3
 }
