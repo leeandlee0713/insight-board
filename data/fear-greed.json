@@ -3,10 +3,10 @@
   "name": "CNN Business Fear & Greed Index",
   "url": "https://edition.cnn.com/markets/fear-and-greed"
  },
- "score": 30.6,
+ "score": 30.3,
  "zone": "fear",
- "as_of": "2026-12-09T01:00:00.000Z",
- "fetched_at": "2026-12-09T08:02:13.098Z",
+ "as_of": "2026-12-09T13:41:16.000Z",
+ "fetched_at": "2026-12-09T13:57:55.884Z",
  "previous": {
   "close": 30.7,
   "week": 43.2,
@@ -35,8 +35,8 @@
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션 비율",
-   "score": 27.4,
-   "zone": "fear"
+   "score": 24.8,
+   "zone": "extreme fear"
   },
   {
    "key": "market_volatility_vix",
@@ -292,11 +292,11 @@
   ],
   [
    1796688000000,
-   30.6
+   30.3
   ],
   [
-   1796778000000,
-   30.6
+   1796823676000,
+   30.3
   ]
  ]
 }

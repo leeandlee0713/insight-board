@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T08:00:00.353Z",
+ "generated_at": "2026-12-09T13:54:35.299Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 증시는 오르고 코스피는 내리며 시장 분위기가 엇갈린다.",
- "summary": "코스피는 5,260.88로 1.27% 내리며 마감했다. 삼성전자는 미국 모덱서스를 19조 원에 인수한다는 발표를 냈다.",
+ "headline": "미국 증시는 올랐으나 코스피는 1%대 내리며 엇갈렸다.",
+ "summary": "코스피가 전일 대비 -1.27% 내린 5,260.88로 마감했다. 미국 연준(중앙은행)의 금리 인상 경계감이 시장에 영향을 주었다.",
  "sources": [
   {
    "title": "[속보] 코스피 1.27% 내린 5,260선 마감",
@@ -12,43 +12,49 @@
    "published": 1796798220000
   },
   {
-   "title": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVHdPZndkeE9McWtMazhDRk9pbUVIZGhPZ1BJUVFDdDdmZXVVdVdoQm5NcTFnY2dxb3YxTzM1VEFYZzJ5VzVUYXFKVDVYY05qQlpYVVdoeV9uTGtUbGRJWUhBeEExa05iM1VONm5UVlJmcjJ50gF0QVVfeXFMUFJLOFh0LURKeWtUN2hOZjgtVzdHMjRfZjd6XzlMc1ZkTFZWRmp6Z3ZiWFIwTVhTemdzQ2VOdC1YZkZQMUtKZHB1S253b1NDWVF3N3BvaktyV0RMT3Q0dXFCUkFoWVplRUdKWEFFT1hmU2xkRWc?oc=5",
+   "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
    "source": "MBC",
-   "published": 1796777112000
+   "published": 1796799800000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한준호 장관 후보자 인사청문회를 앞두고 어떤 여론조사가 나왔나?",
-    "hint": "장관 임명 반대가 53.9%로 나온 여론조사 결과가 발표되었다.",
+    "q": "한준호 행정안전부 장관 후보 인사청문회를 앞두고 여야 논쟁이 거세진 이유는 무엇인가?",
+    "hint": "한준호 후보자 임명 반대 여론이 53.9%로 높게 나타났다.",
     "sources": [
      {
-      "title": "한준호 임명 찬성 24.5%·반대 53.9%…20대 ‘찬성’ 9.8%",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42TzJtOFdERUFHX1VXRElQWjJNeHZrWFpDZEdWNGo5UkVmZVVzbDZpSjBDbTNyN1MtZlY1aG0xYURYYmZGMll0NVlGRGZtNUxhcHhXQQ?oc=5",
-      "source": "JTBC",
-      "published": 1796783700000
+      "title": "한준호 청문회 D-1…’채용·저서 논란’ 여야 공방도",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45R09ZOERsbXFFVUhQZXZDWFlJM0h6ZG4zcGNMbmpJS0h4XzNLSjZzMXlHcE1ZMWZiT3FaVUlhbkltSFdMajcwYXNGT1RKamlJczZZYTNwLW5kM0dDaGFfX09KUDRVQ3c?oc=5",
+      "source": "연합뉴스TV",
+      "published": 1796811900000
+     },
+     {
+      "title": "‘한준호 임명 찬성’ 24.9%, ‘반대’ 53.9%…청문회 D-1 여당 강행 기류에도 민심은 싸늘",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQd3VCemVERlk1d0ktanBDYkVzSE1RaU9fZl9sU2RaNEY0Y0djS2dPQjVjRkZSVVgxM3E0ckFNUDRsbTRvTTZ0RVlSN05YSWJkU1lDRzc4cnZzdw?oc=5",
+      "source": "경향신문",
+      "published": 1796811720000
      }
     ]
    },
    {
-    "q": "정부는 유가연동보조금(기름값 일부를 지원하는 제도)을 언제까지 늘리기로 했나?",
-    "hint": "이형일 차관이 경유 보조금을 내년 3월까지 연장한다고 밝혔다.",
+    "q": "정기국회 마지막 본회의가 파행된 까닭은 무엇인가?",
+    "hint": "민생 법안 처리가 미루어져 임시 국회로 넘어가게 되었다.",
     "sources": [
      {
-      "title": "이형일 “유가연동보조금 내년 3월까지 연장…일자리·서민금융·주거에 역점”",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zblN3NG16d1I5dTl6WUw1ZkFOTXZsZEg3T2Z3SDZwQXRUNUFob0kxUTRnZ2R0UDEtMEM5X2tOa1hHYkVXNFhsdjQ2b0Rmem1qQnNpOE9n?oc=5",
-      "source": "중앙일보",
-      "published": 1796776996000
+      "title": "정기국회 마지막 본회의도 파행…민생법안 임시회의로",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXRtc3hSaVkzaThZVWlMWjRBb0p1WjJEb1BsRVlIbWxsdWFhSmRVVWxtaTRLcUxweDRoanNqUmxyZFp2eFVrcldkNjlXeThvaGJJeXNSSXQzTlRxdFhhWnFuR2VVeWsyS2p3aUlYYTdnUXN3SWpjQ2JHOGNKNVVPSQ?oc=5",
+      "source": "이데일리",
+      "published": 1796804880000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "삼성전자가 인공지능 기술을 얻으려 인수한 미국 기업은 어디인가?",
-    "hint": "삼성전자가 모덱서스를 19조 원에 인수하기로 했다.",
+    "q": "삼성전자가 미국 모덱서스를 19조 원에 인수한 목적은 무엇인가?",
+    "hint": "인공지능 냉각 기술을 확보하기 위해 인수를 추진했다.",
     "sources": [
      {
       "title": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
@@ -59,14 +65,20 @@
     ]
    },
    {
-    "q": "현대자동차 싼타페 신형은 외관에서 어떤 변화를 주었나?",
-    "hint": "앞 뒤 H자 조명을 다시 디자인해서 선보였다.",
+    "q": "코스피 지수가 1% 넘게 떨어지며 5,260선으로 마감한 까닭은 무엇인가?",
+    "hint": "미국 연준의 금리 결정에 대한 경계감이 주가에 반영되었다.",
     "sources": [
      {
-      "title": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PdmduVlFzUGtjRkJZTTNBTThIZTJBRlNwcElMNGVHZ004LTVhN1Y0Y2FoR29CcDZLWG5wbHZUUkFORHFfOUN1TnJKcWNJTHl2T1FvUi01elI4Vk5FTThtWkloOW9rYVBDdjNIVm9DajVXR3BYOU5tUTgzOXNNSUU?oc=5",
-      "source": "조선일보",
-      "published": 1796778179000
+      "title": "[속보] 코스피 1.27% 내린 5,260선 마감",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Kclo5b3BIRTUwNDdId1hOTC1rTkNqeWJlSjIwa212RlQ5LThxRVcxMF9SMEoteXp3eU5tUDVmSl9GT2x3MVBsMzhGb3FjaHNybDBOb0pHeUN1QnRfX2V2NzRjY0dhb3FyR05vVzlKYw?oc=5",
+      "source": "YTN",
+      "published": 1796798220000
+     },
+     {
+      "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
+      "source": "MBC",
+      "published": 1796799800000
      }
     ]
    }
