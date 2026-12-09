@@ -50,6 +50,9 @@ jobs:
         run: node scripts/build-desk.mjs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: 공포·탐욕 지수 (CNN)
+        run: node scripts/fear-greed.mjs
+        continue-on-error: true
       - name: AI 트렌드 화제성 (Hacker News)
         run: node scripts/ai-trends.mjs
         continue-on-error: true
@@ -64,7 +67,7 @@ jobs:
         run: |
           git config user.name "insight-bot"
           git config user.email "insight-bot@users.noreply.github.com"
-          git add data/items.json data/market.json data/briefing.json data/status.json data/desk.json data/issues.json data/ai-trends.json data/today.json data/editorial.json state
+          git add data/items.json data/market.json data/briefing.json data/status.json data/desk.json data/issues.json data/ai-trends.json data/fear-greed.json data/today.json data/editorial.json state
           git diff --cached --quiet && echo "변경 없음" && exit 0
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do

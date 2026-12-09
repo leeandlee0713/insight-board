@@ -227,6 +227,37 @@ tbody tr:not(.group):hover td { background: var(--sunk); }
 
 /* ── 트레이더 ───────────────────────── */
 /* 시장 온도 보드: 두 번째로 색이 있는 곳. 색은 '지금 구간' 한 칸에만 */
+/* 공포·탐욕 나침반 */
+.fg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--s5); align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); padding: var(--s5); margin-bottom: var(--s4); }
+.fg-dial { display: grid; gap: var(--s2); justify-items: center; min-width: 0; }
+.fg-dial .kicker { justify-self: start; }
+.fg-gauge { width: 100%; max-width: 360px; height: auto; display: block; }
+.fg-zone { fill: var(--sunk); }
+.fg-zone.on { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.5; }
+.fg-zl { font-family: var(--sans); font-size: 12px; font-weight: 600; fill: var(--ink-3); }
+.fg-zl.on { fill: var(--accent-ink); }
+.fg-tick { font-family: var(--mono); font-size: 12px; fill: var(--ink-3); }
+.fg-needle { fill: var(--ink); }
+.fg-hub { fill: var(--surface); stroke: var(--line-strong); }
+.fg-score { font-family: var(--mono); font-size: 28px; font-weight: 700; fill: var(--ink); }
+.fg-now { margin: 0; font-size: var(--fs-md); }
+.fg-now b { color: var(--accent-ink); font-weight: 700; }
+.fg-side { display: grid; gap: var(--s3); min-width: 0; }
+.fg-hist { list-style: none; margin: 0; padding: 0; }
+.fg-hist li { display: grid; grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr) 64px; gap: var(--s2); align-items: baseline; padding: var(--s2) 0; border-bottom: 1px solid var(--line); font-size: var(--fs-sm); }
+.fg-hist li > :nth-child(2), .fg-hist li > :nth-child(4) { text-align: right; }
+.fg-hist .fg-hist-h { font-size: var(--fs-xs); color: var(--ink-3); padding-top: 0; }
+.fg-parts summary { cursor: pointer; font-size: var(--fs-sm); font-weight: 600; padding: var(--s2) 0; }
+.fg-parts ul { list-style: none; margin: 0; padding: 0; }
+.fg-parts li { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(48px, 1fr) 32px minmax(0, 0.8fr); gap: var(--s2); align-items: center; padding: var(--s1) 0; font-size: var(--fs-sm); }
+.fg-parts .num { text-align: right; }
+.fg-bar i { background: var(--ink-3); }
+.fg .stale { color: var(--accent-ink); font-weight: 600; }
+@media (max-width: 760px) {
+  .fg { grid-template-columns: minmax(0, 1fr); padding: var(--s4); }
+  .fg-parts li { grid-template-columns: minmax(0, 1fr) 56px 28px; }
+  .fg-parts li > :last-child { display: none; }
+}
 .boards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s4); }
 @media (min-width: 1021px) { .boards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .board { container-type: inline-size; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); padding: var(--s5); display: grid; gap: var(--s2); align-content: start; }
@@ -241,6 +272,7 @@ tbody tr:not(.group):hover td { background: var(--sunk); }
 .zones li.on.sev-2 { background: var(--accent-tint); color: var(--accent-ink); }
 .zones li.on.sev-3 { background: var(--up); color: var(--surface); }
 .board .small b { font-weight: 600; }
+.board-note { font-variant-numeric: tabular-nums; }
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--s5); }
 .tile-group h3 { font-size: var(--fs-sm); font-weight: 600; color: var(--ink-2); margin-bottom: var(--s2); }
