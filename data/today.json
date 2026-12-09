@@ -1,54 +1,48 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T19:16:50.943Z",
+ "generated_at": "2026-12-09T01:31:56.810Z",
  "model": "gemini-3.5-flash",
- "headline": "코스피가 5,328.41로 오르며 상승세를 보였다.",
- "summary": "코스피 지수는 5,328.41로 상승 마감했다. 테슬라와 스페이스X의 합병 소식은 무산되었다.",
+ "headline": "미국 증시는 오르고 한국 증시는 내린다.",
+ "summary": "미국 나스닥 지수는 24,026.11로 전일 대비 +0.84% 올랐다. 미국 연방준비제도의 금리 결정을 앞두고 관망세가 이어진다.",
  "sources": [
   {
-   "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sazFHZm0yV2lXVmNMUFBOTElJVzhvOXoxZ0UyMEV3dldPNFJ6RHpGNWt4NUt1bUJvVnZEZ0lmeGphSk1oUW5mblEwbFRlMlRzVjJzR1FOdUU3ZkJ1d2JIMGJ0aW5pNUMx0gFuQVVfeXFMT0hoQ0JybWN0QUlKcUVhSEJaNUkwLUxsTEZGck5hdEEwU0JkN2tUVlNQSWV3bFZhY3JRVXMyTWF6TFVIQnpHcWU4c2lXNVpmZ2Z3V2xQQ3c2S3lKZkx1RlhvSDZvLTJpaW5PaEtac0E?oc=5",
-   "source": "머니투데이",
-   "published": 1796713351000
-  },
-  {
-   "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bi1CUFZOVHVoMEZXTHJpemFwMjFia1h4U3ZZSDZrVHR2RlJickFidTVFQ2tyd3NLbWo3OWZJNVRXekVsQ2FINWg3ejNIamZUZTZxa2JWeWh3aldTazRJS1dCb19LZGowQnhFdkMydGlCcTlySlHSAWZBVV95cUxNRENQbDhWSHB4R0hYY2NSVnl3cFBzb3U4MVRNRkZxUGx0RHBERGpwdWE2RDlnRUptTTAzUkdWaHphMVRaclFNLVpZVFhjUlcyaWhfSFZJMld3UGZrZ2FsT0xSWTVVQnc?oc=5",
-   "source": "동아일보",
-   "published": 1796717760000
+   "title": "고용 쇼크에 트럼프 압박까지...내일 새벽 연준 금리 결정",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPN3ptM3VJMUhSSkVfbzVid0habzZaOHZ3dHpRVkEtV3Q2VWZYaTRCa1NieTdZeFBZbWlKUldkdnV1RXRZNFd1TlNzeU9MN1pkM3BHRDhXVDdRbGVKZHc?oc=5",
+   "source": "YTN",
+   "published": 1796777580000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "내년 세출예산(국가가 쓸 돈) 조기 집행 소식 들었어?",
-    "hint": "정부는 내년 세출예산 849.6조원 중 75%를 상반기에 배정한다.",
+    "q": "앤디 김 의원이 미국 정책을 착취적이라고 비판한 이유는 무엇인가?",
+    "hint": "한국에 투자를 요구하며 관세를 부과하는 정책을 지적한다.",
     "sources": [
      {
-      "title": "내년 세출예산 849.6조원…상반기에 75% 배정",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lclpsVFNpdkFBVk1FcTRzZ2NqRGtqalpiU2t5QmtRQUJ2UFZRMTQ5YjJ3RDZOeVBra0s0M04zR0p2YzZTa2Znb3N0WS1vVURiNE9qMDZ5SU85eHU3dHRTR2ZONEhFTWFUX2dmbkx6RHk?oc=5",
-      "source": "연합인포맥스",
-      "published": 1796701889000
+      "title": "앤디 김 \"美, 투자 요구하며 관세 부과...韓에 착취적 정책\"",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZNHJ1QlRkc1hhNGVLeE0tcUNIcndwdkQxYmxSUU1VVTF1dExTUDdJRnpzUjA2aXlid19XN2JXM3g1Yk9BTS0tYXZhSEhaT21XcmFNOQ?oc=5",
+      "source": "이투데이",
+      "published": 1796776980000
      }
     ]
    },
    {
-    "q": "미국의 무역적자(수출보다 수입이 많은 상태) 소식 알아?",
-    "hint": "관세 부과에도 미국의 무역적자가 15% 급증했다고 한다.",
+    "q": "정부가 내년에 국고채 219.8조 원을 발행하는 계획은 무엇인가?",
+    "hint": "상반기에 전체의 55~60%를 공급할 예정이다.",
     "sources": [
      {
-      "title": "트럼프 관세도 못 막았다…美 무역적자 15% 급증",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWUjAta3pHQzI3MVNkT0NzR2U2anNIdUJNMEdydlNzeTJPeVR4NE4xOFp5R292cFVhQXBmelhIc0pURG5wczZ3WHZqbFNyY1hybjBDVjFKX1lvdw?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": 1796740178000
+      "title": "정부 \"내년 국고채 219.8조 발행\"…상반기 55~60% 공급",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtdlpFX0FYbnZVclg5UzBUS2ppR1JxVU1PcDFFUzQtWGlMejZmS2NQd3FCcGZBNUxVMXBqZFpfN0kyMndtb0hiRE54UEFQTU5rZVh4OFNHOGdNQQ?oc=5",
+      "source": "한국경제",
+      "published": 1796727891000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "테슬라와 스페이스X의 합병 무산 이야기 들었어?",
-    "hint": "합병이 무산되면서 테슬라 주가가 10.36% 급락했다.",
+    "q": "합병이 무산된 테슬라 주가는 어떻게 변했는가?",
+    "hint": "하루 만에 주가가 10.36% 급락했다.",
     "sources": [
      {
       "title": "스페이스X와 합병 무산된 테슬라, 하루만에 주가 10.36% 급락",
@@ -59,14 +53,14 @@
     ]
    },
    {
-    "q": "삼성전자와 SK하이닉스 목표가 조정 소식 알아?",
-    "hint": "번스타인이 두 기업의 목표주가를 대폭 내렸다.",
+    "q": "SK하이닉스가 중국 충칭공장에 대해 밝힌 공식 입장은 무엇인가?",
+    "hint": "공장 지분을 매각할 계획이 없다고 밝혔다.",
     "sources": [
      {
-      "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-      "source": "조선비즈",
-      "published": 1796686020000
+      "title": "SK하이닉스, 中 충칭공장 지분 매각설 일축…\"매각 계획 없다\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mVWdaNkVxNzBhQmw1d2lQNXAxTTBNUlBUTWo5aUVfMFVrcFlYNFNtb09BbFBZNTlpWkRsbjhheDdsNHYzemhIMjVrOE9IVUFuZFV1Y0NOejQ4dFAy?oc=5",
+      "source": "뉴스핌",
+      "published": 1796716740000
      }
     ]
    }

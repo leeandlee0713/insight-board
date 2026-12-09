@@ -1,13 +1,21 @@
 {
- "startedAt": "2026-12-08T19:14:49.283Z",
+ "startedAt": "2026-12-09T01:31:49.144Z",
  "ok": {
   "dart": 0,
-  "news": 236,
+  "news": 185,
   "market": 93,
   "sec": 18,
-  "fresh": 6,
+  "fresh": 16,
   "insight": "rule 0"
  },
- "errors": {},
- "finishedAt": "2026-12-08T19:16:50.890Z"
+ "errors": {
+  "news0": "HTTP 429 (news.google.com)",
+  "news3": "HTTP 429 (news.google.com)",
+  "news12": "HTTP 429 (news.google.com)",
+  "news13": "HTTP 429 (news.google.com)",
+  "news14": "HTTP 429 (news.google.com)",
+  "news15": "HTTP 429 (news.google.com)",
+  "news17": "HTTP 429 (news.google.com)"
+ },
+ "finishedAt": "2026-12-09T01:31:56.759Z"
 }

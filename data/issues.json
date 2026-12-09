@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-08",
+ "reviewed_at": "2026-12-09",
  "model": "gemini-3.5-flash",
  "domestic": [
   {
@@ -222,26 +222,37 @@
    ]
   },
   {
-   "id": "skhynix_us",
-   "title": "SK하이닉스 미국 공장 철회 보도",
-   "what": "SK하이닉스가 미국 공장 계획을 접는다는 보도가 12월 5일 나왔다. 한국은 관세를 낮추는 조건으로 3500억 달러 대미 투자를 약속한 상태다.",
+   "id": "cyber_security_law",
+   "title": "사이버 안보 입법 20년째 표류",
+   "what": "은행과 기업에 해킹 공격이 이어졌다. 하지만 사이버 안보 법안은 국회에서 20년째 처리되지 못했다.",
    "sides": [
     {
-     "who": "투자 축소를 걱정하는 쪽",
-     "says": "대미 투자 약속과 어긋나면 관세 협상에 불리할 수 있다고 본다."
+     "who": "언론",
+     "says": "해킹 공격이 계속되므로 안보법이 필요하다."
     },
     {
-     "who": "기업 부담을 걱정하는 쪽",
-     "says": "수익이 맞지 않는 해외 공장은 다시 따져 봐야 한다고 본다."
+     "who": "국회",
+     "says": "입법 처리가 20년째 늦어지고 있다."
     }
    ],
-   "why": "대미 투자 약속이 실제 기업 결정과 맞물려 있는지 보여 주는 사례다.",
-   "next": "회사의 공식 발표와 정부의 대미 투자 이행 설명을 확인한다.",
-   "heat": 2,
-   "fact_ids": [
-    "G9",
-    "F17"
-   ]
+   "why": "해킹 공격으로 은행과 기업이 뚫리고 있기 때문이다.",
+   "next": "국회에서 사이버 안보 법안을 처리할지 지켜본다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "은행·기업 줄줄이 뚫려도 국회는 ‘호통’뿐…사이버 안보 입법 20년째 표류",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VdXVmODJYU0xmTnpPczhFWWd3cVU0Sm8wUDJKNFdaT3NqU3A0RXYxU3hHM3I3U2s2QzY4c2hBQ1FDVkw3Q1MxOERTVEhOd0xPNmfSAVNBVV95cUxQVEp5OElpU3FhaGU1V3ZZU0JGUGRiSEIxaXdVVGxITlVyUEdQbzBOZlM1Tkx6bG9waUhzMWV4c085ajFVOWF4UWZSb1hVVC1SdWhvTQ?oc=5",
+     "source": "서울경제",
+     "published": 1796767200000
+    },
+    {
+     "title": "해킹공격 줄 잇는데…안보법 20년째 표류",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ndnBycWZpTnN6Sk4wVDhvWU8xT1ladUlnRE5ael9Pa2pmazFWWGRJcnV0VjJPdUxOa2JBZHFBZWg2Uy1QV0VYb3FxZk1FTU9FTEHSAVNBVV95cUxOX21mZFMwYzBoNXVTTUpkdGlhRll4SW1SYldhUHhjMWk5TFZfTk9scG9WNlV3ZHJ6ZFkzUEZPQnc3QUtrbFF3ZXFWdk1ZOWRNRTF4dw?oc=5",
+     "source": "서울경제",
+     "published": 1796719744000
+    }
+   ],
+   "added_on": "2026-12-09"
   }
  ],
  "international": [
@@ -288,25 +299,37 @@
    ]
   },
   {
-   "id": "schumer_retirement",
-   "title": "미 상원 척 슈머 용퇴 선언",
-   "what": "미 상원 민주당 지도자 척 슈머가 2028년 재선에 출마하지 않는다. 향후 2년 동안은 원내대표를 유지한다.",
+   "id": "japan_bank_rate",
+   "title": "일본은행 기준금리 1.5% 인상 방침",
+   "what": "일본은행이 기준금리를 1.5%로 올리는 방침을 정부에 전달했다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "척 슈머",
-     "says": "남은 임기 동안 상원 다수당을 차질 없이 이끌겠다."
+     "who": "일본은행",
+     "says": "기준금리를 1.5%로 올릴 방침이다."
     },
     {
-     "who": "미 정가",
-     "says": "민주당 내부의 차세대 리더십 교체가 시작된다."
+     "who": "정부",
+     "says": "일본은행의 금리 인상 방침을 전달받았다."
     }
    ],
-   "why": "미국 입법부를 이끄는 주도 세력의 리더십이 바뀐다.",
-   "next": "민주당 차기 원내대표 구도를 지켜봐야 한다.",
-   "heat": 1,
-   "fact_ids": [
-    "G13"
-   ]
+   "why": "일본은행이 금리 인상 방침을 정했기 때문이다.",
+   "next": "일본은행이 기준금리를 실제로 올릴지 살핀다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
+     "source": "연합뉴스",
+     "published": 1796545164000
+    },
+    {
+     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bNIBYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bA?oc=5",
+     "source": "연합뉴스",
+     "published": 1796545164000
+    }
+   ],
+   "added_on": "2026-12-09"
   },
   {
    "id": "kim_xi_summit",
@@ -462,13 +485,13 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "호남권 반도체 단지 역차별 논쟁",
-   "added": "트럼프 관세 압박 경고"
+   "removed": "SK하이닉스 미국 공장 철회 보도",
+   "added": "사이버 안보 입법 20년째 표류"
   },
   {
-   "side": "domestic",
-   "removed": "야당의 권한쟁의 심판 청구",
-   "added": "65세 정년 연장 법안 논쟁"
+   "side": "international",
+   "removed": "미 상원 척 슈머 용퇴 선언",
+   "added": "일본은행 기준금리 1.5% 인상 방침"
   }
  ],
  "history": [
@@ -484,6 +507,21 @@
      "side": "domestic",
      "removed": "야당의 권한쟁의 심판 청구",
      "added": "65세 정년 연장 법안 논쟁"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "SK하이닉스 미국 공장 철회 보도",
+     "added": "사이버 안보 입법 20년째 표류"
+    },
+    {
+     "side": "international",
+     "removed": "미 상원 척 슈머 용퇴 선언",
+     "added": "일본은행 기준금리 1.5% 인상 방침"
     }
    ]
   }
