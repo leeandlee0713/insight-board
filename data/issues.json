@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-09",
+ "reviewed_at": "2026-12-10",
  "model": "gemini-3.5-flash",
  "domestic": [
   {
@@ -103,25 +103,33 @@
    "added_on": "2026-12-08"
   },
   {
-   "id": "house_media_bills",
-   "title": "미디어기관 및 주택 3법 연내 처리",
-   "what": "민주당이 임시국회를 열어 미디어진흥원 설립법과 주택 3법을 처리하겠다고 밝혔다. 국민의힘은 용적률 상향을 요구했다.",
+   "id": "andy_kim_us_policy",
+   "title": "앤디 김 의원의 미국 무역 정책 비판",
+   "what": "앤디 김 의원이 미국의 무역 정책을 비판했다. 미국이 한국에 투자를 요구하며 관세로 발목을 잡는다고 주장했다.",
    "sides": [
     {
-     "who": "여당",
-     "says": "법안을 연내에 처리해 민생 정책을 이끌어야 한다."
-    },
-    {
-     "who": "야당",
-     "says": "민간 재개발·재건축 용적률 상한도 함께 올려야 한다."
+     "who": "앤디 김",
+     "says": "미국이 한국에 착취적인 정책을 편다."
     }
    ],
-   "why": "부동산 시장과 미디어 기구 개편은 국민 생활에 직결된다.",
-   "next": "12월 9일 이후 열릴 임시국회 합의 여부를 봐야 한다.",
-   "heat": 2,
-   "fact_ids": [
-    "G6"
-   ]
+   "why": "미국의 관세 부과에 대한 우려가 나온다.",
+   "next": "미국의 무역 정책 변화를 지켜봐야 한다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlUGY2ek1hMnAxODZ2U0NSSzFIQUJycS1aQl8yNTJBY2Q3RmZtbGpCbG0zdGVGSkdaVGZtTXVROTA3Mlk0Y1RDSjRBenN4OTJET1JoQkRWMWxPbFk?oc=5",
+     "source": "KBS",
+     "published": 1796774220000
+    },
+    {
+     "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPY3p2cUlqa3pVejVxNTFWNVluaXkwT3lsejZ2NkJCTTFldDg4eHRHbERrR2l1Zng1cFI3a0pfSE16YkVBT3IwRGJSVnVZRVlkckE?oc=5",
+     "source": "매일경제",
+     "published": 1796798232000
+    }
+   ],
+   "added_on": "2026-12-10"
   },
   {
    "id": "sovereignty_day",
@@ -278,25 +286,27 @@
    ]
   },
   {
-   "id": "france_italy_meeting",
-   "title": "프랑스·이탈리아 우파 지도자 회동",
-   "what": "프랑스 마린 르펜과 이탈리아 멜로니 총리가 로마에서 만났다. 르펜은 프랑스 대선 지지율 1위를 달린다.",
+   "id": "putin_donetsk_statement",
+   "title": "푸틴의 도네츠크 완전 해방 주장",
+   "what": "푸틴 대통령이 우크라이나 도네츠크를 완전 해방했다고 주장했다. 연내 휴전 생각이 없는 모습이다.",
    "sides": [
     {
-     "who": "르펜·멜로니",
-     "says": "유럽 우파 진영의 협력을 넓혀 나가야 한다."
-    },
-    {
-     "who": "유럽 통합파",
-     "says": "극우 세력 확대로 유럽연합 결속이 약해진다."
+     "who": "푸틴",
+     "says": "우크라이나 도네츠크를 완전히 해방했다."
     }
    ],
-   "why": "유럽연합 내부 정당 지형 변화를 보여준다.",
-   "next": "2027년 4월 프랑스 대선 판세를 지켜봐야 한다.",
-   "heat": 2,
-   "fact_ids": [
-    "G12"
-   ]
+   "why": "전쟁이 길어질 수 있다.",
+   "next": "전쟁 상황과 휴전 여부를 지켜봐야 한다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "푸틴 \"우크라 도네츠크 완전 해방\"…연내 휴전 생각 없는듯",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kRS11REtqN3B6X1FNelRQaGhIQXlMT2FJMzFXNjJVaHY3NE5PTFNxbld5TUpGampiVlRGOWxTNzJzSlVGc2U1Yi1YSnlZZlg0NXdadW1sLXRjTC1PQ1BKeHJFZFRveG5K0gFuQVVfeXFMT1d6b1lpb1JnakY0MGRUbXdYQVN4QmJNSFNMTGxuVF9POHg2aUZ0WTRTU29uLUhwTDBlbDk1cHZVckZESU5sWDFNWmJySDNSMkdyWDFlQ2VvQlh0T1hCLVNvX01XMjRWTmV1QUc1VEE?oc=5",
+     "source": "머니투데이",
+     "published": 1796820658000
+    }
+   ],
+   "added_on": "2026-12-10"
   },
   {
    "id": "japan_bank_rate",
@@ -485,13 +495,13 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "SK하이닉스 미국 공장 철회 보도",
-   "added": "사이버 안보 입법 20년째 표류"
+   "removed": "미디어기관 및 주택 3법 연내 처리",
+   "added": "앤디 김 의원의 미국 무역 정책 비판"
   },
   {
    "side": "international",
-   "removed": "미 상원 척 슈머 용퇴 선언",
-   "added": "일본은행 기준금리 1.5% 인상 방침"
+   "removed": "프랑스·이탈리아 우파 지도자 회동",
+   "added": "푸틴의 도네츠크 완전 해방 주장"
   }
  ],
  "history": [
@@ -522,6 +532,21 @@
      "side": "international",
      "removed": "미 상원 척 슈머 용퇴 선언",
      "added": "일본은행 기준금리 1.5% 인상 방침"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "미디어기관 및 주택 3법 연내 처리",
+     "added": "앤디 김 의원의 미국 무역 정책 비판"
+    },
+    {
+     "side": "international",
+     "removed": "프랑스·이탈리아 우파 지도자 회동",
+     "added": "푸틴의 도네츠크 완전 해방 주장"
     }
    ]
   }
