@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T19:18:03.313Z",
-  "evidence_signature": "ruhyw7",
-  "mode": "mixed",
+  "generated_at": "2026-12-10T01:56:42.361Z",
+  "evidence_signature": "168nuvk",
+  "mode": "gemini",
   "topics": [
     {
       "id": "ai-payback",
@@ -46,6 +46,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1796803194416,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "8f5ac6fba9735766bc2374885aa635380347777f0225f9a2736a486be516e76e",
+          "title": "AI 투자 우려 속 한국 증시 … 수출·실적株로 눈 돌릴 때",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nWEN6Z1BpRExTS01EUUhXRDUtcXZ3WTN3Uzl0V2w3MXg5ZGVocDJFekdodG5qYW4yWjdISm1wOTRYMjhBMUEzOWJ6ZGxRalV0bm15Z0w3N2h1UQ?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796716800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -96,35 +111,20 @@
           "form": ""
         },
         {
-          "id": "46e46cd0c6c7da141d22f9c6a1306cbadccfc9de21d0154bb0501d9124b8ae4a",
-          "title": "[미국 특징주] BI \"AI 네오클라우드 투자 40% 급감 전망\"…데이터센터 붐 '빨간불'",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RblhrMkdIM0FyVjdZd0NLd1dVRzFacFFkbFFqdWQzUGRId2x2ZlJIT3o4Rm1wa2ZQbS1XaEpjdXZpRGt2WFBncXMzX0h0QTFDSGFzX183R0taV2VU?oc=5",
-          "source": "뉴스핌",
-          "domain": "기업·주가",
-          "published": 1796649900000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796703671461,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^IXIC",
-          "title": "나스닥 23,838.572 pt · 전일 대비 -0.78%",
+          "title": "나스닥 24,063.383 pt · 전일 대비 0.16%",
           "url": "https://finance.yahoo.com/quote/%5EIXIC/",
           "source": "Yahoo Finance",
-          "published": 1796843756000,
+          "published": 1796854559000,
           "kind": "quote",
           "symbol": "^IXIC"
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,260.88 pt · 전일 대비 0.71%",
+          "title": "코스피 5,360.6 pt · 전일 대비 0.60%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796814340000,
+          "published": 1796866380000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -144,17 +144,17 @@
           "source_id": "2ac714c99a93b17a0092792250e36bf71cfb343a1fec2be037f2dc430a031649"
         },
         {
-          "text": "데이터센터 반대 여론에 백기 든 빅테크…메타도 '비밀계약' 폐지",
+          "text": "AI 투자 우려 속 한국 증시 … 수출·실적株로 눈 돌릴 때",
           "type": "보도 제목",
-          "source_id": "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
+          "source_id": "8f5ac6fba9735766bc2374885aa635380347777f0225f9a2736a486be516e76e"
         },
         {
-          "text": "나스닥 23,838.572 pt · 전일 대비 -0.78%",
+          "text": "나스닥 24,063.383 pt · 전일 대비 0.16%",
           "type": "최근 거래",
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,260.88 pt · 전일 대비 0.71%",
+          "text": "코스피 5,360.6 pt · 전일 대비 0.60%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -173,13 +173,13 @@
           "published": 1796695860000
         }
       ],
-      "scope": "international",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 데이터센터 반대 여론에 백기 든 빅테크메타도 비밀계약 폐지라고 전했다.",
+      "today_note": "KBS는 삼성전자가 데이터센터 냉각 미국 업체를 19조 원에 인수했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "ad64ff9899c7d3f316c2d33110c5446c084687218338a7c062b2eb90a0eef8f4"
+        "2ac714c99a93b17a0092792250e36bf71cfb343a1fec2be037f2dc430a031649"
       ]
     },
     {
@@ -215,6 +215,66 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "7aca4fa2acf04f353d89e4834e109257886b74c625b67e5a5ca4d6cab436e817",
+          "title": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10MFFFYURfYVVsTjRwYlZiZzhWcU96RnExWWNzbTdTbEZhTS1rVElra0Q3WU93eTRheUF1U3RHZXN1a3luc1JNRks3MXFzMUlNaHVHdWVCenZlUQ?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1796863258000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "73874c88cd0b3b5fcec12c9eac93cf3b12bd3fb9df6a43e8a132f3aa494f47f1",
+          "title": "한화證 “엔비디아, 주가 저평가…반등 열쇠는 이익 성장·주주환원\"",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk9ZTTNXVUY1blhSREFOeWdmZUR5ekpqYW5LVkdaN0pzaEF2d2hRd3hMWk9hWXBZVFFUNWdqS2oyc2o4OWk4dlh6YjNaSjMxMzhKR2M5WTc4bk1ubElUY2RFaS12THI4d0VIOGdXWjRTb00tMjRNWkRQM0FFQ2d1Y05WYkdOT3Va0gGcAUFVX3lxTE5KSndGRXhsdnozdk1iaS1XcVhmRDBHMzRzN21aVjlVNHAxTzdrU0RMQUx3Y0RzdVNKRnNCeHNtd0h2N3dndVNXaTVPeGFwZHJBaG1JQ3kwdjltaGhXbzlEeFB5Q1FuOUJqcERYWmc3Tzh0ZVVoMk11SUVBMkZZWjVMaFNPWmlicVpFb1ZzRnJoR2VYb1JkdHdHYWlxSw?oc=5",
+          "source": "조선비즈",
+          "domain": "기업·주가",
+          "published": 1796859060000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "2473528e97407eecaf3616eb1fc0baffd1f673340baf3317b0a384bd0793c09f",
+          "title": "엔비디아 분기보고서 (10-Q)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "source": "SEC EDGAR",
+          "domain": "기업·주가",
+          "published": 1796774400000,
+          "kind": "filing",
+          "ticker": "NVDA",
+          "label": "엔비디아",
+          "firstSeen": 1796867591302,
+          "excerpt": "nvda-20261025\n xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure utr:GW nvda:entity nvda:segment 0001045810 2026-01-26 2026-10-25 0001045810 2026-12-07 0001045810 2026-07-27 2026-10-25 0001045810 2025-07-28 2025-10-26 0001045810 2025-01-27 2025-10-26 0001045810 us-gaap:CorporateNonSegmentMember 2026-07-27 2026-10-25 0001045810 us-gaap:CorporateNonSegmentMember 2025-07-28 2025-10-26 0001045810 us-gaap:CorporateNonSegmentMember 2026-01-26 2026-10-25 0001045810 us-gaap:CorporateNonSegmentMember 2025-01-27 2025-10-26 0001045810 2026-10-25 0001045810 2026-01-25 0001045810 us-gaap:CommonStockMember 2026-07-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-07-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-07-26 0001045810 us-gaap:RetainedEarningsMember 2026-07-26 0001045810 2026-07-26 0001045810 us-gaap:RetainedEarningsMember 2026-07-27 2026-10-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-07-27 2026-10-25 0001045810 us-gaap:CommonStockMember 2026-07-27 2026-10-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-07-27 2026-10-25 0001045810 us-gaap:CommonStockMember 2026-10-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-10-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-10-25 0001045810 us-gaap:RetainedEarningsMember 2026-10-25 0001045810 us-gaap:CommonStockMember 2025-07-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-07-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-07-27 0001045810 us-gaap:RetainedEarningsMember 2025-07-27 0001045810 2025-07-27 0001045810 us-gaap:RetainedEarningsMember 2025-07-28 2025-10-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-07-28 2025-10-26 0001045810 us-gaap:CommonStockMember 2025-07-28 2025-10-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-07-28 2025-10-26 0001045810 us-gaap:CommonStockMember 2025-10-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-10-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-10-26 0001045810 us-gaap:RetainedEarningsMember 2025-10-26 0001045810 2025-10-26 0001045810 us-gaap:CommonStockMember 2026-01-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-26 2026-10-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-26 2026-10-25 0001045810 us-gaap:CommonStockMember 2026-01-26 2026-10-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-26 2026-10-25 0001045810 us-gaap:CommonStockMember 2025-01-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-26 0001045810 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-27 2025-10-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-27 2025-10-26 0001045810 us-gaap:CommonStockMember 2025-01-27 2025-10-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-27 2025-10-26 0001045810 us-gaap:CostOfRevenue 2026-07-27 2026-10-25 0001045810 us-gaap:CostOfRevenue 2025-07-28 2025-10-26 0001045810 us-gaap:CostOfRevenue 2026-01-26 2026-10-25 0001045810 us-gaap:CostOfRevenue 2025-01-27 2025-10-26 0001045810 us-gaap:ResearchAndDevelopmentExpense 2026-07-27 2026-10-25 0001045810 us-gaap:ResearchAndDevelopmentExpense 2025-07-28 2025-10-26 0001045810 us-gaap:ResearchAndDevelopmentExpense 2026-01-26 2026-10-25 0001045810 us-gaap:ResearchAndDevelopmentExpense 2025-01-27 2025-10-26 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2026-07-27 2026-10-25 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2025-07-28 2025-10-26 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2026-01-26 2026-10-25 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2025-01-27 2025-10-26 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-01-25 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-01-26 2026-10-25 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-10-25 0001045810 us-gaap:EmployeeStockMember 2026-01-26 2026-10-25 0001045810 nvda:IntangibleAssetsArisingFromBusinessCombinationMember 2026-10-25 0001045810 nvda:IntangibleAssetsArisingFromBusinessCombinationMember 2026-01-25 0001045810 nvda:PatentsAndLicensedTechnologyMember 2026-10-25 0001045810 nvda:PatentsAndLicensedTechnologyMember 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:CashAndCashEquivalentsAtCarryingValue 2026-10-25 0001045810 us-gaap:DebtSecuritiesCurrent 2026-10-25 0001045810 us-gaap:EquitySecuritiesFvNi 2026-10-25 0001045810 us-gaap:OtherAssetsNoncurrent 2026-10-25 0001045810 nvda:EquityAndDebtSecuritiesMember 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2026-07-27 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2026-01-26 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2025-07-28 2025-10-26 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2025-01-27 2025-10-26 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:OtherAssetsNon",
+          "content_basis": "excerpt",
+          "form": "10-Q"
+        },
+        {
+          "id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
+          "title": "엔비디아 수시공시 (8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "source": "SEC EDGAR",
+          "domain": "기업·주가",
+          "published": 1796774400000,
+          "kind": "filing",
+          "ticker": "NVDA",
+          "label": "엔비디아",
+          "firstSeen": 1796867591302,
+          "excerpt": "nvda-20261207\n 0001045810 2026-12-07 2026-12-07 \n UNITED STATES \n SECURITIES AND EXCHANGE COMMISSION \n WASHINGTON, DC 20549 \n ______________ \n FORM 8-K \n CURRENT REPORT \n PURSUANT TO SECTION 13 OR 15(d) OF \n THE SECURITIES EXCHANGE ACT OF 1934 \n Date of Report (Date of earliest event reported): December 7, 2026 \n NVIDIA CORP ORATION \n (Exact name of registrant as specified in its charter) \n Delaware 0-23985 94-3177549 \n (State or other jurisdiction (Commission (IRS Employer \n of incorporation) File Number) Identification No.) \n 2788 San Tomas Expressway , Santa Clara , CA 95051 \n (Address of principal executive offices) (Zip Code) \n Registrant’s telephone number, including area code: ( 408 ) 486-2000 \n Not Applicable \n (Former name or former address, if changed since last report) \n Check t\nItem 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. \n (e) \n On December 7, 2026, the Compensation Committee, or the Committee, of the Board of Directors of NVIDIA Corporation, or the Company, approved certain compensation changes for the Company’s executive officers, as described below. \n Chief Executive Officer Compensation \n Jen-Hsun Huang, the Company’s President and Chief Executive Officer, resigned on November 11, 2026 due to his violations of the Company’s Code of Conduct and Conflict of Interest Policy. Upon his resignation, Mr. Huang forfeited all equity awards that were unvested, valued at approximately $189 million based on the Company’s closing stock price on November 11, 2026, assuming maximum achievement of associated corporate performance goals. \n After Mr. Huang’s reinstatement as the Company’s President and Chief Executive Officer, the Committee determined, and Mr. Huang agreed, to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions), and that he will not participate in any cash incentive plan, through the end of the Company’s fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027. \n Other Executive Officer Retention Awards \n The Committee approved the grant, effective December 8, 2026, of retention awards of restricted stock units, or RSUs, under the Company’s Amended and Restated 2007 Equity Incentive Plan, or the Plan, to each executive officer set forth below, vesting quarterly over a two-year period, subject to the executive officer’s continuous service to the Company through each applicable vesting date. The awards are intended to support leadership team continuity and consistent execution of the Company’s strategic and operating priorities. \n Executive Officer \n Retention RSU Target Value \n Colette M. Kress \n Executive Vice President and Chief Financial Officer \n $15,000,000 \n Nicholas Parker \n Chief Commercial Officer \n $15,000,000 \n Debora Shoquist \n Executive Vice President, Operations \n $15,000,000 \n Timothy S. Teter \n Executive Vice President, General Counsel and Secretary \n $15,000,000 \n Interim Chief Executive Officer Compensation \n In recognition of the significant additional responsibilities assumed by Ms. Kress during her tenure as the Company’s Interim Chief Executive Officer in November 2026, the Committee determined that Ms. Kress would also receive (i) a cash stipend of $250,000 and, (ii) effective December 8, 2026, a grant of RSUs under the Plan with a target value of $20,000,000, vesting quarterly over a two-year period, subject to Ms. Kress’s continuous service to the Company through each applicable vesting date. \n SIGNATURE \n Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. \n NVIDIA Corporation \n Date: December 9, 2026 By: /s/ Patrick Bombach \n Patrick Bombach \n Vice President, Deputy General Counsel and Assistant Secretary",
+          "content_basis": "excerpt",
+          "form": "8-K"
+        },
+        {
           "id": "75fbb851b7e6bcbfb1fab2d3cfe79416e676e47f20dbcf740d7553d063c38f54",
           "title": "\"기억 안 난다\"는 젠슨 황…엔비디아 주가 하락 어디까지",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qeHlCM0lMVENhT1dSTW01RDB5eVRZb3hINjhvOHpBcWlKTlpKRTNrbnIzMFBFSFcxa1JfMlkyR0FvZFphejVlRVNkNERhQWpmQnpJLTUwR0VZUjFKdWxOTQ?oc=5",
@@ -230,80 +290,20 @@
           "form": ""
         },
         {
-          "id": "98e28cb399a81cc3fcb517ff08942b6e1f12245daac514968307a7a0ea64229a",
-          "title": "\"기억 안 난다\"는 젠슨 황…엔비디아 주가 하락 어디까지",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qeHlCM0lMVENhT1dSTW01RDB5eVRZb3hINjhvOHpBcWlKTlpKRTNrbnIzMFBFSFcxa1JfMlkyR0FvZFphejVlRVNkNERhQWpmQnpJLTUwR0VZUjFKdWxOTdIBeEFVX3lxTE1zZmdHc3JBNDVGTGlIbU04X1BDYlhMWExYTVhxbUc4dWF1eE9yUnFqd3duV09aYzNoVkU3WmRNTEJBbDlwSVNWUVVfR3hnaU01Y3NjTDhMR1hkRTJQZFFNU3ZDZl9MTkpvQWJNbm4xVjZCMXZyVVRkVw?oc=5",
-          "source": "뉴시스",
-          "domain": "기업·주가",
-          "published": 1796742000000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "c4da7d45a68c7d23d22db6d3c06b25c2b834d45f58f91b079d88666ac0bd65fd",
-          "title": "엔비디아 Q-10 제출 연기…주가 추가 급락 부를 4가지 경우[오미주]",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrT1c3QkNZbnlHMVFVNHBHSTBUamNzXzZfUVNodXhuVzBCaGJIaWdwdThzelBuejFXUVVHUkYyTzhkSFJjRFI4eUFPeU9NWDlMeXM4TGUzYXd3QkJHZVhPYWl0NGxKSWlS0gFuQVVfeXFMTmxQb2NvdU9RSXBEWGdZRklmQWlpVUQ0WllnQnltR2ZuWWJwWS01UjRUZGdMZXZoYnBLMjdIYlJPeGZYWjZLcVQ4RDY5NlQ4ZzBZRDFsQVY3N1JLV0xwSGk0c3ozWUdtM29PV0hPWlE?oc=5",
-          "source": "머니투데이",
-          "domain": "기업·주가",
-          "published": 1796714283000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796736645256,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "17f1eec34e80b1f31123e3c969ab024669399b22486b9f949c273d1d2eea409c",
-          "title": "젠슨 황, 엔비디아 다시 나간다는 전망 커져",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mYnBITjFIUDBlZTRwaUJJMmZ1Z0Raa3FKWGFNMjRFWHd1TXdiMUxQMm1sM1J0N2JoOVEyaC10c3lwU1E1ZUxhQXVhbVhldXhjNXVvLUZod2NEakZrd00xaU9XMjhoa000M1BoRlJiMUk?oc=5",
-          "source": "연합인포맥스",
-          "domain": "기업·주가",
-          "published": 1796689237000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94",
-          "title": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5SnlNaUlBMGduYy0xanhuWGs2REdsRkxmSzM1eEsyQ3k3dmNSa0JYT3F3RDRfbFFIY2VqVUxISmVQUERERjljQzBaS0cyY3dC?oc=5",
-          "source": "문화일보",
-          "domain": "기업·주가",
-          "published": 1796688890000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796693353730,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:NVDA",
-          "title": "엔비디아 130.898 USD · 전일 대비 0.80%",
+          "title": "엔비디아 132.82 USD · 전일 대비 1.49%",
           "url": "https://finance.yahoo.com/quote/NVDA/",
           "source": "Yahoo Finance",
-          "published": 1796843756000,
+          "published": 1796850001000,
           "kind": "quote",
           "symbol": "NVDA"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,229,000 KRW · 전일 대비 -0.41%",
+          "title": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796797827000,
+          "published": 1796866391000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -318,22 +318,22 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
-          "text": "\"기억 안 난다\"는 젠슨 황…엔비디아 주가 하락 어디까지",
+          "text": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
           "type": "보도 제목",
-          "source_id": "75fbb851b7e6bcbfb1fab2d3cfe79416e676e47f20dbcf740d7553d063c38f54"
+          "source_id": "7aca4fa2acf04f353d89e4834e109257886b74c625b67e5a5ca4d6cab436e817"
         },
         {
-          "text": "\"기억 안 난다\"는 젠슨 황…엔비디아 주가 하락 어디까지",
+          "text": "한화證 “엔비디아, 주가 저평가…반등 열쇠는 이익 성장·주주환원\"",
           "type": "보도 제목",
-          "source_id": "98e28cb399a81cc3fcb517ff08942b6e1f12245daac514968307a7a0ea64229a"
+          "source_id": "73874c88cd0b3b5fcec12c9eac93cf3b12bd3fb9df6a43e8a132f3aa494f47f1"
         },
         {
-          "text": "엔비디아 130.898 USD · 전일 대비 0.80%",
+          "text": "엔비디아 132.82 USD · 전일 대비 1.49%",
           "type": "최근 거래",
           "source_id": "quote:NVDA"
         },
         {
-          "text": "SK하이닉스 1,229,000 KRW · 전일 대비 -0.41%",
+          "text": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -355,7 +355,7 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 기억 안 난다는 젠슨 황엔비디아 주가 하락 어디까지라고 전했다.",
+      "today_note": "뉴시스는 엔비디아 주가 하락 어디까지 이어질지 다뤘다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "75fbb851b7e6bcbfb1fab2d3cfe79416e676e47f20dbcf740d7553d063c38f54"
@@ -393,95 +393,95 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "8855bc9babf29b29ce20c7e5e0f1e1142ec6d5921773bb1a23cccfa6b6b0a864",
-          "title": "Federal Reserve issues FOMC statement",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-          "source": "Federal Reserve",
+          "id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d",
+          "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+          "source": "연합뉴스",
           "domain": "거시",
-          "published": 1796842800000,
+          "published": 1796857750000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796843758071,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "0d243129797917448a461496d031b46ab46e23785afc639fa02bd0845e369b04",
-          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-          "source": "Federal Reserve",
+          "id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68",
+          "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ONXJ6THprMU9IejI0dnAxclM5NVZCVTRub0dPMFZIRzBHTEpOV1FRdlk3OGNSeW9mV2JUZnNOUnM3ZFpVdTBVQzRkWGYzSEtJTHVJV3hiZkJ2c2dpbUE?oc=5",
+          "source": "YTN",
           "domain": "거시",
-          "published": 1796842800000,
+          "published": 1796857200000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796843758071,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "58c11b1acad873344d30046a758ee1732ec59dbbf696e78186bbd85e59ebc50b",
-          "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OM0RmWGs1bnZTaU1EeFNCb0w4ZFE1SzBBX05wemc0Mnd5Smc2STZ3N3I4UnhmcV9uNXlPbEhpNF9rbW1XYklpMGxKYTJDSk1lLW1TRFFDWTZUQQ?oc=5",
-          "source": "경향신문",
+          "id": "56cfe83d86c1bd2454f431aa154d95e220193e60621a68bb2c364d77957005c5",
+          "title": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTFNFSzdYbGRFWjNYNXhrZ1lad0hlYVRWNkwwREVkZ2o5TkRVbUdIOThlQjU4SlBKSHFOQ0syeFBsbERyWmVaUWw5d3FhTWtLN2oxdS1zMTIwWmljYlE?oc=5",
+          "source": "YTN",
           "domain": "거시",
-          "published": 1796820420000,
+          "published": 1796854140000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796843758071,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "cf42a25ca032cf8c21212db4216c7591d346ebc19a4272657a5f62a4767d2231",
-          "title": "[증시 인사이트] FOMC 앞두고 국내증시 약세…변동성 더 심해지나",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaUIwLVdaVlhFZlhKVzd1WlJNeWZ4UXdDWm9wYjhoZmNTUjdMNXVPeUdoNS1wZGNWMHN6MVZEclZlVElMWGxqR1VtMjVGSGl5cjhWVDZtdk3SAVhBVV95cUxPcWlCMC1XWlZYRWZYSlc3dVpSTXlmeFF3Q1pvcGI4aGZjU1I3TDV1T3lHaDUtcGRjVjBzejFWRHJWZVRJTFhsakdVbTI1RkhpeXI4VlQ2bXZN?oc=5",
-          "source": "SBS Biz",
-          "domain": "기업·주가",
-          "published": 1796802300000,
+          "id": "aa1ba53815b9432bef2c7443f15a754fecbe72d83acda743b1dd761eb3ccd062",
+          "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
+          "source": "중앙일보",
+          "domain": "거시",
+          "published": 1796852470000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796843758071,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "e7bba181ec24219ed6703ffe40bc1853868793bd44096fd0220a1318722bfafb",
-          "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5",
-          "source": "MBC",
+          "id": "cc1574fe1141f0651afac97e81fb55cd623875f703e05ecdd2b0785ae133f51c",
+          "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
+          "source": "연합인포맥스",
           "domain": "거시",
-          "published": 1796799800000,
+          "published": 1796851260000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796803194416,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
           "id": "quote:^TNX",
-          "title": "미 국채 10년 4.985 % · 전일 대비 -1.90bp",
+          "title": "미 국채 10년 4.937 % · 전일 대비 -6.70bp",
           "url": "https://finance.yahoo.com/quote/%5ETNX/",
           "source": "Yahoo Finance",
-          "published": 1796842855000,
+          "published": 1796846395000,
           "kind": "quote",
           "symbol": "^TNX"
         },
         {
           "id": "quote:^IRX",
-          "title": "미 국채 13주 4.245 % · 전일 대비 -0.20bp",
+          "title": "미 국채 13주 4.243 % · 전일 대비 -0.40bp",
           "url": "https://finance.yahoo.com/quote/%5EIRX/",
           "source": "Yahoo Finance",
-          "published": 1796842855000,
+          "published": 1796846395000,
           "kind": "quote",
           "symbol": "^IRX"
         },
@@ -496,22 +496,22 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
-          "text": "Federal Reserve issues FOMC statement",
+          "text": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
           "type": "보도 제목",
-          "source_id": "8855bc9babf29b29ce20c7e5e0f1e1142ec6d5921773bb1a23cccfa6b6b0a864"
+          "source_id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
         },
         {
-          "text": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "text": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
           "type": "보도 제목",
-          "source_id": "0d243129797917448a461496d031b46ab46e23785afc639fa02bd0845e369b04"
+          "source_id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68"
         },
         {
-          "text": "미 국채 10년 4.985 % · 전일 대비 -1.90bp",
+          "text": "미 국채 10년 4.937 % · 전일 대비 -6.70bp",
           "type": "최근 거래",
           "source_id": "quote:^TNX"
         },
         {
-          "text": "미 국채 13주 4.245 % · 전일 대비 -0.20bp",
+          "text": "미 국채 13주 4.243 % · 전일 대비 -0.40bp",
           "type": "최근 거래",
           "source_id": "quote:^IRX"
         }
@@ -530,13 +530,13 @@
           "published": 1796782825000
         }
       ],
-      "scope": "both",
+      "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "경향신문은 트럼프가 연준 이사들에게 세계에서 가장 낮은 금리를 적용하라고 메일을 보냈다고 전했다.",
+      "today_note": "연합뉴스는 연준 금리 인상에 성장 우려가 확산되고 미국 국채 금리가 하락했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "58c11b1acad873344d30046a758ee1732ec59dbbf696e78186bbd85e59ebc50b"
+        "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
       ]
     },
     {
@@ -592,6 +592,21 @@
           "form": ""
         },
         {
+          "id": "a3a83e944b878202118d77db614d629d56efaa546ab5a43db76d0e9e1ec7b056",
+          "title": "'한준호 임명 반대' 53.9%...'찬성' 2배 넘어",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Dc281MnJheUhrYzdFOUdFZV9LZGlfMmNZS0ZYRzJnX2dFSC01bkZMaFF0bHFlcUg0azlPdFU0ZFdFLUdZMWFqRFFwcGRaRVU3T2VPZ21ieFlSck55X1E?oc=5",
+          "source": "YTN",
+          "domain": "정치·정책",
+          "published": 1796816460000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "217363e0a116dbbf724f1e3bee8cdc6cfe7b7804c4b3ad020f2f693e4e261465",
           "title": "靑, 한준호 논란에 \"청문회에서 책임있게 답변할 것\"",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHBlQ3NPYVZEcVhUX1JVTW9aU1RRQU40NVNYbWhudnVhRThVVGkxYzZVSHpab21MWi1mQTg2VDhGdmNQc0lxRGhIUDhXM2N6RGY5UEdUdmR3N2tQYU92bV9iaS1TNW1zckE3aUZTOUlzY0tmLU1rZWlTXy0xX2k5eTJLQ3QtQmRwWVIzWTN5S3M?oc=5",
@@ -613,21 +628,6 @@
           "source": "연합뉴스TV",
           "domain": "정치·정책",
           "published": 1796811900000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "8913b8efc6a8151e38d03ebe8445ec5cefaca6516181e3bfbcc72873627d582b",
-          "title": "‘한준호 임명 찬성’ 24.9%, ‘반대’ 53.9%…청문회 D-1 여당 강행 기류에도 민심은 싸늘",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQd3VCemVERlk1d0ktanBDYkVzSE1RaU9fZl9sU2RaNEY0Y0djS2dPQjVjRkZSVVgxM3E0ckFNUDRsbTRvTTZ0RVlSN05YSWJkU1lDRzc4cnZzdw?oc=5",
-          "source": "경향신문",
-          "domain": "정치·정책",
-          "published": 1796811720000,
           "kind": "news",
           "ticker": "",
           "label": "",
@@ -668,7 +668,7 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한겨레는 청와대가 한준호 논란에 대해 내일 청문회서 책임 있게 설명할 것이라고 전했다.",
+      "today_note": "한겨레는 청와대가 한준호 논란에 대해 내일 청문회서 책임 있게 설명할 것이라고 밝혔다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "94800d799e1b19afda295dcb70e4caa13b287a106e07089fd73db15be9cf0016"
@@ -706,6 +706,21 @@
       "term_plain": "나라가 해외에 물건을 팔아 번 돈에서 해외 물건을 사 오며 쓴 돈을 뺀 값이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f",
+          "title": "日 장비기업도 한국에 공장 짓는다…삼성·SK하이닉스가 끌어당긴 투자",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeDR5VHpkLWYyWHJXWHYzRkZ3ZXNyeG81RzNWWEU2eXZCQkdwWFk3Vm91SnpmUktPUWE2dlBqT3ZYOWdYejcxZ3laa09UV25KYlFydkFGeUpyYl9q?oc=5",
+          "source": "뉴스핌",
+          "domain": "기업·주가",
+          "published": 1796850060000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "b5f047450016fc0a02a28ad38117256f98c1d8221ecea45a6264cdb6e0f6fd63",
           "title": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
@@ -767,35 +782,20 @@
           "form": ""
         },
         {
-          "id": "32c2b57e58b25facadd4ca9810bbddba6b3885bf4e88d09e52fc52d903c488d5",
-          "title": "삼성전자, 하이닉스 급등의 출발점 저점은 항상 '이때' 나왔습니다",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xdDZJanBZU1F4NGlFSm9LLWFWeXQtejNNTjNaNHR2SDNaWGY5SzN0X0lMTUZ0TTh1TzNNNk5XRXh3OXpQcVQ4dmk2SlJtYm5oZVVSQmVUZHVTckhBaEx6SGRQZ0wzQ0huLW10N1pKSznSAXRBVV95cUxPbER5bHVreUdTTzVhUi16emgtOTlFb1NYak9hZmQ0em1Jck5zb1hnVndaeF9pbkdEUXRoTEhrcERES0EtS2dHOGxoSzRPbVpzVmpWOUFNRkJqbEFoc21LbEJkWWZpNWNoS0VnLVBqQUdybWtpTg?oc=5",
-          "source": "연합인포맥스",
-          "domain": "기업·주가",
-          "published": 1796773718000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:005930.KS",
-          "title": "삼성전자 182,400 KRW · 전일 대비 -1.67%",
+          "title": "삼성전자 186,900 KRW · 전일 대비 2.47%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1796797827000,
+          "published": 1796866391000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,229,000 KRW · 전일 대비 -0.41%",
+          "title": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796797827000,
+          "published": 1796866391000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -810,22 +810,22 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
+          "text": "日 장비기업도 한국에 공장 짓는다…삼성·SK하이닉스가 끌어당긴 투자",
+          "type": "보도 제목",
+          "source_id": "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f"
+        },
+        {
           "text": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
           "type": "보도 제목",
           "source_id": "b5f047450016fc0a02a28ad38117256f98c1d8221ecea45a6264cdb6e0f6fd63"
         },
         {
-          "text": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
-          "type": "보도 제목",
-          "source_id": "35b50029f19785f3c7ea98839e01eaedf5693613263c0fb11e21767d07d8f6d3"
-        },
-        {
-          "text": "삼성전자 182,400 KRW · 전일 대비 -1.67%",
+          "text": "삼성전자 186,900 KRW · 전일 대비 2.47%",
           "type": "최근 거래",
           "source_id": "quote:005930.KS"
         },
         {
-          "text": "SK하이닉스 1,229,000 KRW · 전일 대비 -0.41%",
+          "text": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -844,13 +844,13 @@
           "published": 1796697060000
         }
       ],
-      "scope": "international",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "전자신문은 SK하이닉스 자사주 방파제가 곧 사라진다고 전했다.",
+      "today_note": "뉴스핌은 일본 장비기업도 한국에 공장 짓는다며 삼성과 SK하이닉스가 끌어당긴 투자라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "b5f047450016fc0a02a28ad38117256f98c1d8221ecea45a6264cdb6e0f6fd63"
+        "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f"
       ]
     },
     {
@@ -876,76 +876,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "58c11b1acad873344d30046a758ee1732ec59dbbf696e78186bbd85e59ebc50b",
-          "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OM0RmWGs1bnZTaU1EeFNCb0w4ZFE1SzBBX05wemc0Mnd5Smc2STZ3N3I4UnhmcV9uNXlPbEhpNF9rbW1XYklpMGxKYTJDSk1lLW1TRFFDWTZUQQ?oc=5",
-          "source": "경향신문",
+          "id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d",
+          "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+          "source": "연합뉴스",
           "domain": "거시",
-          "published": 1796820420000,
+          "published": 1796857750000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796843758071,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "f6fc8cff83a39d4a18dc9ddf3733eda4b5a4951f696e980acb950ef8c9253e9e",
-          "title": "농식품 투자조합 AI로 분석…\"정부 출자금 비중 과도\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BUEpWRjUxZjhMcUp6UG0xYnRXd1ZiUDFHU1lKYU9ueHJxZ1BEcGpQclF2RWRIdUVKbG1iSlBZQXlLdkJKMTNuNHNqX3dSTDNTbkRQR1o5SUROUQ?oc=5",
-          "source": "한국경제",
-          "domain": "정치·정책",
-          "published": 1796805482000,
+          "id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68",
+          "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ONXJ6THprMU9IejI0dnAxclM5NVZCVTRub0dPMFZIRzBHTEpOV1FRdlk3OGNSeW9mV2JUZnNOUnM3ZFpVdTBVQzRkWGYzSEtJTHVJV3hiZkJ2c2dpbUE?oc=5",
+          "source": "YTN",
+          "domain": "거시",
+          "published": 1796857200000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796824354067,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "a38a20fcd3b6f9777d76ef079b6118e0470dcf91ae9c7d7bc40e65433fbe6684",
-          "title": "성과공유형 재정전환 TF 출범…\"보조금 대신 지분투자\"",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FWDhZem8xWkJBQTlFMXhRZ25TcTlHOXl0MzhELV9IUm1lODZBWG9fSzk5VVNXNmVydnR2cVU0YjNqMVE0RVM1RWRGc1FjYnJoYUlrZnRvOTdaWUdGcW5OQkZNTUkxVVVYY2FYNzh3dWI?oc=5",
-          "source": "연합인포맥스",
-          "domain": "정치·정책",
-          "published": 1796803202000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "a04f5a0e0325f1690aed485086d04cbf65de7110a7765b7bbcd2f165bac6e992",
-          "title": "정부, 기업에 보조금 대신 지분투자…기업성장시 성과 회수·재투자",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rS1RNQ1BtSXlnZmZHQkFjdGgyN2FtUlRSNkRJbG5aZVR5WTZxQzBORkI2ZlMwcnFqLXhxc1JTb1dkR1REMldTUlJYX1dRQ2w4VGRhUw?oc=5",
-          "source": "이투데이",
-          "domain": "정치·정책",
-          "published": 1796803200000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796843758071,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c",
-          "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41M3hTSEVUUUwyU0pOQXVPYzFSMGNDODlaZ2Y2RlVtcnpvWGJYdV95aGNnUUNpVG1uM0dsMWZYU2kwYVFzZXJtMTRuSV9qOUFiLXc?oc=5",
+          "id": "590dd2d9a300cfa8dd81fc5cea6910ef70b0a334331d93fa3f1ac8474658abda",
+          "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
           "source": "매일경제",
           "domain": "거시",
-          "published": 1796800402000,
+          "published": 1796855030000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796803194416,
+          "firstSeen": 1796867591302,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "aa1ba53815b9432bef2c7443f15a754fecbe72d83acda743b1dd761eb3ccd062",
+          "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
+          "source": "중앙일보",
+          "domain": "거시",
+          "published": 1796852470000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f",
+          "title": "日 장비기업도 한국에 공장 짓는다…삼성·SK하이닉스가 끌어당긴 투자",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeDR5VHpkLWYyWHJXWHYzRkZ3ZXNyeG81RzNWWEU2eXZCQkdwWFk3Vm91SnpmUktPUWE2dlBqT3ZYOWdYejcxZ3laa09UV25KYlFydkFGeUpyYl9q?oc=5",
+          "source": "뉴스핌",
+          "domain": "기업·주가",
+          "published": 1796850060000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -955,14 +955,14 @@
       "auto": true,
       "facts": [
         {
-          "text": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
+          "text": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
           "type": "보도 제목",
-          "source_id": "58c11b1acad873344d30046a758ee1732ec59dbbf696e78186bbd85e59ebc50b"
+          "source_id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
         },
         {
-          "text": "농식품 투자조합 AI로 분석…\"정부 출자금 비중 과도\"",
+          "text": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
           "type": "보도 제목",
-          "source_id": "f6fc8cff83a39d4a18dc9ddf3733eda4b5a4951f696e980acb950ef8c9253e9e"
+          "source_id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68"
         }
       ],
       "why_sources": [
@@ -982,10 +982,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "경향신문은 트럼프가 연준 이사들에게 직접 메일을 보냈다고 전했다.",
+      "today_note": "연합뉴스는 연준 금리 인상에 성장 우려가 확산하며 미국 국채 금리가 하락했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "58c11b1acad873344d30046a758ee1732ec59dbbf696e78186bbd85e59ebc50b"
+        "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
       ]
     },
     {
@@ -1096,19 +1096,19 @@
         },
         {
           "id": "quote:005380.KS",
-          "title": "현대차 274,500 KRW · 전일 대비 2.43%",
+          "title": "현대차 278,000 KRW · 전일 대비 1.28%",
           "url": "https://finance.yahoo.com/quote/005380.KS/",
           "source": "Yahoo Finance",
-          "published": 1796797825000,
+          "published": 1796866391000,
           "kind": "quote",
           "symbol": "005380.KS"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,323.67 원 · 전일 대비 0.91%",
+          "title": "원/달러 1,320.99 원 · 전일 대비 0.28%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796843755000,
+          "published": 1796867587000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1133,12 +1133,12 @@
           "source_id": "7f775b6d3aa132b2f16bbae4e096c8a6425c1c209fabb2b395ec3202c239523f"
         },
         {
-          "text": "현대차 274,500 KRW · 전일 대비 2.43%",
+          "text": "현대차 278,000 KRW · 전일 대비 1.28%",
           "type": "최근 거래",
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,323.67 원 · 전일 대비 0.91%",
+          "text": "원/달러 1,320.99 원 · 전일 대비 0.28%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1160,7 +1160,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "매일경제는 한국계 앤디 김이 미국이 한국에 착취적 정책을 펼치며 투자하라면서 관세로 발목을 잡는다고 전했다.",
+      "today_note": "매일경제는 한국계 앤디 김이 미국이 한국에 착취적 정책을 펼친다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de"
@@ -1296,7 +1296,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 미국이 기준금리를 결정하며 인상은 기정사실이고 점도표가 주목된다고 전했다.",
+      "today_note": "연합뉴스는 미국이 내일 기준금리를 결정하며 인상은 기정사실이고 점도표가 주목된다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242"
@@ -1324,76 +1324,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "58c11b1acad873344d30046a758ee1732ec59dbbf696e78186bbd85e59ebc50b",
-          "title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OM0RmWGs1bnZTaU1EeFNCb0w4ZFE1SzBBX05wemc0Mnd5Smc2STZ3N3I4UnhmcV9uNXlPbEhpNF9rbW1XYklpMGxKYTJDSk1lLW1TRFFDWTZUQQ?oc=5",
-          "source": "경향신문",
+          "id": "a799df22a900534db61f49c78bf8f6254a8436ecbda3d336ebd63f17c151839a",
+          "title": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
+          "source": "서울경제TV",
           "domain": "거시",
-          "published": 1796820420000,
+          "published": 1796860560000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796843758071,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c",
-          "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41M3hTSEVUUUwyU0pOQXVPYzFSMGNDODlaZ2Y2RlVtcnpvWGJYdV95aGNnUUNpVG1uM0dsMWZYU2kwYVFzZXJtMTRuSV9qOUFiLXc?oc=5",
-          "source": "매일경제",
-          "domain": "거시",
-          "published": 1796800402000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796803194416,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "d6859ee66ade246dffe962397915550b04ccd562d4109cbca2bc81da5a4c59ef",
-          "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbXNidVMwWUZXVHJPVWt0dTFnYXhjd0ZLRk9aeEs5YTdKR1hWRU14cFNVNDA3d2ZHWXc1c2hPMGlib3VObldNOXFyVHFqY1A2aUlveENFajhxY1nSAWBBVV95cUxQazByNW1YaktGd04xNXJpNi1MaVFTekRRcVZ2Smt2SndMR2JLc09GWWtqRWx5Z3FiSnNpWmVSXzVoY2lMYzZuaU9rRzM0RmZiTGVoSHpqQVVZbTFDNVdaSms?oc=5",
+          "id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d",
+          "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
           "source": "연합뉴스",
           "domain": "거시",
-          "published": 1796800402000,
+          "published": 1796857750000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796824354067,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de",
-          "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPY3p2cUlqa3pVejVxNTFWNVluaXkwT3lsejZ2NkJCTTFldDg4eHRHbERrR2l1Zng1cFI3a0pfSE16YkVBT3IwRGJSVnVZRVlkckE?oc=5",
-          "source": "매일경제",
-          "domain": "정치·정책",
-          "published": 1796798232000,
+          "id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68",
+          "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ONXJ6THprMU9IejI0dnAxclM5NVZCVTRub0dPMFZIRzBHTEpOV1FRdlk3OGNSeW9mV2JUZnNOUnM3ZFpVdTBVQzRkWGYzSEtJTHVJV3hiZkJ2c2dpbUE?oc=5",
+          "source": "YTN",
+          "domain": "거시",
+          "published": 1796857200000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796803194416,
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "7f775b6d3aa132b2f16bbae4e096c8a6425c1c209fabb2b395ec3202c239523f",
-          "title": "EU, 中 의존도 50% 넘으면 불공정 무역 조사없이 관세 부과",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kRk5ONzd3Rl9mbmZsLVV0bVF1c0pWQ1B6eW1XWEtTQm5tWHNMUndiV09WVE1jckxHVTVtalNBa3ZnU1NjSEV6R1JVc29xTlJiM0E?oc=5",
+          "id": "590dd2d9a300cfa8dd81fc5cea6910ef70b0a334331d93fa3f1ac8474658abda",
+          "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
           "source": "매일경제",
-          "domain": "정치·정책",
-          "published": 1796793033000,
+          "domain": "거시",
+          "published": 1796855030000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796803194416,
+          "firstSeen": 1796867591302,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "56cfe83d86c1bd2454f431aa154d95e220193e60621a68bb2c364d77957005c5",
+          "title": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTFNFSzdYbGRFWjNYNXhrZ1lad0hlYVRWNkwwREVkZ2o5TkRVbUdIOThlQjU4SlBKSHFOQ0syeFBsbERyWmVaUWw5d3FhTWtLN2oxdS1zMTIwWmljYlE?oc=5",
+          "source": "YTN",
+          "domain": "거시",
+          "published": 1796854140000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796867591302,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1404,14 +1404,14 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
-          "text": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
+          "text": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
           "type": "보도 제목",
-          "source_id": "58c11b1acad873344d30046a758ee1732ec59dbbf696e78186bbd85e59ebc50b"
+          "source_id": "a799df22a900534db61f49c78bf8f6254a8436ecbda3d336ebd63f17c151839a"
         },
         {
-          "text": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+          "text": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
           "type": "보도 제목",
-          "source_id": "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c"
+          "source_id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
         }
       ],
       "why_sources": [
@@ -1429,8 +1429,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 연준 금리 인상에 성장 우려가 확산하며 미국 국채 금리가 하락했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
+      ]
     },
     {
       "id": "risk-signals",
@@ -1540,28 +1545,28 @@
         },
         {
           "id": "quote:^VIX",
-          "title": "VIX 공포지수 21.89 pt · 전일 대비 0.27%",
+          "title": "VIX 공포지수 20.73 pt · 전일 대비 -5.04%",
           "url": "https://finance.yahoo.com/quote/%5EVIX/",
           "source": "Yahoo Finance",
-          "published": 1796842846000,
+          "published": 1796850901000,
           "kind": "quote",
           "symbol": "^VIX"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,323.67 원 · 전일 대비 0.91%",
+          "title": "원/달러 1,320.99 원 · 전일 대비 0.28%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796843755000,
+          "published": 1796867587000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,763.5 $ / oz · 전일 대비 -0.88%",
+          "title": "금 3,790 $ / oz · 전일 대비 -0.19%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796843157000,
+          "published": 1796866989000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1586,12 +1591,12 @@
           "source_id": "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c"
         },
         {
-          "text": "VIX 공포지수 21.89 pt · 전일 대비 0.27%",
+          "text": "VIX 공포지수 20.73 pt · 전일 대비 -5.04%",
           "type": "최근 거래",
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,323.67 원 · 전일 대비 0.91%",
+          "text": "원/달러 1,320.99 원 · 전일 대비 0.28%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1613,18 +1618,18 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "머니투데이는 원과 달러 환율이 영점 삼 원 내린 천 삼백십구 점 구 원에 마감했다고 전했다.",
+      "today_note": "매일경제는 원/달러 환율이 1,319.9원이며 미국 금리 결정을 앞두고 소폭 하락했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "3eabfabd598207de3d0473b43a640c0af22ceb08bd22785803cb2945692cbfe5"
+        "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-12-02T21:00:10.000Z",
-    "to": "2026-12-09T19:00:00.000Z",
-    "news_count": 675,
-    "filing_count": 2,
+    "from": "2026-12-03T02:02:51.000Z",
+    "to": "2026-12-10T01:38:00.000Z",
+    "news_count": 702,
+    "filing_count": 5,
     "quote_count": 94,
     "window_days": 7
   },
@@ -1637,7 +1642,7 @@
         "^VIX",
         "DX-Y.NYB"
       ],
-      "observed": true,
+      "observed": false,
       "plain": "주식이 내리고 달러와 변동성이 오르면 투자자가 위험을 줄이는지 살펴볼 이유가 생긴다. 서로 다른 거래 시점의 수치일 수 있다.",
       "action": "같은 시간대의 움직임인지 먼저 확인하고, 감당할 손실과 빚을 이용한 투자 규모를 다시 점검한다.",
       "complete": true
@@ -1668,7 +1673,7 @@
       "complete": true
     }
   ],
-  "accepted_topics": 9,
+  "accepted_topics": 10,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,

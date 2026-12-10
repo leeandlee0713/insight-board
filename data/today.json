@@ -1,34 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T19:16:00.819Z",
+ "generated_at": "2026-12-10T01:55:13.126Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 금리 발표를 앞두고 금융 시장이 숨을 죽인다.",
- "summary": "코스피는 전일 대비 +0.71% 상승한 5,260.88을 기록했다. 미국 연준(미국 중앙은행)의 금리 결정을 앞두고 주식 시장 움직임이 조심스러워졌다.",
+ "headline": "미국 연준(중앙은행)의 금리 인상 소식 속에 주요 지수가 변동을 보인다.",
+ "summary": "코스피 지수는 5,360.6을 기록해 전일 대비 +0.60% 올랐다. 미국 연준이 기준금리를 0.25%p 올리며 한미 금리차가 확대됐다.",
  "sources": [
   {
-   "title": "[증시 인사이트] FOMC 앞두고 국내증시 약세…변동성 더 심해지나",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaUIwLVdaVlhFZlhKVzd1WlJNeWZ4UXdDWm9wYjhoZmNTUjdMNXVPeUdoNS1wZGNWMHN6MVZEclZlVElMWGxqR1VtMjVGSGl5cjhWVDZtdk3SAVhBVV95cUxPcWlCMC1XWlZYRWZYSlc3dVpSTXlmeFF3Q1pvcGI4aGZjU1I3TDV1T3lHaDUtcGRjVjBzejFWRHJWZVRJTFhsakdVbTI1RkhpeXI4VlQ2bXZN?oc=5",
-   "source": "SBS Biz",
-   "published": 1796802300000
+   "title": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
+   "source": "서울경제TV",
+   "published": 1796860560000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한준호 장관 후보자의 인사청문회 논란이 해결될까?",
-    "hint": "한준호 장관 임명 반대 의견이 53.9%로 집계됐다.",
+    "q": "한준호 후보자 인사청문회를 앞두고 정치권 공방이 거세진 이유는 무엇인가?",
+    "hint": "청문회를 앞두고 여러 논란이 이어지며 여야 대립이 깊어졌다.",
     "sources": [
      {
-      "title": "‘한준호 임명 찬성’ 24.9%, ‘반대’ 53.9%…청문회 D-1 여당 강행 기류에도 민심은 싸늘",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQd3VCemVERlk1d0ktanBDYkVzSE1RaU9fZl9sU2RaNEY0Y0djS2dPQjVjRkZSVVgxM3E0ckFNUDRsbTRvTTZ0RVlSN05YSWJkU1lDRzc4cnZzdw?oc=5",
-      "source": "경향신문",
-      "published": 1796811720000
+      "title": "한준호 청문회 D-1…’채용·저서 논란’ 여야 공방도",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45R09ZOERsbXFFVUhQZXZDWFlJM0h6ZG4zcGNMbmpJS0h4XzNLSjZzMXlHcE1ZMWZiT3FaVUlhbkltSFdMajcwYXNGT1RKamlJczZZYTNwLW5kM0dDaGFfX09KUDRVQ3c?oc=5",
+      "source": "연합뉴스TV",
+      "published": 1796811900000
      }
     ]
    },
    {
-    "q": "정기국회 본회의가 파행된 이유는 무엇일까?",
-    "hint": "정기국회 마지막 본회의가 제대로 진행되지 못했다.",
+    "q": "정기국회 마지막 본회의가 정리되지 못하고 파행된 까닭은 무엇인가?",
+    "hint": "민생법안 처리가 미뤄지며 임시국회로 논의가 넘어갔다.",
     "sources": [
      {
       "title": "정기국회 마지막 본회의도 파행…민생법안 임시회의로",
@@ -41,26 +41,32 @@
   ],
   "주식": [
    {
-    "q": "SK하이닉스의 주가를 받치던 방안에 어떤 변화가 생길까?",
-    "hint": "SK하이닉스의 자사주(자기 회사 주식) 방파제가 사라진다는 보도가 나왔다.",
+    "q": "브로드컴의 실적 발표 후 반도체 관련 주가가 들썩인 이유는 무엇인가?",
+    "hint": "AI(인공지능) 반도체 매출이 245% 급증하며 시장 기대를 웃돌았다.",
+    "sources": [
+     {
+      "title": "브로드컴 실적 월가 예상 상회…AI 반도체 매출 245% 급증",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVdkpDNThCNHp1dDRTNDYyaUhQcXp0V3Vod01HWDk3czg1OHltcW9aOGRWRXJpRWx1OFlyRWVVZDZpVFJFOWZ5OV8yR2tEMkN3ODlyRzRyTG1kOXdaVjZJ?oc=5",
+      "source": "MTN",
+      "published": 1796856822000
+     },
+     {
+      "title": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10MFFFYURfYVVsTjRwYlZiZzhWcU96RnExWWNzbTdTbEZhTS1rVElra0Q3WU93eTRheUF1U3RHZXN1a3luc1JNRks3MXFzMUlNaHVHdWVCenZlUQ?oc=5",
+      "source": "한국경제",
+      "published": 1796863258000
+     }
+    ]
+   },
+   {
+    "q": "SK하이닉스의 자사주(자사 소유 주식) 매수가 끝나면 어떤 변화가 생기는가?",
+    "hint": "주가를 방어하던 장치가 사라진다는 우려가 시장에 퍼졌다.",
     "sources": [
      {
       "title": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZbUNSSHpFeXF6SWFGUEZWRDFZZjByb2tnZGN6Nmg3WXAzU0t5eG02TXdkem9xYXQ0OXBBdkg3RVpuaDhVZjIzUkRHVXdBQQ?oc=5",
       "source": "전자신문",
       "published": 1796818952000
-     }
-    ]
-   },
-   {
-    "q": "브로드컴 실적 발표에서 눈여겨볼 점은 무엇일까?",
-    "hint": "브로드컴의 AI(인공지능) 매출 성과에 관심이 모인다.",
-    "sources": [
-     {
-      "title": "브로드컴, 내일 실적발표…AI 매출 경쟁 심화 속 가이던스 주목",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ON19fdTFzSmpqLVFyUGZuejhyTWtvZ1E0RmRiUGlYc0VkUEdBc2tWOS0zRDlZd1laaHFUcDdsaThmRnU5bWRMajYwZDhnN1l5ZllMdEl0Mld4bWhrTU1RU0dlalhoOWtHdHFwOUkzcTRqLUdk0gF0QVVfeXFMTU43X191MXNKamotUXJQZm56OHJNa29nUTRGZGJQaVhzRWRQR0Fza1Y5LTNEOVl3WVpocVRwN2xpOGZGdTltZExqNjBkOGc3WXlmWUx0SXQyV3htaGtNTVFTR2VqWGg5a0d0cXA5STNxNGotR2Q?oc=5",
-      "source": "연합인포맥스",
-      "published": 1796781001000
      }
     ]
    }
