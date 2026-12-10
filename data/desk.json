@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T01:56:42.361Z",
-  "evidence_signature": "168nuvk",
-  "mode": "gemini",
+  "generated_at": "2026-12-10T08:11:41.842Z",
+  "evidence_signature": "iugqze",
+  "mode": "mixed",
   "topics": [
     {
       "id": "ai-payback",
@@ -121,10 +121,10 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,360.6 pt · 전일 대비 0.60%",
+          "title": "코스피 5,351.09 pt · 전일 대비 1.71%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1796866380000,
+          "published": 1796884370000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -154,7 +154,7 @@
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,360.6 pt · 전일 대비 0.60%",
+          "text": "코스피 5,351.09 pt · 전일 대비 1.71%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -176,7 +176,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "KBS는 삼성전자가 데이터센터 냉각 미국 업체를 19조 원에 인수했다고 전했다.",
+      "today_note": "KBS는 삼성전자가 미국 업체를 19조 원에 인수했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "2ac714c99a93b17a0092792250e36bf71cfb343a1fec2be037f2dc430a031649"
@@ -214,6 +214,21 @@
       "term_plain": "미국 상장기업이 분기마다(석 달마다) 금융 당국에 내는 실적 보고서다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "2c5cb98ff05a6dd58b77ef4d8f4968b5370cc899023638e2071d664af4399a2e",
+          "title": "“젠슨 황 복귀 말았어야”…펜스마저 등 돌리고, AI 여론도 ‘싸늘’",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ma0k5bHRER3dYUHU3Rm5hQ0JvWjZMYkNXTERqazZ2a3puRFhDY2NyTE5ZUjd6Qm1ZV3dpNVhjZHFmSjhxRmpiMmlMTEpxZ0duZ3c?oc=5",
+          "source": "매일경제",
+          "domain": "정치·정책",
+          "published": 1796866167000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "7aca4fa2acf04f353d89e4834e109257886b74c625b67e5a5ca4d6cab436e817",
           "title": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
@@ -275,23 +290,8 @@
           "form": "8-K"
         },
         {
-          "id": "75fbb851b7e6bcbfb1fab2d3cfe79416e676e47f20dbcf740d7553d063c38f54",
-          "title": "\"기억 안 난다\"는 젠슨 황…엔비디아 주가 하락 어디까지",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qeHlCM0lMVENhT1dSTW01RDB5eVRZb3hINjhvOHpBcWlKTlpKRTNrbnIzMFBFSFcxa1JfMlkyR0FvZFphejVlRVNkNERhQWpmQnpJLTUwR0VZUjFKdWxOTQ?oc=5",
-          "source": "뉴시스",
-          "domain": "기업·주가",
-          "published": 1796742000000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796789446031,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:NVDA",
-          "title": "엔비디아 132.82 USD · 전일 대비 1.49%",
+          "title": "엔비디아 132.82 USD · 전일 대비 2.28%",
           "url": "https://finance.yahoo.com/quote/NVDA/",
           "source": "Yahoo Finance",
           "published": 1796850001000,
@@ -300,10 +300,10 @@
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
+          "title": "SK하이닉스 1,268,000 KRW · 전일 대비 3.17%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796866391000,
+          "published": 1796884210000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -318,22 +318,22 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
+          "text": "“젠슨 황 복귀 말았어야”…펜스마저 등 돌리고, AI 여론도 ‘싸늘’",
+          "type": "보도 제목",
+          "source_id": "2c5cb98ff05a6dd58b77ef4d8f4968b5370cc899023638e2071d664af4399a2e"
+        },
+        {
           "text": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
           "type": "보도 제목",
           "source_id": "7aca4fa2acf04f353d89e4834e109257886b74c625b67e5a5ca4d6cab436e817"
         },
         {
-          "text": "한화證 “엔비디아, 주가 저평가…반등 열쇠는 이익 성장·주주환원\"",
-          "type": "보도 제목",
-          "source_id": "73874c88cd0b3b5fcec12c9eac93cf3b12bd3fb9df6a43e8a132f3aa494f47f1"
-        },
-        {
-          "text": "엔비디아 132.82 USD · 전일 대비 1.49%",
+          "text": "엔비디아 132.82 USD · 전일 대비 2.28%",
           "type": "최근 거래",
           "source_id": "quote:NVDA"
         },
         {
-          "text": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
+          "text": "SK하이닉스 1,268,000 KRW · 전일 대비 3.17%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -355,10 +355,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 엔비디아 주가 하락 어디까지 이어질지 다뤘다.",
+      "today_note": "매일경제는 AI 여론이 싸늘하다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "75fbb851b7e6bcbfb1fab2d3cfe79416e676e47f20dbcf740d7553d063c38f54"
+        "2c5cb98ff05a6dd58b77ef4d8f4968b5370cc899023638e2071d664af4399a2e"
       ]
     },
     {
@@ -393,6 +393,51 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "07065eb8f54b1f639bfec9acbb6e5a79175fc2844e4fb642a14cd5654867c1fd",
+          "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5",
+          "source": "YTN",
+          "domain": "거시",
+          "published": 1796880360000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "93e643159a6cd8e0866b94e7164986da287fd60568d805d1c2f9977b88e9753c",
+          "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
+          "source": "경향신문",
+          "domain": "거시",
+          "published": 1796874120000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "fd2c09728fadc7c5ee4a4f19ca6afc223eae9cdfde1c69a9e1b4a8d00ac69703",
+          "title": "연준, 금리 0.25%포인트 인상…트럼프 “연준이 미국 경제 죽여” 강력 반발",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45TEFhc3VIVWctNHhmR1V1aFdkV1g0c2Z3MHh3Y2JsYndwaHphVEZSUVpVNzA1SmtQSEJza2t4VDBTYXVBTFFvdlQ1b1dncVlmai1zOGROZkXSAVRBVV95cUxOaHNiR1RvTWZTQUctWWdsWlF0a3RTZGdNMmtLV2JoZlJrd0c0YUtqd29EVHlVUzFwZWlkUTZTTHhIdWkwdEhKanVNVkVkdmdvcDdqbXo?oc=5",
+          "source": "세계일보",
+          "domain": "거시",
+          "published": 1796859341000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d",
           "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
@@ -414,51 +459,6 @@
           "source": "YTN",
           "domain": "거시",
           "published": 1796857200000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796867591302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "56cfe83d86c1bd2454f431aa154d95e220193e60621a68bb2c364d77957005c5",
-          "title": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTFNFSzdYbGRFWjNYNXhrZ1lad0hlYVRWNkwwREVkZ2o5TkRVbUdIOThlQjU4SlBKSHFOQ0syeFBsbERyWmVaUWw5d3FhTWtLN2oxdS1zMTIwWmljYlE?oc=5",
-          "source": "YTN",
-          "domain": "거시",
-          "published": 1796854140000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796867591302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "aa1ba53815b9432bef2c7443f15a754fecbe72d83acda743b1dd761eb3ccd062",
-          "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
-          "source": "중앙일보",
-          "domain": "거시",
-          "published": 1796852470000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796867591302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "cc1574fe1141f0651afac97e81fb55cd623875f703e05ecdd2b0785ae133f51c",
-          "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
-          "source": "연합인포맥스",
-          "domain": "거시",
-          "published": 1796851260000,
           "kind": "news",
           "ticker": "",
           "label": "",
@@ -496,14 +496,14 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
-          "text": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
-          "type": "보도 제목",
-          "source_id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
-        },
-        {
           "text": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
           "type": "보도 제목",
-          "source_id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68"
+          "source_id": "07065eb8f54b1f639bfec9acbb6e5a79175fc2844e4fb642a14cd5654867c1fd"
+        },
+        {
+          "text": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+          "type": "보도 제목",
+          "source_id": "93e643159a6cd8e0866b94e7164986da287fd60568d805d1c2f9977b88e9753c"
         },
         {
           "text": "미 국채 10년 4.937 % · 전일 대비 -6.70bp",
@@ -533,7 +533,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 연준 금리 인상에 성장 우려가 확산되고 미국 국채 금리가 하락했다고 전했다.",
+      "today_note": "연합뉴스는 연준 금리 인상에 성장 우려 확산으로 미국 국채 금리가 하락했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
@@ -561,6 +561,51 @@
       "term_plain": "국회가 공직 후보자의 능력과 자격을 검증하는 제도다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "60178c8c13f4b8faa9b48dddde6cac094c6fe25c3c697c7b842cf7cf651859c0",
+          "title": "외교부 장관 인사청문회에서도 '조희대 탄핵' 여야 공방",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fWi10NnVTQ1lubjZPX1JONE5JLUxWLUlTVk40a2RrcUVxclk0OW9RZ1VMYWZBRDZMMTZER2JXZGtBa1VyUEFXOGNtMjNYVDFYQlpheHJ6U3RCTm5r?oc=5",
+          "source": "뉴스핌",
+          "domain": "정치·정책",
+          "published": 1796884740000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "0b91c17efe1683f8ad0edcd35040175c820c67a4b615446d94ae898303e8cfca",
+          "title": "한준호, 학력·경력 논란 사과…여야, 도덕성·정책 역량 공방 [종합]",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16U0x1S0JGOVZRNmE2cUk3Ul9pc2hsaGVlSkxIY2FpQ2lZV3UybW9weWVMc19yLTE3V0NHWVllTi1WbG9WdDhzYU1adjFScEdWd2FZbA?oc=5",
+          "source": "이투데이",
+          "domain": "정치·정책",
+          "published": 1796882040000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "e604b3e86b3c3500a113f0ca3023fa63da0138e6a78cf3edee6da1e333ee5f02",
+          "title": "오늘 한준호 청문회…’채용·저서 논란’ 여야 공방도",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RQUdzaGs1eHhZQkxmQ3RqLWxkcHY3THZWdXV6bko3alkyN0FmNjdRNVBBRW40Zm9nVkFIbFBVSnF1VFc4TjBQWXVxLTVXV3JWQlppNFVPRWVlUDN0U1R6TFFIdnUzOHc?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "정치·정책",
+          "published": 1796847360000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "646d86549ce425ee530942644197643f5f86a258b34ba6deb0587c6548a9ef50",
           "title": "한준호 ‘신뢰도 나락’…과장·거짓·편법 논란 속 자격 입증할 수 있을까",
@@ -590,65 +635,20 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "a3a83e944b878202118d77db614d629d56efaa546ab5a43db76d0e9e1ec7b056",
-          "title": "'한준호 임명 반대' 53.9%...'찬성' 2배 넘어",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Dc281MnJheUhrYzdFOUdFZV9LZGlfMmNZS0ZYRzJnX2dFSC01bkZMaFF0bHFlcUg0azlPdFU0ZFdFLUdZMWFqRFFwcGRaRVU3T2VPZ21ieFlSck55X1E?oc=5",
-          "source": "YTN",
-          "domain": "정치·정책",
-          "published": 1796816460000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796867591302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "217363e0a116dbbf724f1e3bee8cdc6cfe7b7804c4b3ad020f2f693e4e261465",
-          "title": "靑, 한준호 논란에 \"청문회에서 책임있게 답변할 것\"",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHBlQ3NPYVZEcVhUX1JVTW9aU1RRQU40NVNYbWhudnVhRThVVGkxYzZVSHpab21MWi1mQTg2VDhGdmNQc0lxRGhIUDhXM2N6RGY5UEdUdmR3N2tQYU92bV9iaS1TNW1zckE3aUZTOUlzY0tmLU1rZWlTXy0xX2k5eTJLQ3QtQmRwWVIzWTN5S3M?oc=5",
-          "source": "조선일보",
-          "domain": "정치·정책",
-          "published": 1796811996000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "ef6f642a800ae854963d77ed8c7a5de8d57f512cd73cf82a97470e9056f46a5b",
-          "title": "한준호 청문회 D-1…’채용·저서 논란’ 여야 공방도",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45R09ZOERsbXFFVUhQZXZDWFlJM0h6ZG4zcGNMbmpJS0h4XzNLSjZzMXlHcE1ZMWZiT3FaVUlhbkltSFdMajcwYXNGT1RKamlJczZZYTNwLW5kM0dDaGFfX09KUDRVQ3c?oc=5",
-          "source": "연합뉴스TV",
-          "domain": "정치·정책",
-          "published": 1796811900000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
       "auto": true,
       "facts": [
         {
-          "text": "한준호 ‘신뢰도 나락’…과장·거짓·편법 논란 속 자격 입증할 수 있을까",
+          "text": "외교부 장관 인사청문회에서도 '조희대 탄핵' 여야 공방",
           "type": "보도 제목",
-          "source_id": "646d86549ce425ee530942644197643f5f86a258b34ba6deb0587c6548a9ef50"
+          "source_id": "60178c8c13f4b8faa9b48dddde6cac094c6fe25c3c697c7b842cf7cf651859c0"
         },
         {
-          "text": "청와대, 한준호 논란에 “내일 청문회서 책임 있게 설명할 것”",
+          "text": "한준호, 학력·경력 논란 사과…여야, 도덕성·정책 역량 공방 [종합]",
           "type": "보도 제목",
-          "source_id": "94800d799e1b19afda295dcb70e4caa13b287a106e07089fd73db15be9cf0016"
+          "source_id": "0b91c17efe1683f8ad0edcd35040175c820c67a4b615446d94ae898303e8cfca"
         }
       ],
       "why_sources": [
@@ -668,10 +668,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한겨레는 청와대가 한준호 논란에 대해 내일 청문회서 책임 있게 설명할 것이라고 밝혔다고 전했다.",
+      "today_note": "이투데이는 한준호, 학력·경력 논란 사과…여야, 도덕성·정책 역량 공방 종합이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "94800d799e1b19afda295dcb70e4caa13b287a106e07089fd73db15be9cf0016"
+        "0b91c17efe1683f8ad0edcd35040175c820c67a4b615446d94ae898303e8cfca"
       ]
     },
     {
@@ -706,6 +706,21 @@
       "term_plain": "나라가 해외에 물건을 팔아 번 돈에서 해외 물건을 사 오며 쓴 돈을 뺀 값이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "98e13e2d0e5d4eae50ec1dff85f0b599143241895352fa3161105aa7d07e5174",
+          "title": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자 |",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NZTRNYXBIS0ZrTTZkRzZqQnFhbHFHeHc1Q3J1LUhuVFRZc0R2a0VlT003dlpZUDVfVjMyaE9mRzRWalc4a2doMTM2Q3gyVlFFV3o5dFFiMGxwaVRuU2VickU4UUI5X0ZJeXNSRE80ZWVqT1g5?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1796879610000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f",
           "title": "日 장비기업도 한국에 공장 짓는다…삼성·SK하이닉스가 끌어당긴 투자",
@@ -767,35 +782,20 @@
           "form": ""
         },
         {
-          "id": "29588037c9fa5c56c579a3ff5e2e20ce603d44ad6002c31ad086b60c3c74c85e",
-          "title": "[클릭 e종목]\"한양디지텍, 메모리 반도체 외주화 수혜에 SOCAMM2까지…실적 도약\"",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzRlFLOC0tTUtxQm1YRGQxX041VnVWTlNNMG1CNjNhaS1OYzZxNVNhSmNhcXdDdGZfcXNxUGZSZ1NQeE5JWXM1cnNfMXlUZlVLMmZ5bEo2dmpuMzMyWFFBVg?oc=5",
-          "source": "아시아경제",
-          "domain": "기업·주가",
-          "published": 1796774148000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796779909144,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:005930.KS",
           "title": "삼성전자 186,900 KRW · 전일 대비 2.47%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1796866391000,
+          "published": 1796884210000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
+          "title": "SK하이닉스 1,268,000 KRW · 전일 대비 3.17%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1796866391000,
+          "published": 1796884210000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -810,14 +810,14 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
+          "text": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자 |",
+          "type": "보도 제목",
+          "source_id": "98e13e2d0e5d4eae50ec1dff85f0b599143241895352fa3161105aa7d07e5174"
+        },
+        {
           "text": "日 장비기업도 한국에 공장 짓는다…삼성·SK하이닉스가 끌어당긴 투자",
           "type": "보도 제목",
           "source_id": "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f"
-        },
-        {
-          "text": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
-          "type": "보도 제목",
-          "source_id": "b5f047450016fc0a02a28ad38117256f98c1d8221ecea45a6264cdb6e0f6fd63"
         },
         {
           "text": "삼성전자 186,900 KRW · 전일 대비 2.47%",
@@ -825,7 +825,7 @@
           "source_id": "quote:005930.KS"
         },
         {
-          "text": "SK하이닉스 1,275,000 KRW · 전일 대비 3.74%",
+          "text": "SK하이닉스 1,268,000 KRW · 전일 대비 3.17%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -847,10 +847,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스핌은 일본 장비기업도 한국에 공장 짓는다며 삼성과 SK하이닉스가 끌어당긴 투자라고 전했다.",
+      "today_note": "연합인포맥스는 삼성전자 AI 빅딜과 SK하이닉스의 글로벌 CVC 전략적 투자를 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f"
+        "98e13e2d0e5d4eae50ec1dff85f0b599143241895352fa3161105aa7d07e5174"
       ]
     },
     {
@@ -876,76 +876,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d",
-          "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+          "id": "282a51c9a5889052b1150fa5b6d556f3ee2bfa6e5c3dd171361938e3656b2de4",
+          "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5",
           "source": "연합뉴스",
           "domain": "거시",
-          "published": 1796857750000,
+          "published": 1796885762000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68",
+          "id": "07065eb8f54b1f639bfec9acbb6e5a79175fc2844e4fb642a14cd5654867c1fd",
           "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ONXJ6THprMU9IejI0dnAxclM5NVZCVTRub0dPMFZIRzBHTEpOV1FRdlk3OGNSeW9mV2JUZnNOUnM3ZFpVdTBVQzRkWGYzSEtJTHVJV3hiZkJ2c2dpbUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5",
           "source": "YTN",
           "domain": "거시",
-          "published": 1796857200000,
+          "published": 1796880360000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "590dd2d9a300cfa8dd81fc5cea6910ef70b0a334331d93fa3f1ac8474658abda",
-          "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
-          "source": "매일경제",
+          "id": "696ad28d1d7624522f1e09aa58865a0222a0899087dd9dde51c3762fe12d15e2",
+          "title": "한미 금리차 다시 1%p로 확대...미국 추가 금리 인상 예고에 고민 깊어진 한은",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ra1h3d3FPaGNDaV9KSjFGcVd0aVpMM3FkRWNsQjAwYS1kQ3JiYzdEYmo5dUhxWTZUZkdkU2piSjNqM1gwT2dZZ01fTXJBVUk3UVJNTw?oc=5",
+          "source": "JTBC",
           "domain": "거시",
-          "published": 1796855030000,
+          "published": 1796879760000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "aa1ba53815b9432bef2c7443f15a754fecbe72d83acda743b1dd761eb3ccd062",
-          "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
-          "source": "중앙일보",
-          "domain": "거시",
-          "published": 1796852470000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796867591302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "6f8d8ed4b9aa99d596b56575a2473fdd5069ecf13c8b1fe663fbb0e80e350c2f",
-          "title": "日 장비기업도 한국에 공장 짓는다…삼성·SK하이닉스가 끌어당긴 투자",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeDR5VHpkLWYyWHJXWHYzRkZ3ZXNyeG81RzNWWEU2eXZCQkdwWFk3Vm91SnpmUktPUWE2dlBqT3ZYOWdYejcxZ3laa09UV25KYlFydkFGeUpyYl9q?oc=5",
-          "source": "뉴스핌",
+          "id": "98e13e2d0e5d4eae50ec1dff85f0b599143241895352fa3161105aa7d07e5174",
+          "title": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자 |",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NZTRNYXBIS0ZrTTZkRzZqQnFhbHFHeHc1Q3J1LUhuVFRZc0R2a0VlT003dlpZUDVfVjMyaE9mRzRWalc4a2doMTM2Q3gyVlFFV3o5dFFiMGxwaVRuU2VickU4UUI5X0ZJeXNSRE80ZWVqT1g5?oc=5",
+          "source": "연합인포맥스",
           "domain": "기업·주가",
-          "published": 1796850060000,
+          "published": 1796879610000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "93e643159a6cd8e0866b94e7164986da287fd60568d805d1c2f9977b88e9753c",
+          "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
+          "source": "경향신문",
+          "domain": "거시",
+          "published": 1796874120000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -955,14 +955,14 @@
       "auto": true,
       "facts": [
         {
-          "text": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+          "text": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
           "type": "보도 제목",
-          "source_id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
+          "source_id": "282a51c9a5889052b1150fa5b6d556f3ee2bfa6e5c3dd171361938e3656b2de4"
         },
         {
           "text": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
           "type": "보도 제목",
-          "source_id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68"
+          "source_id": "07065eb8f54b1f639bfec9acbb6e5a79175fc2844e4fb642a14cd5654867c1fd"
         }
       ],
       "why_sources": [
@@ -980,13 +980,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 연준 금리 인상에 성장 우려가 확산하며 미국 국채 금리가 하락했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "tariff-law",
@@ -1019,6 +1014,21 @@
       "term_plain": "상대국이 불공정한 무역을 한다고 보고 미국이 자체적으로 부과하는 보복성 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "876c16a176daf0cd896106adf84f5632188fab9feaadaa2684013ad21e9bf320",
+          "title": "EU, 對中 무역방어 강화…中전문가 \"관세 전면전 가능성 작아\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1dEdPVURCbGhpdmlvdU5HMEpsZDBRWmNwSks4NGJlMjNueHNyemt6YllwLUhSbXRiTmFWLW1wQU5pdWdPNFQ5aG42aDU1amxoR3dJcWhacEJ1bUHSAWBBVV95cUxPVUw0ZFhwc0FiNUVtSU0xVmpWQ0pYSWxIVXJVcXR3aF9OaG53d0sySDlEeHQ4ZEhIc3U0X29RNUtqOTZXTjlYVzg2b0JISjVEMGNzaE1TYkpvdHh3MFBhMHE?oc=5",
+          "source": "연합뉴스",
+          "domain": "정치·정책",
+          "published": 1796868863000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de",
           "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
@@ -1080,35 +1090,20 @@
           "form": ""
         },
         {
-          "id": "05346468ff333c54314b122b13eff472f2b78a5d1a2a2f5bcdaf3fb6938b825d",
-          "title": "앤디 김 \"미, 한국에 착취적 정책...투자 요구하며 관세로 발목\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUhXQ1kxRkJINWNZOW05R1F2T3ZtdXNBcjFhMWNLMDd1aXBLVmRacnVfdGJ2ZjlHUS1Qd3ZwODF5TmZyMUIzNHhDWXpuQ29QaHdtbnRSTl9Eenk0OEE?oc=5",
-          "source": "YTN",
-          "domain": "정치·정책",
-          "published": 1796776200000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796779909144,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:005380.KS",
           "title": "현대차 278,000 KRW · 전일 대비 1.28%",
           "url": "https://finance.yahoo.com/quote/005380.KS/",
           "source": "Yahoo Finance",
-          "published": 1796866391000,
+          "published": 1796884211000,
           "kind": "quote",
           "symbol": "005380.KS"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.99 원 · 전일 대비 0.28%",
+          "title": "원/달러 1,319.95 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796867587000,
+          "published": 1796890142000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
@@ -1123,14 +1118,14 @@
       "refreshed_on": "2026-12-09",
       "facts": [
         {
+          "text": "EU, 對中 무역방어 강화…中전문가 \"관세 전면전 가능성 작아\"",
+          "type": "보도 제목",
+          "source_id": "876c16a176daf0cd896106adf84f5632188fab9feaadaa2684013ad21e9bf320"
+        },
+        {
           "text": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
           "type": "보도 제목",
           "source_id": "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de"
-        },
-        {
-          "text": "EU, 中 의존도 50% 넘으면 불공정 무역 조사없이 관세 부과",
-          "type": "보도 제목",
-          "source_id": "7f775b6d3aa132b2f16bbae4e096c8a6425c1c209fabb2b395ec3202c239523f"
         },
         {
           "text": "현대차 278,000 KRW · 전일 대비 1.28%",
@@ -1138,7 +1133,7 @@
           "source_id": "quote:005380.KS"
         },
         {
-          "text": "원/달러 1,320.99 원 · 전일 대비 0.28%",
+          "text": "원/달러 1,319.95 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1160,10 +1155,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "매일경제는 한국계 앤디 김이 미국이 한국에 착취적 정책을 펼친다고 전했다.",
+      "today_note": "연합뉴스는 EU가 對中 무역방어 강화에 나섰다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "df29381f314aa4cd79bf4345b966892576b03bc63def8a68ec80e090fac242de"
+        "876c16a176daf0cd896106adf84f5632188fab9feaadaa2684013ad21e9bf320"
       ]
     },
     {
@@ -1188,6 +1183,21 @@
       "term_plain": "금리를 결정하는 위원들이 생각하는 미래 금리를 점으로 찍어 보여주는 표다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "157776d55993661f0ff9f7daea39f8b8fead771cae0c34edfd8c2c1d58bd5691",
+          "title": "비트코인, 미 금리 인상 뒤 3% 하락…점도표는 내년 두 차례 인상 시사",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JZnBjYlpIRXYtVDEzSWw1anhYMlFNRHhrRzcyZFJlR2J3amczUTFsV3VGZ2p0UGh4Zzk3bFBMUEp0TzVSVzU5UFVmMXQ4WmpiRXZRTA?oc=5",
+          "source": "이투데이",
+          "domain": "거시",
+          "published": 1796882760000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "5e49450f4dfa9482afef10b8020e5e88621cc1fe67b3b065a3d87a86e78b0a67",
           "title": "美 0.25% 금리 인상 확률 95%…시장 눈길은 ‘내년 금리 점도표’로",
@@ -1247,21 +1257,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "4a1b60411d101fc806aac6ccda064933f120ee718007435715bcfe26b4098c94",
-          "title": "엔비디아 쇼크·점도표·AI 실적… 연말 美증시 ‘3대 고비’ 넘길까[박석현의 미장 돋보기]",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5SnlNaUlBMGduYy0xanhuWGs2REdsRkxmSzM1eEsyQ3k3dmNSa0JYT3F3RDRfbFFIY2VqVUxISmVQUERERjljQzBaS0cyY3dC?oc=5",
-          "source": "문화일보",
-          "domain": "기업·주가",
-          "published": 1796688890000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796693353730,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-09",
@@ -1269,14 +1264,14 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
+          "text": "비트코인, 미 금리 인상 뒤 3% 하락…점도표는 내년 두 차례 인상 시사",
+          "type": "보도 제목",
+          "source_id": "157776d55993661f0ff9f7daea39f8b8fead771cae0c34edfd8c2c1d58bd5691"
+        },
+        {
           "text": "美 0.25% 금리 인상 확률 95%…시장 눈길은 ‘내년 금리 점도표’로",
           "type": "보도 제목",
           "source_id": "5e49450f4dfa9482afef10b8020e5e88621cc1fe67b3b065a3d87a86e78b0a67"
-        },
-        {
-          "text": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-          "type": "보도 제목",
-          "source_id": "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242"
         }
       ],
       "why_sources": [
@@ -1294,13 +1289,8 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 미국이 내일 기준금리를 결정하며 인상은 기정사실이고 점도표가 주목된다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "b9332a93cb1b01ec930c995ec26d16567ad10ad00de0e01edf5ac2b9a0665242"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-tariff-rate",
@@ -1324,76 +1314,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "a799df22a900534db61f49c78bf8f6254a8436ecbda3d336ebd63f17c151839a",
-          "title": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
-          "source": "서울경제TV",
-          "domain": "거시",
-          "published": 1796860560000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796867591302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d",
-          "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+          "id": "282a51c9a5889052b1150fa5b6d556f3ee2bfa6e5c3dd171361938e3656b2de4",
+          "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5",
           "source": "연합뉴스",
           "domain": "거시",
-          "published": 1796857750000,
+          "published": 1796885762000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "be929f8d61ed89ab15c4c0da7c76e52dbc6fa86f13f725300a8fe4528a155e68",
+          "id": "07065eb8f54b1f639bfec9acbb6e5a79175fc2844e4fb642a14cd5654867c1fd",
           "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ONXJ6THprMU9IejI0dnAxclM5NVZCVTRub0dPMFZIRzBHTEpOV1FRdlk3OGNSeW9mV2JUZnNOUnM3ZFpVdTBVQzRkWGYzSEtJTHVJV3hiZkJ2c2dpbUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5",
           "source": "YTN",
           "domain": "거시",
-          "published": 1796857200000,
+          "published": 1796880360000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "590dd2d9a300cfa8dd81fc5cea6910ef70b0a334331d93fa3f1ac8474658abda",
-          "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbWFvSC1RNThFQW1fUWNrdWhUOEpBaFJQdHVFRTBTVUVSeVZHV3MyVTdkNFNleXdHUGJZSmtNMVBVb0pONHlYVzIwMEg4YkxfVlVCUQ?oc=5",
-          "source": "매일경제",
+          "id": "696ad28d1d7624522f1e09aa58865a0222a0899087dd9dde51c3762fe12d15e2",
+          "title": "한미 금리차 다시 1%p로 확대...미국 추가 금리 인상 예고에 고민 깊어진 한은",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ra1h3d3FPaGNDaV9KSjFGcVd0aVpMM3FkRWNsQjAwYS1kQ3JiYzdEYmo5dUhxWTZUZkdkU2piSjNqM1gwT2dZZ01fTXJBVUk3UVJNTw?oc=5",
+          "source": "JTBC",
           "domain": "거시",
-          "published": 1796855030000,
+          "published": 1796879760000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "56cfe83d86c1bd2454f431aa154d95e220193e60621a68bb2c364d77957005c5",
-          "title": "미 연준, 기준금리 4∼4.25%로 인상...내년에도 두 차례 더 올린다 [스타트 경제]",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTFNFSzdYbGRFWjNYNXhrZ1lad0hlYVRWNkwwREVkZ2o5TkRVbUdIOThlQjU4SlBKSHFOQ0syeFBsbERyWmVaUWw5d3FhTWtLN2oxdS1zMTIwWmljYlE?oc=5",
-          "source": "YTN",
+          "id": "93e643159a6cd8e0866b94e7164986da287fd60568d805d1c2f9977b88e9753c",
+          "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44RnR2ZTBaOTAtSGRVdnpQVkJGYS1iRzB3MzN5RHZaYVVuMUc2NEljYVJlRWFsOW1JWVhWd0VGQlBhODh1dWdhYnZ4ZklHd0tsLWxXcWp4R3l1QQ?oc=5",
+          "source": "경향신문",
           "domain": "거시",
-          "published": 1796854140000,
+          "published": 1796874120000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1796867591302,
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "876c16a176daf0cd896106adf84f5632188fab9feaadaa2684013ad21e9bf320",
+          "title": "EU, 對中 무역방어 강화…中전문가 \"관세 전면전 가능성 작아\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1dEdPVURCbGhpdmlvdU5HMEpsZDBRWmNwSks4NGJlMjNueHNyemt6YllwLUhSbXRiTmFWLW1wQU5pdWdPNFQ5aG42aDU1amxoR3dJcWhacEJ1bUHSAWBBVV95cUxPVUw0ZFhwc0FiNUVtSU0xVmpWQ0pYSWxIVXJVcXR3aF9OaG53d0sySDlEeHQ4ZEhIc3U0X29RNUtqOTZXTjlYVzg2b0JISjVEMGNzaE1TYkpvdHh3MFBhMHE?oc=5",
+          "source": "연합뉴스",
+          "domain": "정치·정책",
+          "published": 1796868863000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1404,14 +1394,14 @@
       "refreshed_on": "2026-12-10",
       "facts": [
         {
-          "text": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
+          "text": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
           "type": "보도 제목",
-          "source_id": "a799df22a900534db61f49c78bf8f6254a8436ecbda3d336ebd63f17c151839a"
+          "source_id": "282a51c9a5889052b1150fa5b6d556f3ee2bfa6e5c3dd171361938e3656b2de4"
         },
         {
-          "text": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+          "text": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
           "type": "보도 제목",
-          "source_id": "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
+          "source_id": "07065eb8f54b1f639bfec9acbb6e5a79175fc2844e4fb642a14cd5654867c1fd"
         }
       ],
       "why_sources": [
@@ -1429,13 +1419,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 연준 금리 인상에 성장 우려가 확산하며 미국 국채 금리가 하락했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "7e25b2a6a9a2fc0e3895b4693cf00f035c3652f7ae40a91a2191d625bad4122d"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "risk-signals",
@@ -1469,6 +1454,51 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "282a51c9a5889052b1150fa5b6d556f3ee2bfa6e5c3dd171361938e3656b2de4",
+          "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1796885762000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "8f3db460e3d6c4b4fd0d0d3946ecc5351d0f48974a9894ba65a760c74eb71e82",
+          "title": "[속보] 원·달러 환율, 1.3원 오른 1321.2원",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTNOREJfSVNvQUdQYl9fZ0U3WWpyUi1Eam9aODYwaTNUWG1ZaU9oc2Jqc3d6UWR6UWlaQjZXazMyLXJ1c0ZsUmVZRHFYd0p4SW9sUDFqN2xDbDZBMmlNblZwZVN2THVXRnowZUhWSHp2Q1NLT2VhcXJvblJTSlRfakt4eUN6d9IBmgFBVV95cUxPSUZKX0N0X0N0b2lXOTlvMEUtX1R4M2R5ZkExNTF2Qmo2SlphOEc0V2dKSWJyaU11NzZqNDFyOXd3d2RHdnRPOXdSMmF6b29UdlJ4c2hkLVFLaU43aEJrN0tyVHZ0NGxNSm9rblBqUXFQQ0VvcTRWZzV4amhzWHJGelZINDRoUUE3Z3pnMEgzaFpSSGt5TU42YTJR?oc=5",
+          "source": "조선비즈",
+          "domain": "거시",
+          "published": 1796884560000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "157776d55993661f0ff9f7daea39f8b8fead771cae0c34edfd8c2c1d58bd5691",
+          "title": "비트코인, 미 금리 인상 뒤 3% 하락…점도표는 내년 두 차례 인상 시사",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JZnBjYlpIRXYtVDEzSWw1anhYMlFNRHhrRzcyZFJlR2J3amczUTFsV3VGZ2p0UGh4Zzk3bFBMUEp0TzVSVzU5UFVmMXQ4WmpiRXZRTA?oc=5",
+          "source": "이투데이",
+          "domain": "거시",
+          "published": 1796882760000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1796890144112,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "cf42a25ca032cf8c21212db4216c7591d346ebc19a4272657a5f62a4767d2231",
           "title": "[증시 인사이트] FOMC 앞두고 국내증시 약세…변동성 더 심해지나",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaUIwLVdaVlhFZlhKVzd1WlJNeWZ4UXdDWm9wYjhoZmNTUjdMNXVPeUdoNS1wZGNWMHN6MVZEclZlVElMWGxqR1VtMjVGSGl5cjhWVDZtdk3SAVhBVV95cUxPcWlCMC1XWlZYRWZYSlc3dVpSTXlmeFF3Q1pvcGI4aGZjU1I3TDV1T3lHaDUtcGRjVjBzejFWRHJWZVRJTFhsakdVbTI1RkhpeXI4VlQ2bXZN?oc=5",
@@ -1499,51 +1529,6 @@
           "form": ""
         },
         {
-          "id": "d6859ee66ade246dffe962397915550b04ccd562d4109cbca2bc81da5a4c59ef",
-          "title": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbXNidVMwWUZXVHJPVWt0dTFnYXhjd0ZLRk9aeEs5YTdKR1hWRU14cFNVNDA3d2ZHWXc1c2hPMGlib3VObldNOXFyVHFqY1A2aUlveENFajhxY1nSAWBBVV95cUxQazByNW1YaktGd04xNXJpNi1MaVFTekRRcVZ2Smt2SndMR2JLc09GWWtqRWx5Z3FiSnNpWmVSXzVoY2lMYzZuaU9rRzM0RmZiTGVoSHpqQVVZbTFDNVdaSms?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1796800402000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "3eabfabd598207de3d0473b43a640c0af22ceb08bd22785803cb2945692cbfe5",
-          "title": "원/달러 환율, 0.3원 내린 1319.9원 마감",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVhXZnI3cFdmMmhOZlAtMUtXcjIxeUhhTFlNUkl0WU5IaTlLem5WSG1xM2V1WXlPWDNUTUs2V1FQVjgtN0s2OENQTm01QXBwVXpQUFY5X2dhRGc4Z29aXzRjWV9kb3VDeW9V0gFwQVVfeXFMTmNRNnNEamdwUkpRZU43dm82bkx0YWR6UWkyZkJ4V19TUHcwLUZLVkZOSUEzc2p4SWRKOGg2NTV3YWNTSG10R0lLUGdsbEhlbHpXX0tyX0F4VUNLMzlBdklQT19pMGlmdXFpLTVNaWdqZA?oc=5",
-          "source": "머니투데이",
-          "domain": "거시",
-          "published": 1796798134000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796803194416,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "89189fb30013b23f325ed08e2f222335061b5dc934c2081ba1d0f12cf9e5630d",
-          "title": "[외환] 원/달러 환율 0.3원 내린 1,319.9원(15:30 기준가)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YSnR6a0U1UFRxSjhaRE1xNUZXbmpBSmJ0dldIdlhkX0FNQnpYQ2puSm1nWkdqZnJoMUpyWGVGRkRhNFA4NG9uc29JNlBhSk5PMXU5cXpJYlg3WmPSAWBBVV95cUxPRm9LQTZxYWxmTzJpS1VaWGhMQjIzT3puWGxDNkRGbXcyM1EwSnplWFhMaFBDWV9XRy03VFdtdHNNc25NZ0tLY0Z6NFNpbUY1Y3A1TUQybXFvWlpUcjByVEw?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1796797872000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1796824354067,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^VIX",
           "title": "VIX 공포지수 20.73 pt · 전일 대비 -5.04%",
           "url": "https://finance.yahoo.com/quote/%5EVIX/",
@@ -1554,19 +1539,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,320.99 원 · 전일 대비 0.28%",
+          "title": "원/달러 1,319.95 원 · 전일 대비 0.20%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1796867587000,
+          "published": 1796890142000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,790 $ / oz · 전일 대비 -0.19%",
+          "title": "금 3,789.8 $ / oz · 전일 대비 -0.32%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1796866989000,
+          "published": 1796889533000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1581,14 +1566,14 @@
       "refreshed_on": "2026-12-09",
       "facts": [
         {
-          "text": "[증시 인사이트] FOMC 앞두고 국내증시 약세…변동성 더 심해지나",
+          "text": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
           "type": "보도 제목",
-          "source_id": "cf42a25ca032cf8c21212db4216c7591d346ebc19a4272657a5f62a4767d2231"
+          "source_id": "282a51c9a5889052b1150fa5b6d556f3ee2bfa6e5c3dd171361938e3656b2de4"
         },
         {
-          "text": "원/달러 환율 1,319.9원…미국 금리 결정 앞두고 소폭 하락",
+          "text": "[속보] 원·달러 환율, 1.3원 오른 1321.2원",
           "type": "보도 제목",
-          "source_id": "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c"
+          "source_id": "8f3db460e3d6c4b4fd0d0d3946ecc5351d0f48974a9894ba65a760c74eb71e82"
         },
         {
           "text": "VIX 공포지수 20.73 pt · 전일 대비 -5.04%",
@@ -1596,7 +1581,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,320.99 원 · 전일 대비 0.28%",
+          "text": "원/달러 1,319.95 원 · 전일 대비 0.20%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1616,19 +1601,14 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "매일경제는 원/달러 환율이 1,319.9원이며 미국 금리 결정을 앞두고 소폭 하락했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "3a9bc3b8821bbd7d7ff37655ab93f078a5eecce3ce857cfff97d72bde6f3487c"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     }
   ],
   "coverage": {
-    "from": "2026-12-03T02:02:51.000Z",
-    "to": "2026-12-10T01:38:00.000Z",
-    "news_count": 702,
+    "from": "2026-12-03T08:59:00.000Z",
+    "to": "2026-12-10T07:23:22.000Z",
+    "news_count": 708,
     "filing_count": 5,
     "quote_count": 94,
     "window_days": 7
@@ -1673,11 +1653,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 10,
+  "accepted_topics": 6,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 10,
+    "returned_topics": 8,
     "failures": []
   }
 }

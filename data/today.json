@@ -1,72 +1,72 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T01:55:13.126Z",
- "model": "gemini-3.5-flash",
- "headline": "미국 연준(중앙은행)의 금리 인상 소식 속에 주요 지수가 변동을 보인다.",
- "summary": "코스피 지수는 5,360.6을 기록해 전일 대비 +0.60% 올랐다. 미국 연준이 기준금리를 0.25%p 올리며 한미 금리차가 확대됐다.",
+ "generated_at": "2026-12-10T08:09:06.008Z",
+ "model": "gemini-3.5-flash-lite",
+ "headline": "미국 기준금리 인상 여파로 국내 금융시장이 촉각을곤두세운다",
+ "summary": "미국 연방준비제도(연준)가 기준금리를 0.25%p 올리면서 코스피는 5,351.09를 기록했다. 한국은행도 추가 금리 인상 압박을 받는다.",
  "sources": [
   {
-   "title": "美 기준금리 0.25%p 인상…한미 금리차 1%p로 다시 확대",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fei1Fd0tna1hNanRZQ2hlejhHdG15RFFSY2w4dm1ZUmxEdGdqc0JGamVsaVA3LXdtRTh6aG9nbC1xbGVxWFVjektWb0JwUjhQUmFTa3FzU0xvZmd1dng4LXVjZkY?oc=5",
-   "source": "서울경제TV",
-   "published": 1796860560000
+   "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5",
+   "source": "YTN",
+   "published": 1796880360000
+  },
+  {
+   "title": "美 추가 긴축 예고에 한은도 금리 인상 압박…고금리 충격 커진다",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEUjVJc0ctbE1ZYXRtZGowaW1SX05oQl8xMmUwMjh6Y3M3UjNLTktFSVFxamFMQ0o2T05kZWtwQWQtcnRlc05JUmtJaGtLS0hxYzlDM0dTaTZMSVBzMkpobzRIeHlYZThHRU9sVWt30gFzQVVfeXFMT0RfNjJ1ZF8xX3RqWmpvQm1XMU5IRmVFbHZLTTZZenhfMDQ2ZmREakh2R0xYT2J6ak9QaHpOcnRKUnBwcmEwRE9vM0JPdFlqYzU5U2JlN3AyakRYc0lmQUhSek9Bczg4Z3JRZ0U2bElOR0JZMA?oc=5",
+   "source": "한국일보",
+   "published": 1796887020000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한준호 후보자 인사청문회를 앞두고 정치권 공방이 거세진 이유는 무엇인가?",
-    "hint": "청문회를 앞두고 여러 논란이 이어지며 여야 대립이 깊어졌다.",
+    "q": "국회에서 조희대 탄핵과 관련해 어떤 공방이 오갔는가",
+    "hint": "외교부 장관 인사청문회에서 관련 논쟁이 벌어졌다",
     "sources": [
      {
-      "title": "한준호 청문회 D-1…’채용·저서 논란’ 여야 공방도",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45R09ZOERsbXFFVUhQZXZDWFlJM0h6ZG4zcGNMbmpJS0h4XzNLSjZzMXlHcE1ZMWZiT3FaVUlhbkltSFdMajcwYXNGT1RKamlJczZZYTNwLW5kM0dDaGFfX09KUDRVQ3c?oc=5",
-      "source": "연합뉴스TV",
-      "published": 1796811900000
+      "title": "외교부 장관 인사청문회에서도 '조희대 탄핵' 여야 공방",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fWi10NnVTQ1lubjZPX1JONE5JLUxWLUlTVk40a2RrcUVxclk0OW9RZ1VMYWZBRDZMMTZER2JXZGtBa1VyUEFXOGNtMjNYVDFYQlpheHJ6U3RCTm5r?oc=5",
+      "source": "뉴스핌",
+      "published": 1796884740000
      }
     ]
    },
    {
-    "q": "정기국회 마지막 본회의가 정리되지 못하고 파행된 까닭은 무엇인가?",
-    "hint": "민생법안 처리가 미뤄지며 임시국회로 논의가 넘어갔다.",
+    "q": "한준호 후보자의 논란에 대해 여야는 어떻게 대립하는가",
+    "hint": "학력과 경력 문제를 두고 도덕성 공방이 이어지고 있다",
     "sources": [
      {
-      "title": "정기국회 마지막 본회의도 파행…민생법안 임시회의로",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXRtc3hSaVkzaThZVWlMWjRBb0p1WjJEb1BsRVlIbWxsdWFhSmRVVWxtaTRLcUxweDRoanNqUmxyZFp2eFVrcldkNjlXeThvaGJJeXNSSXQzTlRxdFhhWnFuR2VVeWsyS2p3aUlYYTdnUXN3SWpjQ2JHOGNKNVVPSQ?oc=5",
-      "source": "이데일리",
-      "published": 1796804880000
+      "title": "한준호, 학력·경력 논란 사과…여야, 도덕성·정책 역량 공방 [종합]",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16U0x1S0JGOVZRNmE2cUk3Ul9pc2hsaGVlSkxIY2FpQ2lZV3UybW9weWVMc19yLTE3V0NHWVllTi1WbG9WdDhzYU1adjFScEdWd2FZbA?oc=5",
+      "source": "이투데이",
+      "published": 1796882040000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "브로드컴의 실적 발표 후 반도체 관련 주가가 들썩인 이유는 무엇인가?",
-    "hint": "AI(인공지능) 반도체 매출이 245% 급증하며 시장 기대를 웃돌았다.",
+    "q": "미국의 추가 금리 인상 속에서 반도체주는 어떻게 움직이는가",
+    "hint": "증권가에서 실적 전망치를 낮추며 반도체 방향을 주시한다",
+    "sources": [
+     {
+      "title": "'반도체 고점론' 반영하는 증권가...삼전닉스 내후년 실적 전망치 낮췄다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11MnU3N3V5RHZhOWVZVzl6a2lKWFVncndRaDJyNEJaLUFZSmtxeVZjWHMtMWxtMHdaaloyMDlhbFBxdjMwbmgxR2NVYnFja21QcFVHUjBHSG9fdw?oc=5",
+      "source": "한국경제",
+      "published": 1796883897000
+     }
+    ]
+   },
+   {
+    "q": "브로드컴의 실적 발표가 관련 기업에 미친 영향은 무엇인가",
+    "hint": "인공지능(AI) 반도체 매출 급증으로 기판주가 주목받는다",
     "sources": [
      {
       "title": "브로드컴 실적 월가 예상 상회…AI 반도체 매출 245% 급증",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVdkpDNThCNHp1dDRTNDYyaUhQcXp0V3Vod01HWDk3czg1OHltcW9aOGRWRXJpRWx1OFlyRWVVZDZpVFJFOWZ5OV8yR2tEMkN3ODlyRzRyTG1kOXdaVjZJ?oc=5",
       "source": "MTN",
       "published": 1796856822000
-     },
-     {
-      "title": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10MFFFYURfYVVsTjRwYlZiZzhWcU96RnExWWNzbTdTbEZhTS1rVElra0Q3WU93eTRheUF1U3RHZXN1a3luc1JNRks3MXFzMUlNaHVHdWVCenZlUQ?oc=5",
-      "source": "한국경제",
-      "published": 1796863258000
-     }
-    ]
-   },
-   {
-    "q": "SK하이닉스의 자사주(자사 소유 주식) 매수가 끝나면 어떤 변화가 생기는가?",
-    "hint": "주가를 방어하던 장치가 사라진다는 우려가 시장에 퍼졌다.",
-    "sources": [
-     {
-      "title": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZbUNSSHpFeXF6SWFGUEZWRDFZZjByb2tnZGN6Nmg3WXAzU0t5eG02TXdkem9xYXQ0OXBBdkg3RVpuaDhVZjIzUkRHVXdBQQ?oc=5",
-      "source": "전자신문",
-      "published": 1796818952000
      }
     ]
    }
