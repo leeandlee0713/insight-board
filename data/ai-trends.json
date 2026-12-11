@@ -468,7 +468,7 @@
       }
     ],
     "auto": {
-      "updated_at": "2026-12-10T14:02:41.228Z",
+      "updated_at": "2026-12-11T09:17:35.990Z",
       "published": "2026-11-22"
     }
   },
@@ -527,7 +527,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-10T14:02:41.228Z",
+        "updated_at": "2026-12-11T09:17:35.990Z",
         "published": "2026-11-22"
       }
     },
@@ -540,39 +540,39 @@
       "source": "A1",
       "rows": [
         {
-          "name": "Claude Fable 5.2",
-          "company": "Anthropic",
-          "country": "미국",
-          "value": 1817.2
-        },
-        {
           "name": "Claude Opus 5.5",
           "company": "Anthropic",
           "country": "미국",
-          "value": 1817
+          "value": 1817.4
         },
         {
-          "name": "Claude Sonnet 5.5",
+          "name": "Claude Fable 5.2",
           "company": "Anthropic",
           "country": "미국",
-          "value": 1772
+          "value": 1815.5
         },
         {
           "name": "GPT-6.2 Astra",
           "company": "OpenAI",
           "country": "미국",
-          "value": 1769.3
+          "value": 1772.2
+        },
+        {
+          "name": "Claude Sonnet 5.5",
+          "company": "Anthropic",
+          "country": "미국",
+          "value": 1771.6
         },
         {
           "name": "GPT-6 Astra",
           "company": "OpenAI",
           "country": "미국",
-          "value": 1764.4
+          "value": 1764.7
         }
       ],
       "auto": {
-        "updated_at": "2026-12-10T14:02:41.228Z",
-        "published": "2026-12-08"
+        "updated_at": "2026-12-11T09:17:35.990Z",
+        "published": "2026-12-10"
       }
     },
     {
@@ -615,7 +615,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-10T14:02:41.228Z",
+        "updated_at": "2026-12-11T09:17:35.990Z",
         "published": "2026-11-19"
       }
     },
@@ -659,8 +659,8 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-10T14:02:41.228Z",
-        "published": "2026-12-09"
+        "updated_at": "2026-12-11T09:17:35.990Z",
+        "published": "2026-12-10"
       }
     },
     {
@@ -708,7 +708,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-10T14:02:41.228Z",
+        "updated_at": "2026-12-11T09:17:35.990Z",
         "published": "2026-11-22"
       }
     },
@@ -787,7 +787,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-10T14:02:41.228Z",
+        "updated_at": "2026-12-11T09:17:35.990Z",
         "published": "2026-12-08"
       }
     },
@@ -926,7 +926,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-10T14:02:41.228Z",
+        "updated_at": "2026-12-11T09:17:35.990Z",
         "published": "2026-11-30"
       }
     },
@@ -1482,11 +1482,11 @@
     {
       "field": "코딩·개발",
       "model": {
-        "name": "Claude Fable 5.2",
+        "name": "Claude Opus 5.5",
         "company": "Anthropic",
         "country": "미국"
       },
-      "why": "LMArena 웹·앱 만들기(WebDev) 블라인드 투표 점수 1위(1817.2점)입니다.",
+      "why": "LMArena 웹·앱 만들기(WebDev) 블라인드 투표 점수 1위(1817.4점)입니다.",
       "auto": "code"
     },
     {
@@ -1670,84 +1670,92 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-10T14:02:41.233Z",
+    "collected_at": "2026-12-11T09:17:35.994Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
-      "Gemini": 189,
-      "Claude": 1010,
-      "Meta Muse": 15,
-      "Perplexity": 48,
-      "DeepSeek": 74,
-      "Kimi": 12,
-      "Cursor": 85,
+      "Claude": 998,
+      "Gemini": 183,
+      "ChatGPT": 179,
+      "Kimi": 13,
       "Microsoft Copilot": 2,
-      "GPT Image": 1,
-      "Midjourney": 2,
-      "Seedance": 3,
-      "Grok Imagine": 0,
+      "Perplexity": 48,
+      "DeepSeek": 76,
+      "Claude Code": 376,
+      "Meta Muse": 14,
+      "Gemini CLI": 2,
+      "Codex": 197,
       "GitHub Copilot": 10,
-      "FLUX Video": 0,
-      "Hailuo": 0,
-      "HeyGen": 0,
-      "Codex": 203,
-      "Gemini CLI": 3,
-      "Claude Code": 374,
+      "Seedream": 1,
       "MAI Image": 1,
-      "Utopai": 1,
-      "Nano Banana": 8,
+      "GPT Image": 1,
+      "Grok": 61,
+      "Midjourney": 3,
+      "Mistral": 27,
+      "Cursor": 83,
       "Gemini Omni": 0,
+      "ElevenLabs": 11,
+      "Seedance": 3,
+      "Nano Banana": 10,
+      "HeyGen": 0,
+      "Utopai": 1,
       "Wan 3.0": 0,
       "StepFun": 3,
-      "Fish Audio": 0,
-      "ElevenLabs": 11,
+      "FLUX Video": 0,
+      "Grok Imagine": 0,
       "Gemini TTS": 0,
-      "Mistral": 26,
-      "Qwen TTS": 0,
-      "Grok": 65,
-      "ChatGPT": 178,
-      "Seedream": 1
+      "Hailuo": 0,
+      "Fish Audio": 0,
+      "Qwen TTS": 0
     },
     "headlines": [
       {
         "title": "Nano Banana 3",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
         "discuss": "https://news.ycombinator.com/item?id=50810966",
-        "points": 1303,
-        "comments": 590,
+        "points": 1309,
+        "comments": 591,
         "at": "2026-12-08T17:03:55Z"
       },
       {
         "title": "Ask HN: I'm burned out",
         "url": "https://news.ycombinator.com/item?id=50808749",
         "discuss": "https://news.ycombinator.com/item?id=50808749",
-        "points": 1129,
-        "comments": 634,
+        "points": 1142,
+        "comments": 647,
         "at": "2026-12-08T14:25:02Z"
       },
       {
         "title": "Theta – A foundation model trained on neural network weights directly",
         "url": "https://weightspacelabs.ai/theta/",
         "discuss": "https://news.ycombinator.com/item?id=50823377",
-        "points": 572,
-        "comments": 185,
+        "points": 599,
+        "comments": 199,
         "at": "2026-12-09T14:59:58Z"
       },
       {
-        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-        "url": "https://news.ycombinator.com/item?id=50796504",
-        "discuss": "https://news.ycombinator.com/item?id=50796504",
-        "points": 501,
-        "comments": 446,
-        "at": "2026-12-07T15:39:06Z"
+        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "discuss": "https://news.ycombinator.com/item?id=50847856",
+        "points": 559,
+        "comments": 278,
+        "at": "2026-12-11T02:39:54Z"
       },
       {
-        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-        "url": "https://github.com/riseandignite/minimail",
-        "discuss": "https://news.ycombinator.com/item?id=50807502",
-        "points": 53,
-        "comments": 34,
-        "at": "2026-12-08T12:47:36Z"
+        "title": "Gemini Transcribe 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "discuss": "https://news.ycombinator.com/item?id=50841026",
+        "points": 510,
+        "comments": 271,
+        "at": "2026-12-10T17:17:34Z"
+      },
+      {
+        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+        "url": "https://news.ycombinator.com/item?id=50840628",
+        "discuss": "https://news.ycombinator.com/item?id=50840628",
+        "points": 73,
+        "comments": 41,
+        "at": "2026-12-10T16:47:56Z"
       }
     ]
   },
@@ -1961,5 +1969,5 @@
       "country": "미국"
     }
   },
-  "rankings_updated_at": "2026-12-10T14:02:41.228Z"
+  "rankings_updated_at": "2026-12-11T09:17:35.990Z"
 }
