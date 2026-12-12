@@ -468,7 +468,7 @@
       }
     ],
     "auto": {
-      "updated_at": "2026-12-11T09:17:35.990Z",
+      "updated_at": "2026-12-12T22:11:05.701Z",
       "published": "2026-11-22"
     }
   },
@@ -527,7 +527,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-11T09:17:35.990Z",
+        "updated_at": "2026-12-12T22:11:05.701Z",
         "published": "2026-11-22"
       }
     },
@@ -571,7 +571,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-12T05:56:09.186Z",
+        "updated_at": "2026-12-12T22:11:05.701Z",
         "published": "2026-12-10"
       }
     },
@@ -615,7 +615,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-12T05:56:09.186Z",
+        "updated_at": "2026-12-12T22:11:05.701Z",
         "published": "2026-11-19"
       }
     },
@@ -659,7 +659,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-12T05:56:09.186Z",
+        "updated_at": "2026-12-12T22:11:05.701Z",
         "published": "2026-12-10"
       }
     },
@@ -708,7 +708,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-11T09:17:35.990Z",
+        "updated_at": "2026-12-12T22:11:05.701Z",
         "published": "2026-11-22"
       }
     },
@@ -787,7 +787,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-12T05:56:09.186Z",
+        "updated_at": "2026-12-12T22:11:05.701Z",
         "published": "2026-12-08"
       }
     },
@@ -926,7 +926,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-12T05:56:09.186Z",
+        "updated_at": "2026-12-12T22:11:05.701Z",
         "published": "2026-11-30"
       }
     },
@@ -1670,91 +1670,83 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-12T05:56:09.188Z",
+    "collected_at": "2026-12-12T22:11:05.705Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
-      "Meta Muse": 14,
-      "Perplexity": 47,
-      "DeepSeek": 75,
+      "Claude": 963,
       "Microsoft Copilot": 3,
-      "Kimi": 13,
-      "Codex": 187,
-      "GitHub Copilot": 10,
       "Cursor": 76,
-      "Grok": 56,
       "GPT Image": 1,
-      "Mistral": 26,
-      "Seedream": 1,
-      "Claude Code": 363,
-      "Gemini CLI": 2,
-      "Gemini Omni": 0,
-      "MAI Image": 1,
-      "Midjourney": 3,
-      "Nano Banana": 10,
-      "Utopai": 1,
-      "HeyGen": 0,
-      "Grok Imagine": 0,
-      "FLUX Video": 0,
       "Wan 3.0": 0,
-      "Gemini TTS": 0,
-      "Hailuo": 0,
-      "Qwen TTS": 0,
-      "StepFun": 3,
-      "ElevenLabs": 10,
-      "ChatGPT": 186,
-      "Gemini": 182,
-      "Claude": 971,
+      "Meta Muse": 14,
+      "Gemini": 174,
+      "Grok": 56,
+      "GitHub Copilot": 10,
+      "Utopai": 1,
+      "Codex": 183,
+      "Kimi": 13,
       "Seedance": 4,
-      "Fish Audio": 0
+      "Gemini CLI": 2,
+      "ChatGPT": 188,
+      "Qwen TTS": 0,
+      "HeyGen": 0,
+      "ElevenLabs": 10,
+      "Claude Code": 355,
+      "Midjourney": 3,
+      "Grok Imagine": 0,
+      "Fish Audio": 0,
+      "Seedream": 1,
+      "Nano Banana": 10,
+      "Mistral": 26,
+      "Perplexity": 46,
+      "DeepSeek": 73,
+      "Hailuo": 0,
+      "MAI Image": 1,
+      "StepFun": 3,
+      "FLUX Video": 0,
+      "Gemini TTS": 0,
+      "Gemini Omni": 0
     },
     "headlines": [
       {
         "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
         "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
         "discuss": "https://news.ycombinator.com/item?id=50852005",
-        "points": 1916,
-        "comments": 924,
+        "points": 2071,
+        "comments": 1001,
         "at": "2026-12-11T12:28:05Z"
       },
       {
         "title": "OpenFace – A permanent archive for open-source AI models",
         "url": "https://openface.co/",
         "discuss": "https://news.ycombinator.com/item?id=50850418",
-        "points": 941,
-        "comments": 181,
+        "points": 979,
+        "comments": 183,
         "at": "2026-12-11T08:57:01Z"
       },
       {
         "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
         "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
         "discuss": "https://news.ycombinator.com/item?id=50847856",
-        "points": 939,
-        "comments": 484,
+        "points": 968,
+        "comments": 498,
         "at": "2026-12-11T02:39:54Z"
-      },
-      {
-        "title": "Theta – A foundation model trained on neural network weights directly",
-        "url": "https://weightspacelabs.ai/theta/",
-        "discuss": "https://news.ycombinator.com/item?id=50823377",
-        "points": 604,
-        "comments": 206,
-        "at": "2026-12-09T14:59:58Z"
       },
       {
         "title": "Gemini Transcribe 1",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
         "discuss": "https://news.ycombinator.com/item?id=50841026",
-        "points": 582,
-        "comments": 294,
+        "points": 587,
+        "comments": 295,
         "at": "2026-12-10T17:17:34Z"
       },
       {
         "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
         "url": "https://news.ycombinator.com/item?id=50840628",
         "discuss": "https://news.ycombinator.com/item?id=50840628",
-        "points": 80,
-        "comments": 46,
+        "points": 81,
+        "comments": 48,
         "at": "2026-12-10T16:47:56Z"
       }
     ]
@@ -1969,5 +1961,5 @@
       "country": "미국"
     }
   },
-  "rankings_updated_at": "2026-12-12T05:56:09.186Z"
+  "rankings_updated_at": "2026-12-12T22:11:05.701Z"
 }

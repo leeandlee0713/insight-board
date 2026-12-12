@@ -1,16 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T05:53:24.587Z",
+ "generated_at": "2026-12-12T22:09:37.143Z",
  "model": "gemini-3.5-flash",
- "headline": "코스피 지수가 크게 내리고 미국 관세 관련 소식이 나온다.",
- "summary": "코스피 지수는 전일 대비 -5.36% 떨어진 5,064.32로 장을 마감했다. SK하이닉스 주가가 내리면서 국내 주식 시장의 불안감이 이어졌다.",
+ "headline": "미국 증시는 올랐으나 국내 증시는 자금 우려로 크게 흔들린다.",
+ "summary": "나스닥 지수가 23,587.96으로 전일 대비 1.09% 상승했다. 반면 코스피는 인공지능 자금 가뭄 우려로 하락했다.",
  "sources": [
-  {
-   "title": "[마감시황] '검은 금요일' 코스피 5.36% 폭락…5064.32 마감",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oMXlnN25RdjN6VGE5cHg5YmlseE00NEhjNnNvTFA2c1Q3Ql9QMkRFeHpuTHlubC03cVI5SS1Yd1hpNmFZSk1XaWcxdGZpUk1BWVJXRU5VbXMtd1cy?oc=5",
-   "source": "뉴스핌",
-   "published": 1796972460000
-  },
   {
    "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
@@ -21,34 +15,34 @@
  "questions": {
   "정치": [
    {
-    "q": "미국이 한국 자동차의 부품 세탁을 주장한 이유는 무엇일까?",
-    "hint": "미국 무역대표부가 한국이 중국산 중간재(제품을 만드는 재료) 원산지를 속였다고 주장했다.",
+    "q": "한준호 의원 논란에도 청와대는 인선을 진행하나?",
+    "hint": "한준호 의원의 자격 논란이 커졌으나 청와대는 인선을 계속 진행하려는 기류를 보인다.",
     "sources": [
      {
-      "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5",
+      "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5",
       "source": "한겨레",
-      "published": 1797047220000
+      "published": 1797058260000
      }
     ]
    },
    {
-    "q": "강금실 인사청문회에서 여야가 대립한 이유는 무엇일까?",
-    "hint": "인사청문회에서 강금실 후보자의 안보관(안보에 대한 관점)을 두고 정치권 공방이 벌어졌다.",
+    "q": "미국 민주당이 트럼프의 관세 권한을 줄이려 하나?",
+    "hint": "미국 민주당은 트럼프가 내린 관세를 철회하고 대통령 권한을 줄이는 방안을 추진한다.",
     "sources": [
      {
-      "title": "강금실 인사청문회‥'친중 논란' 여야 공방",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvX3ZZNXMyRV9MaVZhTDhMNkdQTTZ6RkkzLVF0NDdHOGdFdThEWlYyN0REbHp3TDEwaEluQTNvaFFLRS1pLVRRbmZTcVJGeGVrVzktOGUxTUZNelBhRWRxZXljc1A3bk42ZGZUajZoUm9nb1ByOHd2eNIBeEFVX3lxTE8xbjl4TkFydE5HdklFVGw1MzVEa3U3czVYM2NsX0RHVU8wUkRkYnhkLVVSODhZU05semhMWTNOTzdTS1hkZzcyM1lQcWNyc1prcmVXM09tN0hPc1FNdXotdld3cW96aU9DTjltcHZ1eFhLTkpHUkpMdw?oc=5",
-      "source": "MBC",
-      "published": 1796976100000
+      "title": "美민주당, 트럼프 관세 손본다…\"관세 철회 및 트럼프 권한 축소 추진\"",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2VVEtZ3VGOWNBdFNBVkJwMG9hV0p6dHlWbi0wdnZYeFpMMDgtYmo1Q2NZcVU5cmx6UDBIcnpaeXZvU2JwZXJNNFViNUFCUnRvMmIyMHV0VEs?oc=5",
+      "source": "뉴스1",
+      "published": 1797026646000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "인공지능 데이터센터 공사가 중단된 이유는 무엇일까?",
-    "hint": "전력 부족과 공사 문제로 데이터센터 건설이 정지되는 일이 일어났다.",
+    "q": "데이터센터 공사 중단이 주가에 어떤 영향을 주었나?",
+    "hint": "AI(인공지능) 데이터센터 건설이 멈추면서 관련 주가가 하락세를 나타냈다.",
     "sources": [
      {
       "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
@@ -59,20 +53,14 @@
     ]
    },
    {
-    "q": "중국이 내수와 고용 지원에 집중하는 이유는 무엇일까?",
-    "hint": "중국 지도부가 경제 회의를 열고 내수(국내 소비)와 고용을 늘리는 정책을 결정했다.",
+    "q": "현대자동차는 협력사에 얼마를 지원하기로 했나?",
+    "hint": "현대차는 미래차 전환을 위해 부품 협력사에 8조 원을 지원한다.",
     "sources": [
      {
-      "title": "中, 수출보다 내수·고용 '무게추'…경제 불균형 바로잡는다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qN0wyNUhRV0MwdThjYWpSYkhCbnRRenFLTnhQdGdDQUdYNjJZQWdVZTU3MVFlLUZ3d3dYMmY2NTZ1MVhrSTZsNUE0WjM3ZmVYaTZpRXIzOXBVQQ?oc=5",
-      "source": "한국경제",
-      "published": 1796978143000
-     },
-     {
-      "title": "中지도부, 경제정책 회의 개최…내년 내수·고용에 방점",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HTXdiZmdtcnBoNlhMQVVhNmJRTWpCMzBiTlZ6cFcyTTJXMFhiSExOTXVuLWgyT3I2N3ktY21iUkpCWTFtLXluWW9iRWJrY0hDRmxTajJwSlBGUXdNT3RrNdIBeEFVX3lxTE9NTUdjWkhKQW1mVndUVEhqekpZcUVuSGQ4MUU2dVk2QlRqeFc2ekpzbTdiU0RTdERFZFlPWUVuMGJZWG9JMjFnWXJwWWRhTmxrZV9IT3QtTWZ0NTFUSVRLSTRyVUo3QnlKalA1S1JySXlSd3F0cGI4MQ?oc=5",
-      "source": "뉴시스",
-      "published": 1796967515000
+      "title": "현대차, 미래차 전환 위해 협력사에 8조 쏜다",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1BaR3RROTBLSzllOUZlQWRoQTg3UnNtT2djN0FKLXFzVjhKMDBmQkVXV2k0M19VTlliemtHU3ltYVVXWm10QkJYMVFOWnFDbVlXazZLTDQzSUpHNTFjaFBab2xoWGNPVi1aNjJvclBEV2NzQVp5TXptaXJ6dHRNNEdqd2lHU291dGNXMVEzWQ?oc=5",
+      "source": "조선일보",
+      "published": 1797003780000
      }
     ]
    }
