@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-10",
- "model": "gemini-3.5-flash",
+ "reviewed_at": "2026-12-12",
+ "model": "gemini-4-hydrogen",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -27,26 +27,43 @@
    ]
   },
   {
-   "id": "insurrection_ruling",
-   "title": "대법원 '계엄은 내란' 판결",
-   "what": "대법원 전원합의체가 11월 19일 12·3 비상계엄을 형법상 내란으로 처음 판단했다. 다만 한덕수 전 총리 사건은 일부 혐의를 무죄 취지로 돌려보냈다.",
+   "id": "kang_geumsil_hearing",
+   "title": "강금실 국정원장 후보 청문회 공방",
+   "what": "국회에서 강금실 국정원장 후보자 인사청문회가 열렸다는 보도가 나왔다. 여야는 후보자의 친중 논란과 안보관, 가족법인 이해충돌 문제를 두고 맞섰다.",
    "sides": [
     {
-     "who": "민주당",
-     "says": "일부 무죄 취지 판결은 내란에 면죄부를 준 것이라며 대법원장 책임론을 편다."
+     "who": "야당",
+     "says": "후보자의 안보관이 흔들린다고 비판했다. 친중 논란과 이해충돌 의혹을 집중 추궁했다."
     },
     {
-     "who": "법조계 일부",
-     "says": "판결 내용을 이유로 법관 거취를 흔들면 재판의 독립이 무너진다고 본다."
+     "who": "여당",
+     "says": "야당의 주장이 황당하다고 반박했다. 후보자의 자질을 옹호하며 맞섰다."
     }
    ],
-   "why": "대법원장 탄핵 논쟁의 출발점이 된 판결이다.",
-   "next": "한덕수 전 총리 사건의 파기환송심 일정을 본다.",
+   "why": "국가정보원장 임명을 둘러싼 여야 갈등이 크다. 향후 국회 청문 경과보고서 채택에 영향을 미친다.",
+   "next": "여야가 청문회 이후 임명 동의 여부를 두고 협상할 전망이다.",
    "heat": 3,
-   "fact_ids": [
-    "G3",
-    "G2"
-   ]
+   "sources": [
+    {
+     "title": "강금실 인사청문회‥'친중 논란' 여야 공방",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvX3ZZNXMyRV9MaVZhTDhMNkdQTTZ6RkkzLVF0NDdHOGdFdThEWlYyN0REbHp3TDEwaEluQTNvaFFLRS1pLVRRbmZTcVJGeGVrVzktOGUxTUZNelBhRWRxZXljc1A3bk42ZGZUajZoUm9nb1ByOHd2eNIBeEFVX3lxTE8xbjl4TkFydE5HdklFVGw1MzVEa3U3czVYM2NsX0RHVU8wUkRkYnhkLVVSODhZU05semhMWTNOTzdTS1hkZzcyM1lQcWNyc1prcmVXM09tN0hPc1FNdXotdld3cW96aU9DTjltcHZ1eFhLTkpHUkpMdw?oc=5",
+     "source": "MBC",
+     "published": 1796976100000
+    },
+    {
+     "title": "강금실 안보관 놓고 여야 공방…與 \"황당 주장\" 野 \"흔들리는 안보관\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVm55aEdxVUhIUVoxdEJZWTFLbnJqSDJ0ZHA0emtaQVUxeFNHdDd6aUk1UkhQYkJScmp0bUhGNFBjc2o5Zy1ncE9icEhuVWVLMjduU01wNXAwQQ?oc=5",
+     "source": "뉴스1",
+     "published": 1796959306000
+    },
+    {
+     "title": "오늘 강금실 국정원장 후보자 인사청문회…親中 논란·가족법인 이해충돌 등 공방",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WDVCZFdEZTZNaW1qT0lvRy0zWjRNV0JhcmtxMTBuczR0TjlMS1MtU3BRQmI1SkdxRVROOEM5OGFWYkJ1eWd2Uk9DMTBkU3VkQ2xwWHZqT2g1Zmlsc0Z2ZtIBeEFVX3lxTE9DaWctZldwNlBNV3VseTlPbnNqOVB1NVZ2NEhJY0VldlFXMW9tdVdZTXR1ZFFHa1Nqbk92R1RSWWQxSGoxdWNxWFJMZzlaR09BdmpEc1UwYjZtTVpDS2JUQWpQTjRYUUFUcWMyQzNXc2pvT2NaMnNPZg?oc=5",
+     "source": "뉴시스",
+     "published": 1796932800000
+    }
+   ],
+   "added_on": "2026-12-12"
   },
   {
    "id": "han_nomination",
@@ -132,26 +149,55 @@
    "added_on": "2026-12-10"
   },
   {
-   "id": "sovereignty_day",
-   "title": "국민주권의 날 지정과 정치 대립",
-   "what": "정부가 12월 3일을 국민주권의 날로 지정하고 첫 기념식을 개최했다. 국민의힘은 서초동에서 맞불 장외 집회를 열었다.",
+   "id": "ustr_origin_laundering",
+   "title": "미국의 한국산 표적 관세 압박",
+   "what": "그리어 미국 무역대표부 대표가 한국이 중국산 부품을 세탁해 미국에 피해를 준다고 주장했다는 보도가 나왔다. 트럼프 행정부는 이를 근거로 표적 관세와 과잉생산 관세가 필요하다고 밝혔다.",
    "sides": [
     {
-     "who": "정부·여당",
-     "says": "계엄 청산과 국민주권의 뜻을 공식 기념해야 한다."
+     "who": "미국 무역대표부",
+     "says": "한국 자동차 등이 중국산 원자재와 중간재 원산지를 세탁한다고 주장했다. 트럼프의 관세 정책이 정당하다고 강조했다."
     },
     {
-     "who": "야당",
-     "says": "정치적 목적의 날 지정에 반대하며 장외로 나섰다."
+     "who": "미국 민주당",
+     "says": "트럼프 관세를 철회하고 대통령 권한을 축소하는 방안을 추진한다고 밝혔다."
     }
    ],
-   "why": "계엄령 사건에 대한 여야의 시각차가 팽팽하다.",
-   "next": "향후 여야 관계와 정국 냉각 여부를 지켜봐야 한다.",
-   "heat": 2,
-   "fact_ids": [
-    "G7",
-    "F21"
-   ]
+   "why": "한국의 주력 수출 산업인 자동차 등이 직접 겨냥됐다. 한미 통상 갈등이 커질 우려가 있다.",
+   "next": "미국의 실제 관세 부과 여부와 한국 정부의 대응이 이어질 전망이다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5",
+     "source": "한겨레",
+     "published": 1797047220000
+    },
+    {
+     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SXdTejFDX19kQmJ2Zm5jNlRMMzlJMWoxZF9haGg4WUtJSDFNeFdnQ3dfSURweDFwN3plLXJNVW85aVFLWVU3LU4zcEtuNkt2cm1UT01xVFdqV3N6bFE?oc=5",
+     "source": "YTN",
+     "published": 1797030300000
+    },
+    {
+     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QQ?oc=5",
+     "source": "경향신문",
+     "published": 1796992560000
+    },
+    {
+     "title": "\"한국 車, 中부품 세탁해 美서 돈 벌어\"… 美무역대표 '표적 관세' 정조준",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tQU5BZko1cmFwbDlyeEtVbGxvekswcE84WmNCamQ3eFBubng4NUUxMzFhelZqRzJ1VEE1WkJSbnBqQUlid3Vka3JUS20zTWNFemd4S1REQ3dZdw?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": 1796999153000
+    },
+    {
+     "title": "美민주당, 트럼프 관세 손본다…\"관세 철회 및 트럼프 권한 축소 추진\"",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2VVEtZ3VGOWNBdFNBVkJwMG9hV0p6dHlWbi0wdnZYeFpMMDgtYmo1Q2NZcVU5cmx6UDBIcnpaeXZvU2JwZXJNNFViNUFCUnRvMmIyMHV0VEs?oc=5",
+     "source": "뉴스1",
+     "published": 1797026646000
+    }
+   ],
+   "added_on": "2026-12-12"
   },
   {
    "id": "ruling_party_dinner",
@@ -286,27 +332,49 @@
    ]
   },
   {
-   "id": "putin_donetsk_statement",
-   "title": "푸틴의 도네츠크 완전 해방 주장",
-   "what": "푸틴 대통령이 우크라이나 도네츠크를 완전 해방했다고 주장했다. 연내 휴전 생각이 없는 모습이다.",
+   "id": "russia_ukraine_holiday_truce",
+   "title": "러시아·우크라이나 연말연시 휴전 합의",
+   "what": "트럼프 대통령이 제안한 성탄절과 새해 두 차례 휴전에 푸틴 대통령과 젤렌스키 대통령이 모두 동의했다는 보도가 나왔다. 두 나라는 3404명의 포로 교환도 준비하고 있다고 전해졌다.",
    "sides": [
     {
-     "who": "푸틴",
-     "says": "우크라이나 도네츠크를 완전히 해방했다."
+     "who": "젤렌스키 대통령",
+     "says": "최대 9일간의 성탄절·새해 휴전 제안을 지지한다고 밝혔다. 지속적인 평화 협상의 기회라고 강조했다."
+    },
+    {
+     "who": "트럼프 대통령",
+     "says": "푸틴 대통령이 연말연초 두 차례 휴전에 동의했다고 전했다."
     }
    ],
-   "why": "전쟁이 길어질 수 있다.",
-   "next": "전쟁 상황과 휴전 여부를 지켜봐야 한다.",
+   "why": "오래 이어진 전쟁이 잠시 멈출 가능성이 생겼다. 종전 협상으로 이어질지 전 세계가 지켜보고 있다.",
+   "next": "실제 휴전 이행과 포로 맞교환, 추가 평화 협상이 진행될 전망이다.",
    "heat": 3,
    "sources": [
     {
-     "title": "푸틴 \"우크라 도네츠크 완전 해방\"…연내 휴전 생각 없는듯",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kRS11REtqN3B6X1FNelRQaGhIQXlMT2FJMzFXNjJVaHY3NE5PTFNxbld5TUpGampiVlRGOWxTNzJzSlVGc2U1Yi1YSnlZZlg0NXdadW1sLXRjTC1PQ1BKeHJFZFRveG5K0gFuQVVfeXFMT1d6b1lpb1JnakY0MGRUbXdYQVN4QmJNSFNMTGxuVF9POHg2aUZ0WTRTU29uLUhwTDBlbDk1cHZVckZESU5sWDFNWmJySDNSMkdyWDFlQ2VvQlh0T1hCLVNvX01XMjRWTmV1QUc1VEE?oc=5",
-     "source": "머니투데이",
-     "published": 1796820658000
+     "title": "러시아·우크라 \"연말·연초 두 차례 휴전\" 합의",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kMHNBYy01aUc5RlUxbkxZSU50Um1ENnRFYXo5a0szelBaa3hDQW5yR0xzR0NuT2pmb2s5enJtVG51TjFoNml2QlVlSmpwT1B2X2hBTkIxaWVjbVZ1ckxWRUZkTnAzWG1XMExR0gFmQVVfeXFMTXNvaVQ4MFhpX3kyYlR4UjcyOEllVG9hSEFmenF6ZVd5THJmaDBjQkliVFNJSVRXcmZ1NVRfUXVjUDFBLW12QUFaS3l4RW9rZEN1SmV5TnAyTmZCRGdXSC1wWGJ5N1Vn?oc=5",
+     "source": "SBS",
+     "published": 1797046081000
+    },
+    {
+     "title": "젤렌스키, 트럼프 ‘제안 성탄절·새해 휴전’ 지지…3404명 포로 교환 준비",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xTGxpN0R4MERfYVVjT0hHclpuWHVUREVOVkNJaXRmYmRsODRzbUVuRUp6bmZyZzF3YXBiRDM2Sks3TnQyUGVUM3dQM2pCWWZnQUtZVFZrcUhyMkZEdTRj?oc=5",
+     "source": "경향신문",
+     "published": 1797039720000
+    },
+    {
+     "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전에 동의\"... 젤렌스키도 호응",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGRFBjaTJ0VUUwcHgzMEMzcjU1aTV2UUs4Z1pqdlBXQnBaZVBYa01RSVl0YnhQbmlsc01wbWpveno5TDdqNjhfem5scGJHMUc0RDZoclZZSHY4TTJ3RS02YzkySkt1RFlzRnR6U1F30gFzQVVfeXFMT1B0bFpWb2dIN2pLYnNaNzlKcktsSUdsRzZ6MW5XdFNlUS1MbmwtZDF2VUk2OUFhWlpnNHJZS3ZWd2dwT2FmVWVmNzlwOFpYM2RLVFhTdFRzc01PS3RpbldXNUZTM2JCWGI5SDVhT3JEdkdMaw?oc=5",
+     "source": "한국일보",
+     "published": 1797039360000
+    },
+    {
+     "title": "젤렌스키도 트럼프 '성탄절·새해 휴전' 제안에 동의…최대 9일간",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SZ2lpUUlIOUdFcUJrank5dVhKY2toTE9Sb2VxUWdwTWRjaUFsRnRQdGVZcDJsLXZsSWIzbmdENUxfN3VPNGRPNFJQS3FySjd2YTdqNk5pWE1FaFI5cUE?oc=5",
+     "source": "뉴스1",
+     "published": 1797035518000
     }
    ],
-   "added_on": "2026-12-10"
+   "added_on": "2026-12-12"
   },
   {
    "id": "japan_bank_rate",
@@ -363,25 +431,49 @@
    ]
   },
   {
-   "id": "taiwan_local_election",
-   "title": "대만 지방선거 결과와 정국",
-   "what": "대만 지방선거에서 여당 민진당이 10곳, 야당 국민당이 11곳에서 이겼다. 민진당은 6곳을 새로 빼앗았다.",
+   "id": "eu_china_trade_defense",
+   "title": "유럽연합의 대중국 무역 방어 강화",
+   "what": "유럽연합이 중국과의 장기 무역전쟁에 대비해 킬 스위치 도입을 추진한다는 보도가 나왔다. 중국 의존도가 50%를 넘으면 조사 없이 관세를 매기는 방안도 거론됐다.",
    "sides": [
     {
-     "who": "여당 민진당",
-     "says": "지방선거에서 선전해 국정 동력을 얻었다."
+     "who": "유럽연합",
+     "says": "대중국 무역 방어 수단을 강화하고 있다."
     },
     {
-     "who": "야당 국민당",
-     "says": "수도 타이베이를 지키며 국정을 견제하겠다."
+     "who": "중국",
+     "says": "왕이 외교부장이 프랑스 외무장관을 만나 무역 갈등을 대화로 풀자고 밝혔다. 중국 전문가는 관세 전면전 가능성이 작다고 분석했다."
     }
    ],
-   "why": "대만 내부 정치 변화는 양안 관계에 직결된다.",
-   "next": "선거 이후 민진당 정부의 양안 정책을 봐야 한다.",
-   "heat": 2,
-   "fact_ids": [
-    "G15"
-   ]
+   "why": "유럽과 중국의 무역 마찰이 커지고 있다. 세계 공급망과 수출 시장에도 영향을 줄 수 있다.",
+   "next": "유럽연합의 새 무역 규제 도입 여부와 중국과의 대화가 이어질 전망이다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "EU, 中과 장기 무역전쟁 대비…'킬 스위치' 도입 추진",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYjFkQnI4dFl0Ump4RkJ5amxaazI4ZGc3VzMzNlRwbVFJUG00UGxFX0hEaWZaMDdIZjk2LS16cENYSkZWRVNRUkF6dG5yX0VPXzEyVXRiM0xFNll2SU9uSNIBeEFVX3lxTE15UzFDanBiMm9XTkFVV0hNd3NUdUxvVFZVTTFsT1ZveXBNelI4THBNR3NyOG5MVnBDOUFuc2NkYzFHNHhWOGR1U3c1SGdYREFfNUpkSWl3djN4Z3VSU243RWJaWVc3bXpJYkdIa3BJNlBQaXZ1M09TNw?oc=5",
+     "source": "뉴시스",
+     "published": 1796827728000
+    },
+    {
+     "title": "EU, 中 의존도 50% 넘으면 불공정 무역 조사없이 관세 부과",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kRk5ONzd3Rl9mbmZsLVV0bVF1c0pWQ1B6eW1XWEtTQm5tWHNMUndiV09WVE1jckxHVTVtalNBa3ZnU1NjSEV6R1JVc29xTlJiM0E?oc=5",
+     "source": "매일경제",
+     "published": 1796793033000
+    },
+    {
+     "title": "EU, 對中 무역방어 강화…中전문가 \"관세 전면전 가능성 작아\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1dEdPVURCbGhpdmlvdU5HMEpsZDBRWmNwSks4NGJlMjNueHNyemt6YllwLUhSbXRiTmFWLW1wQU5pdWdPNFQ5aG42aDU1amxoR3dJcWhacEJ1bUHSAWBBVV95cUxPVUw0ZFhwc0FiNUVtSU0xVmpWQ0pYSWxIVXJVcXR3aF9OaG53d0sySDlEeHQ4ZEhIc3U0X29RNUtqOTZXTjlYVzg2b0JISjVEMGNzaE1TYkpvdHh3MFBhMHE?oc=5",
+     "source": "연합뉴스",
+     "published": 1796868863000
+    },
+    {
+     "title": "왕이, 프랑스 외무 회담…\"中·유럽 무역갈등 대화로 해결\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52bGNGZEdoZkhaN0xGZ1dhQlByb0d5Z2VIRF8zTzNvTGgxTVUtVlNaOEFlV1RrTHdxdlBVaGhOZU5STnZLUGQ2YVpoVjI2Z2h0NmljWVBnRWY4Zzlmd3JrbdIBeEFVX3lxTFBjSmJVZ1pDMGNZS25lOEozNWsyY0g5OHJ2R2pUWkkybTJCV2wxYXhOZFpXZF9sRVRYSUt3cm1XZ1B4NE1IRzRIbnQzRTl3cjUwSzlrU3FYb1p4ZUt6bm9EQk9HbUNybjdoNGtGNjdjSDNiMm9JVk5vSQ?oc=5",
+     "source": "뉴시스",
+     "published": 1796973252000
+    }
+   ],
+   "added_on": "2026-12-12"
   },
   {
    "id": "ukraine_peace_talks",
@@ -406,25 +498,43 @@
    ]
   },
   {
-   "id": "china_space_weapon",
-   "title": "중국 우주 무기 시험 논란",
-   "what": "중국이 지구 저궤도에서 위성 공격 무기를 시험했다. 미국 국방부는 시험 사실을 공식 확인했다.",
+   "id": "china_economic_policy_shift",
+   "title": "중국 내년 경제정책 내수·고용 강조",
+   "what": "중국 지도부가 경제정책 회의를 열고 내년 경제의 무게추를 수출에서 내수와 고용으로 옮긴다는 보도가 나왔다. 경제 불균형을 바로잡으려는 움직임으로 전해졌다.",
    "sides": [
     {
-     "who": "미국",
-     "says": "우주 안보를 위협하는 위험한 군사 행동이다."
+     "who": "중국 지도부",
+     "says": "내년 경제정책에서 내수 확대와 고용 안정에 힘을 싣겠다고 밝혔다."
     },
     {
-     "who": "중국",
-     "says": "정당한 기술 시험이라고 주장한다."
+     "who": "언론 분석",
+     "says": "수출 중심 성장의 한계 속에서 내수 부양과 기술 자립 사이의 선택이 과제라고 전했다."
     }
    ],
-   "why": "군사적 대립이 우주 공간으로 확대되고 있다.",
-   "next": "미국의 대응 전략 발표와 군비 경쟁을 봐야 한다.",
-   "heat": 2,
-   "fact_ids": [
-    "G17"
-   ]
+   "why": "중국 경제의 방향 전환은 한국 수출과 세계 경제에 큰 영향을 준다.",
+   "next": "중국이 내년에 내놓을 구체적인 내수 부양책이 주목을 받는다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "中, 수출보다 내수·고용 '무게추'…경제 불균형 바로잡는다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qN0wyNUhRV0MwdThjYWpSYkhCbnRRenFLTnhQdGdDQUdYNjJZQWdVZTU3MVFlLUZ3d3dYMmY2NTZ1MVhrSTZsNUE0WjM3ZmVYaTZpRXIzOXBVQQ?oc=5",
+     "source": "한국경제",
+     "published": 1796978143000
+    },
+    {
+     "title": "中지도부, 경제정책 회의 개최…내년 내수·고용에 방점",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HTXdiZmdtcnBoNlhMQVVhNmJRTWpCMzBiTlZ6cFcyTTJXMFhiSExOTXVuLWgyT3I2N3ktY21iUkpCWTFtLXluWW9iRWJrY0hDRmxTajJwSlBGUXdNT3RrNdIBeEFVX3lxTE9NTUdjWkhKQW1mVndUVEhqekpZcUVuSGQ4MUU2dVk2QlRqeFc2ekpzbTdiU0RTdERFZFlPWUVuMGJZWG9JMjFnWXJwWWRhTmxrZV9IT3QtTWZ0NTFUSVRLSTRyVUo3QnlKalA1S1JySXlSd3F0cGI4MQ?oc=5",
+     "source": "뉴시스",
+     "published": 1796967515000
+    },
+    {
+     "title": "내년 경제정책 짜는 중국… 내수 부양보다 기술 자립 힘 싣나",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOXlYcEJPamRRemdJandEMU5UZGcydXVTaW95MkRjTXdwX0V6dEVXUU5qeG56UGVGYm84aDZPd3QwU3JoM01hTFlkZXVJVmdEQlAwU1E1ODRkRDFtaDRxTVJTQXRpUzhid3pDdnRfQzE3UUxzdkdXRjVXSW53UDFLcGRQMVA5SWxxLU43N2w4RGpETUJWeTRaZHRmYmI1UdIBsgFBVV95cUxNWDRlNk9xSWdlaXV2QnlvUHRZNEpJNTBlR2hfR1lSbVhxREI4amVtSEJuRnpJSnB0ekRhVGItZVRWTkJMS3o2TFppUHBrVElIQVVxa1hYRWp0MmktTW81SmdWUlVVRWZwSkRRcWhSbEdaamZ1WEkwWlJwTUZ5S1dRVE5iazVTeG9QRXFwclFPNzljdFgtTzQzRzdXU0xuZVZkRXpNMEIzM21UUXg0d1NZZjB3?oc=5",
+     "source": "조선비즈",
+     "published": 1796628060000
+    }
+   ],
+   "added_on": "2026-12-12"
   },
   {
    "id": "houthis_attack_riyadh",
@@ -495,13 +605,28 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "미디어기관 및 주택 3법 연내 처리",
-   "added": "앤디 김 의원의 미국 무역 정책 비판"
+   "removed": "대법원 '계엄은 내란' 판결",
+   "added": "강금실 국정원장 후보 청문회 공방"
+  },
+  {
+   "side": "domestic",
+   "removed": "국민주권의 날 지정과 정치 대립",
+   "added": "미국의 한국산 표적 관세 압박"
   },
   {
    "side": "international",
-   "removed": "프랑스·이탈리아 우파 지도자 회동",
-   "added": "푸틴의 도네츠크 완전 해방 주장"
+   "removed": "푸틴의 도네츠크 완전 해방 주장",
+   "added": "러시아·우크라이나 연말연시 휴전 합의"
+  },
+  {
+   "side": "international",
+   "removed": "대만 지방선거 결과와 정국",
+   "added": "유럽연합의 대중국 무역 방어 강화"
+  },
+  {
+   "side": "international",
+   "removed": "중국 우주 무기 시험 논란",
+   "added": "중국 내년 경제정책 내수·고용 강조"
   }
  ],
  "history": [
@@ -547,6 +672,36 @@
      "side": "international",
      "removed": "프랑스·이탈리아 우파 지도자 회동",
      "added": "푸틴의 도네츠크 완전 해방 주장"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "대법원 '계엄은 내란' 판결",
+     "added": "강금실 국정원장 후보 청문회 공방"
+    },
+    {
+     "side": "domestic",
+     "removed": "국민주권의 날 지정과 정치 대립",
+     "added": "미국의 한국산 표적 관세 압박"
+    },
+    {
+     "side": "international",
+     "removed": "푸틴의 도네츠크 완전 해방 주장",
+     "added": "러시아·우크라이나 연말연시 휴전 합의"
+    },
+    {
+     "side": "international",
+     "removed": "대만 지방선거 결과와 정국",
+     "added": "유럽연합의 대중국 무역 방어 강화"
+    },
+    {
+     "side": "international",
+     "removed": "중국 우주 무기 시험 논란",
+     "added": "중국 내년 경제정책 내수·고용 강조"
     }
    ]
   }
