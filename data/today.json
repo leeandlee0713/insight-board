@@ -1,78 +1,66 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T13:29:07.010Z",
- "model": "gemini-4-hydrogen",
- "headline": "미국 증시는 오르고 코스피는 크게 내려 엇갈린 모습을 보였다.",
- "summary": "코스피는 5,064.32(-5.36%)로 내렸고 미국 나스닥은 23,587.96(+1.09%)으로 올랐다. 한겨레는 인공지능 돈가뭄(자금 부족) 걱정과 함께 SK하이닉스가 8%대 떨어졌다고 보도했다.",
+ "generated_at": "2026-12-14T07:54:07.596Z",
+ "model": "gemini-3.5-flash",
+ "headline": "주요 증시 지수 상승과 환율 하락 속에서 정치와 산업 현안이 논의된다.",
+ "summary": "코스피 지수가 5,131.24로 전일 대비 +1.32% 상승했고 원/달러 환율은 1,321.78로 -0.31% 하락했다. 원/달러 환율이 전일 대비 5.4원 내린 1,322.3원으로 거래를 마감했다는 보도가 나왔다.",
  "sources": [
   {
-   "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
-   "source": "한겨레",
-   "published": 1797052860000
+   "title": "[외환] 원/달러 환율 5.4원 내린 1,322.3원(15:30 기준가)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTbVRtaGJYeWE1VExscnFDa0RvbUVrbjNHZ2ZqTUtEaTBpak1QM1Y2anNiNHU0T0I3UThFSjF1bGlLR2laWEpsOGtlb1ZsZU45VUl0MlIxcUZqeWfSAWBBVV95cUxQeUp5Q0owaWpBd0dJV1dPREZ0dElpYkltV3lrMzNYOERQZ0o4ck42TDBxSzlFZVptZlM4a0E0YlphbExvR1pYbUowcVQ2MzZyc0I5WHBBa2d1c19HdWVSMUo?oc=5",
+   "source": "연합뉴스",
+   "published": 1797229850000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "연말 국회가 멈추면 민생법안(생활에 필요한 법) 처리는 어떻게 될까?",
-    "hint": "조희대 탄핵 논란 뒤 여야 대치로 연말 법안 처리가 어렵다는 보도가 나왔다.",
+    "q": "여야 대치 상태가 이어지며 어떤 민생 법안 처리가 늦어지고 있는가?",
+    "hint": "국회 대치로 청년 주거 지원과 기업 구조조정 관련 법안 처리가 차질을 빚는다는 소식 때문이다.",
     "sources": [
      {
-      "title": "조희대 탄핵 후폭풍에 연말 국회 '개점휴업'…민생·일몰법안 처리도 비상",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tck5IWlJWQWR3MGJMXzhtV2F6WnJZMXJZSF9RTmNDVTZUbXhNZEZXdUpjNmZYUm5DLTdyRUltUG5UWXcydzBkV0FMVnhDUQ?oc=5",
-      "source": "전자신문",
-      "published": 1797128218000
-     },
-     {
-      "title": "연말 국회 강대강 대치…민생법안·청문보고서 처리 '안갯속'",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmtDcE9TdWZFQXIwQWpBQlJnRGZlb0ZBWWRNUHcyN04zOWF3cVhkdDNSRVlKUjd3eGtXc3luWWgxQ205UFh5ZXFSU3Y5T1BCMlR3cHk1Q1BXMG5SZmpCYkYzTnlHOVZwa2c1MkxaZWtZaTFOSE9SVDFWczhjX3hJUQ?oc=5",
-      "source": "이데일리",
-      "published": 1797145602000
+      "title": "여야 극한 대치에 민생 법안 줄줄이 발목… 청년 내 집 마련도, 기업 구조조정도 차질",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEFPQzlwV19qeWpiYXVmbEQ1MUVhV0JyTDdaNGc4NGRTNmRjdHRtZnluN1dQbUVuVXBZMjFVNWVlNUVYV2M2X2VTa2xqY3BHblpHckpKTkx5amRVaUJ0ZzY4WlllVUd1RGFvQmhkODlnTTNnUmxjYXpoZW8yMmpvWFJ3b3JOaHo3MFItSVBn?oc=5",
+      "source": "조선일보",
+      "published": 1797206820000
      }
     ]
    },
    {
-    "q": "정부가 해외 원조(다른 나라를 돕는 지원) 사업을 크게 줄인 이유는 무엇일까?",
-    "hint": "중앙일보는 李정부가 1.5조 사업을 취소하고 3600억만 승인했다고 보도했다.",
+    "q": "정부가 취소하거나 승인한 해외원조 사업 규모는 각각 얼마인가?",
+    "hint": "정부가 해외원조 사업 1.5조 원을 취소하고 3600억 원만 승인했다는 보도가 나왔기 때문이다.",
     "sources": [
      {
-      "title": "[단독] 李정부 ‘해외 원조’ 급제동…1.5조 사업 취소, 승인은 3600억뿐",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rQ19YbHBUTHY4YmptYzNua3VYY1BpX2hTR2NBMFFfemNkU1FZX3M1OU4xUmpvQV9RdVk0TExiSW9vWl9NREJkakJWclFwOTd2WEs5UWd3?oc=5",
+      "title": "해외원조 제동 건 정부…취소 1.5조, 승인은 3600억뿐",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rNUtYczBSMkotVVdFRjJuQlFOYnRrOGpKdUtsbng1enlkV0JnOG8xMTVlWkFBbWpOT25PQjBDSzdXNmRVMFhWN0dIY1dOZ0doQ283MUVn?oc=5",
       "source": "중앙일보",
-      "published": 1797143610000
+      "published": 1797174120000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "삼성전자의 HBM(인공지능용 고급 메모리) 점유율이 35%로 오르면서 반도체 판도가 바뀔까?",
-    "hint": "삼성전자와 SK하이닉스의 격차가 9%p로 줄었다는 보도와 시총(전체 주식 가치) 하락 소식이 나왔다.",
+    "q": "엔비디아는 최근 주가 변동에 대응해 신입 직원들에게 어떤 보상을 제공했는가?",
+    "hint": "인재 이탈을 막기 위해 신입 직원에게 주식을 추가 지급했다는 소식이 전해졌기 때문이다.",
     "sources": [
      {
-      "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소 |",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2MmI4RGZnLUlIakZwaExTNTZwbDFqaUNJRjRVdTdIaXhSR0J5SHlqX0EyTFRKQXJGRFA1TEpfSE52ODhjLWlFZFhYU3lYTmcwUTlSTWJhOHpBM3RDazQzbGhjLWUyWF9mb2pneVJYLXhDTE9K?oc=5",
-      "source": "연합인포맥스",
-      "published": 1797142573000
-     },
-     {
-      "title": "삼성전자·SK하이닉스 시총 비중 7개월 만에 최저",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rUlpaXzhTRlMzVFpsOFJGR0k3LWtrR0Fnd3prd0lFemFhVE9xdFNjNlE3TnpLWDFvMVBpM1JVNTY1S1pVdkJhTkhNSzNOdTRVSWQ0bF9tY296cTRxaXhuZUhVTUhaRzA?oc=5",
-      "source": "연합뉴스TV",
-      "published": 1797130320000
+      "title": "주가 급락에 인재 이탈할까...엔비디아 추가 주식 지급",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlJqSHJlbnZsNGxDVHVfUzFEOWRCcl9RWE5YdWxvRkxDdW0tcTFqWWtuSkhlWXVrZjVjZFRmaXBoSnR0aUtaSnp0TEZWdHJITm1zdTczdEJqSkpoVWVrYlZCUzlWWWpVX2tHaTZXZ01jdVRQaURHYWlaTWxUT08zSE1ZVQ?oc=5",
+      "source": "조선일보",
+      "published": 1797135496000
      }
     ]
    },
    {
-    "q": "반도체 대신 월가(미국 금융 중심가)가 고른 ‘개밥’ 주식이 28% 오른 배경은 뭘까?",
-    "hint": "매일경제는 최근 미국에서 반도체가 아닌 개밥 관련 주식이 실적 발표 뒤 급등했다고 전했다.",
+    "q": "삼성전자와 SK하이닉스의 시가총액 비중은 최근 어떻게 변했는가?",
+    "hint": "두 기업의 시총(시가총액) 비중이 44.6%로 7개월 만에 가장 낮은 수준을 기록했다는 보도가 나왔기 때문이다.",
     "sources": [
      {
-      "title": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01a3h2UTkxY0VRT0hSZWRUMS14UkZlS1o0UWhISFFZQmR3V1dNR0taUEQ2ZzNVMzduSnBaUl90bGg4d0V3XzhEcThmR2VkSXpEblE?oc=5",
-      "source": "매일경제",
-      "published": 1797150476000
+      "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1B2UnJOWk5tYjRldDBlNVlCaUdQNFBlbVpYdU1IdFVVSGhoU2V0LXVWYVM2VjA0VXVPVFhwR3NpUTRiVkd3RTFTR1ZjNmpFRVFMdTU3T3JJeTYzcHZUU0hGRUNucHhvVkpvQk41dmExdlJDbUlmLVNweUJYZkFiS1FWaFJNTXc20gGcAUFVX3lxTE5vUUxxd3RDN3Z4NlR0blJCcG1QTHNzTE5vOTZRcjVlcHY2eW5YV3V0S2tDZjZJSTN2RERRMFF0dVRmMFJnclBBcHNhTHFXeVBOdWFESHUxOU5uWVRGSWVPR1AxNnYzV0E0Tkt4dmk3VU8zY3Q1ZUNqM3JKNWFZZHduSnF4NnBrdHU5RGRxYVBXRXZaWXFOaS1KcVdrbg?oc=5",
+      "source": "조선비즈",
+      "published": 1797147900000
      }
     ]
    }

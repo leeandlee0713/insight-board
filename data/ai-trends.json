@@ -468,7 +468,7 @@
       }
     ],
     "auto": {
-      "updated_at": "2026-12-13T13:31:36.109Z",
+      "updated_at": "2026-12-14T08:00:42.362Z",
       "published": "2026-11-22"
     }
   },
@@ -527,7 +527,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-13T13:31:36.109Z",
+        "updated_at": "2026-12-14T08:00:42.362Z",
         "published": "2026-11-22"
       }
     },
@@ -540,39 +540,39 @@
       "source": "A1",
       "rows": [
         {
+          "name": "GPT-6.3 Astra",
+          "company": "OpenAI",
+          "country": "미국",
+          "value": 1951.3
+        },
+        {
           "name": "Claude Opus 5.5",
           "company": "Anthropic",
           "country": "미국",
-          "value": 1817.4
+          "value": 1817.7
         },
         {
           "name": "Claude Fable 5.2",
           "company": "Anthropic",
           "country": "미국",
-          "value": 1815.5
+          "value": 1816.7
         },
         {
           "name": "GPT-6.2 Astra",
           "company": "OpenAI",
           "country": "미국",
-          "value": 1772.2
+          "value": 1774
         },
         {
           "name": "Claude Sonnet 5.5",
           "company": "Anthropic",
           "country": "미국",
-          "value": 1771.6
-        },
-        {
-          "name": "GPT-6 Astra",
-          "company": "OpenAI",
-          "country": "미국",
-          "value": 1764.7
+          "value": 1771
         }
       ],
       "auto": {
-        "updated_at": "2026-12-13T13:31:36.109Z",
-        "published": "2026-12-10"
+        "updated_at": "2026-12-14T08:00:42.362Z",
+        "published": "2026-12-13"
       }
     },
     {
@@ -615,7 +615,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-13T13:31:36.109Z",
+        "updated_at": "2026-12-14T08:00:42.362Z",
         "published": "2026-11-19"
       }
     },
@@ -659,7 +659,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-13T13:31:36.109Z",
+        "updated_at": "2026-12-14T08:00:42.362Z",
         "published": "2026-12-12"
       }
     },
@@ -708,7 +708,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-13T13:31:36.109Z",
+        "updated_at": "2026-12-14T08:00:42.362Z",
         "published": "2026-11-22"
       }
     },
@@ -787,7 +787,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-13T13:31:36.109Z",
+        "updated_at": "2026-12-14T08:00:42.362Z",
         "published": "2026-12-08"
       }
     },
@@ -1482,11 +1482,11 @@
     {
       "field": "코딩·개발",
       "model": {
-        "name": "Claude Opus 5.5",
-        "company": "Anthropic",
+        "name": "GPT-6.3 Astra",
+        "company": "OpenAI",
         "country": "미국"
       },
-      "why": "LMArena 웹·앱 만들기(WebDev) 블라인드 투표 점수 1위(1817.4점)입니다.",
+      "why": "LMArena 웹·앱 만들기(WebDev) 블라인드 투표 점수 1위(1951.3점)입니다.",
       "auto": "code"
     },
     {
@@ -1670,42 +1670,42 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-13T13:31:36.113Z",
+    "collected_at": "2026-12-14T08:00:42.365Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
-      "DeepSeek": 72,
-      "GitHub Copilot": 10,
-      "Claude Code": 351,
-      "Mistral": 26,
-      "Gemini": 172,
-      "Meta Muse": 14,
-      "ChatGPT": 187,
+      "GitHub Copilot": 9,
       "Kimi": 13,
-      "Grok": 58,
-      "Gemini CLI": 3,
-      "Microsoft Copilot": 3,
-      "Codex": 186,
-      "MAI Image": 1,
-      "Grok Imagine": 0,
-      "Gemini Omni": 0,
-      "Nano Banana": 10,
-      "HeyGen": 0,
+      "Gemini": 173,
+      "Seedance": 4,
+      "DeepSeek": 69,
       "Utopai": 1,
-      "Qwen TTS": 0,
+      "Claude Code": 347,
+      "MAI Image": 1,
+      "HeyGen": 0,
+      "StepFun": 3,
+      "ChatGPT": 182,
+      "GPT Image": 1,
+      "Perplexity": 43,
+      "Microsoft Copilot": 3,
       "Gemini TTS": 0,
-      "Wan 3.0": 0,
+      "Nano Banana": 9,
+      "Codex": 181,
+      "Seedream": 1,
+      "Grok": 58,
       "Midjourney": 3,
       "Hailuo": 0,
-      "Seedream": 1,
-      "StepFun": 3,
-      "Perplexity": 44,
-      "Claude": 948,
-      "Cursor": 73,
-      "GPT Image": 1,
-      "Seedance": 4,
-      "FLUX Video": 0,
+      "Qwen TTS": 0,
+      "Wan 3.0": 0,
+      "Mistral": 27,
       "Fish Audio": 0,
+      "Grok Imagine": 0,
+      "Claude": 933,
+      "FLUX Video": 0,
+      "Gemini Omni": 0,
+      "Gemini CLI": 3,
+      "Cursor": 72,
+      "Meta Muse": 15,
       "ElevenLabs": 10
     },
     "headlines": [
@@ -1713,49 +1713,41 @@
         "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
         "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
         "discuss": "https://news.ycombinator.com/item?id=50852005",
-        "points": 2087,
-        "comments": 1007,
+        "points": 2095,
+        "comments": 1012,
         "at": "2026-12-11T12:28:05Z"
       },
       {
         "title": "OpenFace – A permanent archive for open-source AI models",
         "url": "https://openface.co/",
         "discuss": "https://news.ycombinator.com/item?id=50850418",
-        "points": 994,
+        "points": 1001,
         "comments": 183,
         "at": "2026-12-11T08:57:01Z"
       },
       {
-        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-        "discuss": "https://news.ycombinator.com/item?id=50847856",
-        "points": 976,
-        "comments": 502,
-        "at": "2026-12-11T02:39:54Z"
-      },
-      {
-        "title": "Gemini Transcribe 1",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "discuss": "https://news.ycombinator.com/item?id=50841026",
-        "points": 587,
-        "comments": 297,
-        "at": "2026-12-10T17:17:34Z"
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "discuss": "https://news.ycombinator.com/item?id=50869724",
+        "points": 562,
+        "comments": 178,
+        "at": "2026-12-12T21:18:38Z"
       },
       {
         "title": "OpenAI reportedly sees major revenue slowdown",
         "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
         "discuss": "https://news.ycombinator.com/item?id=50869544",
-        "points": 183,
-        "comments": 155,
+        "points": 209,
+        "comments": 171,
         "at": "2026-12-12T21:00:02Z"
       },
       {
-        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-        "url": "https://news.ycombinator.com/item?id=50840628",
-        "discuss": "https://news.ycombinator.com/item?id=50840628",
-        "points": 81,
-        "comments": 50,
-        "at": "2026-12-10T16:47:56Z"
+        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+        "url": "https://lasergrid.app/?from=rd-hn2",
+        "discuss": "https://news.ycombinator.com/item?id=50854572",
+        "points": 58,
+        "comments": 26,
+        "at": "2026-12-11T15:41:03Z"
       }
     ]
   },
@@ -1969,5 +1961,5 @@
       "country": "미국"
     }
   },
-  "rankings_updated_at": "2026-12-13T13:31:36.109Z"
+  "rankings_updated_at": "2026-12-14T08:00:42.362Z"
 }

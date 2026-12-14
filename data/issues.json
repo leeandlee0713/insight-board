@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-13",
- "model": "gemini-4-hydrogen",
+ "reviewed_at": "2026-12-14",
+ "model": "gemini-3.5-flash",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -284,26 +284,33 @@
    "added_on": "2026-12-08"
   },
   {
-   "id": "budget_tax_pass",
-   "title": "2027년 예산안 및 세법 개정",
-   "what": "국회가 825조 원 규모 2027년 예산안을 12월 2일 통과시켰다. 종부세 공제와 가상자산 과세 유예도 확정됐다.",
+   "id": "lee_president_stock_remark",
+   "title": "한국 주식시장에 대한 이 대통령 발언",
+   "what": "이 대통령이 한국 주식시장이 지금 가장 쌀 수도 있다고 말했다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "정부·여당",
-     "says": "법정시한을 지키며 민생 예산과 세액공제를 결정했다."
-    },
-    {
-     "who": "비판 측",
-     "says": "세수 감소와 국채 발행 문제를 신중히 봐야 한다."
+     "who": "이 대통령",
+     "says": "주가가 얼마나 오를지는 상상에 맡기겠다고 전했다."
     }
    ],
-   "why": "국가 재정 운용과 국민의 세금 부담에 직결된다.",
-   "next": "국고채 발행 감축 등 후속 조치를 확인해야 한다.",
-   "heat": 2,
-   "fact_ids": [
-    "F19",
-    "F20"
-   ]
+   "why": "주식시장에 대한 자신감을 보인 발언이다.",
+   "next": "주식시장이 어떻게 움직일지 확인해야 한다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "이대통령 \"지금이 韓 주식 가장 쌀 수도…얼마나 오를지는 상상에 맡기겠다\"",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNkc1X0RJQWdNWFJjWFVCZU53dTduS1FoWXdZXzF6Rjk2ZDEwMEJXbE5PbDJHaHRkeVRxQVZxakREVzFDSVBvaWVHMEMta0liR09DVzExelF4MzNGdzhESndrMTFwTThQREFF?oc=5",
+     "source": "조선일보",
+     "published": 1797210859000
+    },
+    {
+     "title": "\"한국 주식시장, 지금이 가장 싸다\"…자신감 보인 이 대통령 [지금이뉴스]",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pcVpKZEI1SXd4TWV2S0s1M3JJUzY1Rk9ZOGNUTHRFckdlandIYzh3TUF4aFN3bS1idm5mei1nMEFfc2lQRzA3SkRDeEphS0o2bHNwdWNwUzZsR1dBYUI4N3BSUy1GYnFWRDFFODRFWDd3RjRuTHc?oc=5",
+     "source": "YTN",
+     "published": 1797222000000
+    }
+   ],
+   "added_on": "2026-12-14"
   },
   {
    "id": "cyber_security_law",
@@ -624,43 +631,39 @@
    ]
   },
   {
-   "id": "us_china_semicon_dialogue",
-   "title": "미중 반도체 규제와 대화 타진",
-   "what": "미 의회가 대중 반도체 법안을 추진하자 중국이 미 양당과 대화하겠다고 밝혔다. 최상위 칩은 수출이 막혀 있다.",
+   "id": "trump_israel_meeting",
+   "title": "트럼프와 이스라엘 새 총리 회동 추진",
+   "what": "트럼프 대통령이 아이젠코트 이스라엘 새 총리와 다음 주에 만난다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "미국",
-     "says": "안보를 위해 첨단 반도체 수출을 규제해야 한다."
-    },
-    {
-     "who": "중국",
-     "says": "대화에 나서며 반도체 기술 자립을 추진한다."
+     "who": "트럼프 대통령 측",
+     "says": "이스라엘 새 총리와 첫 회동을 추진한다."
     }
    ],
-   "why": "미중 기술 경쟁은 세계 첨단 산업에 직결된다.",
-   "next": "미중 양당 대화 성사와 반도체 법안 표결을 봐야 한다.",
-   "heat": 2,
-   "fact_ids": [
-    "G21",
-    "F25"
-   ]
+   "why": "대이란 공세의 분수령이 될 수 있다.",
+   "next": "다음 주 첫 회동에서 나올 합의 내용을 확인해야 한다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "트럼프, 아이젠코트 이스라엘 새 총리와 다음 주 첫 회동…대이란 공세 분수령",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXhBaVNWT3MwWUFMSDVsQURPeDNraXZqSVZYNXQ3UnpMVkxzbTFfOTlZemg4b0FlcVJnbjFXOXZUMFh6bjVlc0JFRi1icGNyOG9uOENHTFBUUDZzQXhFQXFnOEszZUREamw0X3FMU283LUI3MEtPbzhaUmFkX1NIbzhn?oc=5",
+     "source": "한겨레",
+     "published": 1797198840000
+    }
+   ],
+   "added_on": "2026-12-14"
   }
  ],
  "changes": [
   {
    "side": "domestic",
-   "removed": "여당 중진 만찬과 내부 갈등",
-   "added": "연말 국회 파행과 민생법안 표류"
+   "removed": "2027년 예산안 및 세법 개정",
+   "added": "한국 주식시장에 대한 이 대통령 발언"
   },
   {
    "side": "international",
-   "removed": "이스라엘 총리 교체 논쟁",
-   "added": "미국 내 트럼프 관세 논란과 무역적자"
-  },
-  {
-   "side": "international",
-   "removed": "후티 반군 사우디 수도 공격",
-   "added": "트럼프·시진핑 통화와 미중 무역 휴전 연장"
+   "removed": "미중 반도체 규제와 대화 타진",
+   "added": "트럼프와 이스라엘 새 총리 회동 추진"
   }
  ],
  "history": [
@@ -756,6 +759,21 @@
      "side": "international",
      "removed": "후티 반군 사우디 수도 공격",
      "added": "트럼프·시진핑 통화와 미중 무역 휴전 연장"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "2027년 예산안 및 세법 개정",
+     "added": "한국 주식시장에 대한 이 대통령 발언"
+    },
+    {
+     "side": "international",
+     "removed": "미중 반도체 규제와 대화 타진",
+     "added": "트럼프와 이스라엘 새 총리 회동 추진"
     }
    ]
   }
