@@ -1,17 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T07:54:07.596Z",
- "model": "gemini-3.5-flash",
- "headline": "주요 증시 지수 상승과 환율 하락 속에서 정치와 산업 현안이 논의된다.",
- "summary": "코스피 지수가 5,131.24로 전일 대비 +1.32% 상승했고 원/달러 환율은 1,321.78로 -0.31% 하락했다. 원/달러 환율이 전일 대비 5.4원 내린 1,322.3원으로 거래를 마감했다는 보도가 나왔다.",
- "sources": [
-  {
-   "title": "[외환] 원/달러 환율 5.4원 내린 1,322.3원(15:30 기준가)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTbVRtaGJYeWE1VExscnFDa0RvbUVrbjNHZ2ZqTUtEaTBpak1QM1Y2anNiNHU0T0I3UThFSjF1bGlLR2laWEpsOGtlb1ZsZU45VUl0MlIxcUZqeWfSAWBBVV95cUxQeUp5Q0owaWpBd0dJV1dPREZ0dElpYkltV3lrMzNYOERQZ0o4ck42TDBxSzlFZVptZlM4a0E0YlphbExvR1pYbUowcVQ2MzZyc0I5WHBBa2d1c19HdWVSMUo?oc=5",
-   "source": "연합뉴스",
-   "published": 1797229850000
-  }
- ],
+ "generated_at": "2026-12-15T10:06:40.447Z",
+ "model": "rule",
  "questions": {
   "정치": [
    {
@@ -65,5 +55,8 @@
     ]
    }
   ]
- }
+ },
+ "headline": "VIX 공포지수 -3.82%, 오늘 가장 크게 움직인 지표",
+ "summary": "세계 핵심 지표 10개 가운데 4개가 올랐다. 코스피는 전일 대비 -2.36%다.",
+ "sources": []
 }
