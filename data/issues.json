@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-14",
- "model": "gemini-3.5-flash",
+ "reviewed_at": "2026-12-16",
+ "model": "gemini-4-hydrogen",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -120,33 +120,49 @@
    "added_on": "2026-12-08"
   },
   {
-   "id": "andy_kim_us_policy",
-   "title": "앤디 김 의원의 미국 무역 정책 비판",
-   "what": "앤디 김 의원이 미국의 무역 정책을 비판했다. 미국이 한국에 투자를 요구하며 관세로 발목을 잡는다고 주장했다.",
+   "id": "next_year_economic_policy",
+   "title": "내년 경제정책과 양극화 해소",
+   "what": "반도체와 수출이 호황이지만 고용 성적표와 민생에는 온도차가 있다는 보도가 나왔다. 정부는 내년 경제정책의 목표를 양극화 해소에 두기로 했다고 전해졌다.",
    "sides": [
     {
-     "who": "앤디 김",
-     "says": "미국이 한국에 착취적인 정책을 편다."
+     "who": "정부",
+     "says": "공공일자리를 늘리고 취약층 채무를 줄여 일자리와 주거, 금융 등 민생을 챙기겠다고 밝혔다."
+    },
+    {
+     "who": "경제계·시장",
+     "says": "고용 부진으로 올해 정부 전망치 달성에 빨간불이 켜졌다고 지적한다."
     }
    ],
-   "why": "미국의 관세 부과에 대한 우려가 나온다.",
-   "next": "미국의 무역 정책 변화를 지켜봐야 한다.",
+   "why": "수출과 민생의 격차가 커지면 서민 경제가 어려워지고 국회의 예산·민생 입법 논의에도 영향을 준다.",
+   "next": "정부가 다음 주에 모두의 성장 경제정책방향을 공개하고 연내 국민일자리 프로젝트를 발표할 예정이다.",
    "heat": 3,
    "sources": [
     {
-     "title": "앤디 김 “미, 한국에 착취적 정책…투자 요구하며 관세로 발목”",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlUGY2ek1hMnAxODZ2U0NSSzFIQUJycS1aQl8yNTJBY2Q3RmZtbGpCbG0zdGVGSkdaVGZtTXVROTA3Mlk0Y1RDSjRBenN4OTJET1JoQkRWMWxPbFk?oc=5",
-     "source": "KBS",
-     "published": 1796774220000
+     "title": "수출 호황 무색한 고용 성적표…올해 정부 전망치 달성 '빨간불'",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldXBsVnMzcm1YbGVFZ01DZXh0OEF1YU1ZMTJ5b1pJczNVdDlQNzJVMy1FZFhBU1FCVlJBWXQwX1I5ZjkySnp5RjI1aVZlcWh1My05aUwwOVVrb0ZqaEJHNDgxZ1pWV3RKMTVYMENZekk?oc=5",
+     "source": "연합인포맥스",
+     "published": 1797385224000
     },
     {
-     "title": "한국계 앤디 김 “美, 韓에 착취적 정책 펼쳐…투자하라면서 관세로 발목”",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPY3p2cUlqa3pVejVxNTFWNVluaXkwT3lsejZ2NkJCTTFldDg4eHRHbERrR2l1Zng1cFI3a0pfSE16YkVBT3IwRGJSVnVZRVlkckE?oc=5",
-     "source": "매일경제",
-     "published": 1796798232000
+     "title": "'모두의 성장' 경방 다음주 공개…일자리·주거·금융 '3대 민생' 전면에",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YcURSWFN5Zi1TZGh5WWEzX1NrbXpCWlp4Ry1GbGNGZGUyRkt1emJBNkxpaUpuVWJQQXhfU1BFc0h5dnVZWXlFbDRWMjF4UVBKczBJZg?oc=5",
+     "source": "뉴스1",
+     "published": 1797368100000
+    },
+    {
+     "title": "반도체 호황에도 민생 '온도차'…정부, 내년 경제정책 '양극화 해소' 무게",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PYWVRUnROV0wtaU1aNkl5Z3Y3N2NRbFRBSzNVNWo5S25nUmtUTVVhWmlBdnBhNFduVHVPVkNNRTRzVC0ydlh1NU1vRG5wS19IX3hjRVdPdGF5MTlk?oc=5",
+     "source": "뉴스핌",
+     "published": 1797364800000
+    },
+    {
+     "title": "공공일자리 확충·취약층 채무 완화…내년 경제정책 목표는 ‘양극화 해소’",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oRFdxQlV3Qmw0NFZiWDF3MHZZc2x0NlFuNy1TbktSR0dpc3FnTU9STVdmZTZHM2xNWnExb0lQQk9rek9wWFBEX0YwNXBaclozSnhQbzBGcVFPQdIBX0FVX3lxTFBmQTNVMEFYRGo3U01lT0hseUd2ZVV6QVRZRy1INlV2b0p6c3hlVW9ZbTNFQzIyM1BXbHNVU2pER3lockh0Q2dQZU1aNHVDcDhUMWJiY3BSLUNrTjNwb3RR?oc=5",
+     "source": "경향신문",
+     "published": 1797334020000
     }
    ],
-   "added_on": "2026-12-10"
+   "added_on": "2026-12-16"
   },
   {
    "id": "ustr_origin_laundering",
@@ -251,37 +267,43 @@
    "added_on": "2026-12-13"
   },
   {
-   "id": "retirement_age_extension",
-   "title": "65세 정년 연장 법안 논쟁",
-   "what": "여당이 65세 정년 연장 법안을 발의한다고 밝혔다. 정부는 범정부 추진단을 구성하기로 했다.",
+   "id": "lee_xi_summit",
+   "title": "이 대통령·시진핑 회동과 정상외교",
+   "what": "이 대통령이 시진핑 주석과 16분 동안 별도 회동을 했다는 보도가 나왔다. 이 대통령은 영국 총리와도 첫 정상회담을 열었다고 전해졌다.",
    "sides": [
     {
-     "who": "여당",
-     "says": "65세 정년 연장 법안을 발의한다."
+     "who": "이 대통령",
+     "says": "시진핑 주석에게 한반도 평화를 위한 건설적인 노력을 당부했고, 영국 총리와는 자유무역협정 개선 협정을 조속히 발효하자고 말했다."
     },
     {
-     "who": "정부",
-     "says": "여당 법안을 존중하며 추진단을 만든다."
+     "who": "시진핑 주석",
+     "says": "선의의 노력을 계속하겠다고 답했다."
     }
    ],
-   "why": "정년 연장이 사회적 논의 과제이기 때문이다.",
-   "next": "국회 입법 절차를 살펴본다.",
-   "heat": 2,
+   "why": "주변 강대국과의 관계와 무역 협정은 한반도 안보와 우리 수출 기업에 직접 영향을 미친다.",
+   "next": "한중 교류 확대와 한영 자유무역협정 개선 협정 발효 절차가 이어질지 지켜봐야 한다.",
+   "heat": 3,
    "sources": [
     {
-     "title": "여당, ‘65살 정년 연장+퇴직자 재고용 병행’ 법안 내일 발의",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1M25GTUhINy1PdEFqTUtNNUtvTjltTWJKNFotUjFHUjRjZVB5MFVYcWxsalVScEJOWUg5OV9YVk9pd1BwYzh6VXNueklQYXZ5UzlHWVoyakhhem1SWU9rYXBIVXg?oc=5",
-     "source": "한겨레",
-     "published": 1796270880000
+     "title": "이 대통령-시진핑 16분 회동…\"한반도 평화 건설적 노력\" 당부",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XWHU5YnNmS1BKb1BCMVlnc3hTalJvZWluVzdTaVlmT2IxQkp3OUxENlFxNTFFY2ZGMkI2UnRvNjJRNy12OGRoZWpEQ25KemxIN2tYSg?oc=5",
+     "source": "JTBC",
+     "published": 1797371520000
     },
     {
-     "title": "정부, 與 '65세 정년' 법안 \"존중\"…부총리 단장 범정부 추진단 구성키로",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WLTRfMTQycllKaWZNQmpudWxRWFBiRl9hX05ubUMyb1hWcmk1dWJkZnNSMllJWUwyc1RhUlFWMjlLcDBNX05vV0doMFdsZll2Z0tVUVYtTGVjZw?oc=5",
+     "title": "이 대통령, 시진핑 만나 “한반도 평화 위한 건설적 역할을”…시진핑 “선의의 노력 지속”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bmZrSUdoajMxTU9SY2JGLWg0anN6SnhyNFJvdERBTmgtRW5JRjFHeHpOSlpzcExiT29odFFUUFFhWmR0X2NtU2N2bDVBOVFycFVRZ01YSTBReGNCVWdv0gFfQVVfeXFMUDluZmtJR2hqMzFNT1JjYkYtaDRqc3pKeHI0Um90REFOaC1FbklGMUd4ek5KWnNwTGJPb2h0UVRQUWFaZHRfY21TY3ZsNUE5UXJwVVFnTVhJMFF4Y0JVZ28?oc=5",
+     "source": "경향신문",
+     "published": 1797367680000
+    },
+    {
+     "title": "李대통령, 英총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GU2F1cV84ajB1ZUZ3TENvR2xEV2p6WVdvZmhtc3Y1eUJuVHlsaWdSNVhieWNFSnNlYWFENUJrZmtyeTZMSWRCdjVhZmJfcVJ1elNxTGJTcjEtdw?oc=5",
      "source": "한국경제",
-     "published": 1796203266000
+     "published": 1797380599000
     }
    ],
-   "added_on": "2026-12-08"
+   "added_on": "2026-12-16"
   },
   {
    "id": "lee_president_stock_remark",
@@ -313,37 +335,37 @@
    "added_on": "2026-12-14"
   },
   {
-   "id": "cyber_security_law",
-   "title": "사이버 안보 입법 20년째 표류",
-   "what": "은행과 기업에 해킹 공격이 이어졌다. 하지만 사이버 안보 법안은 국회에서 20년째 처리되지 못했다.",
+   "id": "yoon_poll_supreme_court",
+   "title": "윤석열 여론조사 상고심과 김건희 무죄 확정",
+   "what": "김건희 여사의 명태균 여론조사 관련 사건은 무죄가 확정됐다는 보도가 나왔다. 윤석열 전 대통령의 여론조사 무상 수수 사건 상고심 선고는 24일로 잡혔다고 전해졌다.",
    "sides": [
     {
-     "who": "언론",
-     "says": "해킹 공격이 계속되므로 안보법이 필요하다."
+     "who": "2심 재판부",
+     "says": "앞서 2심에서 무죄를 선고했다."
     },
     {
-     "who": "국회",
-     "says": "입법 처리가 20년째 늦어지고 있다."
+     "who": "대법원",
+     "says": "윤석열 전 대통령 사건의 상고심을 24일에 선고할 예정이다."
     }
    ],
-   "why": "해킹 공격으로 은행과 기업이 뚫리고 있기 때문이다.",
-   "next": "국회에서 사이버 안보 법안을 처리할지 지켜본다.",
+   "why": "전직 대통령 부부의 사법 판단은 여야 정국과 국민 여론에 큰 파장을 줄 수 있다.",
+   "next": "오는 24일 대법원의 상고심 선고 결과에 관심이 모인다.",
    "heat": 3,
    "sources": [
     {
-     "title": "은행·기업 줄줄이 뚫려도 국회는 ‘호통’뿐…사이버 안보 입법 20년째 표류",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VdXVmODJYU0xmTnpPczhFWWd3cVU0Sm8wUDJKNFdaT3NqU3A0RXYxU3hHM3I3U2s2QzY4c2hBQ1FDVkw3Q1MxOERTVEhOd0xPNmfSAVNBVV95cUxQVEp5OElpU3FhaGU1V3ZZU0JGUGRiSEIxaXdVVGxITlVyUEdQbzBOZlM1Tkx6bG9waUhzMWV4c085ajFVOWF4UWZSb1hVVC1SdWhvTQ?oc=5",
-     "source": "서울경제",
-     "published": 1796767200000
+     "title": "윤석열 '명태균 여론조사' 상고심 24일 선고...2심은 무죄",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZX1hqR3oyVE51TG8teGdwS3ZocjVKSTdxVjYzQUJMbUVJZV8zdXBuT0VWTTRJbEt3S2Zqdm9hXzdQNjFvX0YyaTh3d2NBYzluNVQ1LThOWFhFdw?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": 1797319633000
     },
     {
-     "title": "해킹공격 줄 잇는데…안보법 20년째 표류",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ndnBycWZpTnN6Sk4wVDhvWU8xT1ladUlnRE5ael9Pa2pmazFWWGRJcnV0VjJPdUxOa2JBZHFBZWg2Uy1QV0VYb3FxZk1FTU9FTEHSAVNBVV95cUxOX21mZFMwYzBoNXVTTUpkdGlhRll4SW1SYldhUHhjMWk5TFZfTk9scG9WNlV3ZHJ6ZFkzUEZPQnc3QUtrbFF3ZXFWdk1ZOWRNRTF4dw?oc=5",
-     "source": "서울경제",
-     "published": 1796719744000
+     "title": "김건희는 무죄 확정…윤석열 ‘여론조사 무상 수수’ 24일 대법 선고",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbUl3SjgtR3pvWk1NZ0pUWVlBUkI1OEk5WFhZbWJpa1lva1ZaZTR3aTNTN19ZTHZrSUxSaWtTaUxtbHd2VTltUThTMVRoVEsxQnVYcw?oc=5",
+     "source": "JTBC",
+     "published": 1797318480000
     }
    ],
-   "added_on": "2026-12-09"
+   "added_on": "2026-12-16"
   }
  ],
  "international": [
@@ -426,58 +448,76 @@
    "added_on": "2026-12-12"
   },
   {
-   "id": "japan_bank_rate",
-   "title": "일본은행 기준금리 1.5% 인상 방침",
-   "what": "일본은행이 기준금리를 1.5%로 올리는 방침을 정부에 전달했다는 보도가 나왔다.",
+   "id": "g20_us_china_tariff_clash",
+   "title": "G20 미·중 관세와 보호무역 신경전",
+   "what": "G20 정상회의에서 트럼프 대통령과 시진핑 주석이 관세와 무역 정책을 두고 정면으로 맞섰다는 보도가 나왔다. 미·중이 관세와 반도체 통제 해법을 찾는 데도 삐걱거리고 있다고 전해졌다.",
    "sides": [
     {
-     "who": "일본은행",
-     "says": "기준금리를 1.5%로 올릴 방침이다."
+     "who": "트럼프 대통령",
+     "says": "관세 정책으로 역사적인 경제 호황을 이루고 있다고 주장했다."
     },
     {
-     "who": "정부",
-     "says": "일본은행의 금리 인상 방침을 전달받았다."
+     "who": "시진핑 주석",
+     "says": "보호무역주의로는 경쟁력을 키울 수 없으며 무역을 자유화해야 한다고 비판했다."
     }
    ],
-   "why": "일본은행이 금리 인상 방침을 정했기 때문이다.",
-   "next": "일본은행이 기준금리를 실제로 올릴지 살핀다.",
+   "why": "미국과 중국의 무역 갈등이 깊어지면 수출 비중이 큰 한국 경제와 반도체 산업도 타격을 입는다.",
+   "next": "미·중 정상회담 이후 관세와 반도체 통제 협상이 어떻게 풀릴지 지켜봐야 한다.",
    "heat": 3,
    "sources": [
     {
-     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mb0FCNjdYaGs2anhGTVpaNjk3WFBMcEhxYnRDYWRueElWYUhzNzlQTVZpNmJ0emQxQ1VuQXRsMnFvMUpTTU1JWDl0R2hLblZNSF9DajJVTm5NWDDSAWBBVV95cUxPT1RxQ1psWWNvTmhPRXdJNEVDdVk2cy10UlJTVGJpZHJCZUZpblRfOGlHSnZyNXktVk9hUUlEdi16SEtIeV9laWx0RjVLN3pDZGJMUllhV0RtSk5SMUppd2w?oc=5",
-     "source": "연합뉴스",
-     "published": 1796545164000
+     "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
+     "source": "YTN",
+     "published": 1797295620000
     },
     {
-     "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bNIBYEFVX3lxTE9PVHFDWmxZY29OaE9Fd0k0RUN1WTZzLXRSUlNUYmlkckJlRmluVF84aUdKdnI1eS1WT2FRSUR2LXpIS0h5X2VpbHRGNUs3ekNkYkxSWWFXRG1KTlIxSml3bA?oc=5",
-     "source": "연합뉴스",
-     "published": 1796545164000
+     "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 키워”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BaGo1Z0tFcF9GQ2x0dTdwdDZVRUhoRV9Yc0tQcXQtbVZaTTVESkRCVmFQUWU3WERLX1FkbElXU3A5Y1VmMmFlc3ZRVDZmV01YZ1JOclozQ1FmbldMeF84VFVFS0VZOGx0VFA2QmZUdw?oc=5",
+     "source": "한겨레",
+     "published": 1797286560000
+    },
+    {
+     "title": "美中 '관세·반도체 통제' 해법찾기 삐걱",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4S25IUmtEUGNuMzM1LTFYVWw0Z09sd3hNZklGa2R4WUtBUy00YnBZcnhqVVZwaVlJbFNXQTVjNGtwdnl2UWVpNHNjX0o5LVlGMVFBYXp0YWxybGxSc2ZfQ0NMTXQzSHZr0gFuQVVfeXFMTkVqY2RUa29BakFIUXpMOFFkSWxBZkh3cFlUVC1xUldBc3NoU2k2QlFEYXdqX25wR2ZOY3FrTnFzaV96M09peE8yd19Ccks2bTFHay03eVltSTQ1TXgwdl9fazdsS1g2dmtOMF9QT0E?oc=5",
+     "source": "머니투데이",
+     "published": 1797360300000
     }
    ],
-   "added_on": "2026-12-09"
+   "added_on": "2026-12-16"
   },
   {
-   "id": "kim_xi_summit",
-   "title": "북중 정상회담과 동북아 정세",
-   "what": "김정은 위원장이 베이징을 방문해 시진핑 주석과 만났다. 정상 발표문에서 한반도 비핵화 문구는 빠졌다.",
+   "id": "us_mexico_section_301",
+   "title": "미국의 멕시코 무역법 301조 압박",
+   "what": "미국이 G20 정상회의를 앞두고 멕시코 정책에 무역법 301조 카드를 꺼냈다는 보도가 나왔다. 구조적 과잉생산을 문제 삼아 추가 관세를 매길 가능성이 있다고 전해졌다.",
    "sides": [
     {
-     "who": "북한·중국",
-     "says": "양국 간 변함없는 지지와 협력을 이어간다."
+     "who": "미국",
+     "says": "구조적 과잉생산을 이유로 멕시코에 301조를 적용해 제동을 걸겠다고 밝혔다."
     },
     {
-     "who": "한·미·일",
-     "says": "비핵화 빠진 밀착을 우려하며 동향을 감시한다."
+     "who": "시장",
+     "says": "미국의 추가 관세 압박이 다른 교역국으로도 번질 수 있다고 우려한다."
     }
    ],
-   "why": "동북아 안보와 대북 공조 전선에 직접 작용한다.",
-   "next": "북한과 중국의 향후 밀착 행보를 지켜봐야 한다.",
+   "why": "멕시코에는 한국 기업들도 많이 진출해 있어 미국의 추가 관세가 현실이 되면 우리 기업도 피해를 볼 수 있다.",
+   "next": "미국의 301조 조사와 실제 추가 관세 부과 여부를 지켜봐야 한다.",
    "heat": 3,
-   "fact_ids": [
-    "G14"
-   ]
+   "sources": [
+    {
+     "title": "美, 멕시코 정책에 301조로 제동…추가 관세 가능성",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSkhJX1FSU05hSkZ6ZFVPR2RRNlRZRHlYM3pMZ1A2TEZydUZ4SW83YWdrWWh6VFYwVTBpUkZvRDBxWHAzRjE4NC1VaU14bXMzTjNvQmdRcThOZ9IBWEFVX3lxTE9jUWp5WXZnbDEtWnZGUU9qcTE0b2tIYXk4Uk91WEMzRGlZZThZT19MTzBIdlcyVG8wV29PN2RMQ25oQ3NySWZIaXFyeGw4WTFsdy1iRk4zOHg?oc=5",
+     "source": "아주경제",
+     "published": 1797161201000
+    },
+    {
+     "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wWndNS2FsYTJNRFVvVjU5eVNHekNOOTlwZm9ybngtNWxlQVg5a1lzUHlhNlA0RUM3SWZWU2I4T0pzNGVRenVCNG41bzJDaHdrejZIaVplb2lScEXSAWBBVV95cUxOY2hpQWNBeXF3RW1RSDRiZEZhUlJUS3d0Nzh6V09OVlJyeHBSLXFPZXRpeDRvNS1teGJwR1NyUzNraEZqa2Fmc0ZSQlJBQ2tQSk1mQVVMRHkxNmFEYm9fUjI?oc=5",
+     "source": "연합뉴스",
+     "published": 1797160303000
+    }
+   ],
+   "added_on": "2026-12-16"
   },
   {
    "id": "eu_china_trade_defense",
@@ -609,26 +649,37 @@
    "added_on": "2026-12-13"
   },
   {
-   "id": "hormuz_strait_lock",
-   "title": "호르무즈 해협 봉쇄와 중동전",
-   "what": "미·이스라엘과 이란의 전쟁으로 호르무즈 협상이 멈췄다. 이란은 해협 상태가 이전으로 못 돌아간다고 밝혔다.",
+   "id": "us_rate_hike_high_rates",
+   "title": "미국 금리 인상과 고금리 장기화 우려",
+   "what": "미국이 금리를 또 올렸다는 보도가 나왔다. 내년에도 고금리와 관세가 신흥국 증시와 세계 경제의 큰 변수가 될 것이라는 전망이 전해졌다.",
    "sides": [
     {
-     "who": "이란",
-     "says": "호르무즈 해협 통제권을 계속 행사하겠다."
+     "who": "미국",
+     "says": "금리를 추가로 올리며 긴축 기조를 이어갔다."
     },
     {
-     "who": "미국·국제사회",
-     "says": "해협 통항의 자유와 에너지 안보를 보장해야 한다."
+     "who": "국내외 시장",
+     "says": "한국도 고금리 장기전에 대비해야 한다고 본다."
     }
    ],
-   "why": "세계 석유와 가스 수송이 큰 차질을 겪고 있다.",
-   "next": "국제 유가 움직임과 해협 재개협상을 지켜봐야 한다.",
+   "why": "미국 금리가 오르면 한국과 미국의 금리 차이가 커져 국내 대출 이자 부담과 환율 불안이 커질 수 있다.",
+   "next": "고금리 장기화에 맞춘 정부의 금융·민생 대응책이 나올지 지켜봐야 한다.",
    "heat": 3,
-   "fact_ids": [
-    "F14",
-    "F15"
-   ]
+   "sources": [
+    {
+     "title": "미 금리 또 올렸다...한국도 고금리 장기전 대비해야",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95dWdWM1pFV1BBNVM5dzhvMzcwVFBaWXFUNnBBTWlSZ01leFd5WTQ5NjRld3Y2dmpUY215R2c1ZVJJRFJRaFR6N2VZUmE1U3VnR21lOFlRUHJZMkR3aWh0d0pBUHlaM3ZCWTc2WDdYNjVZT0E?oc=5",
+     "source": "이데일리",
+     "published": 1796932821000
+    },
+    {
+     "title": "[2027 글로벌 시장] 이머징 증시 5대 변수 ① 고금리·관세 파고 넘을까",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Eclc3X3o3YzY4MWJ1d0NKNExLMEJrUFNsQ3Z4SjlRNVBGZWpQVHlhRkFHemI4alhIcVJGUVFCcUctSWg4c0hpR0tROHkxeV8tRFg1X3phaTlfaVpM?oc=5",
+     "source": "뉴스핌",
+     "published": 1797206520000
+    }
+   ],
+   "added_on": "2026-12-16"
   },
   {
    "id": "trump_israel_meeting",
@@ -657,13 +708,33 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "2027년 예산안 및 세법 개정",
-   "added": "한국 주식시장에 대한 이 대통령 발언"
+   "removed": "앤디 김 의원의 미국 무역 정책 비판",
+   "added": "내년 경제정책과 양극화 해소"
+  },
+  {
+   "side": "domestic",
+   "removed": "65세 정년 연장 법안 논쟁",
+   "added": "이 대통령·시진핑 회동과 정상외교"
+  },
+  {
+   "side": "domestic",
+   "removed": "사이버 안보 입법 20년째 표류",
+   "added": "윤석열 여론조사 상고심과 김건희 무죄 확정"
   },
   {
    "side": "international",
-   "removed": "미중 반도체 규제와 대화 타진",
-   "added": "트럼프와 이스라엘 새 총리 회동 추진"
+   "removed": "일본은행 기준금리 1.5% 인상 방침",
+   "added": "G20 미·중 관세와 보호무역 신경전"
+  },
+  {
+   "side": "international",
+   "removed": "북중 정상회담과 동북아 정세",
+   "added": "미국의 멕시코 무역법 301조 압박"
+  },
+  {
+   "side": "international",
+   "removed": "호르무즈 해협 봉쇄와 중동전",
+   "added": "미국 금리 인상과 고금리 장기화 우려"
   }
  ],
  "history": [
@@ -774,6 +845,41 @@
      "side": "international",
      "removed": "미중 반도체 규제와 대화 타진",
      "added": "트럼프와 이스라엘 새 총리 회동 추진"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "앤디 김 의원의 미국 무역 정책 비판",
+     "added": "내년 경제정책과 양극화 해소"
+    },
+    {
+     "side": "domestic",
+     "removed": "65세 정년 연장 법안 논쟁",
+     "added": "이 대통령·시진핑 회동과 정상외교"
+    },
+    {
+     "side": "domestic",
+     "removed": "사이버 안보 입법 20년째 표류",
+     "added": "윤석열 여론조사 상고심과 김건희 무죄 확정"
+    },
+    {
+     "side": "international",
+     "removed": "일본은행 기준금리 1.5% 인상 방침",
+     "added": "G20 미·중 관세와 보호무역 신경전"
+    },
+    {
+     "side": "international",
+     "removed": "북중 정상회담과 동북아 정세",
+     "added": "미국의 멕시코 무역법 301조 압박"
+    },
+    {
+     "side": "international",
+     "removed": "호르무즈 해협 봉쇄와 중동전",
+     "added": "미국 금리 인상과 고금리 장기화 우려"
     }
    ]
   }

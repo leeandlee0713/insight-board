@@ -1,62 +1,69 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T10:06:40.447Z",
- "model": "rule",
+ "generated_at": "2026-12-16T05:58:30.274Z",
+ "model": "gemini-3.5-flash",
+ "headline": "주요 증시 지수가 내리고 환율이 오르며 시장이 흔들린다.",
+ "summary": "코스피 지수는 5,057.37로 전일 대비 -1.44% 내렸다. 삼성전자 주가가 2%대 떨어지며 주식 시장 내림세를 보였다.",
+ "sources": [
+  {
+   "title": "삼성전자 2%대 하락 마감…장중 시총 1천조원 밑돌기도(종합2보)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RZXZLQ3lySWNXR19fWGtVd0dvdVdRVDJPWDN5ajJpOElISDUzSGxMN19uRDN1MXRXNEowUUlkS1k1a1BXMjJUaWxFakJTNnFSVjVjSG5mQS1SaW5EcU5nZHZ0VWRCdDU0VlFROUdxYUJxNExzSGfSAWBBVV95cUxQN2gxRDBrdHF5ZHF2T1BtaldyaU1qNDk1aFpoUjYxU3J3b0VxT0hRM0RsV0Y3c3VwSm9JQmM0alhINm9yVTRGYVJZR1c0MHZGdGpkcmFfLUswODhyVVlqTzk?oc=5",
+   "source": "연합뉴스",
+   "published": 1797318551000
+  }
+ ],
  "questions": {
   "정치": [
    {
-    "q": "여야 대치 상태가 이어지며 어떤 민생 법안 처리가 늦어지고 있는가?",
-    "hint": "국회 대치로 청년 주거 지원과 기업 구조조정 관련 법안 처리가 차질을 빚는다는 소식 때문이다.",
+    "q": "윤석열 전 대통령 관련 재판 결과가 대법원에서 어떻게 나올까?",
+    "hint": "여론조사 관련 무상 수수 혐의 2심 무죄 후 대법 선고가 다가왔다.",
     "sources": [
      {
-      "title": "여야 극한 대치에 민생 법안 줄줄이 발목… 청년 내 집 마련도, 기업 구조조정도 차질",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEFPQzlwV19qeWpiYXVmbEQ1MUVhV0JyTDdaNGc4NGRTNmRjdHRtZnluN1dQbUVuVXBZMjFVNWVlNUVYV2M2X2VTa2xqY3BHblpHckpKTkx5amRVaUJ0ZzY4WlllVUd1RGFvQmhkODlnTTNnUmxjYXpoZW8yMmpvWFJ3b3JOaHo3MFItSVBn?oc=5",
-      "source": "조선일보",
-      "published": 1797206820000
+      "title": "김건희는 무죄 확정…윤석열 ‘여론조사 무상 수수’ 24일 대법 선고",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbUl3SjgtR3pvWk1NZ0pUWVlBUkI1OEk5WFhZbWJpa1lva1ZaZTR3aTNTN19ZTHZrSUxSaWtTaUxtbHd2VTltUThTMVRoVEsxQnVYcw?oc=5",
+      "source": "JTBC",
+      "published": 1797318480000
      }
     ]
    },
    {
-    "q": "정부가 취소하거나 승인한 해외원조 사업 규모는 각각 얼마인가?",
-    "hint": "정부가 해외원조 사업 1.5조 원을 취소하고 3600억 원만 승인했다는 보도가 나왔기 때문이다.",
+    "q": "이 대통령과 시진핑 주석의 정상 회동은 어떤 대화가 이뤄졌을까?",
+    "hint": "한반도 평화를 위해 건설적인 노력을 해달라는 당부가 나왔다.",
     "sources": [
      {
-      "title": "해외원조 제동 건 정부…취소 1.5조, 승인은 3600억뿐",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rNUtYczBSMkotVVdFRjJuQlFOYnRrOGpKdUtsbng1enlkV0JnOG8xMTVlWkFBbWpOT25PQjBDSzdXNmRVMFhWN0dIY1dOZ0doQ283MUVn?oc=5",
-      "source": "중앙일보",
-      "published": 1797174120000
+      "title": "이 대통령-시진핑 16분 회동…\"한반도 평화 건설적 노력\" 당부",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XWHU5YnNmS1BKb1BCMVlnc3hTalJvZWluVzdTaVlmT2IxQkp3OUxENlFxNTFFY2ZGMkI2UnRvNjJRNy12OGRoZWpEQ25KemxIN2tYSg?oc=5",
+      "source": "JTBC",
+      "published": 1797371520000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "엔비디아는 최근 주가 변동에 대응해 신입 직원들에게 어떤 보상을 제공했는가?",
-    "hint": "인재 이탈을 막기 위해 신입 직원에게 주식을 추가 지급했다는 소식이 전해졌기 때문이다.",
+    "q": "테슬라 자율주행이 유럽 27개국에서 허용되면 주가는 올라갈까?",
+    "hint": "유럽 승인 호재로 테슬라 주가가 2% 넘게 상승했다.",
     "sources": [
      {
-      "title": "주가 급락에 인재 이탈할까...엔비디아 추가 주식 지급",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlJqSHJlbnZsNGxDVHVfUzFEOWRCcl9RWE5YdWxvRkxDdW0tcTFqWWtuSkhlWXVrZjVjZFRmaXBoSnR0aUtaSnp0TEZWdHJITm1zdTczdEJqSkpoVWVrYlZCUzlWWWpVX2tHaTZXZ01jdVRQaURHYWlaTWxUT08zSE1ZVQ?oc=5",
-      "source": "조선일보",
-      "published": 1797135496000
+      "title": "EU, 테슬라 자율주행 27개국 전역 허용…주가 2% 상승",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rdkFSQUtvdVVtTm4yQ1dDbkdza3hmZTZSMXNTRFBxMzdLQV92UlZTU3I1ZGxab3JUbXlLSkJDeXJ6Z21GWkFwMm9qU1I0SjVoZ0ZiaGVhckI1VkItUDFwNm4xSzFta0FO0gFuQVVfeXFMTWMzWlZCN3lNYmhzazZwMEdnYmwycjN2OEI3Vm9RaWRNMm12RE4zRmRZaW1lZUVQWHItTW9XTG82QnpFS0xWT0hpTXNuU0dBdnNqTmNNLW5icjhiaTBtSFNXeWRYcVN6cG9MZUtqRHc?oc=5",
+      "source": "머니투데이",
+      "published": 1797338020000
      }
     ]
    },
    {
-    "q": "삼성전자와 SK하이닉스의 시가총액 비중은 최근 어떻게 변했는가?",
-    "hint": "두 기업의 시총(시가총액) 비중이 44.6%로 7개월 만에 가장 낮은 수준을 기록했다는 보도가 나왔기 때문이다.",
+    "q": "현대차가 자율주행 주행평가 재도전에서 성공한 의미는 무엇일까?",
+    "hint": "자율주행차 적합 판정을 받아 기술 개발을 이어나가게 됐다.",
     "sources": [
      {
-      "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1B2UnJOWk5tYjRldDBlNVlCaUdQNFBlbVpYdU1IdFVVSGhoU2V0LXVWYVM2VjA0VXVPVFhwR3NpUTRiVkd3RTFTR1ZjNmpFRVFMdTU3T3JJeTYzcHZUU0hGRUNucHhvVkpvQk41dmExdlJDbUlmLVNweUJYZkFiS1FWaFJNTXc20gGcAUFVX3lxTE5vUUxxd3RDN3Z4NlR0blJCcG1QTHNzTE5vOTZRcjVlcHY2eW5YV3V0S2tDZjZJSTN2RERRMFF0dVRmMFJnclBBcHNhTHFXeVBOdWFESHUxOU5uWVRGSWVPR1AxNnYzV0E0Tkt4dmk3VU8zY3Q1ZUNqM3JKNWFZZHduSnF4NnBrdHU5RGRxYVBXRXZaWXFOaS1KcVdrbg?oc=5",
-      "source": "조선비즈",
-      "published": 1797147900000
+      "title": "[단독] 현대차, 자율주행차량 주행평가 재도전에선 성공…적합 판정 받아",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcF9PamFGSElJTVg5ckhpZG1EQXlGdU5pZVNXaEMyVTAwQ2tVT1pSNExvQnZzclppT3BLOUUtOUtKdkZ6dnRiS2VIR3BlZGdfbkVJX3ZPZ01Mbkk?oc=5",
+      "source": "KBS",
+      "published": 1797377820000
      }
     ]
    }
   ]
- },
- "headline": "VIX 공포지수 -3.82%, 오늘 가장 크게 움직인 지표",
- "summary": "세계 핵심 지표 10개 가운데 4개가 올랐다. 코스피는 전일 대비 -2.36%다.",
- "sources": []
+ }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T10:13:40.240Z",
-  "evidence_signature": "1c75n8q",
+  "generated_at": "2026-12-16T06:00:55.396Z",
+  "evidence_signature": "1ajj6w4",
   "mode": "mixed",
   "topics": [
     {
@@ -23,7 +23,7 @@
       ],
       "title": "오픈AI 성장에 던져진 의문표",
       "plain": "인공지능에 쏟아부은 어마어마한 돈을 제때 회수할 수 있을지 걱정이 커졌다. 손님을 끌 신제품 반응이 기대보다 미지근했기 때문이다.",
-      "why_today": "기술주 하락과 기업 실적 발표를 앞두고 AI(인공지능) 투자에 대한 불안이 다시 커졌다. 관련 기업의 실적 전망에 관심이 쏠리고 있다.",
+      "why_today": "AI 투자 둔화 우려 속에 오라클과 마이크론 실적을 앞두고 시장 불안이 커졌다. 엔비디아 주가 하락 경고까지 나오며 수익성에 대한 의문이 이어진다.",
       "think_about": [
         "기술 개발에 들어간 돈을 언제 다 메울 수 있을까?",
         "기업들의 인공지능 투자가 진짜로 줄어들까?",
@@ -35,6 +35,21 @@
       "term_plain": "인공지능을 계산하고 키우는 데 필요한 슈퍼컴퓨터를 장기간 빌려 쓰기로 맺은 약속이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034",
+          "title": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWVlUTnVISFphRi16bFE2eVpLeFJXUGxFaWxVQU1yS0lrMG5FajkxQ0djMVQzXzNwWm1KVDFISGh1bFdWN3NJVmtxaXhPdC1KUTRNYS1PODFucnZHUkZPU2pVUzRSZ182UVJjMjNsQkw?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1797400076000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "926e44a5578d45c89e32710fdd1e2436ab9c97b7c4a09d96f4d3ccc1328ee8e4",
           "title": "[NNA] AWS와 EDB, 데이터센터 전력 용량 추가 추진",
@@ -96,35 +111,20 @@
           "form": ""
         },
         {
-          "id": "043a144c1ddd121d92d9261a5cbee0acf71705f8a31a4734c792a7dccc73953e",
-          "title": "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wMHdyOXVuQVp5YWo2M0I4c1BXUE9KMC1NNW94ZEx2dmxaMnZEWGlyZWx2T3RIYWRKLW1rS0RNQW5BVDZGeDNlQm9YYThVYUZlZ25RT3Y2ZXcyZw?oc=5",
-          "source": "한국경제",
-          "domain": "기업·주가",
-          "published": 1797146264000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797168485302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:^IXIC",
-          "title": "나스닥 23,308.75 pt · 전일 대비 -1.18%",
+          "title": "나스닥 23,106.428 pt · 전일 대비 -2.04%",
           "url": "https://finance.yahoo.com/quote/%5EIXIC/",
           "source": "Yahoo Finance",
-          "published": 1797286559000,
+          "published": 1797372959000,
           "kind": "quote",
           "symbol": "^IXIC"
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,010.04 pt · 전일 대비 -2.36%",
+          "title": "코스피 5,057.37 pt · 전일 대비 -1.44%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1797316350000,
+          "published": 1797399380000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -136,35 +136,35 @@
           "kind": "background"
         }
       ],
-      "refreshed_on": "2026-12-15",
+      "refreshed_on": "2026-12-16",
       "facts": [
+        {
+          "text": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
+          "type": "보도 제목",
+          "source_id": "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034"
+        },
         {
           "text": "[NNA] AWS와 EDB, 데이터센터 전력 용량 추가 추진",
           "type": "보도 제목",
           "source_id": "926e44a5578d45c89e32710fdd1e2436ab9c97b7c4a09d96f4d3ccc1328ee8e4"
         },
         {
-          "text": "자금줄 마른 신흥 AI 데이터센터…'네오클라우드' 기업들 위기",
-          "type": "보도 제목",
-          "source_id": "6c9eb7201109cf17695cc1c1a02c1240a64051975960b026614cc549a9a5264d"
-        },
-        {
-          "text": "나스닥 23,308.75 pt · 전일 대비 -1.18%",
+          "text": "나스닥 23,106.428 pt · 전일 대비 -2.04%",
           "type": "최근 거래",
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,010.04 pt · 전일 대비 -2.36%",
+          "text": "코스피 5,057.37 pt · 전일 대비 -1.44%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
       ],
       "why_sources": [
         {
-          "title": "\"엔스케일발 AI 투자 불안…컴퓨팅 수요 둔화 우려 시기상조\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SR0lTYzJVVzBPT0l4Q3VDYjlXMnNpZ1dmZjYxNzBkYnFDU3lWNlpjUVhRbnlwekpNa1pqRThLYVN1QmpBbUZkc04teU83LXJOemNUSnI5Rk1Bdw?oc=5",
-          "source": "한국경제",
-          "published": 1797203142000
+          "title": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWVlUTnVISFphRi16bFE2eVpLeFJXUGxFaWxVQU1yS0lrMG5FajkxQ0djMVQzXzNwWm1KVDFISGh1bFdWN3NJVmtxaXhPdC1KUTRNYS1PODFucnZHUkZPU2pVUzRSZ182UVJjMjNsQkw?oc=5",
+          "source": "연합인포맥스",
+          "published": 1797400076000
         },
         {
           "title": "[속보] 필라델피아 반도체지수 3% 하락…오라클·마이크론 실적 앞둔 AI불안",
@@ -173,13 +173,13 @@
           "published": 1797282278000
         }
       ],
-      "scope": "domestic",
+      "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "아주경제는 AWS와 EDB가 데이터센터 전력 용량을 추가 추진한다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "연합인포맥스는 AI 투자 둔화 공포로 엔비디아 주가 100달러 추락 경고도 나왔다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
-        "926e44a5578d45c89e32710fdd1e2436ab9c97b7c4a09d96f4d3ccc1328ee8e4"
+        "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034"
       ]
     },
     {
@@ -202,7 +202,7 @@
       ],
       "title": "젠슨 황 복귀와 엔비디아 통제 불안",
       "plain": "회사를 이끄는 사장이 물러났다가 열흘 만에 돌아와 회사가 흔들렸다. 장부를 정리한 서류 제출까지 늦어져 시장의 불안을 키웠다.",
-      "why_today": "엔비디아 주가가 19개월 만에 가장 낮은 수준으로 떨어졌다. 미중 AI 대화가 멈추면서 반도체 기업 주가도 힘을 쓰지 못하고 있다.",
+      "why_today": "엔비디아 주가가 19개월 만에 최저치를 기록하며 반도체주 전반이 부진을 겪었다. 주가 반토막 상황을 두고 저가 매수 기회라는 시각과 추가 악재 경고가 맞선다.",
       "think_about": [
         "경영진이 갑자기 바뀌면 회사 내부 관리에 어떤 문제가 생길까?",
         "재무 보고 내부통제 문제는 얼마나 심각한 걸까?",
@@ -214,6 +214,51 @@
       "term_plain": "미국 상장기업이 분기마다(석 달마다) 금융 당국에 내는 실적 보고서다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034",
+          "title": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWVlUTnVISFphRi16bFE2eVpLeFJXUGxFaWxVQU1yS0lrMG5FajkxQ0djMVQzXzNwWm1KVDFISGh1bFdWN3NJVmtxaXhPdC1KUTRNYS1PODFucnZHUkZPU2pVUzRSZ182UVJjMjNsQkw?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1797400076000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "376d356754f3466954a2c1e23f0d0953bc48f81fe6a8003a1fdbbf542be52647",
+          "title": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\"",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hQklrbmYyZjEwd2swbE9xZGlZaVFyVzlZTmk3X2RJaGp5SXZpSXB3cmEwRXU0UnpCelJMNWg1MmdabVBIZnAxcF9uLWdQejJjVmsyT2M5OEhvczMxSTd4R00wWmxSTzg?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "기업·주가",
+          "published": 1797378960000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "8c27d2b6092073bead552c2f43c1c7c5bdf7b0e0ec2bc83bc8a98e572e7ea4f3",
+          "title": "엔비디아가 키운 英 AI 유니콘의 추락… 투자받고 이젠 보증까지 요청",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekQ4MFRiQzJ5YndTQ0NmdUZacXdWZTdxWWdYWkRib3p5aDh3WmU5bTBFYXd6ZlE0bXhuampYMGJWTVp2VlZWUnJHMGVjWmVjanVjRjZNNzdKTVEwYVlydEpuSlh3UEQ0aVZBQ09nTGpUNEtKRlNDWnVSdC13ZnJPbkhLVQ?oc=5",
+          "source": "조선일보",
+          "domain": "기업·주가",
+          "published": 1797309935000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "fa240bb951769ded50bb793aab8dc1f8ee925ec52508601f3d7a2ef7589d6b6f",
           "title": "[그래픽] 엔비디아 주가 추이",
@@ -230,80 +275,35 @@
           "form": ""
         },
         {
-          "id": "696336d1d726058306c914c862647e606e2fb667c78110e685b69cb526a17122",
-          "title": "엔비디아 주가 19개월 만에 최저치···반도체주도 부진",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZkxmcXNGRktQTDEtcERNY3FvSUxpWXhGTFRoRVltanNBMUpMRE5Jbkh3RFJHZkdfdW4yNEhVRG9UeUtUalNCRHlXR19CTUpJVnFPTjdkYVAtQdIBX0FVX3lxTFBFb0llVnk3QTZRUXNrTkk2OTQwSC1CQTNQQTV0VFRrcHF4Z2ZjZnlaLXVORWlZazZPZHN2THp6RlA4MDR4SXBwams1Sm01STFxd3JUaFhsZGJSOU5jWVdR?oc=5",
-          "source": "경향신문",
+          "id": "c06adf716206ad1b508953c840476381723b4138b7ca1c3caf4cf273ba2f8cd9",
+          "title": "[그래픽] 엔비디아 주가 추이",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xdFdCbnRoQ1BwQmJqS3lxVVlhMU56YjliV0FXMWRzMHNERnhEVG4yYlgwRDllbkdWaU1zMmVUSm1BbTVLVEplemNsYlpoTXM0cTU3M2hKSktESknSAWBBVV95cUxPb2FaVFkxOGhvYTRsWm1TRHgyTTAxZVZnOWR2Q181YmM3NGRrcXBaTUJJdXVqeHdlazdpS2M5ZHN6UV81N3lMdHpTNUpVTUl4UWpfeUZjaThWNWJCdUVXVXI?oc=5",
+          "source": "연합뉴스",
           "domain": "기업·주가",
-          "published": 1797289800000,
+          "published": 1797290853000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "35c68c6eaf2e9adb612ef6efae997fb5d8fe82ea410539b20f392b60997dec8f",
-          "title": "엔비디아 주가에 또 찬물?…FT “미중 AI 대화 교착상태”",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50Zm1ZMHlFekRuQ0tmUGNPN0k1Q2Q3VEJrZmdJRTRpMVNMVnE4MUF1WElBejlyZzAtM1RWUHNvMkhia25FaFRHT3Z0OS02THZN?oc=5",
-          "source": "문화일보",
-          "domain": "기업·주가",
-          "published": 1797259705000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "22f4a352b20da548d1317ea0cebf7539d293938cc0f0e98864357d8df4a12940",
-          "title": "미중 무역휴전·엔비디아 칩 규제·관세전쟁…G20 정상회의 관전 포인트는",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RSjlBb2xUOE1Iak9fS0pOUTJoeHFjNDNFS1hmcTNsSTAyQUMtaXlCV1pnZXdJeFJ1VUZpU055TTRqWFNrX1ZmTE54QU9sczBkRHpFblp3?oc=5",
-          "source": "헤럴드경제",
-          "domain": "정치·정책",
-          "published": 1797162876000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797168485302,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "e7aa163bd81e14e046774fab64f766283eb011656b8bb54e10442443bd220843",
-          "title": "엔비디아, 주가 급락에 신규 직원 추가 주식 보상",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4bkpqT2h0UTNtOXE5OVFWVy1ZMVZkbDM2V29LdlhJc3YwV1ZQa2YxdjRuRGd0NjdVLTBUbkNlZHBwdGx0aW1NN3FjT0Z3MjhkYlhrX2VXWDh2bW1Dc1Yw?oc=5",
-          "source": "MTN",
-          "domain": "기업·주가",
-          "published": 1797147405000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
+          "firstSeen": 1797400588539,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
           "id": "quote:NVDA",
-          "title": "엔비디아 123.62 USD · 전일 대비 -3.07%",
+          "title": "엔비디아 119.22 USD · 전일 대비 -6.52%",
           "url": "https://finance.yahoo.com/quote/NVDA/",
           "source": "Yahoo Finance",
-          "published": 1797282000000,
+          "published": 1797368400000,
           "kind": "quote",
           "symbol": "NVDA"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,155,000 KRW · 전일 대비 -3.02%",
+          "title": "SK하이닉스 1,187,000 KRW · 전일 대비 2.77%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1797316226000,
+          "published": 1797399388000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -315,50 +315,50 @@
           "kind": "background"
         }
       ],
-      "refreshed_on": "2026-12-15",
+      "refreshed_on": "2026-12-16",
       "facts": [
         {
-          "text": "[그래픽] 엔비디아 주가 추이",
+          "text": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
           "type": "보도 제목",
-          "source_id": "fa240bb951769ded50bb793aab8dc1f8ee925ec52508601f3d7a2ef7589d6b6f"
+          "source_id": "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034"
         },
         {
-          "text": "엔비디아 주가 19개월 만에 최저치···반도체주도 부진",
+          "text": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\"",
           "type": "보도 제목",
-          "source_id": "696336d1d726058306c914c862647e606e2fb667c78110e685b69cb526a17122"
+          "source_id": "376d356754f3466954a2c1e23f0d0953bc48f81fe6a8003a1fdbbf542be52647"
         },
         {
-          "text": "엔비디아 123.62 USD · 전일 대비 -3.07%",
+          "text": "엔비디아 119.22 USD · 전일 대비 -6.52%",
           "type": "최근 거래",
           "source_id": "quote:NVDA"
         },
         {
-          "text": "SK하이닉스 1,155,000 KRW · 전일 대비 -3.02%",
+          "text": "SK하이닉스 1,187,000 KRW · 전일 대비 2.77%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
       ],
       "why_sources": [
         {
+          "title": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\"",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hQklrbmYyZjEwd2swbE9xZGlZaVFyVzlZTmk3X2RJaGp5SXZpSXB3cmEwRXU0UnpCelJMNWg1MmdabVBIZnAxcF9uLWdQejJjVmsyT2M5OEhvczMxSTd4R00wWmxSTzg?oc=5",
+          "source": "연합뉴스TV",
+          "published": 1797378960000
+        },
+        {
           "title": "엔비디아 주가 19개월 만에 최저치···반도체주도 부진",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZkxmcXNGRktQTDEtcERNY3FvSUxpWXhGTFRoRVltanNBMUpMRE5Jbkh3RFJHZkdfdW4yNEhVRG9UeUtUalNCRHlXR19CTUpJVnFPTjdkYVAtQdIBX0FVX3lxTFBFb0llVnk3QTZRUXNrTkk2OTQwSC1CQTNQQTV0VFRrcHF4Z2ZjZnlaLXVORWlZazZPZHN2THp6RlA4MDR4SXBwams1Sm01STFxd3JUaFhsZGJSOU5jWVdR?oc=5",
           "source": "경향신문",
           "published": 1797289800000
-        },
-        {
-          "title": "엔비디아 주가에 또 찬물?…FT “미중 AI 대화 교착상태”",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50Zm1ZMHlFekRuQ0tmUGNPN0k1Q2Q3VEJrZmdJRTRpMVNMVnE4MUF1WElBejlyZzAtM1RWUHNvMkhia25FaFRHT3Z0OS02THZN?oc=5",
-          "source": "문화일보",
-          "published": 1797259705000
         }
       ],
-      "scope": "international",
+      "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "경향신문은 엔비디아 주가가 19개월 만에 최저치라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "연합뉴스TV는 엔비디아 주가 반토막에 '싸다'와 '악재 더 있다'는 평가가 나온다고 보도했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
-        "696336d1d726058306c914c862647e606e2fb667c78110e685b69cb526a17122"
+        "376d356754f3466954a2c1e23f0d0953bc48f81fe6a8003a1fdbbf542be52647"
       ]
     },
     {
@@ -371,7 +371,7 @@
       ],
       "title": "러·우 연말연시 휴전 합의",
       "plain": "러시아와 우크라이나가 성탄절과 새해를 맞아 싸움을 멈추기로 했다. 포로 교환과 함께 평화 협상(싸움을 끝내는 모임)을 준비한다.",
-      "why_today": "러시아와 우크라이나가 성탄절과 새해에 세 차례 휴전하기로 합의했다. 이번 합의가 종전 협상으로 이어질 수 있을지 관심이 모인다.",
+      "why_today": "러시아와 우크라이나가 성탄절과 새해 맞이 일시 휴전에 합의했다. 젤렌스키 대통령은 전쟁 재개를 바라지 않는다며 완전한 휴전을 기대한다고 밝혔다.",
       "think_about": [
         "이번 휴전이 실제 전쟁을 끝내는 계기가 될 수 있을까?",
         "포로 교환 합의가 양국 신뢰 회복에 얼마나 도움을 줄까?",
@@ -383,6 +383,51 @@
       "term_plain": "싸우던 국가가 일시적으로 전투를 멈추는 일이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "19b026c8eef7a8d81c52552388480ac4d9aa83fb16b680781b5890b8621d65fc",
+          "title": "[마이애미 G20]트럼프 '원맨쇼' 막은 유럽…우크라 종전 협상 물꼬 트나",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYS1Qa1hmM09CanZVd3lTX191eUZGdHVYOVJCVG9EN056b1E1MDNiRHlJcmhMRzBYS3VTY3RfQ05sM0dFX3RWbWphRjZ5N0RIWElWNEJvd0gzbE4zZHowQdIBeEFVX3lxTE5tRWRYN1RaQzhXWEwzZEJ2OHR0blp3SDNJNXhBejVmYUgzbEx0ZVVXdVFYSGs1QWd0YjNWanIwY1pVNnZIYWNYZmpISXp4OW4ySzV1dkVDSlh5WkFWS0thbkFXQTJvSXczcXJUNFhlZFJiN25MZFVibw?oc=5",
+          "source": "뉴시스",
+          "domain": "정치·정책",
+          "published": 1797395398000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "dafff4c3fe1720cc41d001385a88c5451e8bf13318cbfd565f2ed9575f809c9c",
+          "title": "트럼프 “젤렌스키 대통령 그만두게 놔둬야”…푸틴 부정선거 묻자 딴말",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16RzlaMEY4d3RITzNNZ3Z2VHNTdi1zMVI3VDJXbmRCbU82WXUwdlZTYkI4UjZkS0kxTmpka2pZS1VFV1VsRVV1YmFIVS0xNnlXbkE?oc=5",
+          "source": "매일경제",
+          "domain": "정치·정책",
+          "published": 1797375830000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "6609c345f6a7794df720ce36c8080cf5501783b894d3794c5480b1685289395d",
+          "title": "젤렌스키 \"성탄·새해 일시 휴전…전쟁 재개 바라지 않아\"",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTa1JVUFZMV09LVFk2djZnMWxNbDltZXB5S3VlVC1oNGwyU3N1b1pBbUNXbEM1bjhKZjJWRnpmVUp1NENTQmM4WVF1cFA0OW14WEJVdQ?oc=5",
+          "source": "JTBC",
+          "domain": "정치·정책",
+          "published": 1797332400000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "d7392d4f4eebb453cd1360d8986184244ca5dd5212458a9ba931cef1db2e8f6b",
           "title": "러·우 연말연시 휴전 합의…젤렌스키 “완전한 휴전 기대”",
@@ -412,90 +457,40 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "aa3d81960254b65a0c5a050492c24d8a9a46e1279d8938007d4668cf95ae0c01",
-          "title": "러·우크라, 성탄절·새해 세 차례 휴전 합의…종전 협상 돌파구 될까",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4bWlud3NvaXNCQ3JDMmkwaF9oVWhUM1VWT3ROMzRUVWpOdncyWnlnNUdDX2NVdlIwUGtlb1hBakFvQWExeEpqcDMzZWFpS0p1M3RqcE9Hc3MxNUpfbnVYR9IBeEFVX3lxTE5UM1lCRGI3NmxQSFBaNjNFc3M0eTFNM2xPVHlPTFRDU3RCX0NDeXF4MnBYWWM1c1VJYUhRQ3dMWmlPYWtYTk00eWVybXZjT01XeG4weVdoR1VxWnhRT2dNNFh2eHZibGV0UzdKSFU3M0pFSDFLTHpnMA?oc=5",
-          "source": "뉴시스",
-          "domain": "정치·정책",
-          "published": 1797303337000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0e13f840fd9661a1a8dad4ee21878e41f33c2e8c7214f2a05850eba36f40b8f0",
-          "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
-          "source": "YTN",
-          "domain": "정치·정책",
-          "published": 1797295620000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "eddd8ef3b9bc6c766e2f4590759df9ab0d63681607fe14cbd93a14f946a8d19e",
-          "title": "트럼프 '관세' vs 시진핑 '자유무역' 정상회담 앞서 미중 신경전",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TaGR5X3FGRWs4YnU5X2U2dzljM2VpWHBPbE9xbWJjSjlPazdyamY4X19iS2Jpa1V0UUhfY1B5V2kwS1NOX3R1ZF9UelZFRVp2dWRzMHRtTUtNLVVv?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1797290400000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-13",
       "auto": true,
-      "refreshed_on": "2026-12-15",
+      "refreshed_on": "2026-12-16",
       "facts": [
         {
-          "text": "러·우 연말연시 휴전 합의…젤렌스키 “완전한 휴전 기대”",
+          "text": "[마이애미 G20]트럼프 '원맨쇼' 막은 유럽…우크라 종전 협상 물꼬 트나",
           "type": "보도 제목",
-          "source_id": "d7392d4f4eebb453cd1360d8986184244ca5dd5212458a9ba931cef1db2e8f6b"
+          "source_id": "19b026c8eef7a8d81c52552388480ac4d9aa83fb16b680781b5890b8621d65fc"
         },
         {
-          "text": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
+          "text": "트럼프 “젤렌스키 대통령 그만두게 놔둬야”…푸틴 부정선거 묻자 딴말",
           "type": "보도 제목",
-          "source_id": "1a2e6389fb96dd6f69e4f123bdddd91e2b59594f9f5e766f8739ede7fb50ac48"
+          "source_id": "dafff4c3fe1720cc41d001385a88c5451e8bf13318cbfd565f2ed9575f809c9c"
         }
       ],
       "why_sources": [
+        {
+          "title": "젤렌스키 \"성탄·새해 일시 휴전…전쟁 재개 바라지 않아\"",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTa1JVUFZMV09LVFk2djZnMWxNbDltZXB5S3VlVC1oNGwyU3N1b1pBbUNXbEM1bjhKZjJWRnpmVUp1NENTQmM4WVF1cFA0OW14WEJVdQ?oc=5",
+          "source": "JTBC",
+          "published": 1797332400000
+        },
         {
           "title": "러·우 연말연시 휴전 합의…젤렌스키 “완전한 휴전 기대”",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjRCbFRlTk9XeE9qVHFET3NVM1hyc0NwWmQyT082MDlvcnNQLXp4QUh0aHZ4bUFiS3N1ckFiS01jdE00dnBQdGdacGdjMVdjWjJTdHRWQzBoVFRaZzdjWENoOEdWUkNDcTdwZ3JucWVKRGhVRm5jbkxGT1ZQdnFfZA?oc=5",
           "source": "이데일리",
           "published": 1797327945000
-        },
-        {
-          "title": "러·우크라, 성탄절·새해 세 차례 휴전 합의…종전 협상 돌파구 될까",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4bWlud3NvaXNCQ3JDMmkwaF9oVWhUM1VWT3ROMzRUVWpOdncyWnlnNUdDX2NVdlIwUGtlb1hBakFvQWExeEpqcDMzZWFpS0p1M3RqcE9Hc3MxNUpfbnVYR9IBeEFVX3lxTE5UM1lCRGI3NmxQSFBaNjNFc3M0eTFNM2xPVHlPTFRDU3RCX0NDeXF4MnBYWWM1c1VJYUhRQ3dMWmlPYWtYTk00eWVybXZjT01XeG4weVdoR1VxWnhRT2dNNFh2eHZibGV0UzdKSFU3M0pFSDFLTHpnMA?oc=5",
-          "source": "뉴시스",
-          "published": 1797303337000
         }
       ],
       "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "이데일리는 러·우 연말연시 휴전 합의…젤렌스키 “완전한 휴전 기대”라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "d7392d4f4eebb453cd1360d8986184244ca5dd5212458a9ba931cef1db2e8f6b"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "han-jun-ho-hearing",
@@ -507,7 +502,7 @@
       ],
       "title": "한준호 장관 후보자 청문회 논란",
       "plain": "한준호 행정안전부 장관 후보자 인사청문회를 앞두고 여론이 엇갈린다. 자격 논란 속에 임명 반대 의견이 53.9%로 집계됐다.",
-      "why_today": "임명 강행으로 한준호 행안부(행정안전부) 장관이 공식 업무를 시작했다. 인사 논란이 이어지며 진보 야당에서도 우려가 나오고 있다.",
+      "why_today": "이 대통령이 한준호 행안부 장관 임명을 강행하며 공식 업무가 시작됐다. 여론 역행과 인사 신뢰 문제를 두고 여야 대치가 이어지고 있다.",
       "think_about": [
         "장관 후보자의 자격 검증 기준은 무엇인가?",
         "여론조사 결과가 임명 결정에 미치는 영향은 어떠한가?",
@@ -519,6 +514,36 @@
       "term_plain": "국회가 공직 후보자의 능력과 자격을 검증하는 제도다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "a6ec0fa4feb1031f0d4f3941616c1262d056487041b7dfbc844416bb5b3f62ca",
+          "title": "李 3년 전 \"국민 반대 임명 강행은 폭력\"…'속전속결' 역풍 맞나",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xVkExZko3c1ZDVFlsbHZLbi1hRnF1MjF1QkhLYndBMEs3Vkx2T0tNaWhMRmlEWXVOS2NaZ0JNYXhiQnFrWmdjcHlxWWx2V25DYk1BZ3dxc3RyZw?oc=5",
+          "source": "한국경제",
+          "domain": "정치·정책",
+          "published": 1797383385000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "e9643dc6ee015c44db67b13b1491c5b9ea2fc1b7058e41302e84767ea7d78359",
+          "title": "[뉴스프라임] 논란 속 첫발 뗀 한준호…출구 없는 여야 대치",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fRFdxN1JyXzNMdTdvLTBseFc2c2N0Y3NVRzVQUlRxbTV5ckw4T01CQ0Yta2NuLU45VmpNbk9jX2ZyYUxWUjEwdkdndU5rbnZkNWxaUDZOVVB4aUlNaUVVb2NTaHgtb2s?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "정치·정책",
+          "published": 1797334560000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "306cffb2071aebc8b67e2fdfa2512f9218eddf3c42e38c74f76aac55dbac49b9",
           "title": "한준호 행안부 장관 공식업무 시작... 이재명 정부 인사 논란 속 험로 예고",
@@ -563,51 +588,21 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "40cf964686bf29f8bf3ccbafa437d4dfc8ab95df4d9f93efc0927390d7a131fd",
-          "title": "지지율 최저치 찍은 李...결국 한준호 임명 강행 ‘무리수’",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkk0aW1QcVI2TExiSVo5UjhwdjIzbTdpQTJoRU05WmxiLXRMdWh2TU9XYUp4SWdHUl9ETjJqaVN1cHJoZ3hPQVN1QmxoaGpGLTVvV1Fjb3ZtdVR6azN0Tmd6SjhSWVlUdHMwcVpnYWlKMFQ1ZWdzaFVnZFVXSkJ6Tw?oc=5",
-          "source": "이데일리",
-          "domain": "정치·정책",
-          "published": 1797235684000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "4055a31f9865c7f92c4c22699b014c7c1e507d2e035d4f863d2ceaa9dea59d93",
-          "title": "범여 혁신·진보·사민당 대표, 한준호 임명 비판…\"어떻게 하려고 그러느냐\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RbUxGTkVkWEdHWm1aUnl6c1I2N2V1cEJ2Rm9RbzJQWjRKSnFUUmF4b1BHdXBZMVNFT25Iem91Z0J5ZnZyTk9HMDlHNzNZcjlXWDdnSWtnOGRvUQ?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1797230738000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797234803424,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
       "auto": true,
-      "refreshed_on": "2026-12-15",
+      "refreshed_on": "2026-12-16",
       "facts": [
         {
-          "text": "한준호 행안부 장관 공식업무 시작... 이재명 정부 인사 논란 속 험로 예고",
+          "text": "李 3년 전 \"국민 반대 임명 강행은 폭력\"…'속전속결' 역풍 맞나",
           "type": "보도 제목",
-          "source_id": "306cffb2071aebc8b67e2fdfa2512f9218eddf3c42e38c74f76aac55dbac49b9"
+          "source_id": "a6ec0fa4feb1031f0d4f3941616c1262d056487041b7dfbc844416bb5b3f62ca"
         },
         {
-          "text": "이 대통령, 여론 역행하며 한준호 임명 강행…후폭풍 클 듯",
+          "text": "[뉴스프라임] 논란 속 첫발 뗀 한준호…출구 없는 여야 대치",
           "type": "보도 제목",
-          "source_id": "363c033c0eb6fcec85849702004563c6600a338155424146fc1f2b32a0bf1398"
+          "source_id": "e9643dc6ee015c44db67b13b1491c5b9ea2fc1b7058e41302e84767ea7d78359"
         }
       ],
       "why_sources": [
@@ -618,20 +613,15 @@
           "published": 1797306803000
         },
         {
-          "title": "韓임명 강행에 진보야당도 우려…\"인사 신뢰에 문제 생겨\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XZDVqSFoyak1SUUd5YjJON1BweUExUlh0djdjTDN2ZTBOVlByME50ekhHYUowZ09WYS1UNGRDQnBsQ21JYjR5TjlyNlhOT3B4SnVJZkZaRTJSU3fSAWBBVV95cUxNVDVaVHdteEtxcDZLMkZXQmxwODFpVE9zRWRYM2xEcVBybl9lblZUZUtOaHFBRGk2d2I3QlhCZEtpS3p4dzdYc3BMSlZEUHdoMmI3eE1jaTRwd0VQU1JtY0E?oc=5",
-          "source": "연합뉴스",
-          "published": 1797235831000
+          "title": "이 대통령, 여론 역행하며 한준호 임명 강행…후폭풍 클 듯",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wX3dOTFI5Y0NIU3F5THZKRHZIS2xtTmhFYmg3YlZySUNnVlRDRk9IU0dsWWJYYXA2VmJTYTVRYzVhUVBGcHl3Sm5QNHNHU1BjLTZxV2hTVkdnQW5EWFVDSjBpd3NwOUNxSjBB?oc=5",
+          "source": "한겨레",
+          "published": 1797301380000
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "BBC는 한준호 행안부 장관 공식업무 시작... 이재명 정부 인사 논란 속 험로 예고라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "306cffb2071aebc8b67e2fdfa2512f9218eddf3c42e38c74f76aac55dbac49b9"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "chip-half",
@@ -653,7 +643,7 @@
       ],
       "title": "반도체 하나에 쏠린 한국 수출",
       "plain": "우리나라 수출에서 반도체가 차지하는 비중이 처음으로 절반을 넘었다. 한 가지 물품에 나라 경제가 지나치게 기댄 셈이다.",
-      "why_today": "내년 경제 성장률 전망에 반도체 변수가 커지고 있다. 반도체 수출 온기가 내수(국내 소비)로 퍼지는 효과는 아직 부족하다는 지적이 나온다.",
+      "why_today": "3분기 기업 실적이 사상 최대를 기록했으나 반도체를 제외하면 대폭 감소했다. 정부는 반도체 호황에도 내수 온도차가 크다며 양극화 해소책을 모색한다.",
       "think_about": [
         "반도체 가격이 떨어지면 나라 수출이 통째로 흔들릴까?",
         "다른 제품들의 수출 경쟁력을 어떻게 키워야 할까?",
@@ -665,6 +655,51 @@
       "term_plain": "나라가 해외에 물건을 팔아 번 돈에서 해외 물건을 사 오며 쓴 돈을 뺀 값이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "5b7e2bb3f654cc1c577362badc17a0b7f95984cd67112d16361bc0354b65af3b",
+          "title": "수출 호황 무색한 고용 성적표…올해 정부 전망치 달성 '빨간불'",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldXBsVnMzcm1YbGVFZ01DZXh0OEF1YU1ZMTJ5b1pJczNVdDlQNzJVMy1FZFhBU1FCVlJBWXQwX1I5ZjkySnp5RjI1aVZlcWh1My05aUwwOVVrb0ZqaEJHNDgxZ1pWV3RKMTVYMENZekk?oc=5",
+          "source": "연합인포맥스",
+          "domain": "정치·정책",
+          "published": 1797385224000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "cd932bade54f8b1de62904e81d3dfc042c6b8f044baafdcf84e9bb2a56ad9238",
+          "title": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14VnFJRzZhZkpjWTFoT3k5TlZWZ2ZzMFVFT2taalJxZ1NkV1ZCTDFMZWZET1pVdG5GTGVTVzdrRWxya0t0RHduTXowbEhQT1NvaGNSblJ1UGtwNUHSAWBBVV95cUxONFNXUXd5Q2lsZ19YOFE0S1djbEw5Y205ZTFTenhqMTdwTDNQdFJHQk9vYnV3emM0YmJ4Tm1kZFFicmgyYXFqZU1qWjdzUGdEM0dtcmxlcnN6MGtNbS14ZWM?oc=5",
+          "source": "연합뉴스",
+          "domain": "기업·주가",
+          "published": 1797324013000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "35b4c0a8be1c6c4d21c8be87352475587e26572e54b7b99e92fa5ff6127d629a",
+          "title": "삼성전자 2%대 하락 마감…장중 시총 1천조원 밑돌기도(종합2보)",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RZXZLQ3lySWNXR19fWGtVd0dvdVdRVDJPWDN5ajJpOElISDUzSGxMN19uRDN1MXRXNEowUUlkS1k1a1BXMjJUaWxFakJTNnFSVjVjSG5mQS1SaW5EcU5nZHZ0VWRCdDU0VlFROUdxYUJxNExzSGfSAWBBVV95cUxQN2gxRDBrdHF5ZHF2T1BtaldyaU1qNDk1aFpoUjYxU3J3b0VxT0hRM0RsV0Y3c3VwSm9JQmM0alhINm9yVTRGYVJZR1c0MHZGdGpkcmFfLUswODhyVVlqTzk?oc=5",
+          "source": "연합뉴스",
+          "domain": "기업·주가",
+          "published": 1797318551000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "f3689018af56ab91389f37577931102d4ea9fff5de739b1f4898935070894896",
           "title": "코스피, 5000선 ‘턱걸이’ 마감...삼성전자 2%, SK하이닉스 3% 하락",
@@ -696,65 +731,20 @@
           "form": ""
         },
         {
-          "id": "3ac3a967a85659ded6a73eedf2f63f0c8bae3c34e0ae0461e62151e7c914a863",
-          "title": "“수출은 좋은데” 중국 소비·투자 부진 심화…경기 부양책 언제",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1lSVkRtcWtydWF2bDlRSHkzZURsVTFLX0szb19lZUlfZ00wdlVzNGdGdzd5eFlYUEhxRWg2MnFCZFNiOWZOQ3NtVk5EcjFlY053dlBwbjRnLTNnbmQtTnZucDZvajVJUHpmYWlaRUVDVktEWU84blVXN2l6MjdZOQ?oc=5",
-          "source": "이데일리",
-          "domain": "거시",
-          "published": 1797302798000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "08dad15c2442ba6a64d0a1773ccdf8a7ce514716a1d81befa6ab33a8d127b48d",
-          "title": "닛케이 “SK하이닉스, 일본에 반도체 후공정 공장 신설”",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52U3FYUlNtbGZWOXo0MHk1Qi1RUV9velRtNmlrSjE0d3ptZ05wcVBCbXhoQ0k4NXA0SGlHZDJuV0FWWFpqY1p0WWVOMGZ2LUZEajYtNUtJYVF5UdIBX0FVX3lxTFBjLV82cjQ4bG1nbkVGS3NZSnFxbkRvYUx4S2hPWXNTdGw1Z1JySUE5WDg2NFEtbkFtT3E0bk8zY1B4VW12d19iOTFfNHM5SE5WTlRybkFTNkxQOWFHS0VB?oc=5",
-          "source": "경향신문",
-          "domain": "기업·주가",
-          "published": 1797289500000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "4a0b819397d0aaa7b3bae88116f194492e146e1bfb817e59a86b18fe8c487aec",
-          "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbF9OWnhZQnJKNDRsbVZsVnZCS2QtdFl2Um1fMUdkOFlMXy1UbXhPNG5hbTN5eVVzd3gtT3RvUmxQbHAyajN6T1VPTEUyOW1fc0h5aTdHUkIzaWfSAWBBVV95cUxOalE3UlhRVDlsOVhSakxYcWJXb2l3RHFvN3pRaVNjcjRWUzVrSWJKZGxBdVh1RnNieHBiYVl4eE9EWDU2MHFFVGx5TmVsdk9kdmdRMC1LUjV2QXc4NmRMbk0?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797232898000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:005930.KS",
-          "title": "삼성전자 171,700 KRW · 전일 대비 -2.17%",
+          "title": "삼성전자 174,200 KRW · 전일 대비 1.46%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1797316210000,
+          "published": 1797399388000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,155,000 KRW · 전일 대비 -3.02%",
+          "title": "SK하이닉스 1,187,000 KRW · 전일 대비 2.77%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1797316226000,
+          "published": 1797399388000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -766,44 +756,44 @@
           "kind": "background"
         }
       ],
-      "refreshed_on": "2026-12-15",
+      "refreshed_on": "2026-12-16",
       "facts": [
         {
-          "text": "코스피, 5000선 ‘턱걸이’ 마감...삼성전자 2%, SK하이닉스 3% 하락",
+          "text": "수출 호황 무색한 고용 성적표…올해 정부 전망치 달성 '빨간불'",
           "type": "보도 제목",
-          "source_id": "f3689018af56ab91389f37577931102d4ea9fff5de739b1f4898935070894896"
+          "source_id": "5b7e2bb3f654cc1c577362badc17a0b7f95984cd67112d16361bc0354b65af3b"
         },
         {
-          "text": "메모리도 '플랫폼' 시대…SK하이닉스, 반도체 제조 패러다임 바꾼다",
+          "text": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
           "type": "보도 제목",
-          "source_id": "8dd1dfddf253128549fa3b09386a8ca12b77571f2c7972c3dc4f24be6bb6573f"
+          "source_id": "cd932bade54f8b1de62904e81d3dfc042c6b8f044baafdcf84e9bb2a56ad9238"
         },
         {
-          "text": "삼성전자 171,700 KRW · 전일 대비 -2.17%",
+          "text": "삼성전자 174,200 KRW · 전일 대비 1.46%",
           "type": "최근 거래",
           "source_id": "quote:005930.KS"
         },
         {
-          "text": "SK하이닉스 1,155,000 KRW · 전일 대비 -3.02%",
+          "text": "SK하이닉스 1,187,000 KRW · 전일 대비 2.77%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
       ],
       "why_sources": [
         {
-          "title": "정부, 내년 성장률 ‘3% 후반’ 가닥…반도체 변수에 4%는 신중",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56RW5IaVQyYks1NHZFNjdubFc1eURla0xQWEVpbklkbmkzMURFWHdOWTIwYW04aVlIR29jYjJacVo2cVN2Z05RalRtWjlyXzRlWEHSAVNBVV95cUxNd1hpZjUzSlM3UjluVGJBZk9YWWZybE9tOGtyX3lWbC14TnNWVElKM0FHSXU4dGlRLUt4TDlPcXIyd1hGTHhpR1dzRTZEaTJLR05GQQ?oc=5",
-          "source": "서울경제",
-          "published": 1797237948000
+          "title": "3분기 기업 경영실적 ‘평균’은 사상 최대…하지만 반도체 빼면 ‘풀썩’",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTAybnRVY0VEOU9XdkxZbnRtNUxVLWFWdEZfRlAtSkEzWVZ5QVY3dUpPaU9vM0pwNGp0bUxQZUI3c2NGV0pja1p0bFBEejNpTmxnNlNlNHJfdzdDUDhSUXpJQUhPZGw1S3NLQkJvSUo1QjBZRC05WmFZbllpMWlxMl9ITndNU2xDTDIwVGlR?oc=5",
+          "source": "조선일보",
+          "published": 1797390201000
         },
         {
-          "title": "“반도체 효과 내수 확산? 아직 미흡”…금리 올린 11월, 금통위 내부선 ‘이견’",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUxXbUpJejBGMHdUTGMweGRCTkRWMThlLU5TN2pya0FSY3FiMzl2bFhoYl9NQzJVbm1paVowcEhMYTZyMkRhQmFRcERXQkUzbW16ZTNqdmtPc2JyNzdPSnVSM2FvQ3dpTFJacGM1NG43NjkxUTZQNHJtN0RxTEcxckUtMDEwRHdfRlp1UkNR?oc=5",
-          "source": "조선일보",
-          "published": 1797321120000
+          "title": "반도체 호황에도 민생 '온도차'…정부, 내년 경제정책 '양극화 해소' 무게",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PYWVRUnROV0wtaU1aNkl5Z3Y3N2NRbFRBSzNVNWo5S25nUmtUTVVhWmlBdnBhNFduVHVPVkNNRTRzVC0ydlh1NU1vRG5wS19IX3hjRVdPdGF5MTlk?oc=5",
+          "source": "뉴스핌",
+          "published": 1797364800000
         }
       ],
-      "scope": "both",
+      "scope": "domestic",
       "analysis_kind": "editorial",
       "evidence_type": "current"
     },
@@ -830,72 +820,72 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034",
+          "title": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWVlUTnVISFphRi16bFE2eVpLeFJXUGxFaWxVQU1yS0lrMG5FajkxQ0djMVQzXzNwWm1KVDFISGh1bFdWN3NJVmtxaXhPdC1KUTRNYS1PODFucnZHUkZPU2pVUzRSZ182UVJjMjNsQkw?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1797400076000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f43d4ad14aaf9fbaf5b6ada99f7cc34ded005ac7722fafea67e06519b20aab5e",
+          "title": "“반도체만 믿고 가도 될까”…증권가가 추천하는 내년 투자 포트폴리오는?",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xd3JZVEIxQm9IWjgySkt4R0V2dTE4eTd4SHN3emxWNnliZ0paSGljNS1QMVZEMHlQcnB6VXNFVE9sbnBiMjlMLW16UGZaelRiUFE?oc=5",
+          "source": "매일경제",
+          "domain": "기업·주가",
+          "published": 1797395570000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "6389c42860866634792062a31a8ec94db0dcd14ccf0e1ef3e07cc78e539b4757",
+          "title": "美中 '관세·반도체 통제' 해법찾기 삐걱",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4S25IUmtEUGNuMzM1LTFYVWw0Z09sd3hNZklGa2R4WUtBUy00YnBZcnhqVVZwaVlJbFNXQTVjNGtwdnl2UWVpNHNjX0o5LVlGMVFBYXp0YWxybGxSc2ZfQ0NMTXQzSHZr0gFuQVVfeXFMTkVqY2RUa29BakFIUXpMOFFkSWxBZkh3cFlUVC1xUldBc3NoU2k2QlFEYXdqX25wR2ZOY3FrTnFzaV96M09peE8yd19Ccks2bTFHay03eVltSTQ1TXgwdl9fazdsS1g2dmtOMF9QT0E?oc=5",
+          "source": "머니투데이",
+          "domain": "정치·정책",
+          "published": 1797360300000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "c5ab6e6fc2174b951ea1f0753a69002f554953907dd230b922e64762249b3242",
+          "title": "[미국 특징주] 테슬라 운전자 보조 시스템, EU 전역 승인 길 열려…주가 2.4% 상승",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXei1qRFhrQnotMkhRdTlwdTZsU0E2MWNQS21JZ0Y2X1FDWEJMQW03dUozSUhyTERTWHpwVU9EX0RoQ3pZamd3d3kzRzJ0eWc3aWtLMGZxTjRuV2hM?oc=5",
+          "source": "뉴스핌",
+          "domain": "기업·주가",
+          "published": 1797334620000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "2c5e3e47ae49466d4c48adfd70a08246500f544239045e91156de4a193266d66",
           "title": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OMDRISGl4MjliaVljaWJZNmZxMW10Nm9NTzRfQm14QmtCQU0tcGFNQXlsTWh2aDRNejNFLUJnc3hjbDJRUktlMHhIVGRNRTg4OXc?oc=5",
           "source": "매일경제",
           "domain": "정치·정책",
           "published": 1797324539000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "1a2e6389fb96dd6f69e4f123bdddd91e2b59594f9f5e766f8739ede7fb50ac48",
-          "title": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU2s4ZEJpLXZXMS1UTTk5X1FRUGNIN2hWTXFmNF9seVhTOWZXWDRJLXc5VzZ3R2NuTVhiRGh2YXBHa3NBQTYtTGFNN0hoV2JsSVJvYUJaRFdkdw?oc=5",
-          "source": "한국경제",
-          "domain": "정치·정책",
-          "published": 1797323956000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "6a67da0a01bd7e824945cf3ec2d0c3a768fd2aaabdb3bebb366e83004b5d329b",
-          "title": "\"미국 관세·EU 역내산 우대…내년 보호무역주의 확대 대비해야\"",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PcHdoRTBHM0tsc1ZISV9kSzJiOWRUdV9oT1FDLVNJN28tNjVyS1Yxc0puaVVmNHZqNFRKSDRZLWQ3Rm1GV1YzbjQxTkdKd2tmWmc?oc=5",
-          "source": "매일경제",
-          "domain": "정치·정책",
-          "published": 1797314402000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "3ac3a967a85659ded6a73eedf2f63f0c8bae3c34e0ae0461e62151e7c914a863",
-          "title": "“수출은 좋은데” 중국 소비·투자 부진 심화…경기 부양책 언제",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1lSVkRtcWtydWF2bDlRSHkzZURsVTFLX0szb19lZUlfZ00wdlVzNGdGdzd5eFlYUEhxRWg2MnFCZFNiOWZOQ3NtVk5EcjFlY053dlBwbjRnLTNnbmQtTnZucDZvajVJUHpmYWlaRUVDVktEWU84blVXN2l6MjdZOQ?oc=5",
-          "source": "이데일리",
-          "domain": "거시",
-          "published": 1797302798000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0e13f840fd9661a1a8dad4ee21878e41f33c2e8c7214f2a05850eba36f40b8f0",
-          "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
-          "source": "YTN",
-          "domain": "정치·정책",
-          "published": 1797295620000,
           "kind": "news",
           "ticker": "",
           "label": "",
@@ -910,14 +900,14 @@
       "refreshed_on": "2026-12-13",
       "facts": [
         {
-          "text": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음",
+          "text": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
           "type": "보도 제목",
-          "source_id": "2c5e3e47ae49466d4c48adfd70a08246500f544239045e91156de4a193266d66"
+          "source_id": "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034"
         },
         {
-          "text": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
+          "text": "“반도체만 믿고 가도 될까”…증권가가 추천하는 내년 투자 포트폴리오는?",
           "type": "보도 제목",
-          "source_id": "1a2e6389fb96dd6f69e4f123bdddd91e2b59594f9f5e766f8739ede7fb50ac48"
+          "source_id": "f43d4ad14aaf9fbaf5b6ada99f7cc34ded005ac7722fafea67e06519b20aab5e"
         }
       ],
       "why_sources": [
@@ -948,7 +938,7 @@
       ],
       "title": "G20서 맞붙은 미국과 중국",
       "plain": "미국과 중국 정상(나라의 으뜸 대표)이 국제 회의에서 만났다. 트럼프는 관세(수입품에 붙이는 세금)를 옹호했고 시진핑은 보호주의를 비판했다.",
-      "why_today": "트럼프와 시진핑이 G20 회의에서 관세 정책을 두고 정면으로 대립했다. 두 나라의 무역 갈등이 세계 경제에 미칠 여파를 논의할 필요가 있다.",
+      "why_today": "G20 정상회의에서 트럼프 대통령은 관세 덕에 경제가 호황이라고 주장했다. 이에 맞서 시진핑 주석은 보호주의로 경쟁력을 높일 수 없다며 대립했다.",
       "think_about": [
         "관세 인상이 우리 수출 기업에 어떤 영향을 줄까?",
         "보호무역주의가 강해지면 세계 무역 시장은 어떻게 변할까?",
@@ -961,76 +951,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "2c5e3e47ae49466d4c48adfd70a08246500f544239045e91156de4a193266d66",
-          "title": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OMDRISGl4MjliaVljaWJZNmZxMW10Nm9NTzRfQm14QmtCQU0tcGFNQXlsTWh2aDRNejNFLUJnc3hjbDJRUktlMHhIVGRNRTg4OXc?oc=5",
-          "source": "매일경제",
+          "id": "19b026c8eef7a8d81c52552388480ac4d9aa83fb16b680781b5890b8621d65fc",
+          "title": "[마이애미 G20]트럼프 '원맨쇼' 막은 유럽…우크라 종전 협상 물꼬 트나",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYS1Qa1hmM09CanZVd3lTX191eUZGdHVYOVJCVG9EN056b1E1MDNiRHlJcmhMRzBYS3VTY3RfQ05sM0dFX3RWbWphRjZ5N0RIWElWNEJvd0gzbE4zZHowQdIBeEFVX3lxTE5tRWRYN1RaQzhXWEwzZEJ2OHR0blp3SDNJNXhBejVmYUgzbEx0ZVVXdVFYSGs1QWd0YjNWanIwY1pVNnZIYWNYZmpISXp4OW4ySzV1dkVDSlh5WkFWS0thbkFXQTJvSXczcXJUNFhlZFJiN25MZFVibw?oc=5",
+          "source": "뉴시스",
           "domain": "정치·정책",
-          "published": 1797324539000,
+          "published": 1797395398000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797329078673,
+          "firstSeen": 1797400588539,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "1a2e6389fb96dd6f69e4f123bdddd91e2b59594f9f5e766f8739ede7fb50ac48",
-          "title": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU2s4ZEJpLXZXMS1UTTk5X1FRUGNIN2hWTXFmNF9seVhTOWZXWDRJLXc5VzZ3R2NuTVhiRGh2YXBHa3NBQTYtTGFNN0hoV2JsSVJvYUJaRFdkdw?oc=5",
+          "id": "dafff4c3fe1720cc41d001385a88c5451e8bf13318cbfd565f2ed9575f809c9c",
+          "title": "트럼프 “젤렌스키 대통령 그만두게 놔둬야”…푸틴 부정선거 묻자 딴말",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16RzlaMEY4d3RITzNNZ3Z2VHNTdi1zMVI3VDJXbmRCbU82WXUwdlZTYkI4UjZkS0kxTmpka2pZS1VFV1VsRVV1YmFIVS0xNnlXbkE?oc=5",
+          "source": "매일경제",
+          "domain": "정치·정책",
+          "published": 1797375830000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "d1a4e91dc10f642bfc7396628fe56b6ef2fa934a6eab4d1b148f7c9999d94640",
+          "title": "이 대통령-시진핑 16분 회동…\"한반도 평화 건설적 노력\" 당부",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XWHU5YnNmS1BKb1BCMVlnc3hTalJvZWluVzdTaVlmT2IxQkp3OUxENlFxNTFFY2ZGMkI2UnRvNjJRNy12OGRoZWpEQ25KemxIN2tYSg?oc=5",
+          "source": "JTBC",
+          "domain": "정치·정책",
+          "published": 1797371520000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "c00ff7afe311bcb7d1031869a708fcfa5935d98988fb2fc3f8164c004056236a",
+          "title": "李대통령, 시진핑과 16분 별도 회동…한중 교류 확대 도모",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWEM1dTRfeXM4Ri1YZEtSd1dPaHJHMVRDZlZlT0JfVWlKUmFZTmtlTjdrd2xDbjA0bGpQbDU1UF81X1pPY0JFQVlVdHR5b2RMTlJUT2pDMFJ1UQ?oc=5",
           "source": "한국경제",
           "domain": "정치·정책",
-          "published": 1797323956000,
+          "published": 1797369312000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797329078673,
+          "firstSeen": 1797400588539,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "6a67da0a01bd7e824945cf3ec2d0c3a768fd2aaabdb3bebb366e83004b5d329b",
-          "title": "\"미국 관세·EU 역내산 우대…내년 보호무역주의 확대 대비해야\"",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PcHdoRTBHM0tsc1ZISV9kSzJiOWRUdV9oT1FDLVNJN28tNjVyS1Yxc0puaVVmNHZqNFRKSDRZLWQ3Rm1GV1YzbjQxTkdKd2tmWmc?oc=5",
-          "source": "매일경제",
+          "id": "9e15f74af54b70f4b140ca48a13332b3c8e6d358cfd0481218f666d50976440f",
+          "title": "李대통령, 시진핑과 16분 회동…\"한반도 평화 건설적 노력 당부\"",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pNHlXcUlWa2Z5dXpQVFBHRVllMlNEeXF5bURJMG8tZ3Z2SnNpR2pWV2hzT25ZSTRjSENwdzdKWUtTdWxiQ3p2TVIwal8zd0NkdF9fbExSaXJyUQ?oc=5",
+          "source": "한국경제",
           "domain": "정치·정책",
-          "published": 1797314402000,
+          "published": 1797368187000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0e13f840fd9661a1a8dad4ee21878e41f33c2e8c7214f2a05850eba36f40b8f0",
-          "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
-          "source": "YTN",
-          "domain": "정치·정책",
-          "published": 1797295620000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "eddd8ef3b9bc6c766e2f4590759df9ab0d63681607fe14cbd93a14f946a8d19e",
-          "title": "트럼프 '관세' vs 시진핑 '자유무역' 정상회담 앞서 미중 신경전",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TaGR5X3FGRWs4YnU5X2U2dzljM2VpWHBPbE9xbWJjSjlPazdyamY4X19iS2Jpa1V0UUhfY1B5V2kwS1NOX3R1ZF9UelZFRVp2dWRzMHRtTUtNLVVv?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1797290400000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
+          "firstSeen": 1797400588539,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1038,40 +1028,36 @@
       ],
       "added_on": "2026-12-15",
       "auto": true,
+      "refreshed_on": "2026-12-16",
       "facts": [
         {
-          "text": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음",
+          "text": "[마이애미 G20]트럼프 '원맨쇼' 막은 유럽…우크라 종전 협상 물꼬 트나",
           "type": "보도 제목",
-          "source_id": "2c5e3e47ae49466d4c48adfd70a08246500f544239045e91156de4a193266d66"
+          "source_id": "19b026c8eef7a8d81c52552388480ac4d9aa83fb16b680781b5890b8621d65fc"
         },
         {
-          "text": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
+          "text": "트럼프 “젤렌스키 대통령 그만두게 놔둬야”…푸틴 부정선거 묻자 딴말",
           "type": "보도 제목",
-          "source_id": "1a2e6389fb96dd6f69e4f123bdddd91e2b59594f9f5e766f8739ede7fb50ac48"
+          "source_id": "dafff4c3fe1720cc41d001385a88c5451e8bf13318cbfd565f2ed9575f809c9c"
         }
       ],
       "why_sources": [
+        {
+          "title": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU2s4ZEJpLXZXMS1UTTk5X1FRUGNIN2hWTXFmNF9seVhTOWZXWDRJLXc5VzZ3R2NuTVhiRGh2YXBHa3NBQTYtTGFNN0hoV2JsSVJvYUJaRFdkdw?oc=5",
+          "source": "한국경제",
+          "published": 1797323956000
+        },
         {
           "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
           "source": "YTN",
           "published": 1797295620000
-        },
-        {
-          "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 키워”",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BaGo1Z0tFcF9GQ2x0dTdwdDZVRUhoRV9Yc0tQcXQtbVZaTTVESkRCVmFQUWU3WERLX1FkbElXU3A5Y1VmMmFlc3ZRVDZmV01YZ1JOclozQ1FmbldMeF84VFVFS0VZOGx0VFA2QmZUdw?oc=5",
-          "source": "한겨레",
-          "published": 1797286560000
         }
       ],
       "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "한국경제는 트럼프 바로 옆자리서 관세정책 때린 시진핑이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "1a2e6389fb96dd6f69e4f123bdddd91e2b59594f9f5e766f8739ede7fb50ac48"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "ai-datacenter-risk",
@@ -1083,7 +1069,7 @@
       ],
       "title": "AI 데이터센터 중단과 부채 경고",
       "plain": "인공지능(AI) 데이터센터 건설이 멈추는 일이 일어났다. 일론 머스크는 부채 위기가 왔다고 경고했다.",
-      "why_today": "자금난으로 신흥 AI 데이터센터(정보 저장 거점) 기업들이 위기를 맞았다. 전력 용량 확보와 자금 조달 문제가 주요 과제로 떠올랐다.",
+      "why_today": "데이터센터 전력 용량 추가가 추진되는 가운데 자금줄이 마른 AI 기업 위기가 드러났다. 네오클라우드(신흥 구름 서비스) 기업들이 재정 부담으로 어려움을 겪고 있다.",
       "think_about": [
         "AI 투자가 줄어들면 기업에 어떤 영향이 올까",
         "부채 위기가 증시에 계속 악재가 될까",
@@ -1106,6 +1092,36 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1797329078673,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "2ca906c246db96fcc399c733f1a453f396414ca07b991fe8eb392a1254f6fa4e",
+          "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1797318828000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "283cf0e9760d7bb894a64c9c83f445ad8aed360cd2b0ac3064b27169028184f0",
+          "title": "[증시-마감] 코스피 2.36% 하락…막판 뒷심에 5,000선은 지켰다",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rTjRiYWljUVZnd1NQdkNtWnJWMks2Z2dyT184bVNVenBKMDB0N0hGN0JEeXFqcDl1S3B1SGZPeW5ISVpvSTFrSjU5dkNJbC1TeWt5bTFyMjhteEM3LTZJeThmdmhjYkdIMzdySnoybXg?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1797317703000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1139,41 +1155,11 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "c70fc48eebcef0494cf81aac2ed1200d57968ee744efef2bd8e01a295c52ca5e",
-          "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNb3hQSUh1UU1RWHlkZjNMOUxwbWg0UjRrd0p0TWg3TWpHRThUbXVfX25mejl6S3FuNmhxc0NRUVdhY0VQb3RsWW9nV2F3NWp2ZGFWekxjQjY0aEHSAWBBVV95cUxQcDJlMTFZd0N1VHdybVdZYlFNZGRDNVJMb09aYV9KTjFscVljRExNT211OEJSRXZReTVuWGIyZzNvejdyRzZFNUY3RUltME0xdVZ2T2p3aHd2eFJZU0w2LVk?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797232181000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "33eb1ba587cbeee838f3286e8e1d5265bb97daaf9c84f4d498de06bcb99364d8",
-          "title": "[2027 글로벌 시장] 이머징 증시 5대 변수 ① 고금리·관세 파고 넘을까",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Eclc3X3o3YzY4MWJ1d0NKNExLMEJrUFNsQ3Z4SjlRNVBGZWpQVHlhRkFHemI4alhIcVJGUVFCcUctSWg4c0hpR0tROHkxeV8tRFg1X3phaTlfaVpM?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1797206520000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797234803424,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-11",
       "auto": true,
-      "refreshed_on": "2026-12-15",
+      "refreshed_on": "2026-12-16",
       "facts": [
         {
           "text": "[NNA] AWS와 EDB, 데이터센터 전력 용량 추가 추진",
@@ -1181,9 +1167,9 @@
           "source_id": "926e44a5578d45c89e32710fdd1e2436ab9c97b7c4a09d96f4d3ccc1328ee8e4"
         },
         {
-          "text": "자금줄 마른 신흥 AI 데이터센터…'네오클라우드' 기업들 위기",
+          "text": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
           "type": "보도 제목",
-          "source_id": "6c9eb7201109cf17695cc1c1a02c1240a64051975960b026614cc549a9a5264d"
+          "source_id": "2ca906c246db96fcc399c733f1a453f396414ca07b991fe8eb392a1254f6fa4e"
         }
       ],
       "why_sources": [
@@ -1201,13 +1187,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "파이낸셜뉴스는 자금줄 마른 신흥 AI 데이터센터…'네오클라우드' 기업들 위기라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "6c9eb7201109cf17695cc1c1a02c1240a64051975960b026614cc549a9a5264d"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-tariff-rate",
@@ -1218,7 +1199,7 @@
       ],
       "title": "미국 관세 15%와 25% 사이",
       "plain": "미국이 내걸 관세를 두고 한국 정부가 상황을 살피고 있다. 통상 수장은 25% 인상 우려보다 15% 합의 유지가 더 중요하다고 본다.",
-      "why_today": "미국의 관세 정책과 보호무역주의 확대에 대한 경고가 이어지고 있다. 안보 규칙과 관세 파고에 대비해야 한다는 목소리가 높다.",
+      "why_today": "미국 관세 부과와 유럽연합의 역내산 우대 등 보호무역 확대 경고가 나왔다. 각국은 내년 무역 정책 변화에 대비하며 자국 산업 보호책을 세운다.",
       "think_about": [
         "관세율 15%가 유지되면 한국 수출기업은 버틸 수 있을까?",
         "미국 무역적자가 커지면 관세를 더 올릴까?",
@@ -1230,6 +1211,36 @@
       "term_plain": "다른 나라에서 들어오는 물건에 붙이는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "6389c42860866634792062a31a8ec94db0dcd14ccf0e1ef3e07cc78e539b4757",
+          "title": "美中 '관세·반도체 통제' 해법찾기 삐걱",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4S25IUmtEUGNuMzM1LTFYVWw0Z09sd3hNZklGa2R4WUtBUy00YnBZcnhqVVZwaVlJbFNXQTVjNGtwdnl2UWVpNHNjX0o5LVlGMVFBYXp0YWxybGxSc2ZfQ0NMTXQzSHZr0gFuQVVfeXFMTkVqY2RUa29BakFIUXpMOFFkSWxBZkh3cFlUVC1xUldBc3NoU2k2QlFEYXdqX25wR2ZOY3FrTnFzaV96M09peE8yd19Ccks2bTFHay03eVltSTQ1TXgwdl9fazdsS1g2dmtOMF9QT0E?oc=5",
+          "source": "머니투데이",
+          "domain": "정치·정책",
+          "published": 1797360300000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "c5ab6e6fc2174b951ea1f0753a69002f554953907dd230b922e64762249b3242",
+          "title": "[미국 특징주] 테슬라 운전자 보조 시스템, EU 전역 승인 길 열려…주가 2.4% 상승",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXei1qRFhrQnotMkhRdTlwdTZsU0E2MWNQS21JZ0Y2X1FDWEJMQW03dUozSUhyTERTWHpwVU9EX0RoQ3pZamd3d3kzRzJ0eWc3aWtLMGZxTjRuV2hM?oc=5",
+          "source": "뉴스핌",
+          "domain": "기업·주가",
+          "published": 1797334620000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "2c5e3e47ae49466d4c48adfd70a08246500f544239045e91156de4a193266d66",
           "title": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음",
@@ -1261,46 +1272,16 @@
           "form": ""
         },
         {
-          "id": "6a67da0a01bd7e824945cf3ec2d0c3a768fd2aaabdb3bebb366e83004b5d329b",
-          "title": "\"미국 관세·EU 역내산 우대…내년 보호무역주의 확대 대비해야\"",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PcHdoRTBHM0tsc1ZISV9kSzJiOWRUdV9oT1FDLVNJN28tNjVyS1Yxc0puaVVmNHZqNFRKSDRZLWQ3Rm1GV1YzbjQxTkdKd2tmWmc?oc=5",
-          "source": "매일경제",
-          "domain": "정치·정책",
-          "published": 1797314402000,
+          "id": "2ca906c246db96fcc399c733f1a453f396414ca07b991fe8eb392a1254f6fa4e",
+          "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1797318828000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0e13f840fd9661a1a8dad4ee21878e41f33c2e8c7214f2a05850eba36f40b8f0",
-          "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
-          "source": "YTN",
-          "domain": "정치·정책",
-          "published": 1797295620000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "eddd8ef3b9bc6c766e2f4590759df9ab0d63681607fe14cbd93a14f946a8d19e",
-          "title": "트럼프 '관세' vs 시진핑 '자유무역' 정상회담 앞서 미중 신경전",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TaGR5X3FGRWs4YnU5X2U2dzljM2VpWHBPbE9xbWJjSjlPazdyamY4X19iS2Jpa1V0UUhfY1B5V2kwS1NOX3R1ZF9UelZFRVp2dWRzMHRtTUtNLVVv?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1797290400000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
+          "firstSeen": 1797400588539,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1308,17 +1289,17 @@
       ],
       "added_on": "2026-12-09",
       "auto": true,
-      "refreshed_on": "2026-12-15",
+      "refreshed_on": "2026-12-16",
       "facts": [
         {
-          "text": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음",
+          "text": "美中 '관세·반도체 통제' 해법찾기 삐걱",
           "type": "보도 제목",
-          "source_id": "2c5e3e47ae49466d4c48adfd70a08246500f544239045e91156de4a193266d66"
+          "source_id": "6389c42860866634792062a31a8ec94db0dcd14ccf0e1ef3e07cc78e539b4757"
         },
         {
-          "text": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
+          "text": "[미국 특징주] 테슬라 운전자 보조 시스템, EU 전역 승인 길 열려…주가 2.4% 상승",
           "type": "보도 제목",
-          "source_id": "1a2e6389fb96dd6f69e4f123bdddd91e2b59594f9f5e766f8739ede7fb50ac48"
+          "source_id": "c5ab6e6fc2174b951ea1f0753a69002f554953907dd230b922e64762249b3242"
         }
       ],
       "why_sources": [
@@ -1329,10 +1310,10 @@
           "published": 1797314402000
         },
         {
-          "title": "조항 하나에 동맹국 경제·정책 흔들… 美 안보 규칙 둘러싼 워싱턴의 ‘로비전쟁’ [양정대의 전쟁(錢爭)외교 시대]",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOODg3RVdVWV91cnNGWWpGX1NfSkp1WThiQzl3c0Jqc2dzS3VmeXpqcDYyRFlJUUdtcnoxeTZnNWdmSHVOa2VNdmFPM2V0OXFrVnRtbzBoYTlWVmQydUJnZ09QXzhhLXRCcnNqSmJB0gFzQVVfeXFMTjFMN2tHdUo2bDc2WV80RDdTTWJGWEt1ZHY1WFBiUkg4VE9xTFRfbUVOdEFiRlFWNVR1aFIxdHZGWjdCLTFRMGJGNnF0MFJDZENLZnotVTZtcjZfS19pcFVpdm91S0Nfbkw3NExTQkFLX0lsSQ?oc=5",
-          "source": "한국일보",
-          "published": 1797276600000
+          "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 키워”",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BaGo1Z0tFcF9GQ2x0dTdwdDZVRUhoRV9Yc0tQcXQtbVZaTTVESkRCVmFQUWU3WERLX1FkbElXU3A5Y1VmMmFlc3ZRVDZmV01YZ1JOclozQ1FmbldMeF84VFVFS0VZOGx0VFA2QmZUdw?oc=5",
+          "source": "한겨레",
+          "published": 1797286560000
         }
       ],
       "scope": "international",
@@ -1371,6 +1352,51 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "134e92ae7518a4d285b7790c7a6d01efd1bb6ef5950d76892e1eef71e75bd25b",
+          "title": "원·달러 환율, 1원 내린 1343.4원",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWVCRVdhNThzT29NRm1TR1BoUHNRUEdqN0JDeVg1d0M4YzIxVDdFVnQzdG9aSng3ckVDVEJ0U0k1aHAzbmpEbTRpR3FTeUszZHpQYUJtbzhlUjczUWV1a1JDX2t4eEFFVFBza0NuVE1NU2NaeGlGQUxKMGxIZU5WeV9Rall4UdIBmgFBVV95cUxPUkpORG5Nem01d1JNN0RJaTMtY2lzVkFZb25xNzFZQnhURVdpZ1lJdlZQV3ZDaHVqd0U2b3VPLUk1Z1VuYl9xTU1yOGliN18wenNWZnJEcFJ5NEV4aTZObkpuTzRQQm9IR0xTYWlwSnlJaTh2UzdqVGs2bHlCM1VEQWVGVU9qS3F5MFU1RmZIQ3RScjkxbm1SbFNR?oc=5",
+          "source": "조선비즈",
+          "domain": "거시",
+          "published": 1797380760000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "8416d7eccd81c46328bb31153414c4206dd6e2a9ef1a57a4c4ede7023310ea43",
+          "title": "원·달러 환율, 22.1원 오른 1344.4원… 3주 만에 최고",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmd6bU1kTk5JV1laLThRZ0pfM1RJMnJUUFFkQXdiSjhyWm4wWjZ3dmpYaXlVMDFZVUJ3QU8tSERKQ2lKOXd0aXFKcFI5bkR5Sk0teEs1S01Cc0FQQkw2Z2x3bmlHMjVmTGJUY3YxM3NfYy1fczd5NGVmN1ZOOXV0bjlabF96Zw?oc=5",
+          "source": "조선비즈",
+          "domain": "거시",
+          "published": 1797320400000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "2ca906c246db96fcc399c733f1a453f396414ca07b991fe8eb392a1254f6fa4e",
+          "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1797318828000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797400588539,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "dfb9ceedc7d53d36c9afea2d0dd8bc0016018836286121156ebf84847e46267d",
           "title": "[속보] 원·달러 환율, 22.1원 오른 1344.4원",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmd6bU1kTk5JV1laLThRZ0pfM1RJMnJUUFFkQXdiSjhyWm4wWjZ3dmpYaXlVMDFZVUJ3QU8tSERKQ2lKOXd0aXFKcFI5bkR5Sk0teEs1S01Cc0FQQkw2Z2x3bmlHMjVmTGJUY3YxM3NfYy1fczd5NGVmN1ZOOXV0bjlabF96Z9IBmgFBVV95cUxOd3EzamJhamNXcjMwNGV6b1ItU3NrYmJBZmFpRHJjMzBmOFI2eXJzWkJNZGY0LVRIWFhsOXlQSjBsZExWVl8zZUlwQi1NckZMa3N3Z3hDU3M0VWxiX2FSWW1xLVNsWE9qcTFiZHFRMVdscU92cmNjbHlpVGN5WENFdWtlTW16NkJURE4tNEFGaWIxakdCUFA4bzZB?oc=5",
@@ -1386,89 +1412,44 @@
           "form": ""
         },
         {
-          "id": "24a372d7dc23469702de71b0645a8b162b39fbf79f74bd8b7571c9c9927ef532",
-          "title": "원·달러 환율, 1.4원 오른 1323.7원",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaldLVkg5RktZRGVLSjJXMGZqNUFKYnp5SVdSZEJiXzdsdUN1RVZaVGowMHZRUVd5eEk3ZVloNkRBYkI5M2hVT1FoX0lNWWxTb1lTM2E4YmNYQXN1NTA1VGdkcnFlVWtONWVVX2hZMGFaME4ya0pYX2tJZHY3dEE3Y09vNzBTVXVjNHotZVVyOHJVRG5DY3BzUzgyUVpWQQ?oc=5",
-          "source": "조선비즈",
+          "id": "205b3f59516c9e143ec7bdcee764a290c3ae2885c1b357209ec96c5fe362b2b4",
+          "title": "하반기 달러-원 평균환율 100원 '뚝'…2009년 후 최대 낙폭",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pdEQ0eDZKckFjdmJmMFFTcEpvVGJrSVlFUG1EY0pGWVFUOEVVSXBOM25iRFdILXBidzdiLVZJODZLSnJxZ3FlQU5OMHRpSi12WURQNWNGU3lJMXBiZ2R6ZTZGRUpfRTQxM1ZacmRfWGI?oc=5",
+          "source": "연합인포맥스",
           "domain": "거시",
-          "published": 1797293940000,
+          "published": 1797297720000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "4ee8f298465e1d8f183973476c8406174fcc01890ea6205e0ead04b35cc2f053",
-          "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16SzBWSGhUcjRaX1V4RG9yQlhXSzY5bkJxalhyR0hZSjBGelA5dWd3d3ZjNmdZVTFXS3pLSzdHRkdzZmtzbHRFU2NzNmRqcndUTk91UWpuUDY3RWM?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1797231430000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797234803424,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "d64b0aed5d7369620eaa0e7e904ecceaa91f6ec5134fd91a79de315f40ba3a9b",
-          "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16SzBWSGhUcjRaX1V4RG9yQlhXSzY5bkJxalhyR0hZSjBGelA5dWd3d3ZjNmdZVTFXS3pLSzdHRkdzZmtzbHRFU2NzNmRqcndUTk91UWpuUDY3RWPSAWBBVV95cUxPakVNWkVYVHVXOGQxV3ByNFoyUkJiRWFlX3BqX3ppVHp2ZGZBUEEwUEdJNE5DcUF5MWNFQ1BiOVo1SUhYSExMV3pRSU9fSy1SdE0xSjNETzRIOVJQYjdBOXo?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1797231430000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797329078673,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "b47f29a3950d6a69b1af6beb7d18b827e3be1ee9bf82d869ddff1c39f3c1ded1",
-          "title": "[속보] 원·달러 환율, 5.4원 내린 1322.3원",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkJFUzVHWHJMd2hmN3lWRUNpNUxqZFU4bGlkbEh1MTVZeHU4Zml5dnNKd1RtejM5QUNtTmE2bUNnVE1URFJIZ0pPTE5Oc2FId3VwNWwwRGtLZnF2TEFzUUQweDZqYTYtX282aDlNcTNQb2VfNTZPX2gwT1pCR0duYTZZQWkzQdIBmgFBVV95cUxQZ0dFeG04V2t3eFBLUEVycVBIYXJlS2JDSWktTlBpbUNvejF5YUc4N3VXWmxIWFZQS0lBYjNzSEFPWFJyNlAtTFh5dE1VVmdYakx2alIyQnppOS1zSDFORk9zd19OVGsxVlBXaEtuTG0ycXF5YU5ZTDhFNk81cGtVWnB4dnhSMDUxNzk1LVpPT3VyY1doLUt6ZE9B?oc=5",
-          "source": "조선비즈",
-          "domain": "거시",
-          "published": 1797230340000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797234803424,
+          "firstSeen": 1797400588539,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
           "id": "quote:^VIX",
-          "title": "VIX 공포지수 23.67 pt · 전일 대비 -3.82%",
+          "title": "VIX 공포지수 25.4 pt · 전일 대비 3.21%",
           "url": "https://finance.yahoo.com/quote/%5EVIX/",
           "source": "Yahoo Finance",
-          "published": 1797328171000,
+          "published": 1797369301000,
           "kind": "quote",
           "symbol": "^VIX"
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,338.58 원 · 전일 대비 1.15%",
+          "title": "원/달러 1,349.78 원 · 전일 대비 2.01%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1797329074000,
+          "published": 1797400587000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,726.4 $ / oz · 전일 대비 1.00%",
+          "title": "금 3,702.7 $ / oz · 전일 대비 -0.95%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1797328460000,
+          "published": 1797399981000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1483,22 +1464,22 @@
       "refreshed_on": "2026-12-15",
       "facts": [
         {
-          "text": "[속보] 원·달러 환율, 22.1원 오른 1344.4원",
+          "text": "원·달러 환율, 1원 내린 1343.4원",
           "type": "보도 제목",
-          "source_id": "dfb9ceedc7d53d36c9afea2d0dd8bc0016018836286121156ebf84847e46267d"
+          "source_id": "134e92ae7518a4d285b7790c7a6d01efd1bb6ef5950d76892e1eef71e75bd25b"
         },
         {
-          "text": "원·달러 환율, 1.4원 오른 1323.7원",
+          "text": "원·달러 환율, 22.1원 오른 1344.4원… 3주 만에 최고",
           "type": "보도 제목",
-          "source_id": "24a372d7dc23469702de71b0645a8b162b39fbf79f74bd8b7571c9c9927ef532"
+          "source_id": "8416d7eccd81c46328bb31153414c4206dd6e2a9ef1a57a4c4ede7023310ea43"
         },
         {
-          "text": "VIX 공포지수 23.67 pt · 전일 대비 -3.82%",
+          "text": "VIX 공포지수 25.4 pt · 전일 대비 3.21%",
           "type": "최근 거래",
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,338.58 원 · 전일 대비 1.15%",
+          "text": "원/달러 1,349.78 원 · 전일 대비 2.01%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1523,10 +1504,10 @@
     }
   ],
   "coverage": {
-    "from": "2026-12-08T11:04:51.000Z",
-    "to": "2026-12-15T09:45:45.000Z",
-    "news_count": 449,
-    "filing_count": 3,
+    "from": "2026-12-09T06:31:12.000Z",
+    "to": "2026-12-16T05:47:56.000Z",
+    "news_count": 438,
+    "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
   },
@@ -1539,7 +1520,7 @@
         "^VIX",
         "DX-Y.NYB"
       ],
-      "observed": false,
+      "observed": true,
       "plain": "주식이 내리고 달러와 변동성이 오르면 투자자가 위험을 줄이는지 살펴볼 이유가 생긴다. 서로 다른 거래 시점의 수치일 수 있다.",
       "action": "같은 시간대의 움직임인지 먼저 확인하고, 감당할 손실과 빚을 이용한 투자 규모를 다시 점검한다.",
       "complete": true
@@ -1570,25 +1551,39 @@
       "complete": true
     }
   ],
-  "accepted_topics": 6,
-  "model": "gemini-3.5-flash-lite",
+  "accepted_topics": 2,
+  "model": "gemini-4-hydrogen",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 6,
+    "returned_topics": 2,
     "failures": [
+      {
+        "topics": [
+          "rus-ukr-ceasefire",
+          "han-jun-ho-hearing"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "g20-tariff-clash",
+          "ai-datacenter-risk"
+        ],
+        "reason": "Unterminated string in JSON at position 177 (line 1 column 178)"
+      },
       {
         "topics": [
           "chip-half",
           "andy-kim-tariff"
         ],
-        "reason": "HTTP 503"
+        "reason": "Unexpected end of JSON input"
       },
       {
         "topics": [
           "us-tariff-rate",
           "risk-signals"
         ],
-        "reason": "HTTP 503"
+        "reason": "Unexpected end of JSON input"
       }
     ]
   }
