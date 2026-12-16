@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-16",
- "model": "gemini-4-hydrogen",
+ "reviewed_at": "2026-12-17",
+ "model": "gemini-3.5-flash",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -66,25 +66,43 @@
    "added_on": "2026-12-12"
   },
   {
-   "id": "han_nomination",
-   "title": "한준호 행안부 장관 후보 자격 논란",
-   "what": "한준호 의원이 행정안전부 장관 후보자로 지명됐다. 학력 기재 누락과 과거 발언 논란이 도마에 올랐다.",
+   "id": "han_appointment_enforcement",
+   "title": "한준호 임명 강행 파장",
+   "what": "이 대통령이 한준호 장관 임명을 강행했다는 보도가 나왔다. 진보 야당에서도 우려 목소리가 나왔다.",
    "sides": [
     {
-     "who": "야당",
-     "says": "도덕성과 자질에 문제가 있으므로 사퇴해야 한다."
+     "who": "여당",
+     "says": "논란이 장관 업무와 무관하다고 밝혔다."
     },
     {
-     "who": "후보자 측",
-     "says": "학력 기재 미흡을 사과하고 청문회를 준비하겠다."
+     "who": "야당",
+     "says": "인사 신뢰에 문제가 생겼다고 비판했다."
     }
    ],
-   "why": "장관 후보자의 도덕성과 자질 검증은 청문회의 핵심이다.",
-   "next": "국회 인사청문회 진행 경과를 지켜봐야 한다.",
+   "why": "대통령 지지율과 여야 대치 정국에 영향을 준다.",
+   "next": "여야 대치가 심해질 가능성이 있다.",
    "heat": 2,
-   "fact_ids": [
-    "G4"
-   ]
+   "sources": [
+    {
+     "title": "이 대통령, 여론 역행하며 한준호 임명 강행…후폭풍 클 듯",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wX3dOTFI5Y0NIU3F5THZKRHZIS2xtTmhFYmg3YlZySUNnVlRDRk9IU0dsWWJYYXA2VmJTYTVRYzVhUVBGcHl3Sm5QNHNHU1BjLTZxV2hTVkdnQW5EWFVDSjBpd3NwOUNxSjBB?oc=5",
+     "source": "한겨레",
+     "published": 1797301380000
+    },
+    {
+     "title": "韓임명 강행에 진보야당도 우려…\"인사 신뢰에 문제 생겨\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XZDVqSFoyak1SUUd5YjJON1BweUExUlh0djdjTDN2ZTBOVlByME50ekhHYUowZ09WYS1UNGRDQnBsQ21JYjR5TjlyNlhOT3B4SnVJZkZaRTJSU3fSAWBBVV95cUxNVDVaVHdteEtxcDZLMkZXQmxwODFpVE9zRWRYM2xEcVBybl9lblZUZUtOaHFBRGk2d2I3QlhCZEtpS3p4dzdYc3BMSlZEUHdoMmI3eE1jaTRwd0VQU1JtY0E?oc=5",
+     "source": "연합뉴스",
+     "published": 1797235831000
+    },
+    {
+     "title": "與 \"한준호 논란, 장관 업무와 무관\"…방어막 치며 여론 주시",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBdWJGZWJPbzVsX0wtbEdzMFV3U3N3XzY4OGtFaUxkR1VMQ1VuTk93R3Uwd1ZSeDBadWRVd285YWltN2xLR2hpaVlvQzF5MlgyTmR6ZllwZjB0RTTSAWBBVV95cUxPSmJPNExQbXlKMVJZdy12anM1U3hGR1BWbWNuWWw4ZHl4NkRaT05FZnpXSmoyTmNOV2EwU2dyVUdhUUR5ODN1OEZ1YlYtc2FOb0hScEZmQUNQYnNkRmlhUDE?oc=5",
+     "source": "연합뉴스",
+     "published": 1796957212000
+    }
+   ],
+   "added_on": "2026-12-17"
   },
   {
    "id": "trump_tariff_threat",
@@ -708,33 +726,8 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "앤디 김 의원의 미국 무역 정책 비판",
-   "added": "내년 경제정책과 양극화 해소"
-  },
-  {
-   "side": "domestic",
-   "removed": "65세 정년 연장 법안 논쟁",
-   "added": "이 대통령·시진핑 회동과 정상외교"
-  },
-  {
-   "side": "domestic",
-   "removed": "사이버 안보 입법 20년째 표류",
-   "added": "윤석열 여론조사 상고심과 김건희 무죄 확정"
-  },
-  {
-   "side": "international",
-   "removed": "일본은행 기준금리 1.5% 인상 방침",
-   "added": "G20 미·중 관세와 보호무역 신경전"
-  },
-  {
-   "side": "international",
-   "removed": "북중 정상회담과 동북아 정세",
-   "added": "미국의 멕시코 무역법 301조 압박"
-  },
-  {
-   "side": "international",
-   "removed": "호르무즈 해협 봉쇄와 중동전",
-   "added": "미국 금리 인상과 고금리 장기화 우려"
+   "removed": "한준호 행안부 장관 후보 자격 논란",
+   "added": "한준호 임명 강행 파장"
   }
  ],
  "history": [
@@ -880,6 +873,16 @@
      "side": "international",
      "removed": "호르무즈 해협 봉쇄와 중동전",
      "added": "미국 금리 인상과 고금리 장기화 우려"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "한준호 행안부 장관 후보 자격 논란",
+     "added": "한준호 임명 강행 파장"
     }
    ]
   }
