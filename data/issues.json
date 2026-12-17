@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-17",
+ "reviewed_at": "2026-12-18",
  "model": "gemini-3.5-flash",
  "domestic": [
   {
@@ -234,55 +234,27 @@
    "added_on": "2026-12-12"
   },
   {
-   "id": "year_end_assembly_stall",
-   "title": "연말 국회 파행과 민생법안 표류",
-   "what": "정기국회 마지막 본회의가 파행해 연말 국회가 멈췄다는 보도가 나왔다. AI 커닝방지법과 기촉법, 금융입법 등 주요 민생법안 처리에 차질이 빚어지고 있다고 전해졌다.",
+   "id": "us_advisor_semiconductor_remark",
+   "title": "트럼프 경제 책사의 한국 반도체 흑자 발언",
+   "what": "트럼프 경제 책사가 한국의 반도체 흑자가 지속 가능하지 않다고 말했다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "야당",
-     "says": "조희대 대법원장 탄핵을 막기 위해 보이콧에 나섰다."
-    },
-    {
-     "who": "정치권 안팎",
-     "says": "여야 대치로 민생법안과 금융입법이 줄줄이 밀리고 있다."
+     "who": "트럼프 경제 책사",
+     "says": "한국의 반도체 흑자는 지속 가능하지 않다."
     }
    ],
-   "why": "정기국회가 빈손으로 끝나면서 국민 생활과 기업 활동에 필요한 법안 처리가 늦어질 수 있다.",
-   "next": "여야가 임시국회에서 민생법안을 다시 논의할지 지켜봐야 한다.",
-   "heat": 3,
+   "why": "미국 측에서 한국의 무역 흑자 규모를 문제 삼으려는 것으로 보인다.",
+   "next": "미국의 통상 압박이 더 거세질지 관심이 쏠린다.",
+   "heat": 2,
    "sources": [
     {
-     "title": "의무공개매수제 손질 속도 내는데…금융입법은 제동",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fMjFkcXNBZ3VLOXFwbWtwNWVvRjZfZVpJdE16V2dmT0k0QXNXSHJWVTgwVE9wNzJ4WVhhSV9rWDVLNlRBMXRwRnh2a3V5OVdUMnVqUjBkbnd3VlnSAWBBVV95cUxONzk5UElCSkx5SEdIelhfMGVkQnRCNVRsUGQ5Tk9rUURYTUFKenhHamtyRGpjOG5fQTJwalpTTmpvSkRLX0xwX1E1ajF2NVZDMG1ydGtUWWxZM05sTTUtbVU?oc=5",
-     "source": "연합뉴스",
-     "published": 1797109980000
-    },
-    {
-     "title": "野 보이콧에 얼어붙은 정국…민생법안 차질 불가피",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CQkt2WnlDVkJmWkIzYnpIdXpNNGJBZEtjMGUtQ3o3RWRpLWhSbW9Vak5kUGdYNklnSVJ4eHpwWWJJUExzUThELXp3aDJsNGJLWGRzLXc5SzRjUQ?oc=5",
-     "source": "한국경제",
-     "published": 1796979384000
-    },
-    {
-     "title": "조희대 탄핵 대치에 민생법안 줄줄이 표류…연말 국회 '올스톱'",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teVdpM0h4QXZXRDZRXzQtanhoRDRsV2RvMmZpN1JRYklMbnZ0V29sYUR2c2ZOUGJfTFZlWUxYR2E4MUEzcWRzUm1uWGJSTnpMLUgzclpsNkFlaXFZUlVMeVVjRzFkTmdMVXA3aNIBckFVX3lxTE9WeC1mX0lwZE82Q2N0Z3pMTHppaUl3QTNDalFnUnN6ZHBjTGRKM2ZfVmhhMmhTZnVVVkt0M1A3cXU5VVZ4clpudDFpTHU3WXZZLV9QTnFVTkF2RnhsVlF3QlVidWJMaUdBRUMzem12aEFsQQ?oc=5",
-     "source": "머니투데이",
-     "published": 1796870170000
-    },
-    {
-     "title": "曺 조희대 탄핵 저지 총력전에 AI 커닝방지·기촉법 등 쟁점 법안 처리도 안갯속",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTUS05ekJPLVdvNXRHMWRadGNRa29vN0pvV2xZcVVDMXg1QUhkdkRqSEtNenJYX0dvcGp4U2VmcXZaYUZFVW44ZnFRNkpQYWNNRDF0MU13?oc=5",
-     "source": "헤럴드경제",
-     "published": 1796862915000
-    },
-    {
-     "title": "정기국회 마지막 본회의도 파행…민생법안 임시회의로",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXRtc3hSaVkzaThZVWlMWjRBb0p1WjJEb1BsRVlIbWxsdWFhSmRVVWxtaTRLcUxweDRoanNqUmxyZFp2eFVrcldkNjlXeThvaGJJeXNSSXQzTlRxdFhhWnFuR2VVeWsyS2p3aUlYYTdnUXN3SWpjQ2JHOGNKNVVPSQ?oc=5",
-     "source": "이데일리",
-     "published": 1796804880000
+     "title": "트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\"",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOWhXelV2MzA5Zm5VdXBBd1k3eGdjbUt3VjlBMUM1RVRfQmVSTUhYU0l3SG8teEtERDZTeUJMdkNrRkZ5aUp2VldVR2dXRUw4TVZCUTZfLU54dEQ3SWlIQ1pDUXJPU3A2ZGlvMjN0Qnk1cEpNbWlDREM1N2VONTNVYjZZMDZrQQ?oc=5",
+     "source": "조선일보",
+     "published": 1797530400000
     }
    ],
-   "added_on": "2026-12-13"
+   "added_on": "2026-12-18"
   },
   {
    "id": "lee_xi_summit",
@@ -644,27 +616,33 @@
    "added_on": "2026-12-12"
   },
   {
-   "id": "us_china_truce_extension",
-   "title": "트럼프·시진핑 통화와 미중 무역 휴전 연장",
-   "what": "트럼프 대통령이 시진핑 주석에게 전화를 걸었다고 밝혔다. 트럼프 대통령은 중국과의 무역 휴전을 연장할 것이라고 말했다는 보도가 나왔다.",
+   "id": "china_us_trade_truce_extension",
+   "title": "중국의 미중 무역전쟁 휴전 추가 연장 합의 발표",
+   "what": "중국이 미국과의 무역전쟁 휴전을 추가로 연장하기로 합의했다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "트럼프 대통령",
-     "says": "시진핑 주석과 통화했으며 중국과의 무역 휴전을 연장한다."
+     "who": "중국",
+     "says": "무역 휴전을 연장해 양국 기업에 양호한 환경을 제공하겠다."
     }
    ],
-   "why": "미중 무역 갈등이 잠시 숨을 고르면 세계 무역 시장의 불확실성이 줄어들 수 있다.",
-   "next": "미중 양국이 무역 휴전 연장에 관한 구체적 합의를 내놓는지 지켜봐야 한다.",
-   "heat": 3,
+   "why": "미중 양국의 무역 갈등을 줄이고 시장 불안을 완화하려는 취지다.",
+   "next": "양국의 무역 협상이 실제로 성과를 낼지 논의가 이어질 예정이다.",
+   "heat": 2,
    "sources": [
     {
-     "title": "“내가 習에 전화했다” 밝힌 트럼프…“中과 무역 휴전 연장할 것”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0TW1mVTZrNXV3SS1mVTZXRVBINUxrSkotRVV6bTNsYm83UHJDYk9hX1pOTmhILWZPQWtkQ0RNOGgyZExWUS0zQ1RLcV9NVmxoZGZjOTNn?oc=5",
-     "source": "중앙일보",
-     "published": 1796935127000
+     "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
+     "source": "이데일리",
+     "published": 1797502207000
+    },
+    {
+     "title": "中 \"미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUkFQMlFaX0NRZDNrcWxBQUkxakFYZTNPcVo5Qlp5c1hEMEtsMXFnMll5a1dCSnVpQXZxMDl2N3RSR21FMFQ5M2FoS18xV3BDenlvODJObkxPRE3SAWBBVV95cUxQaENlOG81VEZfSkoyM1p3QUJORFhpVmVkaHFPcUhhaHdGaC11OFBRRk9BVENNUWhLOU1kbWNwOTU0c215M0o4SDJHY09RZzR1cmkyLWh5UXlfbG81MjY4SDA?oc=5",
+     "source": "연합뉴스",
+     "published": 1797493555000
     }
    ],
-   "added_on": "2026-12-13"
+   "added_on": "2026-12-18"
   },
   {
    "id": "us_rate_hike_high_rates",
@@ -726,8 +704,13 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "한준호 행안부 장관 후보 자격 논란",
-   "added": "한준호 임명 강행 파장"
+   "removed": "연말 국회 파행과 민생법안 표류",
+   "added": "트럼프 경제 책사의 한국 반도체 흑자 발언"
+  },
+  {
+   "side": "international",
+   "removed": "트럼프·시진핑 통화와 미중 무역 휴전 연장",
+   "added": "중국의 미중 무역전쟁 휴전 추가 연장 합의 발표"
   }
  ],
  "history": [
@@ -883,6 +866,21 @@
      "side": "domestic",
      "removed": "한준호 행안부 장관 후보 자격 논란",
      "added": "한준호 임명 강행 파장"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "연말 국회 파행과 민생법안 표류",
+     "added": "트럼프 경제 책사의 한국 반도체 흑자 발언"
+    },
+    {
+     "side": "international",
+     "removed": "트럼프·시진핑 통화와 미중 무역 휴전 연장",
+     "added": "중국의 미중 무역전쟁 휴전 추가 연장 합의 발표"
     }
    ]
   }

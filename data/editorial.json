@@ -4,50 +4,42 @@
  "note": "화두 원고는 Gemini(gemini-3.5-flash, 추론 보통)로 쓰고 편집자가 근거표와 대조했다.",
  "topics": [
   {
-   "id": "ai-payback",
-   "pattern": "오픈AI|OpenAI|GPT|앤트로픽|Anthropic|AI 투자|인공지능 투자|AI 거품|데이터센터",
-   "quote_symbols": [
-    "^IXIC",
-    "^KS11"
-   ],
+   "id": "domestic-demand-slump",
+   "pattern": "소비|내수|수출|개선|주춤|정부|성장세",
+   "quote_symbols": [],
    "roles": [
     "trader",
     "professor"
    ],
-   "background_sources": [
-    {
-     "label": "배경 지식 원문",
-     "url": "https://www.nvidia.com/en-us/data-center/"
-    }
-   ],
-   "title": "오픈AI 성장에 던져진 의문표",
-   "plain": "인공지능에 쏟아부은 어마어마한 돈을 제때 회수할 수 있을지 걱정이 커졌다. 손님을 끌 신제품 반응이 기대보다 미지근했기 때문이다.",
-   "why_today": "인공지능 분야 투자가 줄어들 수 있다는 불안이 커졌다. 주식 시장에서 인공지능 기업에 대한 의구심이 번지고 있다.",
+   "title": "수출 호황에도 주춤한 내수",
+   "plain": "수출은 늘었지만 사람들의 소비는 줄어들었다. 정부는 내수(국내 소비와 투자)가 주춤하다고 평가했다.",
+   "why_today": "정부가 내수 상황을 다시 진단했다. 소비 개선 흐름이 주춤하다는 보도가 나왔다.",
    "think_about": [
-    "기술 개발에 들어간 돈을 언제 다 메울 수 있을까?",
-    "기업들의 인공지능 투자가 진짜로 줄어들까?",
-    "주식 시장이 AI 악재를 어디까지 반영할까?"
+    "소비가 주춤한 이유는 무엇인가?",
+    "수출 호황이 내수로 이어지려면 무엇이 필요한가?",
+    "정부는 어떤 대책을 마련해야 하는가?"
    ],
-   "judgment": "신제품 반응이 계속 둔하면 투자금 회수가 늦어질 수밖에 없다. 물론 기술을 빠르게 고쳐 매출을 다시 늘리면 시장 불안은 진정된다.",
-   "conversation_question": "오픈AI의 매출 정체를 일시적인 숨 고르기로 보시는지 궁금합니다.",
-   "term": "컴퓨팅 계약",
-   "term_plain": "인공지능을 계산하고 키우는 데 필요한 슈퍼컴퓨터를 장기간 빌려 쓰기로 맺은 약속이다.",
+   "judgment": "내수가 살아나면 경기 회복이 빨라진다. 물론 소비가 계속 주춤하면 성장이 늦어진다.",
+   "conversation_question": "수출은 좋은데 소비가 왜 주춤할까요?",
+   "term": "내수",
+   "term_plain": "국내 소비자와 기업이 물건을 사고 투자하는 경제 활동이다.",
    "fact_ids": [],
    "sources": [
     {
-     "title": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWVlUTnVISFphRi16bFE2eVpLeFJXUGxFaWxVQU1yS0lrMG5FajkxQ0djMVQzXzNwWm1KVDFISGh1bFdWN3NJVmtxaXhPdC1KUTRNYS1PODFucnZHUkZPU2pVUzRSZ182UVJjMjNsQkw?oc=5",
-     "source": "연합인포맥스",
-     "published": 1797400076000
+     "title": "반도체 호황에도 소비는 ‘주춤’…정부, 1년 4개월 만에 개선 판단 거둬[Pick코노미]",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tNkdCX2NYX2VIVnVYS2NlUmwwUk5fVWlBeHVtVGlVbE1EaUoxOU5Qb0JMUklIczgxSEplZmFBZlFlN1VGQXBsZ1EzcW50bmFnRHfSAVNBVV95cUxNSHVWQkNYcDlZUTBjb1F3dmMyaGRwRm5pcVdnSXJEcVc0Zl9uQnpLSEhVVjdrc09tUTFYM3hrc1lQMkRYc2dPTkh4blNoVE80ZHl2Yw?oc=5",
+     "source": "서울경제",
+     "published": 1797543003000
     },
     {
-     "title": "AI 의심·금리 인상 우려...장중 한때 5천선 붕괴",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtLTZwdkppS3JJRGxSM3BCaWRXdERKYVZtQjZyNFhyR2kwbXl6SWJWWEVOdWEydVo5NlhBeWIyWW1Qd0NuWDRXQ0E0TXZSVkVYRzg4TWo1bFpCZFFwRDNJTENQOWhieUZaSXEwbXU0ejlXcWVsQWc?oc=5",
-     "source": "YTN",
-     "published": 1797327480000
+     "title": "소비 '개선'→'주춤'…정부, 16개월 만에 부정적 내수 진단(종합)",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhZ3dTa01TRFlPUVkyVl95Q19ZRXNnVlFaYldZZ2tLaWhtX0xIOGV6aDBqV05OdFNPZHRWQWFQNFNNZ25mbXdTZ2ZsWkVmUlMxY3FmaDBUWnYwclhpM3U1LdIBeEFVX3lxTE9PTzlkU2tlRzByemk4UHRvdXpsMGJrSUpBWkhJQnJ6Yi1tTzYwaXFiamx2MW96elRod2RMQzVGUTBwdUtKY2lIOTF5eXN0T2hWYmJBb0NNczdXRzNzRm9CUUZ6eGtzaWxIN2hVVEdsTFRyNmJKLUZlNg?oc=5",
+     "source": "뉴시스",
+     "published": 1797472102000
     }
    ],
-   "refreshed_on": "2026-12-17"
+   "added_on": "2026-12-18",
+   "auto": true
   },
   {
    "id": "nvidia-shock",
@@ -69,7 +61,7 @@
    ],
    "title": "젠슨 황 복귀와 엔비디아 통제 불안",
    "plain": "회사를 이끄는 사장이 물러났다가 열흘 만에 돌아와 회사가 흔들렸다. 장부를 정리한 서류 제출까지 늦어져 시장의 불안을 키웠다.",
-   "why_today": "엔비디아 주가가 고점 대비 절반 수준으로 떨어졌다. 중국으로 가는 반도체 출하가 중단되어 불안이 심해졌다.",
+   "why_today": "엔비디아 주가가 고점 대비 하락했다. 반등할 것이라는 의견과 악재가 남았다는 주장이 함께 나온다.",
    "think_about": [
     "경영진이 갑자기 바뀌면 회사 내부 관리에 어떤 문제가 생길까?",
     "재무 보고 내부통제 문제는 얼마나 심각한 걸까?",
@@ -82,19 +74,19 @@
    "fact_ids": [],
    "sources": [
     {
-     "title": "엔비디아 주가 10월 고점 대비 반토막…시총 2조9000억달러 증발",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RV1UxZEdnc2x3cVBNNlctOXBFVURCUzczSXloZ3VDMU5wTUxsM0hRRHFySFhOUmJPc3JYQlNxbVRTRkFqYndoY0d1eTZmM21LNkJFa2hSWndLZw?oc=5",
-     "source": "한국경제",
-     "published": 1797465077000
+     "title": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hQklrbmYyZjEwd2swbE9xZGlZaVFyVzlZTmk3X2RJaGp5SXZpSXB3cmEwRXU0UnpCelJMNWg1MmdabVBIZnAxcF9uLWdQejJjVmsyT2M5OEhvczMxSTd4R00wWmxSTzg?oc=5",
+     "source": "연합뉴스TV",
+     "published": 1797378960000
     },
     {
-     "title": "엔비디아, 中 수출 허용 AI 칩마저 출하 중단…주가 52주 신저가",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PQVozN3ZnZ2l4Q1hnU0JlemVobzM1NWhwUUlMZy12d2xaUEs0d3ZldFVEcFBwWWY1ekI4U2tOQnZ2X1ZucEljX0NRWXFfQQ?oc=5",
-     "source": "전자신문",
-     "published": 1797393485000
+     "title": "엔비디아 반토막에…증시 \"싸다\" vs \"악재 더 있다\" 팽팽",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mOHlsNnhFbHhubk1nczJuajg3clBEb083RmdZdjJ0M0xtMnk3bWx5eHROTklGMEQ0aWZ0RlZrc2NJLVlVOEk3U0NNQVdBR25IM3NOWnRkV2xmRjDSAWBBVV95cUxNMXFVXzlwNzBCUFlybThwaUhQdHJ6UDBZc1JvT1czRDdFRXhKbFg4QzdOQk5TSlpuMmxRTmJUQWFhLW9wRXNjbnFnRjF0OHk1UlpkRG9HU0FLMHRwUldjTHc?oc=5",
+     "source": "연합뉴스",
+     "published": 1797377552000
     }
    ],
-   "refreshed_on": "2026-12-17"
+   "refreshed_on": "2026-12-18"
   },
   {
    "id": "rus-ukr-ceasefire",
@@ -106,7 +98,7 @@
    ],
    "title": "러·우 연말연시 휴전 합의",
    "plain": "러시아와 우크라이나가 성탄절과 새해를 맞아 싸움을 멈추기로 했다. 포로 교환과 함께 평화 협상(싸움을 끝내는 모임)을 준비한다.",
-   "why_today": "러시아와 우크라이나가 성탄절과 새해에 잠시 싸움을 멈추기로 했다. 젤렌스키 대통령은 완전한 휴전(전쟁을 잠시 멈춤)을 기대한다고 밝혔다.",
+   "why_today": "크리스마스 휴전 관련 이야기가 언급되었다. 전쟁 종전 협상 가능성에 관한 보도가 나온다.",
    "think_about": [
     "이번 휴전이 실제 전쟁을 끝내는 계기가 될 수 있을까?",
     "포로 교환 합의가 양국 신뢰 회복에 얼마나 도움을 줄까?",
@@ -119,21 +111,21 @@
    "fact_ids": [],
    "sources": [
     {
-     "title": "젤렌스키 \"성탄·새해 일시 휴전…전쟁 재개 바라지 않아\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTa1JVUFZMV09LVFk2djZnMWxNbDltZXB5S3VlVC1oNGwyU3N1b1pBbUNXbEM1bjhKZjJWRnpmVUp1NENTQmM4WVF1cFA0OW14WEJVdQ?oc=5",
-     "source": "JTBC",
-     "published": 1797332400000
+     "title": "[‘만물상(萬物相)‘으로 문해력 만렙!] 크리스마스 휴전",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiZjFNOUxKUTZldEN1Tm4yX0szY00tQV9oeVJxaUNjRlVlbVlySTgxbG9XU19NM2ZIakVMclBRVUhBT2R0TTVBekJFU1VoazgyNUpaTXJzRHl6dWNwaTMzUC1teXlLT2NvU3VMdFc5djQzcDRSWVAyWFdoM3p0QQ?oc=5",
+     "source": "조선일보",
+     "published": 1797493260000
     },
     {
-     "title": "러·우 연말연시 휴전 합의…젤렌스키 “완전한 휴전 기대”",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjRCbFRlTk9XeE9qVHFET3NVM1hyc0NwWmQyT082MDlvcnNQLXp4QUh0aHZ4bUFiS3N1ckFiS01jdE00dnBQdGdacGdjMVdjWjJTdHRWQzBoVFRaZzdjWENoOEdWUkNDcTdwZ3JucWVKRGhVRm5jbkxGT1ZQdnFfZA?oc=5",
-     "source": "이데일리",
-     "published": 1797327945000
+     "title": "[마이애미 G20]트럼프 '원맨쇼' 막은 유럽…우크라 종전 협상 물꼬 트나",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYS1Qa1hmM09CanZVd3lTX191eUZGdHVYOVJCVG9EN056b1E1MDNiRHlJcmhMRzBYS3VTY3RfQ05sM0dFX3RWbWphRjZ5N0RIWElWNEJvd0gzbE4zZHowQdIBeEFVX3lxTE5tRWRYN1RaQzhXWEwzZEJ2OHR0blp3SDNJNXhBejVmYUgzbEx0ZVVXdVFYSGs1QWd0YjNWanIwY1pVNnZIYWNYZmpISXp4OW4ySzV1dkVDSlh5WkFWS0thbkFXQTJvSXczcXJUNFhlZFJiN25MZFVibw?oc=5",
+     "source": "뉴시스",
+     "published": 1797395398000
     }
    ],
    "added_on": "2026-12-13",
    "auto": true,
-   "refreshed_on": "2026-12-17"
+   "refreshed_on": "2026-12-18"
   },
   {
    "id": "han-jun-ho-hearing",
@@ -194,7 +186,7 @@
    ],
    "title": "반도체 하나에 쏠린 한국 수출",
    "plain": "우리나라 수출에서 반도체가 차지하는 비중이 처음으로 절반을 넘었다. 한 가지 물품에 나라 경제가 지나치게 기댄 셈이다.",
-   "why_today": "반도체를 뺀 다른 기업의 3분기 실적은 크게 떨어졌다. 반도체 호황(경기 좋음)의 온기가 민생까지 퍼지지 않고 있다.",
+   "why_today": "한국의 반도체 흑자가 오래가지 못한다는 주장이 나왔다. 반도체를 뺀 다른 기업의 실적 부진이 언급된다.",
    "think_about": [
     "반도체 가격이 떨어지면 나라 수출이 통째로 흔들릴까?",
     "다른 제품들의 수출 경쟁력을 어떻게 키워야 할까?",
@@ -207,19 +199,19 @@
    "fact_ids": [],
    "sources": [
     {
+     "title": "트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\"",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOWhXelV2MzA5Zm5VdXBBd1k3eGdjbUt3VjlBMUM1RVRfQmVSTUhYU0l3SG8teEtERDZTeUJMdkNrRkZ5aUp2VldVR2dXRUw4TVZCUTZfLU54dEQ3SWlIQ1pDUXJPU3A2ZGlvMjN0Qnk1cEpNbWlDREM1N2VONTNVYjZZMDZrQQ?oc=5",
+     "source": "조선일보",
+     "published": 1797530400000
+    },
+    {
      "title": "3분기 기업 경영실적 ‘평균’은 사상 최대…하지만 반도체 빼면 ‘풀썩’",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTAybnRVY0VEOU9XdkxZbnRtNUxVLWFWdEZfRlAtSkEzWVZ5QVY3dUpPaU9vM0pwNGp0bUxQZUI3c2NGV0pja1p0bFBEejNpTmxnNlNlNHJfdzdDUDhSUXpJQUhPZGw1S3NLQkJvSUo1QjBZRC05WmFZbllpMWlxMl9ITndNU2xDTDIwVGlR?oc=5",
      "source": "조선일보",
      "published": 1797390201000
-    },
-    {
-     "title": "반도체 호황에도 성장 온기 확산 더뎌…정부, 내년 경제정책 민생에 방점",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HdU1UcmNGbzBpOFNNbjhoY0ZCelp0cEtQaDd3RnlYWGJnZlc5N3dLTWdQQ1hma0V0ZDRjS3FPVGpvNFRkZnltUmtHXzMyenM2bTJiZ2ZldWFXd9IBWEFVX3lxTFBLTVlqY0FaMVZEc0hyVXpySXA5MkJIOHI2N053TU5NV0g0QjVXUkI3VF9jQzNIcXNvOUJSeDAtTks3X0d1WGl5RWYtZENhTGZsOV91aEs2b0o?oc=5",
-     "source": "아주경제",
-     "published": 1797400800000
     }
    ],
-   "refreshed_on": "2026-12-17"
+   "refreshed_on": "2026-12-18"
   },
   {
    "id": "andy-kim-tariff",
@@ -270,7 +262,7 @@
    ],
    "title": "G20서 맞붙은 미국과 중국",
    "plain": "미국과 중국 정상(나라의 으뜸 대표)이 국제 회의에서 만났다. 트럼프는 관세(수입품에 붙이는 세금)를 옹호했고 시진핑은 보호주의를 비판했다.",
-   "why_today": "정상회의 자리에서 미국과 중국 정상이 관세 문제를 놓고 맞붙었다. 트럼프는 관세를 옹호했고 시진핑은 보호주의를 비판했다.",
+   "why_today": "중국이 미국과 무역전쟁 휴전을 연장하기로 합의했다. 양국 기업에 양호한 환경을 줄 것이라는 보도가 나왔다.",
    "think_about": [
     "관세 인상이 우리 수출 기업에 어떤 영향을 줄까?",
     "보호무역주의가 강해지면 세계 무역 시장은 어떻게 변할까?",
@@ -283,21 +275,21 @@
    "fact_ids": [],
    "sources": [
     {
-     "title": "G20 개막식서 엇갈린 美·中 정상…관세·무역 아슬아슬한 신경전",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05czBObWpuWXh4NHJ2NENvM09qQXBjVDlIZnZ0RnRwMVhjbTVXbThHekRXNHY2c2N2eHNHRVBYZmNvdkhLdDQ5X0V1elMyLU96MW1wM0Vpc1ZNLWFYdkJQXzRtVGFjOWpV0gFuQVVfeXFMTXUyZmNUNmxacV9KWTNyMUNrNGRBZGxiUmZmZmVybVBOMnNpNEJGeW1tWUNEd3RKNkxSYXNTek5NUGNhZV9Md1hlZHJpQ3B1NmhyVkVqM09sYWVPaW4yZnNTd2xhazV6RGJBMnhtRGc?oc=5",
-     "source": "머니투데이",
-     "published": 1797307806000
+     "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
+     "source": "이데일리",
+     "published": 1797502207000
     },
     {
-     "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
-     "source": "YTN",
-     "published": 1797295620000
+     "title": "中 \"미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUkFQMlFaX0NRZDNrcWxBQUkxakFYZTNPcVo5Qlp5c1hEMEtsMXFnMll5a1dCSnVpQXZxMDl2N3RSR21FMFQ5M2FoS18xV3BDenlvODJObkxPRE3SAWBBVV95cUxQaENlOG81VEZfSkoyM1p3QUJORFhpVmVkaHFPcUhhaHdGaC11OFBRRk9BVENNUWhLOU1kbWNwOTU0c215M0o4SDJHY09RZzR1cmkyLWh5UXlfbG81MjY4SDA?oc=5",
+     "source": "연합뉴스",
+     "published": 1797493555000
     }
    ],
    "added_on": "2026-12-15",
    "auto": true,
-   "refreshed_on": "2026-12-17"
+   "refreshed_on": "2026-12-18"
   },
   {
    "id": "ai-datacenter-risk",
@@ -309,7 +301,7 @@
    ],
    "title": "AI 데이터센터 중단과 부채 경고",
    "plain": "인공지능(AI) 데이터센터 건설이 멈추는 일이 일어났다. 일론 머스크는 부채 위기가 왔다고 경고했다.",
-   "why_today": "신흥 인공지능 데이터센터 기업들의 자금난이 심해졌다. 영국 유니콘(가치 높은 벤처기업)마저 정부 보증을 요청하는 위기에 몰렸다.",
+   "why_today": "AI 데이터센터(인공지능 정보를 처리하는 시설) 실증이 진행된다. 동시에 AI 투자 둔화 공포도 언급된다.",
    "think_about": [
     "AI 투자가 줄어들면 기업에 어떤 영향이 올까",
     "부채 위기가 증시에 계속 악재가 될까",
@@ -322,21 +314,21 @@
    "fact_ids": [],
    "sources": [
     {
-     "title": "자금줄 마른 신흥 AI 데이터센터…'네오클라우드' 기업들 위기",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtb0VfRlc1WDVoVW96UG53c0hHNEpDa0lucVBJMUg3dlNFSDVsYVhDRGJ1ajB6U3cxM01maElfTmtzMXpQSktQV1BvU0JHQnJlRk9sX3gxcGJ3Zw?oc=5",
-     "source": "파이낸셜뉴스",
-     "published": 1797312096000
+     "title": "아이에이, 국산 NPU 리벨100으로 AI 데이터센터 풀스택 실증",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aOHYyM1dLOGJ4U0dGbzZPVzJZbWw5ZjA0d0xPanR4RmtNaDV5dmNVc3lLbS1yd0JNTlpOMUNQbGluSFVxbUJtcTdFVlJhZw?oc=5",
+     "source": "전자신문",
+     "published": 1797405824000
     },
     {
-     "title": "엔비디아가 키운 英 AI 유니콘의 추락… 투자받고 이젠 보증까지 요청",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekQ4MFRiQzJ5YndTQ0NmdUZacXdWZTdxWWdYWkRib3p5aDh3WmU5bTBFYXd6ZlE0bXhuampYMGJWTVp2VlZWUnJHMGVjWmVjanVjRjZNNzdKTVEwYVlydEpuSlh3UEQ0aVZBQ09nTGpUNEtKRlNDWnVSdC13ZnJPbkhLVQ?oc=5",
-     "source": "조선일보",
-     "published": 1797309935000
+     "title": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWVlUTnVISFphRi16bFE2eVpLeFJXUGxFaWxVQU1yS0lrMG5FajkxQ0djMVQzXzNwWm1KVDFISGh1bFdWN3NJVmtxaXhPdC1KUTRNYS1PODFucnZHUkZPU2pVUzRSZ182UVJjMjNsQkw?oc=5",
+     "source": "연합인포맥스",
+     "published": 1797400076000
     }
    ],
    "added_on": "2026-12-11",
    "auto": true,
-   "refreshed_on": "2026-12-17"
+   "refreshed_on": "2026-12-18"
   },
   {
    "id": "us-tariff-rate",
@@ -395,7 +387,7 @@
    ],
    "title": "널뛰는 주식 시장과 강해진 원화",
    "plain": "투자자들의 불안을 나타내는 공포지수가 하루 만에 폭등했다. 반면 달러 대비 원화 가치는 하락세를 멈추고 강세를 나타냈다.",
-   "why_today": "원·달러 환율이 크게 올라 1340원대로 진입했다. 코스피 주가지수는 2.4% 하락하며 5010선까지 내려앉았다.",
+   "why_today": "코스피 지수가 반등하여 5,100선을 회복했다. 원/달러 환율은 하락세를 보였다.",
    "think_about": [
     "주식 시장의 불안이 환율 시장으로 번지지 않는 이유는 뭘까?",
     "경상수지 흑자가 원화 가치를 계속 받쳐줄 수 있을까?",
@@ -408,22 +400,22 @@
    "fact_ids": [],
    "sources": [
     {
-     "title": "미국 증시 하락·달러 강세에 환율 22.1원 급등…1,340원대로",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZUJPNVM2Q3pzVFlUOXlWaTg4WllxTWpOVXBIdklKVUU1aFlLYVZzVWNfRXBiblZnRWgtdHAtcGtvU1NYaHo0SXFyazVkMENFOGtGRXNYaXIta0nSAWBBVV95cUxPYXhxaFVNaU41TUNtSnJlbUtnaVRCX1E5WW9SY21McTQ5OWNnOGRid0JxM3JsR3M2NGVYTlFiMDQ3d2Y1Zy1TbjhBeTI2OG8zLVhMaWd5cDFsU0Z3ckFHOUo?oc=5",
+     "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YzNhdXFRcXlWSHNQU3dBWWRpSWY1Q3Y2YlhpN1VPN1VobjlxRm1EQU5pZUZ5TWRGZVhva1FZY2djVWxFQkw0ejI2VEdHdVhKRGs0UG04R1dnVWfSAWBBVV95cUxPenZxeHl4T3lSeV9CelZRSy1xUW15RXU3ZUoxeVZNNGJIeGF3c1ZpUkpvemdNbzg3bm9FS3Zrajh0OTRQRklHYUhBa2tNa04zOHB3aVd6WFRnOVVlOUJyTDU?oc=5",
      "source": "연합뉴스",
-     "published": 1797318828000
+     "published": 1797494200000
     },
     {
-     "title": "코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xTDFsRFl6OHowbTd6QzhQWjh5Q0pLdFhuYkszWVl3bUdnTHg1MWFqN24wUDQyd1luZVlwdk50cWdIRVl5aVAwZlR4dW5OYmFpaGFGUHpKSWpCZTA?oc=5",
+     "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EME5uWlRKT1cwZFgxY2UtNldmZWN6Zk5ENzYyVGxEbTZSZWtMNUU4dGQwZ21CajJYZjZmQ2xiVDhXU0MzVkRRRjNuVjlXQ3U1TE9ZNUJhNFMtb1nSAWBBVV95cUxOYzNoUFRDWXRLalNzMy1BdTd0MUY1ZlU3UjRRaW4tLUdjNFZSZzFqLXRQMVpTaVFXcXJJcC1aRFU2Y0NBZU16V2NLR1ZrenVmWXpRSGZtamtfZG5mMkdzcTg?oc=5",
      "source": "연합뉴스",
-     "published": 1797318416000
+     "published": 1797492178000
     }
    ],
-   "refreshed_on": "2026-12-17"
+   "refreshed_on": "2026-12-18"
   }
  ],
- "auto_reviewed_at": "2026-12-17",
+ "auto_reviewed_at": "2026-12-18",
  "auto_model": "gemini-3.5-flash",
  "history": [
   {
@@ -512,6 +504,16 @@
    "date": "2026-12-17",
    "changes": [],
    "refreshed": 9
+  },
+  {
+   "date": "2026-12-18",
+   "changes": [
+    {
+     "removed": "오픈AI 성장에 던져진 의문표",
+     "added": "수출 호황에도 주춤한 내수"
+    }
+   ],
+   "refreshed": 6
   }
  ]
 }

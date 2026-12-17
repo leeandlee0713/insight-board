@@ -1,54 +1,52 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T05:50:58.206Z",
+ "generated_at": "2026-12-17T22:05:23.030Z",
  "model": "gemini-3.5-flash",
- "headline": "주요 주가지수와 원자재 가격이 상승세를 나타낸다.",
- "summary": "코스피 지수는 전일 대비 +1.92% 오른 5,136.59를 기록한다. 엔비디아는 미국 대중국 반도체 수출 확대 기대에 주가가 3% 오른다.",
+ "headline": "미국 증시가 오르고 반도체 주가가 크게 상승했다.",
+ "summary": "코스피 지수는 전일 대비 +2.87% 오른 5,153.66으로 마감했다. 마이크론 실적 발표를 앞두고 반도체 기업 주가가 크게 올랐다.",
  "sources": [
   {
-   "title": "엔비디아, 美 대중국 반도체 수출 확대 기대…주가 3%↑",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0VVBNWC1BWFgycVI0bHdIZkpHZVhsUUx4YTRELW5RM3JCZGdXVTBWc3hkb2ltYW5QN2N1NDJfMHctSjdhNGxyVmRvZW4tVWdISjBDczJuOEhFT01IdzhVLXFXX2oyUU81ZlhmaERjSEhuSWM?oc=5",
-   "source": "이데일리",
-   "published": 1797454333000
+   "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YzNhdXFRcXlWSHNQU3dBWWRpSWY1Q3Y2YlhpN1VPN1VobjlxRm1EQU5pZUZ5TWRGZVhva1FZY2djVWxFQkw0ejI2VEdHdVhKRGs0UG04R1dnVWfSAWBBVV95cUxPenZxeHl4T3lSeV9CelZRSy1xUW15RXU3ZUoxeVZNNGJIeGF3c1ZpUkpvemdNbzg3bm9FS3Zrajh0OTRQRklHYUhBa2tNa04zOHB3aVd6WFRnOVVlOUJyTDU?oc=5",
+   "source": "연합뉴스",
+   "published": 1797494200000
+  },
+  {
+   "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
+   "source": "MBC",
+   "published": 1797541949000
   }
  ],
  "questions": {
-  "정치": [
-   {
-    "q": "처음 열리는 청소년국회에서는 어떤 활동을 진행하는가?",
-    "hint": "청소년이 직접 법안을 만들고 표결(찬반 투표)까지 진행한다.",
-    "sources": [
-     {
-      "title": "청소년이 직접 법안 만들고 표결까지…이달 18일 첫 '청소년국회' 열린다",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJUElPN1o1bENFYlBIaTdMVXBSXzZXU1oxOGVLLTB6NVpBNmEzZC1Rc2pOMThBQXVqZFFKbkl2dGlpekh1MVdWdm12MHZsUVNuUWh5OWx0NjZVc1lV?oc=5",
-      "source": "뉴스핌",
-      "published": 1797476400000
-     }
-    ]
-   }
-  ],
   "주식": [
    {
-    "q": "삼성전자가 미국 반도체 투자 금액을 어느 정도 규모로 늘리나?",
-    "hint": "투자금을 1330억달러로 늘리고 테일러 공장 3곳을 더 짓는다.",
+    "q": "마이크론 실적 발표 기대감이 증시에 어떤 힘을 줄까?",
+    "hint": "마이크론 실적 기대감에 미국과 한국 반도체 주가가 함께 상승했다.",
     "sources": [
      {
-      "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5",
-      "source": "조선일보",
-      "published": 1797461760000
+      "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
+      "source": "MBC",
+      "published": 1797541949000
+     },
+     {
+      "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YzNhdXFRcXlWSHNQU3dBWWRpSWY1Q3Y2YlhpN1VPN1VobjlxRm1EQU5pZUZ5TWRGZVhva1FZY2djVWxFQkw0ejI2VEdHdVhKRGs0UG04R1dnVWfSAWBBVV95cUxPenZxeHl4T3lSeV9CelZRSy1xUW15RXU3ZUoxeVZNNGJIeGF3c1ZpUkpvemdNbzg3bm9FS3Zrajh0OTRQRklHYUhBa2tNa04zOHB3aVd6WFRnOVVlOUJyTDU?oc=5",
+      "source": "연합뉴스",
+      "published": 1797494200000
      }
     ]
    },
    {
-    "q": "실적 전망이 낮아진 삼성전자에 대해 증권사가 강조한 부분은 무엇인가?",
-    "hint": "4분기 실적 기대가 낮아졌지만 주주환원(주주 이익 환원)에 집중한다.",
+    "q": "SK하이닉스는 자사주(자기 회사 주식)를 얼마만큼 사들였을까?",
+    "hint": "SK하이닉스가 20조원 규모의 2차 자사주 매입을 완전히 마쳤다.",
     "sources": [
      {
-      "title": "\"삼성전자, 4분기 실적 기대 낮아졌지만…주주환원 주목\"-하나",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZMllXMnJNamRnUU5kQ2JuNWFJd3Y2MURyLTVZV3hxbVkxRVVoOFRLYURXc2hlMGNQUTRMaVdYcHF4eVlWbGkzajlkMEFSc0VSZG5KRHNyd0RIUQ?oc=5",
-      "source": "한국경제",
-      "published": 1797459935000
+      "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMzhxdGdlZWRZbi1qRVczRXdfV1ExMkhGNHlHTFJCeVdIS3VGZk16cGFGY0ZoU2FNSVhtQ09YS0tQcFZhYmlGX0lXbDRjTkpUaHRpQ3dZc01Da0E?oc=5",
+      "source": "KBS",
+      "published": 1797496440000
      }
     ]
    }
