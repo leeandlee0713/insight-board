@@ -1,22 +1,28 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T17:15:56.209Z",
+ "generated_at": "2026-12-17T00:03:49.396Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 증시는 오르고 원/달러 환율은 상승했다.",
- "summary": "원/달러 환율은 1,356.8을 기록하며 올랐다. 정부는 내년 경제 정책에서 양극화(빈부격차) 해소를 전면에 내세웠다.",
+ "headline": "미국 증시는 오르고 코스피는 내리며 시장에 혼조세(섞인 모습)가 나타난다.",
+ "summary": "미국 나스닥 지수는 전일 대비 1.48% 오르고 코스피 지수는 5,039.69로 떨어졌다. 엔비디아 주가가 고점 대비 반토막이 나면서 인공지능(AI) 투자 둔화 우려가 나온다.",
  "sources": [
   {
-   "title": "정부, 다음 주 ’경제정책방향’ 공개…양극화 해소 방점",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzMmdXalE5NnAzX3EzTHp5OTFNWXQ4WndxRGZyOWZCb3d5YTJJaTVyTDZlTDR6VUZZNlR5cE54UlFYM1luMHdkb1RIb1c1Q1JZTnZjUWVDcnEzbFBuMXJDUGxvczlYb2M?oc=5",
-   "source": "연합뉴스TV",
-   "published": 1797415320000
+   "title": "엔비디아 주가 10월 고점 대비 반토막…시총 2조9000억달러 증발",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RV1UxZEdnc2x3cVBNNlctOXBFVURCUzczSXloZ3VDMU5wTUxsM0hRRHFySFhOUmJPc3JYQlNxbVRTRkFqYndoY0d1eTZmM21LNkJFa2hSWndLZw?oc=5",
+   "source": "한국경제",
+   "published": 1797465077000
+  },
+  {
+   "title": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWVlUTnVISFphRi16bFE2eVpLeFJXUGxFaWxVQU1yS0lrMG5FajkxQ0djMVQzXzNwWm1KVDFISGh1bFdWN3NJVmtxaXhPdC1KUTRNYS1PODFucnZHUkZPU2pVUzRSZ182UVJjMjNsQkw?oc=5",
+   "source": "연합인포맥스",
+   "published": 1797400076000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한중 정상회담에서 어떤 이야기들이 오갔을까?",
-    "hint": "이 대통령이 시진핑과 16분간 만나 한반도 평화를 논의했다.",
+    "q": "이 대통령과 시진핑 주석의 16분 회동에서 어떤 이야기가 나왔을까?",
+    "hint": "한반도 정세 진전을 이끌 적기라는 발언이 나왔기 때문이다.",
     "sources": [
      {
       "title": "이 대통령, 시진핑과 16분간 회동…“지금이 한반도 정세 진전 이끌 적기”",
@@ -27,40 +33,52 @@
     ]
    },
    {
-    "q": "정부가 준비하는 국민일자리 프로젝트는 무엇일까?",
-    "hint": "정부는 공모(공개 모집) 방식으로 새 일자리를 찾기로 했다.",
+    "q": "정부가 준비하는 내년 경제정책방향에는 어떤 내용이 들어갈까?",
+    "hint": "양극화(격차가 벌어짐) 해소와 민생 안정에 방점을 둔다고 밝혔다.",
     "sources": [
      {
-      "title": "정부, '국민일자리 프로젝트' 연내 발표…공모 방식으로 일자리 발굴",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lSzJNZzU0WVRnUDcyamZlTTgyb1BWX044LUdYMktPRDVPamJkaGtnVmtPbl9qbGNFdXJ2OWFIMXQxaFJYRmFnNGpreFZFdkxFM3ZyVzBQRVFHSkRzVU9JTXNZNEdRVXBiQ0dKNWRwaWc?oc=5",
-      "source": "연합인포맥스",
-      "published": 1797379202000
+      "title": "정부, 다음 주 ’경제정책방향’ 공개…양극화 해소 방점",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzMmdXalE5NnAzX3EzTHp5OTFNWXQ4WndxRGZyOWZCb3d5YTJJaTVyTDZlTDR6VUZZNlR5cE54UlFYM1luMHdkb1RIb1c1Q1JZTnZjUWVDcnEzbFBuMXJDUGxvczlYb2M?oc=5",
+      "source": "연합뉴스TV",
+      "published": 1797415320000
+     },
+     {
+      "title": "정부, 거시경제 전문가 간담회…\"내년 민생 중심 경제정책 추진\"",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94ZU14QmloeFVGZVJnYm9sRnV1ZmJEX0ZtRmFzWThFemt5OUM3WElvdGpFWmNjcnlpaWRORGVqczNwczRYRnJIQmJiQzhhLXcxclZoMA?oc=5",
+      "source": "뉴스1",
+      "published": 1797400800000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "테슬라 주가가 유럽 발표 후 오른 까닭은 무엇일까?",
-    "hint": "EU(유럽연합) 전역에서 자율주행 승인 길을 열었다.",
-    "sources": [
-     {
-      "title": "EU, 테슬라 자율주행 27개국 전역 허용…주가 2% 상승",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rdkFSQUtvdVVtTm4yQ1dDbkdza3hmZTZSMXNTRFBxMzdLQV92UlZTU3I1ZGxab3JUbXlLSkJDeXJ6Z21GWkFwMm9qU1I0SjVoZ0ZiaGVhckI1VkItUDFwNm4xSzFta0FO0gFuQVVfeXFMTWMzWlZCN3lNYmhzazZwMEdnYmwycjN2OEI3Vm9RaWRNMm12RE4zRmRZaW1lZUVQWHItTW9XTG82QnpFS0xWT0hpTXNuU0dBdnNqTmNNLW5icjhiaTBtSFNXeWRYcVN6cG9MZUtqRHc?oc=5",
-      "source": "머니투데이",
-      "published": 1797338020000
-     }
-    ]
-   },
-   {
-    "q": "엔비디아 주가를 두고 왜 의견이 갈릴까?",
-    "hint": "주가가 내린 상태에서 싸다는 평가와 악재가 남았다는 평가가 맞선다.",
+    "q": "엔비디아 주가가 반토막 난 상황에서 투자자들의 의견은 어떻게 갈릴까?",
+    "hint": "싸졌다고 보는 시각과 악재가 남아있다는 시각이 맞서고 있다.",
     "sources": [
      {
       "title": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\"",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hQklrbmYyZjEwd2swbE9xZGlZaVFyVzlZTmk3X2RJaGp5SXZpSXB3cmEwRXU0UnpCelJMNWg1MmdabVBIZnAxcF9uLWdQejJjVmsyT2M5OEhvczMxSTd4R00wWmxSTzg?oc=5",
       "source": "연합뉴스TV",
       "published": 1797378960000
+     },
+     {
+      "title": "엔비디아 반토막에…증시 \"싸다\" vs \"악재 더 있다\" 팽팽",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mOHlsNnhFbHhubk1nczJuajg3clBEb083RmdZdjJ0M0xtMnk3bWx5eHROTklGMEQ0aWZ0RlZrc2NJLVlVOEk3U0NNQVdBR25IM3NOWnRkV2xmRjDSAWBBVV95cUxNMXFVXzlwNzBCUFlybThwaUhQdHJ6UDBZc1JvT1czRDdFRXhKbFg4QzdOQk5TSlpuMmxRTmJUQWFhLW9wRXNjbnFnRjF0OHk1UlpkRG9HU0FLMHRwUldjTHc?oc=5",
+      "source": "연합뉴스",
+      "published": 1797377552000
+     }
+    ]
+   },
+   {
+    "q": "삼성전자의 4분기 실적 기대감이 낮아진 가운데 무엇을 살필 수 있을까?",
+    "hint": "주주환원(주주에게 이익을 돌려줌)에 대한 소식이 나왔기 때문이다.",
+    "sources": [
+     {
+      "title": "\"삼성전자, 4분기 실적 기대 낮아졌지만…주주환원 주목\"-하나",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZMllXMnJNamRnUU5kQ2JuNWFJd3Y2MURyLTVZV3hxbVkxRVVoOFRLYURXc2hlMGNQUTRMaVdYcHF4eVlWbGkzajlkMEFSc0VSZG5KRHNyd0RIUQ?oc=5",
+      "source": "한국경제",
+      "published": 1797459935000
      }
     ]
    }
