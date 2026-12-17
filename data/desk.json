@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:06:40.346Z",
-  "evidence_signature": "1b0c5za",
-  "mode": "gemini",
+  "generated_at": "2026-12-17T05:52:36.140Z",
+  "evidence_signature": "1bowvzy",
+  "mode": "mixed",
   "topics": [
     {
       "id": "ai-payback",
@@ -96,16 +96,16 @@
           "form": ""
         },
         {
-          "id": "49257fd73a43842e7a65923db27a000c51a7dcee1358d52e48bf170e5f896c7f",
-          "title": "\"엔스케일발 AI 투자 불안…컴퓨팅 수요 둔화 우려 시기상조\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SR0lTYzJVVzBPT0l4Q3VDYjlXMnNpZ1dmZjYxNzBkYnFDU3lWNlpjUVhRbnlwekpNa1pqRThLYVN1QmpBbUZkc04teU83LXJOemNUSnI5Rk1Bdw?oc=5",
-          "source": "한국경제",
+          "id": "db16cbd80e1ec18ab72c5c292feb276ddf83f7c8afebf5e1200ca0620618b84f",
+          "title": "\"AI 거품은 주가 아닌 실적 기대에\"…韓·대만 증시부양책 역부족",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91STJSdWhPRzB2OTAzR1otbWlrNDFxR2VReUJOeXF2MzFwWFd3SjhDaDV6eUw5LVRHdXFLNV9YM2prWHlkZ1BkWG52ZHppWk14S0RudGZnUWxPNE5sTExNb3lOMTJ0eWM?oc=5",
+          "source": "뉴스1",
           "domain": "기업·주가",
-          "published": 1797203142000,
+          "published": 1797211327000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797234803424,
+          "firstSeen": 1797486656272,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -121,10 +121,10 @@
         },
         {
           "id": "quote:^KS11",
-          "title": "코스피 5,039.69 pt · 전일 대비 -1.78%",
+          "title": "코스피 5,136.59 pt · 전일 대비 1.92%",
           "url": "https://finance.yahoo.com/quote/%5EKS11/",
           "source": "Yahoo Finance",
-          "published": 1797419140000,
+          "published": 1797485450000,
           "kind": "quote",
           "symbol": "^KS11"
         },
@@ -154,7 +154,7 @@
           "source_id": "quote:^IXIC"
         },
         {
-          "text": "코스피 5,039.69 pt · 전일 대비 -1.78%",
+          "text": "코스피 5,136.59 pt · 전일 대비 1.92%",
           "type": "최근 거래",
           "source_id": "quote:^KS11"
         }
@@ -176,7 +176,7 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 AI 투자 둔화 공포가 커지면서 엔비디아 주가 100달러 추락 경고도 나온다고 전했다.",
+      "today_note": "연합인포맥스는 인공지능 투자 둔화 공포로 엔비디아 주가 하락 경고가 나왔다고 보도했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034"
@@ -300,10 +300,10 @@
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,176,000 KRW · 전일 대비 1.82%",
+          "title": "SK하이닉스 1,222,000 KRW · 전일 대비 3.91%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1797402608000,
+          "published": 1797485456000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -333,7 +333,7 @@
           "source_id": "quote:NVDA"
         },
         {
-          "text": "SK하이닉스 1,176,000 KRW · 전일 대비 1.82%",
+          "text": "SK하이닉스 1,222,000 KRW · 전일 대비 3.91%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -353,13 +353,8 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "한국경제는 엔비디아 주가가 10월 고점 대비 반토막이 났고 시총 2조9000억달러가 증발했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "da386a76a5bb4ddfac141b50e83280b7fe94545d80bb6bbc0c4c6e9c08921791"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "rus-ukr-ceasefire",
@@ -491,10 +486,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 유럽이 우크라이나 종전 협상의 물꼬를 텄다고 전했다.",
+      "today_note": "YTN은 전쟁 5년 만에 찾아온 기적이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "19b026c8eef7a8d81c52552388480ac4d9aa83fb16b680781b5890b8621d65fc"
+        "b2fcfcc48c8b8a65a26c44951de0e08b3f73c3a8f673ee5cdd1004451c5ee8a4"
       ]
     },
     {
@@ -627,7 +622,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스TV는 논란 속에서 한준호 장관이 첫발을 떼었지만 여야 대치가 이어지고 있다고 전했다.",
+      "today_note": "연합뉴스TV는 논란 속 첫발 뗀 한준호라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "e9643dc6ee015c44db67b13b1491c5b9ea2fc1b7058e41302e84767ea7d78359"
@@ -665,6 +660,36 @@
       "term_plain": "나라가 해외에 물건을 팔아 번 돈에서 해외 물건을 사 오며 쓴 돈을 뺀 값이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "bd22d118c73f13c11004478868950e4e7164aa581b6fcc3bc8978333f783a772",
+          "title": "삼성전자 실적 전망 낮춘 하나증권…목표가 40만원 유지한 이유",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mbk1PNVNmVkE2b0NxcGF5T1ljOTI1RUFua185M3UxZWRTeE12dEtuNDJSdmNhaURWQ3N6RGtTMS14dkxlLU50Zjcxa01WaUM0MGQxend1dGM2Q09IUUpNck02V1FUMHpwSWc?oc=5",
+          "source": "비즈워치",
+          "domain": "기업·주가",
+          "published": 1797471363000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797486656272,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "fd5cf266eeb07a23a70095a90065085477c2518915450cae1628699c06e553f6",
+          "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5",
+          "source": "조선일보",
+          "domain": "기업·주가",
+          "published": 1797461760000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797486656272,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "157a30c2156dc8dee3052438d3c861dfae7ffa37fccec6c77a56462f9ea6a9ad",
           "title": "\"삼성전자, 4분기 실적 기대 낮아졌지만…주주환원 주목\"-하나",
@@ -711,50 +736,20 @@
           "form": ""
         },
         {
-          "id": "5b7e2bb3f654cc1c577362badc17a0b7f95984cd67112d16361bc0354b65af3b",
-          "title": "수출 호황 무색한 고용 성적표…올해 정부 전망치 달성 '빨간불'",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldXBsVnMzcm1YbGVFZ01DZXh0OEF1YU1ZMTJ5b1pJczNVdDlQNzJVMy1FZFhBU1FCVlJBWXQwX1I5ZjkySnp5RjI1aVZlcWh1My05aUwwOVVrb0ZqaEJHNDgxZ1pWV3RKMTVYMENZekk?oc=5",
-          "source": "연합인포맥스",
-          "domain": "정치·정책",
-          "published": 1797385224000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797400588539,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "e6b27aec2c5c14ac17a317f2ad66b08ae4ff2ea55fbc14573ad3bedeed4703b7",
-          "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YVUstZnVlZlJXQUQ2TzBydHhTSlVBOWNTSjRNMXlUQ09BTE94R2xzNV84ZHptRE03aFB3ckM2VTZtWkJfQ0Q3Nl9aMjgxelI3S1hvQzhmVEd3VUXSAWBBVV95cUxOdFBzU2N0UUY5T2xBVzIyVmtvOXQycEppUnl2OVAtSDBldV9rcW1pSXNWNjI3Q0lHam5zXzZCSWNUN3M5VlVtV2RfYy1sWVowdnB2OTRuajB3VFdDeXVHcnI?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797344308000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797441234708,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
           "id": "quote:005930.KS",
-          "title": "삼성전자 174,000 KRW · 전일 대비 1.34%",
+          "title": "삼성전자 178,000 KRW · 전일 대비 2.30%",
           "url": "https://finance.yahoo.com/quote/005930.KS/",
           "source": "Yahoo Finance",
-          "published": 1797402619000,
+          "published": 1797485454000,
           "kind": "quote",
           "symbol": "005930.KS"
         },
         {
           "id": "quote:000660.KS",
-          "title": "SK하이닉스 1,176,000 KRW · 전일 대비 1.82%",
+          "title": "SK하이닉스 1,222,000 KRW · 전일 대비 3.91%",
           "url": "https://finance.yahoo.com/quote/000660.KS/",
           "source": "Yahoo Finance",
-          "published": 1797402608000,
+          "published": 1797485456000,
           "kind": "quote",
           "symbol": "000660.KS"
         },
@@ -769,22 +764,22 @@
       "refreshed_on": "2026-12-17",
       "facts": [
         {
-          "text": "\"삼성전자, 4분기 실적 기대 낮아졌지만…주주환원 주목\"-하나",
+          "text": "삼성전자 실적 전망 낮춘 하나증권…목표가 40만원 유지한 이유",
           "type": "보도 제목",
-          "source_id": "157a30c2156dc8dee3052438d3c861dfae7ffa37fccec6c77a56462f9ea6a9ad"
+          "source_id": "bd22d118c73f13c11004478868950e4e7164aa581b6fcc3bc8978333f783a772"
         },
         {
-          "text": "엔비디아, 美 대중국 반도체 수출 확대 기대…주가 3%↑",
+          "text": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
           "type": "보도 제목",
-          "source_id": "189b6568f516f256f238d09c62c06deebf3eb00b1108bdfd19a3a38ee88f893e"
+          "source_id": "fd5cf266eeb07a23a70095a90065085477c2518915450cae1628699c06e553f6"
         },
         {
-          "text": "삼성전자 174,000 KRW · 전일 대비 1.34%",
+          "text": "삼성전자 178,000 KRW · 전일 대비 2.30%",
           "type": "최근 거래",
           "source_id": "quote:005930.KS"
         },
         {
-          "text": "SK하이닉스 1,176,000 KRW · 전일 대비 1.82%",
+          "text": "SK하이닉스 1,222,000 KRW · 전일 대비 3.91%",
           "type": "최근 거래",
           "source_id": "quote:000660.KS"
         }
@@ -803,13 +798,13 @@
           "published": 1797400800000
         }
       ],
-      "scope": "both",
+      "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 삼성전자 4분기 실적 기대 낮아졌지만 주주환원 주목된다고 전했다.",
+      "today_note": "비즈워치는 삼성전자 실적 전망 낮춘 하나증권에 대해 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "157a30c2156dc8dee3052438d3c861dfae7ffa37fccec6c77a56462f9ea6a9ad"
+        "bd22d118c73f13c11004478868950e4e7164aa581b6fcc3bc8978333f783a772"
       ]
     },
     {
@@ -834,6 +829,21 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "fd5cf266eeb07a23a70095a90065085477c2518915450cae1628699c06e553f6",
+          "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5",
+          "source": "조선일보",
+          "domain": "기업·주가",
+          "published": 1797461760000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797486656272,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "be64178399121bc999d0c9930bcb3cc31cce9f6ffc154d4c885a8d2b7817bfdb",
           "title": "미국 국채금리 상승…10년물 4.9% 육박, 30년물 5.3% 근접",
@@ -893,21 +903,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "6389c42860866634792062a31a8ec94db0dcd14ccf0e1ef3e07cc78e539b4757",
-          "title": "美中 '관세·반도체 통제' 해법찾기 삐걱",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4S25IUmtEUGNuMzM1LTFYVWw0Z09sd3hNZklGa2R4WUtBUy00YnBZcnhqVVZwaVlJbFNXQTVjNGtwdnl2UWVpNHNjX0o5LVlGMVFBYXp0YWxybGxSc2ZfQ0NMTXQzSHZr0gFuQVVfeXFMTkVqY2RUa29BakFIUXpMOFFkSWxBZkh3cFlUVC1xUldBc3NoU2k2QlFEYXdqX25wR2ZOY3FrTnFzaV96M09peE8yd19Ccks2bTFHay03eVltSTQ1TXgwdl9fazdsS1g2dmtOMF9QT0E?oc=5",
-          "source": "머니투데이",
-          "domain": "정치·정책",
-          "published": 1797360300000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797400588539,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -915,14 +910,14 @@
       "refreshed_on": "2026-12-13",
       "facts": [
         {
+          "text": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
+          "type": "보도 제목",
+          "source_id": "fd5cf266eeb07a23a70095a90065085477c2518915450cae1628699c06e553f6"
+        },
+        {
           "text": "미국 국채금리 상승…10년물 4.9% 육박, 30년물 5.3% 근접",
           "type": "보도 제목",
           "source_id": "be64178399121bc999d0c9930bcb3cc31cce9f6ffc154d4c885a8d2b7817bfdb"
-        },
-        {
-          "text": "AI 투자 둔화 공포…엔비디아 주가 100달러 추락 경고도",
-          "type": "보도 제목",
-          "source_id": "eb3bebdfea64955467d2f55f749e7aab56a84630f52726639a7208956792e034"
         }
       ],
       "why_sources": [
@@ -942,7 +937,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스1은 미국 국채금리 상승 10년물 4.9% 육박, 30년물 5.3% 근접이라고 전했다.",
+      "today_note": "뉴스1은 미국 국채금리 상승에 대해 보도했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "be64178399121bc999d0c9930bcb3cc31cce9f6ffc154d4c885a8d2b7817bfdb"
@@ -1078,10 +1073,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 올해도 세계를 뒤흔든 트럼프의 행보를 전했다.",
+      "today_note": "경향신문은 이 대통령이 시진핑과 16분간 회동했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "f4b213b7247ba655b17480be4ef788ea2bf613e52c979ee637624d52cbbc1434"
+        "c907ca9e67ff9edac28648a0ab68f780ffee9059e72179caa20dbbe3552b547a"
       ]
     },
     {
@@ -1349,10 +1344,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "머니투데이는 美中 '관세·반도체 통제' 해법찾기 삐걱이라고 전했다.",
+      "today_note": "뉴스1은 미국 국채금리가 상승했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "6389c42860866634792062a31a8ec94db0dcd14ccf0e1ef3e07cc78e539b4757"
+        "be64178399121bc999d0c9930bcb3cc31cce9f6ffc154d4c885a8d2b7817bfdb"
       ]
     },
     {
@@ -1472,19 +1467,19 @@
         },
         {
           "id": "quote:KRW=X",
-          "title": "원/달러 1,350.38 원 · 전일 대비 0.71%",
+          "title": "원/달러 1,347.38 원 · 전일 대비 0.48%",
           "url": "https://finance.yahoo.com/quote/KRW%3DX/",
           "source": "Yahoo Finance",
-          "published": 1797465820000,
+          "published": 1797486655000,
           "kind": "quote",
           "symbol": "KRW=X"
         },
         {
           "id": "quote:GC=F",
-          "title": "금 3,680.1 $ / oz · 전일 대비 -1.55%",
+          "title": "금 3,699 $ / oz · 전일 대비 1.65%",
           "url": "https://finance.yahoo.com/quote/GC%3DF/",
           "source": "Yahoo Finance",
-          "published": 1797465207000,
+          "published": 1797486044000,
           "kind": "quote",
           "symbol": "GC=F"
         },
@@ -1514,7 +1509,7 @@
           "source_id": "quote:^VIX"
         },
         {
-          "text": "원/달러 1,350.38 원 · 전일 대비 0.71%",
+          "text": "원/달러 1,347.38 원 · 전일 대비 0.48%",
           "type": "최근 거래",
           "source_id": "quote:KRW=X"
         }
@@ -1536,17 +1531,17 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라라고 전했다.",
+      "today_note": "조선비즈는 원·달러 환율이 5.6원 오른 1350원이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "d08cee6aa296a9d1240f84802c53d638890f3f90a74ec97e9756939ac43da896"
+        "9c57589717a6e5e6d162f8997e155a0286d87c91db678fae97d610415b4613da"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-12-10T00:07:34.000Z",
-    "to": "2026-12-16T23:51:17.000Z",
-    "news_count": 412,
+    "from": "2026-12-10T05:54:00.000Z",
+    "to": "2026-12-17T03:17:48.000Z",
+    "news_count": 402,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1591,7 +1586,7 @@
       "complete": true
     }
   ],
-  "accepted_topics": 10,
+  "accepted_topics": 9,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
