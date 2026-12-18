@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-18",
+ "reviewed_at": "2026-12-19",
  "model": "gemini-3.5-flash",
  "domestic": [
   {
@@ -296,33 +296,37 @@
    "added_on": "2026-12-16"
   },
   {
-   "id": "lee_president_stock_remark",
-   "title": "한국 주식시장에 대한 이 대통령 발언",
-   "what": "이 대통령이 한국 주식시장이 지금 가장 쌀 수도 있다고 말했다는 보도가 나왔다.",
+   "id": "bok_relocation_conflict",
+   "title": "한국은행 지방 이전 공방과 경고",
+   "what": "지방 이전 공방 속에서 재경부가 한은에 경고했다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "이 대통령",
-     "says": "주가가 얼마나 오를지는 상상에 맡기겠다고 전했다."
+     "who": "재경부",
+     "says": "공적기관으로서 책임 있는 자세가 필요하다."
+    },
+    {
+     "who": "한은",
+     "says": "F4 회의 연기를 요청했다."
     }
    ],
-   "why": "주식시장에 대한 자신감을 보인 발언이다.",
-   "next": "주식시장이 어떻게 움직일지 확인해야 한다.",
+   "why": "금감원만 서울 잔류하는 논란이 생기고 지방 이전 갈등이 커졌다.",
+   "next": "지방 이전 공방이 계속될 예정이다.",
    "heat": 3,
    "sources": [
     {
-     "title": "이대통령 \"지금이 韓 주식 가장 쌀 수도…얼마나 오를지는 상상에 맡기겠다\"",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNkc1X0RJQWdNWFJjWFVCZU53dTduS1FoWXdZXzF6Rjk2ZDEwMEJXbE5PbDJHaHRkeVRxQVZxakREVzFDSVBvaWVHMEMta0liR09DVzExelF4MzNGdzhESndrMTFwTThQREFF?oc=5",
-     "source": "조선일보",
-     "published": 1797210859000
+     "title": "재경부도 '이전 반발' 한은에 경고…\"공적기관 책임있는 자세 필요\"",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12R05VUFdpRC1QeUlsS3V3NTVtOEl5ek0yeDgzNWRCY2FQOERtTHV4QkxWUWtEczVwZ0taNGJMeExCS0R0NUpBN2o3dW9pZHJrMTJLejdPaVJkYlhRb2pMckNoVHpTWWdzc050Z1pleDQ?oc=5",
+     "source": "연합인포맥스",
+     "published": 1797570002000
     },
     {
-     "title": "\"한국 주식시장, 지금이 가장 싸다\"…자신감 보인 이 대통령 [지금이뉴스]",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pcVpKZEI1SXd4TWV2S0s1M3JJUzY1Rk9ZOGNUTHRFckdlandIYzh3TUF4aFN3bS1idm5mei1nMEFfc2lQRzA3SkRDeEphS0o2bHNwdWNwUzZsR1dBYUI4N3BSUy1GYnFWRDFFODRFWDd3RjRuTHc?oc=5",
-     "source": "YTN",
-     "published": 1797222000000
+     "title": "지방 이전 공방 속 한은 “F4 회의 연기 요청”…금감원만 ‘서울 잔류’ 논란도",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzRHSnY4S1ZhSzJvLUotUzBIYUJ5MHoxRktsQnJqc3Z2QXE4Yl9YcUVyMHBuUFhMSXA1dk81VmZyZTVySTZmbEZhWThfb25QVnFET0ExZzJZbVU2LXZGbVZVUXY3VUUzczU5bklSSkdKNnRheTJvOU91dFRCWTM0cTFCQ2VWdWtMbmViQ2Nn?oc=5",
+     "source": "조선일보",
+     "published": 1797556980000
     }
    ],
-   "added_on": "2026-12-14"
+   "added_on": "2026-12-19"
   },
   {
    "id": "yoon_poll_supreme_court",
@@ -704,13 +708,8 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "연말 국회 파행과 민생법안 표류",
-   "added": "트럼프 경제 책사의 한국 반도체 흑자 발언"
-  },
-  {
-   "side": "international",
-   "removed": "트럼프·시진핑 통화와 미중 무역 휴전 연장",
-   "added": "중국의 미중 무역전쟁 휴전 추가 연장 합의 발표"
+   "removed": "한국 주식시장에 대한 이 대통령 발언",
+   "added": "한국은행 지방 이전 공방과 경고"
   }
  ],
  "history": [
@@ -881,6 +880,16 @@
      "side": "international",
      "removed": "트럼프·시진핑 통화와 미중 무역 휴전 연장",
      "added": "중국의 미중 무역전쟁 휴전 추가 연장 합의 발표"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "한국 주식시장에 대한 이 대통령 발언",
+     "added": "한국은행 지방 이전 공방과 경고"
     }
    ]
   }

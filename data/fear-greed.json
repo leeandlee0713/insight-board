@@ -3,10 +3,10 @@
   "name": "CNN Business Fear & Greed Index",
   "url": "https://edition.cnn.com/markets/fear-and-greed"
  },
- "score": 35,
+ "score": 40.4,
  "zone": "fear",
- "as_of": "2026-12-18T12:35:22.000Z",
- "fetched_at": "2026-12-18T12:52:40.124Z",
+ "as_of": "2026-12-18T21:51:38.000Z",
+ "fetched_at": "2026-12-18T22:09:16.634Z",
  "previous": {
   "close": 32,
   "week": 27.8,
@@ -17,25 +17,25 @@
   {
    "key": "market_momentum_sp500",
    "name": "주가 모멘텀 (S&P 500 vs 125일 평균)",
-   "score": 10,
+   "score": 14,
    "zone": "extreme fear"
   },
   {
    "key": "stock_price_strength",
    "name": "52주 신고가 vs 신저가",
-   "score": 36.4,
+   "score": 41.8,
    "zone": "fear"
   },
   {
    "key": "stock_price_breadth",
    "name": "상승·하락 거래량 폭",
-   "score": 38.6,
+   "score": 41.8,
    "zone": "fear"
   },
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션 비율",
-   "score": 43.4,
+   "score": 28.4,
    "zone": "fear"
   },
   {
@@ -47,13 +47,13 @@
   {
    "key": "safe_haven_demand",
    "name": "안전자산 수요 (주식 vs 채권)",
-   "score": 56.4,
-   "zone": "greed"
+   "score": 93.6,
+   "zone": "extreme greed"
   },
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 15.4,
+   "score": 13.4,
    "zone": "extreme fear"
   }
  ],
@@ -292,11 +292,11 @@
   ],
   [
    1797465600000,
-   35
+   37.4
   ],
   [
-   1797597322000,
-   35
+   1797630698000,
+   40.4
   ]
  ]
 }
