@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T22:05:23.030Z",
- "model": "gemini-3.5-flash",
- "headline": "미국 증시가 오르고 반도체 주가가 크게 상승했다.",
- "summary": "코스피 지수는 전일 대비 +2.87% 오른 5,153.66으로 마감했다. 마이크론 실적 발표를 앞두고 반도체 기업 주가가 크게 올랐다.",
+ "generated_at": "2026-12-18T05:23:08.886Z",
+ "model": "gemini-3.5-flash-lite",
+ "headline": "반도체 훈풍과 뉴욕증시 상승 속에 코스피가 5,159.92를 기록했다",
+ "summary": "코스피는 전일 대비 +0.12% 오른 5,159.92로 마감했다. 반도체 호황과 뉴욕증시 급등 소식이 전해졌다.",
  "sources": [
   {
    "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
@@ -12,35 +12,55 @@
    "published": 1797494200000
   },
   {
-   "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
+   "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
    "source": "MBC",
-   "published": 1797541949000
+   "published": 1797550797000
   }
  ],
  "questions": {
-  "주식": [
+  "정치": [
    {
-    "q": "마이크론 실적 발표 기대감이 증시에 어떤 힘을 줄까?",
-    "hint": "마이크론 실적 기대감에 미국과 한국 반도체 주가가 함께 상승했다.",
+    "q": "한국은행의 지방 이전 논란에 대해 어떻게 생각하는가",
+    "hint": "한국은행 팀·부장들이 지방 이전에 반발하는 목소리가 나왔다",
     "sources": [
      {
-      "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
-      "source": "MBC",
-      "published": 1797541949000
-     },
-     {
-      "title": "반도체 훈풍에 코스피 상승 마감…5,100선 회복",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YzNhdXFRcXlWSHNQU3dBWWRpSWY1Q3Y2YlhpN1VPN1VobjlxRm1EQU5pZUZ5TWRGZVhva1FZY2djVWxFQkw0ejI2VEdHdVhKRGs0UG04R1dnVWfSAWBBVV95cUxPenZxeHl4T3lSeV9CelZRSy1xUW15RXU3ZUoxeVZNNGJIeGF3c1ZpUkpvemdNbzg3bm9FS3Zrajh0OTRQRklHYUhBa2tNa04zOHB3aVd6WFRnOVVlOUJyTDU?oc=5",
-      "source": "연합뉴스",
-      "published": 1797494200000
+      "title": "한은 팀·부장도 지방 이전 반발… \"정부가 금리도 마음대로 할 수 있어\"",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUJ3U2xFMTBqQ1RaT1d0X0NVWHpKQTR4X1g1QVFIeVVRdEtXeWxmVXRnQk9vY3R1bXNQdTFZcFVwWG1FUzBYZkFCem9FYi1DYV9HU3gxYXl4RFVJbFlQTWxjbE5jM25nNDZ0NHpSUHcxM0ZkQ0QtS0JiRGtEd2taQjVGUDEyWkZDN201Q2dn?oc=5",
+      "source": "조선일보",
+      "published": 1797557880000
      }
     ]
    },
    {
-    "q": "SK하이닉스는 자사주(자기 회사 주식)를 얼마만큼 사들였을까?",
-    "hint": "SK하이닉스가 20조원 규모의 2차 자사주 매입을 완전히 마쳤다.",
+    "q": "정부가 추진하는 양극화 완화 정책 공모에 참여해 본 적 있는가",
+    "hint": "정부가 양극화 완화 방안을 온라인으로 공모하고 있다",
+    "sources": [
+     {
+      "title": "'양극화 완화 정책' 온라인 공모…의견 내면 관계부처가 검토",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vbVpXR1JlbnQyVVU3TVVGLXpJQTZkdUhvNElhZFhKRFlJYWIwS04zRnlhMWk0NWw5MWJzeXc0eHgwdGJaeGhtRzZKVUxFSzRyUnkxYWJVR3VmRE3SAWBBVV95cUxPWWFQQ0tBZDY1dHotdGxoaFYtbXZNM0RTWmVFcHd3a2h0OWd2UHUxbnpWcjZTRlU4UlZmYkVmMUtNWkRscm9fdWlyX3FrdXYxTVZ4WU9PVS1NUm9TY2FUOXA?oc=5",
+      "source": "연합뉴스",
+      "published": 1797553775000
+     }
+    ]
+   }
+  ],
+  "주식": [
+   {
+    "q": "엔비디아 주가가 하락할 때 손절해야 할까",
+    "hint": "과거 50% 이상 폭락을 모두 회복했다는 분석이 나왔다",
+    "sources": [
+     {
+      "title": "\"엔비디아 과거 50% 이상 폭락 모두 회복으로 끝났다\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5STZXVi1jbzlDN1ROQTFlUS1OSThZZTNKWld0TElHaGJoX0tNVWMtNVEyWGdsLWIyQllqZklEbzdkekVaa0FRMEJIM3ZFVVI2dXF5cVVHRVN2ZGRQTGtXZ1dBNGdoZ1pzWUJOZlFpYWc?oc=5",
+      "source": "연합인포맥스",
+      "published": 1797556377000
+     }
+    ]
+   },
+   {
+    "q": "SK하이닉스의 2차 자사주 매입 완료가 주가에 어떤 영향을 줄까",
+    "hint": "SK하이닉스가 20조원 규모의 2차 자사주 매입을 완료했다",
     "sources": [
      {
       "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
