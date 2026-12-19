@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T12:04:53.902Z",
+ "generated_at": "2026-12-19T17:05:01.813Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 증시는 상승했고 코스피는 소폭 내렸다.",
- "summary": "코스피는 전일 대비 0.06% 내린 5,150.48로 장을 마쳤다. 일본은행은 기준금리(기준이 되는 금리)를 1.5%로 다시 올렸다.",
+ "headline": "코스피가 5,150.48로 내리고 세계 주요국은 금리를 올린다.",
+ "summary": "코스피는 전일 대비 0.06% 내린 5,150.48로 마감했다. 미국에 이어 유로존과 일본도 금리를 올리며 세계적으로 재긴축(돈줄 죄기)이 일어났다.",
  "sources": [
   {
    "title": "코스피, 0.06% 내린 5,150.48 마감…코스닥은 0.47% 상승 마감",
@@ -12,17 +12,29 @@
    "published": 1797575760000
   },
   {
-   "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yaWNUZ19fQ1BvYWc0UWlnV0tXTXJfOHJHUjU1Z19sR3dVeXlidHNUM2thcnlBdlB3T1hpcHpFcEszbXpqdDZiN3dMblRCbWctck5tWGt1ZTZsMWvSAWBBVV95cUxQbURSWTBIcDU5Z1RGSGVqTV9UaHp6S3BqX2JDSXYteHRnOVk4cXdSazAyVDlnR3YzbTJNYVdxWnZFTHdpRmdoWG9WakZxejQ4TnM0NXF2V0lHbGdudGtGZmc?oc=5",
-   "source": "연합뉴스",
-   "published": 1797581529000
+   "title": "'전 세계적 재긴축'…미국 이어 유로존·일본도 금리인상",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YWUJCaE9xOHlyZl9WcmI3WnQxa0NaTzZqNDVOeVY3OXJQVGo3d1owUXZrdWFPZ0pRaVFXOEtDOXFkZVlOV2NIX0wtRnRkbnlNNVZTaEd3S1lIdTNUanVOd3NTaWRGcTAxQlE?oc=5",
+   "source": "SBS",
+   "published": 1797577213000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한미정상회담에서 주한미군 비용 문제가 다뤄질까?",
-    "hint": "트럼프가 주한미군을 이유로 방위비를 더 내라고 요구했다.",
+    "q": "한미 정상회담에서 원자력 잠수함 논의가 진전될 수 있을까?",
+    "hint": "대미 투자에 상응하는 원잠과 우라늄 농축 진전이 주요 안건이다.",
+    "sources": [
+     {
+      "title": "한미 정상회담... 대미투자 상응하는 원잠·우라늄 농축 진전이 관건",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTVKYl9jN0M0dzZfUXJwakczLW93TXZCMWdnaDZjT0hma2oyWk5ydkxaWjhoNkZCUEZWUnB5NE5aa0xWR3BJYnY0TV9ZMEFneG1MaC1CSVowYkdWQ2ZMSllYYkczUjRoakliY3Myc3YxcVQtbjJRVXhJX3FlTmh0R0JuVTlyS01j?oc=5",
+      "source": "조선일보",
+      "published": 1797608340000
+     }
+    ]
+   },
+   {
+    "q": "트럼프가 방위비 상향을 요구하면 한미 관계는 어떻게 될까?",
+    "hint": "트럼프가 주한미군을 고리로 돈을 더 내라고 압박했다.",
     "sources": [
      {
       "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
@@ -31,42 +43,30 @@
       "published": 1797643120000
      }
     ]
-   },
-   {
-    "q": "정부의 양극화(빈부 격차) 완화 정책에 의견을 낼 수 있을까?",
-    "hint": "정부가 양극화 완화 정책을 온라인에서 공모받고 있다.",
-    "sources": [
-     {
-      "title": "정부, 양극화 완화 정책 31일까지 온라인 공모",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qOHVhVnU2eExNTktYdEN0QUREOURvZEZZZXk3c0lNTTVzMzFfSTlYVzl4R1VyYXhCaS1Lb044V0tEb1UtX0JYOXd3b0Z5Y0JyZzBSNXR0Vm56SGN5UXc?oc=5",
-      "source": "YTN",
-      "published": 1797558720000
-     }
-    ]
    }
   ],
   "주식": [
    {
-    "q": "현대차그룹이 새만금에 AI 데이터센터(정보를 모아두는 시설)를 짓는 이유는 무엇일까?",
-    "hint": "현대차그룹이 새만금 AI 데이터센터 투자를 본격적으로 진행한다.",
-    "sources": [
-     {
-      "title": "현대차그룹, 새만금 AI 데이터센터 투자",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUtIBYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUg?oc=5",
-      "source": "연합뉴스",
-      "published": 1797560694000
-     }
-    ]
-   },
-   {
-    "q": "삼성전자가 D램(컴퓨터 메모리 반도체) 시장 1위를 다시 차지할 수 있을까?",
-    "hint": "삼성전자가 올해 D램 매출 1위를 되찾을 것이라는 전망이 나왔다.",
+    "q": "삼성전자가 올해 D램 매출 1위를 다시 가져올까?",
+    "hint": "삼성전자가 SK하이닉스를 제치고 연간 D램 매출 1위를 탈환한다는 전망이 나왔다.",
     "sources": [
      {
       "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrctIBYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrcg?oc=5",
       "source": "연합뉴스",
       "published": 1797572402000
+     }
+    ]
+   },
+   {
+    "q": "마이크론 실적 발표 후 주가는 왜 떨어졌을까?",
+    "hint": "마이크론이 사상 최대 실적을 냈지만 주가는 6% 급락했다.",
+    "sources": [
+     {
+      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YXk2SmhZWXZiSHN3eXFPMm8xWlFWekVLc0R1S2JwbkZpdXQzaVJyeHE4ZXhvYUI2eUNmc3BhU2ZZN2h2X05ON1Z2NFU2RTdQb1FsZDdZazhVY1Et?oc=5",
+      "source": "뉴스핌",
+      "published": 1797602940000
      }
     ]
    }
