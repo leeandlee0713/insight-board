@@ -1,22 +1,40 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T05:11:48.722Z",
+ "generated_at": "2026-12-19T12:04:53.902Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 증시는 오르고 한국 증시는 머뭇거린다.",
- "summary": "나스닥 지수가 24,888.18로 올랐으나 코스피 지수는 5,150.48로 떨어졌다. 미국 반도체 주가 상승에도 한국 주식 시장은 하락 마감했다.",
+ "headline": "미국 증시는 상승했고 코스피는 소폭 내렸다.",
+ "summary": "코스피는 전일 대비 0.06% 내린 5,150.48로 장을 마쳤다. 일본은행은 기준금리(기준이 되는 금리)를 1.5%로 다시 올렸다.",
  "sources": [
   {
-   "title": "미 반도체주 훈풍에도 흔들린 코스피…하락 마감",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQ21yekx6eGd5SG5XUlcya2VTMElOd1o0QzNHc1RjQW5BbTRnSjFJZkFabnU2M05LOVRhR1ZySjBFaEdjdDN1ZXZYZW1EM2hhQ1hlTFpudlMtOE13SzZVaUxKZ1FLZGc?oc=5",
+   "title": "코스피, 0.06% 내린 5,150.48 마감…코스닥은 0.47% 상승 마감",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54U2lQZlJfM3RGWWhJTm92dlF3cFh5X2hsNEFxQ1l0eHdNTG14YmZwRHItNi1YWmJyRlpQYm0yZlFKY3dmLWk4YUZtSkpwbkxqcmlKSjlQWHFHMkc4YUlJY3hRZnh5M1E?oc=5",
    "source": "연합뉴스TV",
-   "published": 1797580020000
+   "published": 1797575760000
+  },
+  {
+   "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yaWNUZ19fQ1BvYWc0UWlnV0tXTXJfOHJHUjU1Z19sR3dVeXlidHNUM2thcnlBdlB3T1hpcHpFcEszbXpqdDZiN3dMblRCbWctck5tWGt1ZTZsMWvSAWBBVV95cUxQbURSWTBIcDU5Z1RGSGVqTV9UaHp6S3BqX2JDSXYteHRnOVk4cXdSazAyVDlnR3YzbTJNYVdxWnZFTHdpRmdoWG9WakZxejQ4TnM0NXF2V0lHbGdudGtGZmc?oc=5",
+   "source": "연합뉴스",
+   "published": 1797581529000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "정부가 추진하는 양극화(소득 격차) 완화 정책 공모에 대해 아시나요?",
-    "hint": "정부가 빈부 격차를 줄이기 위해 국민의 아이디어를 모은다.",
+    "q": "한미정상회담에서 주한미군 비용 문제가 다뤄질까?",
+    "hint": "트럼프가 주한미군을 이유로 방위비를 더 내라고 요구했다.",
+    "sources": [
+     {
+      "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTlk1M255b0ZWRkpQOHN4OTl0VEFveldiVENCNDJSUTVZVEYxV2hCMW9fc1ZwYW9zaG1NN3VPd2lCSGNqMFRWX1cxTjBGWC1oUGhrMExmZEZ5S0nSAWBBVV95cUxOZmZLRFg5a09ZSmhiWnRCS3dHc0NCbGxzdE4xNkR6aWxnOURNa0cwQklUN3B4MlZDcnFZcVRGbmxlM0JiYzRialdaeXhuX2ZZS2Zkem1xSzgteHZ2akpKSnM?oc=5",
+      "source": "연합뉴스",
+      "published": 1797643120000
+     }
+    ]
+   },
+   {
+    "q": "정부의 양극화(빈부 격차) 완화 정책에 의견을 낼 수 있을까?",
+    "hint": "정부가 양극화 완화 정책을 온라인에서 공모받고 있다.",
     "sources": [
      {
       "title": "정부, 양극화 완화 정책 31일까지 온라인 공모",
@@ -25,42 +43,30 @@
       "published": 1797558720000
      }
     ]
-   },
-   {
-    "q": "단기 고용이 많은 기업에 고용보험료를 더 물리는 법안이 통과된 것을 아시나요?",
-    "hint": "짧은 기간 일하는 사람을 많이 뽑는 회사의 보험료 부담이 늘어난다.",
-    "sources": [
-     {
-      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5SE1OSXVRYnA1ZTRrLXg2a3RyX3hUQ19ZQXJvQ2lpVWUtejl5SUVnWmdGd0k5ZkFvVjlZREpjWXk0UXRxdmVwUlVjdkViQTctOEY4ZTVRQVdLVkRrWmFqStIBYEFVX3lxTFA5SE1OSXVRYnA1ZTRrLXg2a3RyX3hUQ19ZQXJvQ2lpVWUtejl5SUVnWmdGd0k5ZkFvVjlZREpjWXk0UXRxdmVwUlVjdkViQTctOEY4ZTVRQVdLVkRrWmFqSg?oc=5",
-      "source": "연합뉴스",
-      "published": 1797643430000
-     }
-    ]
    }
   ],
   "주식": [
    {
-    "q": "삼성전자가 올해 D램(컴퓨터 기억장치) 매출 1위를 되찾는다는 조사를 보셨나요?",
-    "hint": "메모리 반도체 시장에서 삼성전자와 SK하이닉스가 1위 자리를 두고 다툰다.",
-    "sources": [
-     {
-      "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrctIBYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrcg?oc=5",
-      "source": "연합뉴스",
-      "published": 1797572402000
-     }
-    ]
-   },
-   {
-    "q": "현대차그룹이 새만금에 AI 데이터센터(정보 저장 시설)를 짓는다는 사실을 아시나요?",
-    "hint": "인공지능 기술 개발을 위해 대규모 전산 센터에 투자한다.",
+    "q": "현대차그룹이 새만금에 AI 데이터센터(정보를 모아두는 시설)를 짓는 이유는 무엇일까?",
+    "hint": "현대차그룹이 새만금 AI 데이터센터 투자를 본격적으로 진행한다.",
     "sources": [
      {
       "title": "현대차그룹, 새만금 AI 데이터센터 투자",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUtIBYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUg?oc=5",
       "source": "연합뉴스",
       "published": 1797560694000
+     }
+    ]
+   },
+   {
+    "q": "삼성전자가 D램(컴퓨터 메모리 반도체) 시장 1위를 다시 차지할 수 있을까?",
+    "hint": "삼성전자가 올해 D램 매출 1위를 되찾을 것이라는 전망이 나왔다.",
+    "sources": [
+     {
+      "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrctIBYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrcg?oc=5",
+      "source": "연합뉴스",
+      "published": 1797572402000
      }
     ]
    }

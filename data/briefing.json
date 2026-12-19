@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612190510",
- "generated_at": "2026-12-19T05:10:50.855Z",
+ "briefing_id": "brf-202612191204",
+ "generated_at": "2026-12-19T12:04:51.142Z",
  "mode": "rule",
- "item_count": 56,
+ "item_count": 53,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -44,20 +44,20 @@
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 81.05,
-   "changePct": -0.564350538798486
+   "price": 80.69,
+   "changePct": -1.006014126781607
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3675.1,
-   "changePct": -1.5932120200390698
+   "price": 3677.9,
+   "changePct": -1.5182374597974668
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.466,
-   "changePct": 1.0071149056397388
+   "price": 5.45,
+   "changePct": 0.7114482685211421
   },
   {
    "symbol": "^VIX",
@@ -74,8 +74,8 @@
   {
    "symbol": "^DJI",
    "label": "다우",
-   "price": 49574.6,
-   "changePct": 1.2268010072352231
+   "price": 49574.63,
+   "changePct": 1.2268622644925564
   },
   {
    "symbol": "^IRX",
@@ -98,14 +98,14 @@
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 88.23,
-   "changePct": -1.5949181393059564
+   "price": 87.8,
+   "changePct": -2.074507680279547
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 46849.45,
-   "changePct": 4.638814479684594
+   "price": 47105.59,
+   "changePct": 3.0693108775749156
   },
   {
    "symbol": "AUDUSD=X",
@@ -248,8 +248,8 @@
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0671,
-   "changePct": -0.006327078155288213
+   "price": 1.0669,
+   "changePct": -0.5745264500825575
   },
   {
    "symbol": "^FTSE",
@@ -429,7 +429,7 @@
    "symbol": "RHM.DE",
    "label": "라인메탈",
    "price": 776.4,
-   "changePct": -1.8209393039012922
+   "changePct": -1.384477068712353
   },
   {
    "symbol": "PAVE",
@@ -610,24 +610,24 @@
   },
   {
    "domain": "정치·정책",
-   "summary": "美 트럼프, 中 무역 휴전 \"올바른 합의하면 연장\"",
+   "summary": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
    "sentiment": "neutral",
    "sources": [
     {
-     "id": "1ccf3a0a3ec8d701e7114b2af5c4838e188ea9d5c3aabbf21c495ba30404eabf",
-     "title": "美 트럼프, 中 무역 휴전 \"올바른 합의하면 연장\"",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ySlgzSmZoNnZPWDAyTEVfcDdHV1VYcTU2XzlCeUpjOU9hSmZoM05YUEFVV2NOLU5zeGJ6U2FNWkFxRm03YUhFSzhNVXN5Y1RaT3J6Nm1HN3YyUQ?oc=5",
-     "source": "파이낸셜뉴스",
+     "id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae",
+     "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVUZKcUxRS2tEWlF5UVJMQ1pyUzZxcFJGUjRFZHdPbUluWmNRTi1sUjN1WXhuOG9xZTQ0eEF0ZDlxT1h6eVp4X2ZzaHhoQzBpckltY2xSNEdJbThjczZ6dnlZczN0T2JsRHlOd1M0NVc?oc=5",
+     "source": "연합인포맥스",
      "domain": "정치·정책",
-     "published": 1797553407000
+     "published": 1797659607000
     },
     {
-     "id": "1da5e1487caf579b31e3f14ef2080c97aadf7e076e544cc56bf2e39008191360",
-     "title": "비상장 벤처기업 창업주에 대한 복수의결권주식 허용 입법, 국회 통과",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GN2dZbnhZMklMVkFFMWZ2OXJpaDEtWFZMR2hBNmZOaGlDczhMUFJQNW84a2NCYjBvS1V1LThKbGc3dERRZDJwOWp0c29WbkluRFR4VkNYUENOSWNBcTJWamstWXp5Y1ZwT3QtbTJ1cktXeU40ZGE1YmxIWQ?oc=5",
+     "id": "64b444977e118db1be31ee3d251a587a87d53ef1f32020ce8f6a7c3a1ce98222",
+     "title": "관세청-한국무역협회, 한미 관세협상 타결 관련 수출기업 설명회 공동 개최",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bXpQZGloZFQwVFRVU3VaaUhqSGZwLTEyTEhpVTRudWgzdXVvVWs4ZkRleUdRWldUX1gwOEFwVW9sUjEzQ0JKSHNUTmszaXNwY1VOT0JJT1pHYmgtMDUzZWFRakxvZ3M1WVVULU44THhqaGlUMHNtRmR3cw?oc=5",
      "source": "서울신문",
      "domain": "정치·정책",
-     "published": 1797552508000
+     "published": 1797573646000
     }
    ],
    "analysis_kind": "rule"
@@ -689,6 +689,34 @@
  ],
  "policy_issues": [],
  "clustered_signals": [
+  {
+   "id": "cluster-1hjgjxe",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+   "representative": {
+    "id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae",
+    "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVUZKcUxRS2tEWlF5UVJMQ1pyUzZxcFJGUjRFZHdPbUluWmNRTi1sUjN1WXhuOG9xZTQ0eEF0ZDlxT1h6eVp4X2ZzaHhoQzBpckltY2xSNEdJbThjczZ6dnlZczN0T2JsRHlOd1M0NVc?oc=5",
+    "source": "연합인포맥스",
+    "domain": "정치·정책",
+    "published": 1797659607000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797681891142,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
+   ],
+   "method": "title_similarity"
+  },
   {
    "id": "cluster-1nynw6z",
    "domain": "정치·정책",
@@ -759,6 +787,34 @@
    "item_ids": [
     "446c90b1b1302bdfeaccbb67a57db580725611c3ce1eff121aab3e2a5b1adbe9",
     "0cd7411faa238a745c39d5b954e9b0c7da8fd7a7f80017e59fbeb70c2e1e9c2c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-ouwpw4",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "SK하이닉스, 용인 반도체 클러스터 방류량 10% 줄인다",
+   "representative": {
+    "id": "7876c46dfd32c5d0109d00c97afb735f4894fcab8a0f6e7dcfa473aedab1f741",
+    "title": "SK하이닉스, 용인 반도체 클러스터 방류량 10% 줄인다",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka1RfNmI3UXg0aWd2cWkxWjBkTmw5NDNyMkU3TmdLU1UzMnhiN1k5eFU3RFY2VTA3MlBWeWlPTkFSSmxyakFnQWhOaGR2MXcwVzdJSndjcDBxZ181?oc=5",
+    "source": "뉴스핌",
+    "domain": "기업·주가",
+    "published": 1797581880000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797681891142,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "7876c46dfd32c5d0109d00c97afb735f4894fcab8a0f6e7dcfa473aedab1f741"
    ],
    "method": "title_similarity"
   },
@@ -956,6 +1012,34 @@
     "92b65cccc9cec868ad17896ca63a44bfbaf02f2f9fc43e8e542b5f5c54cfdbf6",
     "52df8709a30fb1895cc2d53fb5dfa08f4a90683e430b4a249f64bdaaa9f50c09",
     "da51fc04f221042f468ce2ae033eef4b86cc33099bf7c2c21dcb6e94739bf0e9"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-u6is",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "관세청-한국무역협회, 한미 관세협상 타결 관련 수출기업 설명회 공동 개최",
+   "representative": {
+    "id": "64b444977e118db1be31ee3d251a587a87d53ef1f32020ce8f6a7c3a1ce98222",
+    "title": "관세청-한국무역협회, 한미 관세협상 타결 관련 수출기업 설명회 공동 개최",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bXpQZGloZFQwVFRVU3VaaUhqSGZwLTEyTEhpVTRudWgzdXVvVWs4ZkRleUdRWldUX1gwOEFwVW9sUjEzQ0JKSHNUTmszaXNwY1VOT0JJT1pHYmgtMDUzZWFRakxvZ3M1WVVULU44THhqaGlUMHNtRmR3cw?oc=5",
+    "source": "서울신문",
+    "domain": "정치·정책",
+    "published": 1797573646000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797681891142,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "64b444977e118db1be31ee3d251a587a87d53ef1f32020ce8f6a7c3a1ce98222"
    ],
    "method": "title_similarity"
   },
@@ -3815,6 +3899,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1yopul6",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
+   "representative": {
+    "id": "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba",
+    "title": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56VXRHRDNYdHlHeWNVcUkxUElCNW9mNmUyc0tOUlVuaXR5OVZQZGRjcDlmWHdTUjFUMGpVb2tyTWZ4TUpxYmRfN0FrbjAwa1o0Ym5WYkZpeUc?oc=5",
+    "source": "세계일보",
+    "domain": "거시",
+    "published": 1797667200000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797681891142,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-130kons",
    "domain": "정치·정책",
    "domains": [
@@ -3895,6 +4007,34 @@
    "related": [],
    "item_ids": [
     "259eb616b773ac37d45f6ae0268fe52fb7623c4f4651f89a8a4e6d14edab6279"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-15hd7vn",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "’척하면 척’에서 세종 이전설까지…한은 독립성 논란",
+   "representative": {
+    "id": "ffc8fc83c9ad1557867e9d63dfa5d93ed235c830b6b11cb518b8e3fdeb87cc56",
+    "title": "’척하면 척’에서 세종 이전설까지…한은 독립성 논란",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdmwtcDloWkVGWFZVSlZuTF85VzNVMExUZVpCOFhDQ0diSVBpNGl3VzloTHVESDlIRDRzcjZLN0JZcVNNM0J1elRsOWtQVDJtNDNkQk1wU1lEUHI5QjdfWFpBMXY0ZEE?oc=5",
+    "source": "연합뉴스TV",
+    "domain": "거시",
+    "published": 1797627600000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797681891142,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ffc8fc83c9ad1557867e9d63dfa5d93ed235c830b6b11cb518b8e3fdeb87cc56"
    ],
    "method": "title_similarity"
   },
@@ -4062,6 +4202,21 @@
    },
    "related": [
     {
+     "id": "247e6af43963782d12c854d192e22682065d77050b1dde885ecf5d00334aa4c7",
+     "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WZTV6RHZyWFpodmMyTEJpT2MwcXZXWW9GYVRjYTBhYVZxd185dkNReFZTSDNIY01BMHkwZUNMRDgwMjdrdDdDa2wwZ1RINWdTUHNRVGxKSnB4VGlUVjl5edIBYEFVX3lxTE9WZTV6RHZyWFpodmMyTEJpT2MwcXZXWW9GYVRjYTBhYVZxd185dkNReFZTSDNIY01BMHkwZUNMRDgwMjdrdDdDa2wwZ1RINWdTUHNRVGxKSnB4VGlUVjl5eQ?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1797576566000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1797681891142,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "b722c7f4630edf96de6685c1a9a94d6d9298f84091865b330fbb7abe3544506e",
      "title": "코스피, 0.06% 내려 5,150선 마감…코스닥 0.5% 상승",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saUxNckRXX3g2T3VjX1dqcG1XT0UxaG40VkExWDBGYmVLQkNCc0Z3SzZ2Ynlqdi1Jb044Tzg0VkJEbExsb3ZSNGU3NmVEX1Z2dlVMYWZnam41Uk3SAWBBVV95cUxOdGh3WlQ3aTJmYnlVOXFsZ0lnSXl3SGtab2YtZGdlTWtxNGNWUGt0XzYxZUVpRGozRFJFV19DUG1RS001Z3BfWWRMVjNHQ2FSUms1Sy1nUDRsaXo0clBNc1A?oc=5",
@@ -4079,6 +4234,7 @@
    ],
    "item_ids": [
     "699114042247f499107ae2070094113291df14c55b3bdca4ca6dd4e9b5a09c63",
+    "247e6af43963782d12c854d192e22682065d77050b1dde885ecf5d00334aa4c7",
     "b722c7f4630edf96de6685c1a9a94d6d9298f84091865b330fbb7abe3544506e"
    ],
    "method": "title_similarity"
@@ -4173,29 +4329,46 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-zzoond",
+   "id": "cluster-q9d2mn",
    "domain": "기업·주가",
    "domains": [
     "기업·주가"
    ],
-   "title": "코스피, 0.06% 내린 5,150.48 마감…코스닥은 0.47% 상승 마감",
+   "title": "속보 코스피, 0.06% 내린 5,150선 마감",
    "representative": {
-    "id": "aa7df85fbd7ce34a520d459aea3dfd5849bace0e562fcc6ca3b65776256a6274",
-    "title": "코스피, 0.06% 내린 5,150.48 마감…코스닥은 0.47% 상승 마감",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54U2lQZlJfM3RGWWhJTm92dlF3cFh5X2hsNEFxQ1l0eHdNTG14YmZwRHItNi1YWmJyRlpQYm0yZlFKY3dmLWk4YUZtSkpwbkxqcmlKSjlQWHFHMkc4YUlJY3hRZnh5M1E?oc=5",
-    "source": "연합뉴스TV",
+    "id": "9096a6713198369a3f566164e24d8a8b3a9c59116a30e8dd6946db10a6fa26ce",
+    "title": "속보 코스피, 0.06% 내린 5,150선 마감",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBad0RqRzRJUDBwcDdzd1pzb25iclB0OE15RlVpcWcxRlR3cWphclFweENFVGhFV29HSV9RWXJhZnVuYWExQ1JSckhJUU9wRkh1UW1mbGRCaVlfWjd6eWc?oc=5",
+    "source": "YTN",
     "domain": "기업·주가",
-    "published": 1797575760000,
+    "published": 1797575940000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1797631111340,
+    "firstSeen": 1797681891142,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "aa7df85fbd7ce34a520d459aea3dfd5849bace0e562fcc6ca3b65776256a6274",
+     "title": "코스피, 0.06% 내린 5,150.48 마감…코스닥은 0.47% 상승 마감",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54U2lQZlJfM3RGWWhJTm92dlF3cFh5X2hsNEFxQ1l0eHdNTG14YmZwRHItNi1YWmJyRlpQYm0yZlFKY3dmLWk4YUZtSkpwbkxqcmlKSjlQWHFHMkc4YUlJY3hRZnh5M1E?oc=5",
+     "source": "연합뉴스TV",
+     "domain": "기업·주가",
+     "published": 1797575760000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1797631111340,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
+    "9096a6713198369a3f566164e24d8a8b3a9c59116a30e8dd6946db10a6fa26ce",
     "aa7df85fbd7ce34a520d459aea3dfd5849bace0e562fcc6ca3b65776256a6274"
    ],
    "method": "title_similarity"
@@ -9847,6 +10020,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-xdqjhd",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
+   "representative": {
+    "id": "e27c337073ac7fd5fac8f1703b216cb422e90adae1b24c7b8e777d77f4ad57f1",
+    "title": "[단독] \"경제정책, 성장 넘어 국민행복으로\"",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtdzN1bGtFTi1Pcks2OTdST19pek85Tjh4Vy1KMUE3bnhCbFlPbDRmUkk5eFVySzdmRExqeHprVFBmZVh6VFc1OFdwaEYxX0hBMlUwRA?oc=5",
+    "source": "매일경제",
+    "domain": "정치·정책",
+    "published": 1797150797000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797681891142,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "e27c337073ac7fd5fac8f1703b216cb422e90adae1b24c7b8e777d77f4ad57f1"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1npc6x3",
    "domain": "기업·주가",
    "domains": [
@@ -10599,135 +10800,6 @@
     "19feb3ee2e7d26b31249c1161f0bb6e643c403172452680dfc8e3dcd20edfd74"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-90boai",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "\"형님, 한준호입니다\" 문자에 \"자리 구걸\"…민주, 여론 촉각",
-   "representative": {
-    "id": "9f3daeaba2101d76210323450f39f40cea0dfb831a0e13f33cf0e1840a281ff5",
-    "title": "\"형님, 한준호입니다\" 문자에 \"자리 구걸\"…민주, 여론 촉각",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwOXBmNlZxb3pVb3lDb2hMV2tMX0R4eGVNQ1I1QVNFbjlQV21zVVJFVy1tZGtDOGd6aExOajFWRHJoZUxsSTJjWWRWb09TdFl6STMtak5UVTlDX1FsUGV1S3pGVFdkd0lhUWfSAWZBVV95cUxNYy1icXVNc21jTUFWZzctSUpHMlh5T2kxTUo1VXVxZFAzYk1HV3l5OXBwQmZBVWtMU1ZGQ3ZqaWlzYkJXWmFabjhhejJEbnJfcVJmVGxmSWlOOU5oMFU2UEJrNzRGR0E?oc=5",
-    "source": "SBS",
-    "domain": "정치·정책",
-    "published": 1797073410000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797113373442,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "9f3daeaba2101d76210323450f39f40cea0dfb831a0e13f33cf0e1840a281ff5"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-10dc4nv",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "러 공격에 민간인 26명 사망…미 중재로 ‘일시 휴전’ 논의",
-   "representative": {
-    "id": "7026a3fd2b15c83e96758ef00a74eb5f698198c9e724160b71ef36d0f4291341",
-    "title": "러 공격에 민간인 26명 사망…미 중재로 ‘일시 휴전’ 논의",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZk1LU3V4WFV6VlpZOUtiSm1Qak9TMTZONFc0Q1g2enpVNzBIOW1SS1NYeEdHblBmdHFGaFlpS2NnYlZUTTR2OEpaMnZIMzBQNnc?oc=5",
-    "source": "JTBC",
-    "domain": "정치·정책",
-    "published": 1797072556000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797400588539,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "4e5127a325bf952c75a6c8be7d93a67fbfdfafa1d1219d58016add80107daeb7",
-     "title": "러 공격에 민간인 26명 사망…미 중재로 ‘일시 휴전’ 논의",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsaF9jZ0hNeUg0YW5GdzFFLXlCMDJpSmoxSVNSeFJtQ1BtQ09NRXQ5aW1QT1RFQUM0cFVxblRXV0s3eWJfUnBVMzdkbDlUMnRrcWRQNw?oc=5",
-     "source": "JTBC",
-     "domain": "정치·정책",
-     "published": 1797071400000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1797113373442,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "7026a3fd2b15c83e96758ef00a74eb5f698198c9e724160b71ef36d0f4291341",
-    "4e5127a325bf952c75a6c8be7d93a67fbfdfafa1d1219d58016add80107daeb7"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-ixx7zn",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
-   "representative": {
-    "id": "a4705c8036fa5687a14127509b579228e32c2e89dc7779134762ba7dfd4273d7",
-    "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5",
-    "source": "한겨레",
-    "domain": "정치·정책",
-    "published": 1797058260000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797113373442,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "a4705c8036fa5687a14127509b579228e32c2e89dc7779134762ba7dfd4273d7"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1844je",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
-   "representative": {
-    "id": "e99a09e98b3e819b7f5e7c509af310298c4dbabece7d5132dcd8b17bd0f0266a",
-    "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
-    "source": "한겨레",
-    "domain": "기업·주가",
-    "published": 1797052860000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "e99a09e98b3e819b7f5e7c509af310298c4dbabece7d5132dcd8b17bd0f0266a"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [],
@@ -10771,12 +10843,12 @@
      "published": 1797582043000
     },
     {
-     "id": "9665bd65e57157272e818ae3735fcadd090682c9108a660b94831208ff12d550",
-     "title": "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EeVJ3bXpDbW5YQmtZb0pYM01XcktEYWdmYkRxcXRibERQMWJzUUZjQVJpSW1SUlE4WWtkakZuTUxMdmppVFRMbFQzVVY3Y0NrZmdMWjFJbm9hZGvSAWBBVV95cUxQazFfUmxhRmJpUUNGQjFCUS02N3E5alNiNnJfazdGYlc1NU9JUVp5VGxzX2VJc1BWdVVPaTU2aFhqMjE1ZGJubVlHbnlJNzg3R1NCNFpmQ2JkZkMyVkRWeGU?oc=5",
-     "source": "연합뉴스",
+     "id": "7876c46dfd32c5d0109d00c97afb735f4894fcab8a0f6e7dcfa473aedab1f741",
+     "title": "SK하이닉스, 용인 반도체 클러스터 방류량 10% 줄인다",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka1RfNmI3UXg0aWd2cWkxWjBkTmw5NDNyMkU3TmdLU1UzMnhiN1k5eFU3RFY2VTA3MlBWeWlPTkFSSmxyakFnQWhOaGR2MXcwVzdJSndjcDBxZ181?oc=5",
+     "source": "뉴스핌",
      "domain": "기업·주가",
-     "published": 1797576783000
+     "published": 1797581880000
     }
    ],
    "analysis_kind": "rule",
@@ -10827,14 +10899,6 @@
      "source": "연합인포맥스",
      "domain": "기업·주가",
      "published": 1797556377000
-    },
-    {
-     "id": "248c9796a6b5b35bda981d5d69a7256dfdbb5acda1bf52d7de84959792eb2788",
-     "title": "KB증권 \"엔비디아, 고객 위험까지 떠안는데…주가엔 미반영\"",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFdHVtQUl4a1MxenhxR0ZPc0trSWZ5bGs0dTc1b0kyWHZRTWI3VDk1UlgzdEZhdmJUdUNOQ1EzUVBLc2I4dUpjN0FJNUFzbFFYZDRpNk92QTBRTGtHdkhIMmFEUkZVdURKNWpyMjBlSFg?oc=5",
-     "source": "연합인포맥스",
-     "domain": "기업·주가",
-     "published": 1797552036000
     }
    ],
    "analysis_kind": "rule",
