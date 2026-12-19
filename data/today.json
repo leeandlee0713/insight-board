@@ -1,40 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T22:00:32.878Z",
+ "generated_at": "2026-12-19T05:11:48.722Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 주가지수 상승 속에 국내외 금리와 반도체 소식이 함께 나왔다.",
- "summary": "미 국채 10년 금리는 4.979%를 기록했고 코스피는 5,150.48로 마감했다. 일본은행이 기준금리(기본 금리)를 1.5%로 올린 가운데 물가지수 개편 소식이 전해졌다.",
+ "headline": "미국 증시는 오르고 한국 증시는 머뭇거린다.",
+ "summary": "나스닥 지수가 24,888.18로 올랐으나 코스피 지수는 5,150.48로 떨어졌다. 미국 반도체 주가 상승에도 한국 주식 시장은 하락 마감했다.",
  "sources": [
   {
-   "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yaWNUZ19fQ1BvYWc0UWlnV0tXTXJfOHJHUjU1Z19sR3dVeXlidHNUM2thcnlBdlB3T1hpcHpFcEszbXpqdDZiN3dMblRCbWctck5tWGt1ZTZsMWvSAWBBVV95cUxQbURSWTBIcDU5Z1RGSGVqTV9UaHp6S3BqX2JDSXYteHRnOVk4cXdSazAyVDlnR3YzbTJNYVdxWnZFTHdpRmdoWG9WakZxejQ4TnM0NXF2V0lHbGdudGtGZmc?oc=5",
-   "source": "연합뉴스",
-   "published": 1797581529000
-  },
-  {
-   "title": "챗GPT·마라탕 넣고 고사리 뺀다…소비자물가지수 5년 만에 개편",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY2ZMdUNQN08ycHlWV2ZZd0w4aS02WTZCYmVkUTJDNDUtdmFoVFZBMUl0YmVrbWYwMEhwOGs0cmdwU3hEQUkwTURQZ1FCWmRFYmV1OWxOa3RTd9IBWEFVX3lxTE1QMVZJZDFlWGZuS3lxTVNjSlVNOHlwb2s0LXpkdkZrNWdpZndlM242QkI5RC1pRGlrcks1WEkzaWFRendtQmY0WEpicUY5RTA2Ymc3QjBmSlU?oc=5",
-   "source": "아주경제",
-   "published": 1797562800000
+   "title": "미 반도체주 훈풍에도 흔들린 코스피…하락 마감",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQ21yekx6eGd5SG5XUlcya2VTMElOd1o0QzNHc1RjQW5BbTRnSjFJZkFabnU2M05LOVRhR1ZySjBFaEdjdDN1ZXZYZW1EM2hhQ1hlTFpudlMtOE13SzZVaUxKZ1FLZGc?oc=5",
+   "source": "연합뉴스TV",
+   "published": 1797580020000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한미 정상회담에서 우라늄 농축 논의가 어떤 성과를 낼까?",
-    "hint": "미국 투자에 맞춰 기술 협력을 얻어낼지가 관심을 모은다.",
-    "sources": [
-     {
-      "title": "한미 정상회담... 대미투자 상응하는 원잠·우라늄 농축 진전이 관건",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTVKYl9jN0M0dzZfUXJwakczLW93TXZCMWdnaDZjT0hma2oyWk5ydkxaWjhoNkZCUEZWUnB5NE5aa0xWR3BJYnY0TV9ZMEFneG1MaC1CSVowYkdWQ2ZMSllYYkczUjRoakliY3Myc3YxcVQtbjJRVXhJX3FlTmh0R0JuVTlyS01j?oc=5",
-      "source": "조선일보",
-      "published": 1797608340000
-     }
-    ]
-   },
-   {
-    "q": "정부가 추진하는 양극화 완화 정책 공모에 어떤 제안이 담길까?",
-    "hint": "시민 의견을 모아 새 정책에 반영하려는 시도다.",
+    "q": "정부가 추진하는 양극화(소득 격차) 완화 정책 공모에 대해 아시나요?",
+    "hint": "정부가 빈부 격차를 줄이기 위해 국민의 아이디어를 모은다.",
     "sources": [
      {
       "title": "정부, 양극화 완화 정책 31일까지 온라인 공모",
@@ -43,30 +25,42 @@
       "published": 1797558720000
      }
     ]
+   },
+   {
+    "q": "단기 고용이 많은 기업에 고용보험료를 더 물리는 법안이 통과된 것을 아시나요?",
+    "hint": "짧은 기간 일하는 사람을 많이 뽑는 회사의 보험료 부담이 늘어난다.",
+    "sources": [
+     {
+      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5SE1OSXVRYnA1ZTRrLXg2a3RyX3hUQ19ZQXJvQ2lpVWUtejl5SUVnWmdGd0k5ZkFvVjlZREpjWXk0UXRxdmVwUlVjdkViQTctOEY4ZTVRQVdLVkRrWmFqStIBYEFVX3lxTFA5SE1OSXVRYnA1ZTRrLXg2a3RyX3hUQ19ZQXJvQ2lpVWUtejl5SUVnWmdGd0k5ZkFvVjlZREpjWXk0UXRxdmVwUlVjdkViQTctOEY4ZTVRQVdLVkRrWmFqSg?oc=5",
+      "source": "연합뉴스",
+      "published": 1797643430000
+     }
+    ]
    }
   ],
   "주식": [
    {
-    "q": "마이크론이 좋은 실적을 내고도 주가가 내린 이유는 무엇일까?",
-    "hint": "사상 최대 실적 발표 뒤 주가가 6% 급락했다.",
-    "sources": [
-     {
-      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YXk2SmhZWXZiSHN3eXFPMm8xWlFWekVLc0R1S2JwbkZpdXQzaVJyeHE4ZXhvYUI2eUNmc3BhU2ZZN2h2X05ON1Z2NFU2RTdQb1FsZDdZazhVY1Et?oc=5",
-      "source": "뉴스핌",
-      "published": 1797602940000
-     }
-    ]
-   },
-   {
-    "q": "삼성전자가 메모리(반도체 기억장치) 시장에서 다시 1위에 오를까?",
-    "hint": "올해 연간 D램 매출 1위 자리를 회복할 것이라는 전망이 나왔다.",
+    "q": "삼성전자가 올해 D램(컴퓨터 기억장치) 매출 1위를 되찾는다는 조사를 보셨나요?",
+    "hint": "메모리 반도체 시장에서 삼성전자와 SK하이닉스가 1위 자리를 두고 다툰다.",
     "sources": [
      {
       "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrctIBYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrcg?oc=5",
       "source": "연합뉴스",
       "published": 1797572402000
+     }
+    ]
+   },
+   {
+    "q": "현대차그룹이 새만금에 AI 데이터센터(정보 저장 시설)를 짓는다는 사실을 아시나요?",
+    "hint": "인공지능 기술 개발을 위해 대규모 전산 센터에 투자한다.",
+    "sources": [
+     {
+      "title": "현대차그룹, 새만금 AI 데이터센터 투자",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUtIBYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUg?oc=5",
+      "source": "연합뉴스",
+      "published": 1797560694000
      }
     ]
    }

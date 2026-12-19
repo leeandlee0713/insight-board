@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612182158",
- "generated_at": "2026-12-18T21:58:31.340Z",
+ "briefing_id": "brf-202612190510",
+ "generated_at": "2026-12-19T05:10:50.855Z",
  "mode": "rule",
- "item_count": 61,
+ "item_count": 56,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -21,7 +21,7 @@
    "symbol": "^KS11",
    "label": "코스피",
    "price": 5150.48,
-   "changePct": 2.1983506898608063
+   "changePct": -0.0617067511939795
   },
   {
    "symbol": "^TNX",
@@ -32,32 +32,32 @@
   {
    "symbol": "DX-Y.NYB",
    "label": "달러 인덱스",
-   "price": 106.446,
-   "changePct": 0.37340588104359806
+   "price": 106.441,
+   "changePct": 0.3686911239892732
   },
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1343.5,
-   "changePct": -0.7168158085931631
+   "price": 1347,
+   "changePct": 0.6124851264423414
   },
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 81.1,
-   "changePct": -0.5030083738008284
+   "price": 81.05,
+   "changePct": -0.564350538798486
   },
   {
    "symbol": "GC=F",
    "label": "금",
-   "price": 3675.4,
-   "changePct": -1.5851790314417524
+   "price": 3675.1,
+   "changePct": -1.5932120200390698
   },
   {
    "symbol": "HG=F",
    "label": "구리",
-   "price": 5.465,
-   "changePct": 0.988635740819821
+   "price": 5.466,
+   "changePct": 1.0071149056397388
   },
   {
    "symbol": "^VIX",
@@ -69,13 +69,13 @@
    "symbol": "^KQ11",
    "label": "코스닥",
    "price": 746.92,
-   "changePct": 1.9658139142688213
+   "changePct": 0.46538857841518233
   },
   {
    "symbol": "^DJI",
    "label": "다우",
-   "price": 49574.63,
-   "changePct": 1.2268622644925564
+   "price": 49574.6,
+   "changePct": 1.2268010072352231
   },
   {
    "symbol": "^IRX",
@@ -104,20 +104,20 @@
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 45989.56,
-   "changePct": 2.718239741177819
+   "price": 46849.45,
+   "changePct": 4.638814479684594
   },
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6463,
-   "changePct": 1.1091744746560606
+   "price": 0.6462,
+   "changePct": 0.24823850666197966
   },
   {
    "symbol": "AUDCNY=X",
    "label": "호주달러/위안",
-   "price": 4.334,
-   "changePct": 1.0365465437190524
+   "price": 4.3192,
+   "changePct": -0.06876553741003155
   },
   {
    "symbol": "005930.KS",
@@ -170,62 +170,62 @@
   {
    "symbol": "^RUT",
    "label": "러셀2000(중소형주)",
-   "price": 2687.1677,
-   "changePct": 0.7237108319290142
+   "price": 2687.168,
+   "changePct": 0.7237220768964381
   },
   {
    "symbol": "^N225",
    "label": "닛케이225",
    "price": 60482.35,
-   "changePct": 4.220419431902966
+   "changePct": 1.1986573147366508
   },
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 161.783,
-   "changePct": -0.22263987482342706
+   "price": 161.779,
+   "changePct": -0.22510681783042275
   },
   {
    "symbol": "000001.SS",
    "label": "상하이종합",
    "price": 3619.74,
-   "changePct": -0.06622926594610501
+   "changePct": 0.10226672755706545
   },
   {
    "symbol": "^HSI",
    "label": "항셍",
    "price": 22006.64,
-   "changePct": 0.22694303901116264
+   "changePct": 0.6124998850324026
   },
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.695,
-   "changePct": -0.2384140329247053
+   "price": 6.7034,
+   "changePct": -0.02684774891222874
   },
   {
    "symbol": "^TWII",
    "label": "가권지수",
    "price": 38437.38,
-   "changePct": 4.260940519265599
+   "changePct": 0.4446350811536881
   },
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 33.103,
-   "changePct": 0.10886580507678545
+   "price": 33.071,
+   "changePct": -0.084292352441806
   },
   {
    "symbol": "^NSEI",
    "label": "니프티50",
    "price": 25728.55,
-   "changePct": 0.24097676418328717
+   "changePct": 0.2661704387135755
   },
   {
    "symbol": "INR=X",
    "label": "달러/루피",
-   "price": 92.295,
-   "changePct": 0.21694986920002268
+   "price": 92.31,
+   "changePct": 0.016146739484002026
   },
   {
    "symbol": "^STOXX50E",
@@ -248,8 +248,8 @@
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.067,
-   "changePct": -0.01569767818544454
+   "price": 1.0671,
+   "changePct": -0.006327078155288213
   },
   {
    "symbol": "^FTSE",
@@ -261,7 +261,7 @@
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
    "price": 1.2772,
-   "changePct": 0.0903298004411468
+   "changePct": -0.1587263174796183
   },
   {
    "symbol": "^GSPTSE",
@@ -278,14 +278,14 @@
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.6558,
-   "changePct": -1.8158430268316539
+   "price": 5.6782,
+   "changePct": 0.2542504657198519
   },
   {
    "symbol": "^AXJO",
    "label": "S&P/ASX200",
    "price": 8788.3,
-   "changePct": 0.7324240808991744
+   "changePct": 0.0000022224150741934068
   },
   {
    "symbol": "IGV",
@@ -429,7 +429,7 @@
    "symbol": "RHM.DE",
    "label": "라인메탈",
    "price": 776.4,
-   "changePct": -1.384477068712353
+   "changePct": -1.8209393039012922
   },
   {
    "symbol": "PAVE",
@@ -571,9 +571,9 @@
   }
  ],
  "market_regime": {
-  "state": "risk_on",
-  "label": "Risk-On · 주요 지수 강세",
-  "summary": "코스피 +2.20% · S&P 500 +1.46%",
+  "state": "neutral",
+  "label": "중립 · 주요 지수 제한적 변동",
+  "summary": "코스피 -0.06% · S&P 500 +1.46%",
   "quote_symbols": [
    "^KS11",
    "^GSPC"
@@ -586,8 +586,8 @@
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "코스피 +2.20% · S&P 500 +1.46%",
-   "sentiment": "positive",
+   "summary": "코스피 -0.06% · S&P 500 +1.46%",
+   "sentiment": "neutral",
    "sources": [
     {
      "id": "8bb41421e523066d25b58e2a856848ab411c7ba22df17bb25f2e42d926394f9b",
@@ -634,9 +634,17 @@
   },
   {
    "domain": "기업·주가",
-   "summary": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
+   "summary": "[2027 해외 유망주] UPS 강자 '과사달'① AI 전력 인프라·ESS 신성장 승부수",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "259eb616b773ac37d45f6ae0268fe52fb7623c4f4651f89a8a4e6d14edab6279",
+     "title": "[2027 해외 유망주] UPS 강자 '과사달'① AI 전력 인프라·ESS 신성장 승부수",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XTlN6QlIza1czQ2hVXzM2ajNVeFFybEluVFIwOU9jOThrVEhCaHBWMGdwUFRmMWVVYmpDMUNBZEFqVXhzME5kcnVKcHZCN3B0RkZtTndWalZmLWs2?oc=5",
+     "source": "뉴스핌",
+     "domain": "기업·주가",
+     "published": 1797631200000
+    },
     {
      "id": "446c90b1b1302bdfeaccbb67a57db580725611c3ce1eff121aab3e2a5b1adbe9",
      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
@@ -644,14 +652,6 @@
      "source": "뉴스핌",
      "domain": "기업·주가",
      "published": 1797602940000
-    },
-    {
-     "id": "51ebf3d409aba05a715d41360aaba5438f38fb5de365bef1c338b7028013ce39",
-     "title": "경기도·SK하이닉스, 용인 방류수 '55개 항목' 배출기준 더 강화",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsczBwUDc0QUE2SG12aVdoQlJEc2U4WldFNkFDNFlhRWdfbHltR3NaQURiR0hZQ0dUSjRPaVhaUXJTYXdEeFAtNjNvd2lBUQ?oc=5",
-     "source": "전자신문",
-     "domain": "기업·주가",
-     "published": 1797582043000
     }
    ],
    "analysis_kind": "rule"
@@ -689,6 +689,34 @@
  ],
  "policy_issues": [],
  "clustered_signals": [
+  {
+   "id": "cluster-1nynw6z",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+   "representative": {
+    "id": "7f15775564b9423c2d9fad61c5fde17088f3e557f1771c4a8fec06dc8efb4376",
+    "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5SE1OSXVRYnA1ZTRrLXg2a3RyX3hUQ19ZQXJvQ2lpVWUtejl5SUVnWmdGd0k5ZkFvVjlZREpjWXk0UXRxdmVwUlVjdkViQTctOEY4ZTVRQVdLVkRrWmFqStIBYEFVX3lxTFA5SE1OSXVRYnA1ZTRrLXg2a3RyX3hUQ19ZQXJvQ2lpVWUtejl5SUVnWmdGd0k5ZkFvVjlZREpjWXk0UXRxdmVwUlVjdkViQTctOEY4ZTVRQVdLVkRrWmFqSg?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1797643430000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "7f15775564b9423c2d9fad61c5fde17088f3e557f1771c4a8fec06dc8efb4376"
+   ],
+   "method": "title_similarity"
+  },
   {
    "id": "cluster-1jzfx3c",
    "domain": "기업·주가",
@@ -2789,6 +2817,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-cz8vnl",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "트럼프 관세 자화자찬에 시진핑 반박...미중 G20서 신경전",
+   "representative": {
+    "id": "08f7fc9e13832cca5c31d05819c0dbe04e2c3283adc6379954a06d873af2952e",
+    "title": "트럼프 관세 자화자찬에 시진핑 반박...미중 G20서 신경전",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TSUNuQTNEdHZjdk9PQ3R6RkFPLXpfLUE2Z0xzdV9hbjNsYTc4NV9HY1Fmd2F2eFEyZ1g4RFI2Q0NySTktUGRQZmQ3aHIxTlk0LU13UEpXQXJfQ2VyVlE?oc=5",
+    "source": "YTN",
+    "domain": "정치·정책",
+    "published": 1797285540000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "08f7fc9e13832cca5c31d05819c0dbe04e2c3283adc6379954a06d873af2952e"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-5thnt6",
    "domain": "정치·정책",
    "domains": [
@@ -3759,226 +3815,114 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-115qalw",
+   "id": "cluster-130kons",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+   "representative": {
+    "id": "c8cde8cc84de94ff3bd94fba0395a3d717ee2655c04511a06fbd09e8f32cc3c3",
+    "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTlk1M255b0ZWRkpQOHN4OTl0VEFveldiVENCNDJSUTVZVEYxV2hCMW9fc1ZwYW9zaG1NN3VPd2lCSGNqMFRWX1cxTjBGWC1oUGhrMExmZEZ5S0nSAWBBVV95cUxOZmZLRFg5a09ZSmhiWnRCS3dHc0NCbGxzdE4xNkR6aWxnOURNa0cwQklUN3B4MlZDcnFZcVRGbmxlM0JiYzRialdaeXhuX2ZZS2Zkem1xSzgteHZ2akpKSnM?oc=5",
+    "source": "연합뉴스",
+    "domain": "정치·정책",
+    "published": 1797643120000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "c8cde8cc84de94ff3bd94fba0395a3d717ee2655c04511a06fbd09e8f32cc3c3"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-l74lk1",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+   "representative": {
+    "id": "ddccd969f410af9f35d93c8c8337cf4f8ee70ebb875b51a9f97c815a8904339c",
+    "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5UUlFRUNfWWpBQWtfRWMyUXFOYTNBc3lvcWVDMy1jNGZpa3VVVHYxa3ZaQnVxTFBrWnRDcklEYkpXZV9nRGpFWEg1TUQxZmc2Nnc?oc=5",
+    "source": "매일경제",
+    "domain": "정치·정책",
+    "published": 1797640315000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ddccd969f410af9f35d93c8c8337cf4f8ee70ebb875b51a9f97c815a8904339c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-gvndyn",
    "domain": "기업·주가",
    "domains": [
     "기업·주가"
    ],
-   "title": "[스타트UP] SK하이닉스 경력에서 출발… 에이머슬리의 반도체 공정 제어 AI",
+   "title": "[2027 해외 유망주] UPS 강자 '과사달'① AI 전력 인프라·ESS 신성장 승부수",
    "representative": {
-    "id": "540d8a32d705147f64512f757fde4f7dba64d472e6a5b3176c14e8b8321eabda",
-    "title": "[스타트UP] SK하이닉스 경력에서 출발… 에이머슬리의 반도체 공정 제어 AI",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHp4QXhEazZuNXI5ZF9OaFB2N2pMMGR0bjA3SE5USC1HdHRHSkdZcmxmT3UwWTlhX2daaE5ScHRpaFlaeVBWNHEzbjJwSWF0Z0M0dTFWcnFSM2hTNnp2TTJHZ1NjWUV0RDRJZVhNVWc4Y21Fd0ZWanBZUV8yMmZyODZlZlZrVzczb2tqTFhza1HSAaQBQVVfeXFMTzY1NnRicm9pb1ZuYTZQcVNKS1JmYkpHN3NmR0d1U0FxZjlEYlRQS1c0RUMzbVJqenhpc1VaSHZMTjY1Qmh1R0RjcnpTaEFnb2VUbS14T0hjSVN1amtDd0loWnREY0t6ZzNHSEk5UVprLUt3aFdmOU15NDdYdDh0QzZXaFU5bV9OQV90WVhnQzJraWlueV9XaTdyQU5CanBka1VJYzc?oc=5",
-    "source": "조선비즈",
+    "id": "259eb616b773ac37d45f6ae0268fe52fb7623c4f4651f89a8a4e6d14edab6279",
+    "title": "[2027 해외 유망주] UPS 강자 '과사달'① AI 전력 인프라·ESS 신성장 승부수",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XTlN6QlIza1czQ2hVXzM2ajNVeFFybEluVFIwOU9jOThrVEhCaHBWMGdwUFRmMWVVYmpDMUNBZEFqVXhzME5kcnVKcHZCN3B0RkZtTndWalZmLWs2?oc=5",
+    "source": "뉴스핌",
     "domain": "기업·주가",
-    "published": 1797048000000,
+    "published": 1797631200000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1797465822900,
+    "firstSeen": 1797657050855,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "540d8a32d705147f64512f757fde4f7dba64d472e6a5b3176c14e8b8321eabda"
+    "259eb616b773ac37d45f6ae0268fe52fb7623c4f4651f89a8a4e6d14edab6279"
    ],
    "method": "title_similarity"
   },
   {
-   "id": "cluster-xgdy96",
+   "id": "cluster-5p3994",
    "domain": "정치·정책",
    "domains": [
     "정치·정책"
    ],
-   "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
+   "title": "[메아리] '조국의 강' 건넜더니 '한준호의 강'",
    "representative": {
-    "id": "fbd33f2b7ed85e9620de4ded0e79f20a56d32af75e48243d23313c7e7870c7d8",
-    "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5",
-    "source": "한겨레",
+    "id": "fe0c2d364fe4b65b9775688a641071fe99bc65dffc7b4e9bb5b4f3759b8633e0",
+    "title": "[메아리] '조국의 강' 건넜더니 '한준호의 강'",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83MkdJU3hSd0ZHaVg2bnFpNFEtdWJpR1JYdUFDY1FWeVBOcW0xU0EwZDJKWmJxdHVsc0NXT2VOczJxM0JpS2EwQ1VvZVpOUTVERXBHNXJtdTU5LWQ4N203M3Z5WWV4eW1ySUp5b2ZB0gFzQVVfeXFMTXpGcWpvdTNhVW4yb0hoZV9SOWJHLWhIM1hrbk44SUFfUEZhejRRTG5MaHdWQWVLOS14U2lrakZtUEc1MkFOSmY1WXVlZkF0QTBKM0ZLd0tPODBSaExTU01lV25oSDVZX3BFVjk5bUFTYzJVVQ?oc=5",
+    "source": "한국일보",
     "domain": "정치·정책",
-    "published": 1797047220000,
+    "published": 1797622200000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1797054753182,
+    "firstSeen": 1797657050855,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "fbd33f2b7ed85e9620de4ded0e79f20a56d32af75e48243d23313c7e7870c7d8"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-qktzb5",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "푸틴 이어 젤렌스키도 연말연시 휴전 동의… \"전쟁 멈출 좋은 기회\"",
-   "representative": {
-    "id": "9b6cc44b40a02094979238f5b18d609a2b2c27d9dbd81fd774a5da0057a9aef8",
-    "title": "푸틴 이어 젤렌스키도 연말연시 휴전 동의… \"전쟁 멈출 좋은 기회\"",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRUpMSmw1ZGF4bEx6WVV5U2hNUEtQa2JqaGQzYzE0MzJWcWhFd245OUdsS0d2Zy1UcUdaSjFIbFV1MFMxNGRDODlDRlB1UUlTMlQyN091Y2VjdWh2N0xBZzhKd1BKMld5cVl6bVhMNVlOZlhCbmxiV3RlenNNYVU4T1dMUnBjZmJ4MDFFUXN0b2l4RXRjSllfN0FWUE0xUQ?oc=5",
-    "source": "조선일보",
-    "domain": "정치·정책",
-    "published": 1797037320000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "9b6cc44b40a02094979238f5b18d609a2b2c27d9dbd81fd774a5da0057a9aef8"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-10nxkgk",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "美 트럼프 '과잉생산 관세'...韓 수출주도 성장까지 겨누나",
-   "representative": {
-    "id": "7b55f8a06267239ab125c7cfe7fdaffaec8bcdec4062860cf676462cea9efbc3",
-    "title": "美 트럼프 '과잉생산 관세'...韓 수출주도 성장까지 겨누나",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ODBGVU1CeUJuNXlmVFlOTHpnbnFpZDlITU9FWWNqVG1WekNKM1UxNjNqZzdIbHVDR2VQMUVRMDFZS3ZVUFNxNGxPNldJZHlWMHgwUE5wR3ZYY05VWFJiMFpSMFp1ektOel9OTA?oc=5",
-    "source": "한국경제",
-    "domain": "정치·정책",
-    "published": 1797033000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "7b55f8a06267239ab125c7cfe7fdaffaec8bcdec4062860cf676462cea9efbc3"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1w2pb4g",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
-   "representative": {
-    "id": "0c4cabf77786cccd2112e46d76d360244bd161281ffd960846f5bd2ac878762a",
-    "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWHk4eVBhcF9kQ0VTLXVVajZTZW95aUM1U2lIbDF2VW92bzdVYlViYnhXMGhxZ2xrSWMxX3JOSDlmT2hOeTZCWTBiWFE5S195M2c?oc=5",
-    "source": "매일경제",
-    "domain": "거시",
-    "published": 1797031667000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "0c4cabf77786cccd2112e46d76d360244bd161281ffd960846f5bd2ac878762a"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-uwjj8y",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
-   "representative": {
-    "id": "01b5f4525de8afb810a9f58d86e247c56208b8d864de681cfbd557071f40f91a",
-    "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SXdTejFDX19kQmJ2Zm5jNlRMMzlJMWoxZF9haGg4WUtJSDFNeFdnQ3dfSURweDFwN3plLXJNVW85aVFLWVU3LU4zcEtuNkt2cm1UT01xVFdqV3N6bFE?oc=5",
-    "source": "YTN",
-    "domain": "정치·정책",
-    "published": 1797030300000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "01b5f4525de8afb810a9f58d86e247c56208b8d864de681cfbd557071f40f91a"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-f4r14m",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①]",
-   "representative": {
-    "id": "4947cf15af44b827d4cffd2294132065f79d00342dc5b4dcecde41db45fbb85c",
-    "title": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①]",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Md1d6SDRMZFp5Sm9PWVktcnBQTzZZTXltNVphRHU4b2F5a2d2amxCbmZkc2otRDlaT0xva2wwN1BCb3VQTUxhd1lVNWZfOEQyenpVOVRXcVV4YVE2RzhBctIBeEFVX3lxTFBBUnIydTJONzlRaHdONThIR3VNMkdUaVpVS2Y1Y1VlMFE4T3huVlZYbm9RUTNDTFJYQzVmXzFuMGJ3N0tyOV8wWXpCY1lWT3lKQTBreXJ5bUNpekVHMlVnNFd0bzBreUozdTYwUDNna2FpaDR3SlZQRA?oc=5",
-    "source": "뉴시스",
-    "domain": "거시",
-    "published": 1797030000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797329078673,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "4947cf15af44b827d4cffd2294132065f79d00342dc5b4dcecde41db45fbb85c"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1ta6uwa",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "美민주당, 트럼프 관세 손본다…\"관세 철회 및 트럼프 권한 축소 추진\"",
-   "representative": {
-    "id": "432ee6a8cab1db46a5a9571ee5357d1e9a499b3ff2fc35b8959143bc46a5edf3",
-    "title": "美민주당, 트럼프 관세 손본다…\"관세 철회 및 트럼프 권한 축소 추진\"",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2VVEtZ3VGOWNBdFNBVkJwMG9hV0p6dHlWbi0wdnZYeFpMMDgtYmo1Q2NZcVU5cmx6UDBIcnpaeXZvU2JwZXJNNFViNUFCUnRvMmIyMHV0VEs?oc=5",
-    "source": "뉴스1",
-    "domain": "정치·정책",
-    "published": 1797026646000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "432ee6a8cab1db46a5a9571ee5357d1e9a499b3ff2fc35b8959143bc46a5edf3"
+    "fe0c2d364fe4b65b9775688a641071fe99bc65dffc7b4e9bb5b4f3759b8633e0"
    ],
    "method": "title_similarity"
   },
@@ -4309,6 +4253,34 @@
    "related": [],
    "item_ids": [
     "9f544f504fbf7bf908c4a721d6220b9f9eddf5af486b7fb768714dc997018be8"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-fdqt3e",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "美·日·유로존, 9월 이어 또 금리 동반 인상…日 연 1.5%",
+   "representative": {
+    "id": "8c16c25f69bc0dcced32f9ae3674589f084c1b1d5a718630fe6b2414324432a5",
+    "title": "美·日·유로존, 9월 이어 또 금리 동반 인상…日 연 1.5%",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQW9xTV8xaXQtZU52SGRYbFdPcTNkTE83cTBaUG1hVmVXNVdlZFJ4U1RqYmtxMnBZc2tqRXhGYmVxWS1Na0VKNzRjYTFHa29IQ0d4VkEtNXdESXFwQW9hTk1nYUpwamZqUzZkX01tNTBmMjNwYVdDa2tWbWd5ZFl5WTc1T1hnZGtCbDMwX2lR?oc=5",
+    "source": "조선일보",
+    "domain": "거시",
+    "published": 1797567180000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8c16c25f69bc0dcced32f9ae3674589f084c1b1d5a718630fe6b2414324432a5"
    ],
    "method": "title_similarity"
   },
@@ -4695,6 +4667,34 @@
    "related": [],
    "item_ids": [
     "248c9796a6b5b35bda981d5d69a7256dfdbb5acda1bf52d7de84959792eb2788"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1ubk0n3",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "(참고) 정부, 정년연장 특위 법안 발의 결정 존중",
+   "representative": {
+    "id": "bdc441c7e0a2d90b41b5eaca7ff722a8323b251142e167e31509065cf90ea6c3",
+    "title": "(참고) 정부, 정년연장 특위 법안 발의 결정 존중",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHLUV2dl9DUXUtN1RxX0RZdVQ5OXFnQ3BSSzlDSkQtT0RnY0Y2YlYzemFGa05ISTZZX2JLYUM0dWM5a29EbjZqQzFHS0t3bk42MDNXRnNRMFlEazJGZEEtMWVB?oc=5",
+    "source": "서울신문",
+    "domain": "정치·정책",
+    "published": 1797551477000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "bdc441c7e0a2d90b41b5eaca7ff722a8323b251142e167e31509065cf90ea6c3"
    ],
    "method": "title_similarity"
   },
@@ -5317,6 +5317,34 @@
    "related": [],
    "item_ids": [
     "fd15420d31bde14f2dac2a7dfb0c6d5ad838987d7c812400fdbac34163387c8f"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-qx0y3g",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "수은, 조선·방산 5개사 여신 19.7조…자기자본의 70% 육박",
+   "representative": {
+    "id": "085d3a417d9f6f030c27d4a1ac49b0082e8fe3a9eb5935e766ec7b18a65a44d7",
+    "title": "수은, 조선·방산 5개사 여신 19.7조…자기자본의 70% 육박",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQejd2M0NPWW5QMVUtNTQ5bDZENFlOUWFwTURrTjEzQmVRM2htbWFqZ0dwb3h5V0paWHJoN0c5MW5yNXU5SFFiX3pUc0NVODVyTHJNczBjNUtBWDRwcU9paG03Q0xScVJsT2ExZnZGbThkSngwb05mVVhkUGRZWFdsdnRn?oc=5",
+    "source": "아시아경제",
+    "domain": "거시",
+    "published": 1797485220000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "085d3a417d9f6f030c27d4a1ac49b0082e8fe3a9eb5935e766ec7b18a65a44d7"
    ],
    "method": "title_similarity"
   },
@@ -8147,11 +8175,27 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
+    },
+    {
+     "id": "8982c5f5c3abb68e96bf4db9f3f5bd8a3496dc1fddf7104ef198a28c36e44d0f",
+     "title": "[속보] 코스피, 2.36% 하락 마감...5,000선 턱걸이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLc2pXNC02aWdPZXJjbXd1YXZJNGsxS3FZa0JTMGwweURyTjY0RUJNZV90NmxKR2FtWXg1d1VfemIybi15bXdKR1JBS2JlYW1DbkFhcXU3NUNyckkyN0dHa01COWlZTmZJMnA5dy0xOA?oc=5",
+     "source": "YTN",
+     "domain": "기업·주가",
+     "published": 1797316920000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1797657050855,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
     }
    ],
    "item_ids": [
     "1078b108d8cee70871ab98dc14df0ce187cc41f40a028eb1f83b9f4e876c7937",
-    "00f454d60b7ba16b91ffebaffc44f44d8a5e6a7a2219947d531cf8968cfc7ff0"
+    "00f454d60b7ba16b91ffebaffc44f44d8a5e6a7a2219947d531cf8968cfc7ff0",
+    "8982c5f5c3abb68e96bf4db9f3f5bd8a3496dc1fddf7104ef198a28c36e44d0f"
    ],
    "method": "title_similarity"
   },
@@ -10501,6 +10545,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1a1uaoy",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "30조 AI 승부수 던진 GS 허태수의 유연한 리더십 [박영실의 이미지 브랜딩]",
+   "representative": {
+    "id": "8d08e30708699dbc468921f55423ab46190698923c472afe0e6cbfb44ce3905d",
+    "title": "30조 AI 승부수 던진 GS 허태수의 유연한 리더십 [박영실의 이미지 브랜딩]",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySWdCeFNxdy1yZ3kwZE8yMEJJeC1mOWdpWVdHdHh5QmVGT1l1OGNVaWRQaG9mVDllNjNKV2Q0UkdTNnduUlVQZ0w2ck5neUI4Rkh1OFFXcTVHZzR3TThZZm11dXBlRGozM0lleQ?oc=5",
+    "source": "한국경제",
+    "domain": "기업·주가",
+    "published": 1797109440000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797657050855,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8d08e30708699dbc468921f55423ab46190698923c472afe0e6cbfb44ce3905d"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1hj471j",
    "domain": "정치·정책",
    "domains": [
@@ -10654,353 +10726,6 @@
    "related": [],
    "item_ids": [
     "e99a09e98b3e819b7f5e7c509af310298c4dbabece7d5132dcd8b17bd0f0266a"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-16mb5mf",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "러시아·우크라 \"연말·연초 두 차례 휴전\" 합의",
-   "representative": {
-    "id": "3ab1902400439b7c94d769c4ab5d801f1d38187480df2e8a26ae8b911a248352",
-    "title": "러시아·우크라 \"연말·연초 두 차례 휴전\" 합의",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kMHNBYy01aUc5RlUxbkxZSU50Um1ENnRFYXo5a0szelBaa3hDQW5yR0xzR0NuT2pmb2s5enJtVG51TjFoNml2QlVlSmpwT1B2X2hBTkIxaWVjbVZ1ckxWRUZkTnAzWG1XMExR0gFmQVVfeXFMTXNvaVQ4MFhpX3kyYlR4UjcyOEllVG9hSEFmenF6ZVd5THJmaDBjQkliVFNJSVRXcmZ1NVRfUXVjUDFBLW12QUFaS3l4RW9rZEN1SmV5TnAyTmZCRGdXSC1wWGJ5N1Vn?oc=5",
-    "source": "SBS",
-    "domain": "정치·정책",
-    "published": 1797046081000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "905d40ed6d7856eaa59e38ea268fcf56db5d1ad41152eb1c7e83f9074a1c5f3d",
-     "title": "러시아·우크라 \"연말·연초 두 차례 휴전\" 합의",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNThJT1JXdTZsNWVLV1pWQVNGSTJGUGxZTlZyZzRuenc0WUVrbzJfbHlIQTVueVBobkhKQjcweldtUFlJajN6NmRyTnQzZ19MX0lIU3BYM1ltWU55QmJUazBDdng5d1VnRFRtV3A2QmJ1TFBya2QzYkZWSnJNTGk0QVZMQzlQNEpWREtsZG1Ec9IBZkFVX3lxTE1zb2lUODBYaV95MmJUeFI3MjhJZVRvYUhBZnpxemVXeUxyZmgwY0JJYlRTSUlUV3JmdTVUX1F1Y1AxQS1tdkFBWkt5eEVva2RDdUpleU5wMk5mQkRnV0gtcFhieTdVZw?oc=5",
-     "source": "SBS",
-     "domain": "정치·정책",
-     "published": 1797046081000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1797113373442,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "3ab1902400439b7c94d769c4ab5d801f1d38187480df2e8a26ae8b911a248352",
-    "905d40ed6d7856eaa59e38ea268fcf56db5d1ad41152eb1c7e83f9074a1c5f3d"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-51pq9g",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "젤렌스키, 트럼프 제안 성탄절·새해 휴전 지지…\"종전 협상 기회\"(종합)",
-   "representative": {
-    "id": "33578625b87c3f4213a67833ee952f9b492227d262eaeff909e2afc779a82902",
-    "title": "젤렌스키, 트럼프 제안 성탄절·새해 휴전 지지…\"종전 협상 기회\"(종합)",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZdkdRNnVjTzNoWnFaSERiM19EQzNMMUlEcFJtZlc5aU5ESDRkSnR3NVBydmVHVENkdHgtRENtaENwSVBycGhFajV4OEcxMjU1S1JlZ2FmMGh5Zw?oc=5",
-    "source": "파이낸셜뉴스",
-    "domain": "정치·정책",
-    "published": 1797040915000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797168485302,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "84839527f0187d0fcbbe53ffbe79af9a4c31cf2eb9fc47789620c0bcda3db26d",
-     "title": "젤렌스키, 트럼프 제안 성탄절·새해 휴전 지지…\"종전 협상 기회\"(종합)",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4dGZDZS1mS3lfMVZCblJDaXFmUklPVDZNUUtaT2t0cEF6N0x3eEdUQ2lkRno5VzBJME5aR242RnBjaDZmcXl2ajhzNmFwSlNrRkpJUkU3NHlfN21IMnVsUtIBeEFVX3lxTE4zbDJIN0JiS0JwNS0zeEVMY2FhS0lWbTNfeUVVSFlzYkZhSnh0M2h3TlNOQXVoYVZfSWczSnJPWEJtZlNYYldmc05maE5QcmpYdk91MkVGeG81NS1La3MteWctM19rMHM3SllZQUQzTDZSaUR5MHpnaQ?oc=5",
-     "source": "뉴시스",
-     "domain": "정치·정책",
-     "published": 1797040816000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1797054753182,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "318696538386251e7bfbb81e09a908f8c572db4655c5575db7907315836be4d5",
-     "title": "젤렌스키, 트럼프 ‘제안 성탄절·새해 휴전’ 지지…3404명 포로 교환 준비",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xTGxpN0R4MERfYVVjT0hHclpuWHVUREVOVkNJaXRmYmRsODRzbUVuRUp6bmZyZzF3YXBiRDM2Sks3TnQyUGVUM3dQM2pCWWZnQUtZVFZrcUhyMkZEdTRj?oc=5",
-     "source": "경향신문",
-     "domain": "정치·정책",
-     "published": 1797039720000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1797054753182,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "33578625b87c3f4213a67833ee952f9b492227d262eaeff909e2afc779a82902",
-    "84839527f0187d0fcbbe53ffbe79af9a4c31cf2eb9fc47789620c0bcda3db26d",
-    "318696538386251e7bfbb81e09a908f8c572db4655c5575db7907315836be4d5"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1rjur41",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전에 동의\"... 젤렌스키도 호응",
-   "representative": {
-    "id": "29bd71899a7d9973c302e93745aa31076a428f259427773f95010c3f3b632bc1",
-    "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전에 동의\"... 젤렌스키도 호응",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGRFBjaTJ0VUUwcHgzMEMzcjU1aTV2UUs4Z1pqdlBXQnBaZVBYa01RSVl0YnhQbmlsc01wbWpveno5TDdqNjhfem5scGJHMUc0RDZoclZZSHY4TTJ3RS02YzkySkt1RFlzRnR6U1F30gFzQVVfeXFMT1B0bFpWb2dIN2pLYnNaNzlKcktsSUdsRzZ6MW5XdFNlUS1MbmwtZDF2VUk2OUFhWlpnNHJZS3ZWd2dwT2FmVWVmNzlwOFpYM2RLVFhTdFRzc01PS3RpbldXNUZTM2JCWGI5SDVhT3JEdkdMaw?oc=5",
-    "source": "한국일보",
-    "domain": "정치·정책",
-    "published": 1797039360000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "29bd71899a7d9973c302e93745aa31076a428f259427773f95010c3f3b632bc1"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1m0gyfr",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "젤렌스키, 트럼프 제안 '연말연시 휴전' 수용 표명",
-   "representative": {
-    "id": "af58de5c762a6ca210725a059fcb8397fe92eee41b31a9e41a84f42058715b72",
-    "title": "젤렌스키, 트럼프 제안 '연말연시 휴전' 수용 표명",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vanlGWmZOTlJDeVk2WDBBd3lOcUNBQWVqSnV0TF9XM0stWWtFWDhETnlxeXU2VmpXVWk4NFVMNXYzd2VwcC1kbHZZaThwQ3cyUlV2WGdqVnd1YnNlUzc0VGQza1k?oc=5",
-    "source": "서울경제TV",
-    "domain": "정치·정책",
-    "published": 1797036397000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "af58de5c762a6ca210725a059fcb8397fe92eee41b31a9e41a84f42058715b72"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-46h5h6",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "젤렌스키도 트럼프 '성탄절·새해 휴전' 제안에 동의…최대 9일간",
-   "representative": {
-    "id": "9a774803378695e0060f4c23f5d27ed6bda03fbf85ecf1f2cd6d9e2c18f5392f",
-    "title": "젤렌스키도 트럼프 '성탄절·새해 휴전' 제안에 동의…최대 9일간",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SZ2lpUUlIOUdFcUJrank5dVhKY2toTE9Sb2VxUWdwTWRjaUFsRnRQdGVZcDJsLXZsSWIzbmdENUxfN3VPNGRPNFJQS3FySjd2YTdqNk5pWE1FaFI5cUE?oc=5",
-    "source": "뉴스1",
-    "domain": "정치·정책",
-    "published": 1797035518000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "9a774803378695e0060f4c23f5d27ed6bda03fbf85ecf1f2cd6d9e2c18f5392f"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-2p4b26",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "3404명 포로 맞교환에 세 차례 휴전 합의…성탄 전야 '러-우 기적' 오나",
-   "representative": {
-    "id": "ae35e801602d356a88d96d2f35190f927dd7387fe0abdf2ad304a84fcfebdb39",
-    "title": "3404명 포로 맞교환에 세 차례 휴전 합의…성탄 전야 '러-우 기적' 오나",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1NjeW5TM1labnBHYXhUd3Jpb0paUFdlN3B1dU0wUUJRcWN6VjdVREhOeDFHZjVxUWpnU0k1OWFQSEpxUHFTWHF6dWNZZk5FUjRmZjBMOTVKNXVhOW9UOVdaYWxRbUUyTFVnQVd1RUszQkFld1RYbnBzZmtQS09ucg?oc=5",
-    "source": "이데일리",
-    "domain": "정치·정책",
-    "published": 1797035331000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "ae35e801602d356a88d96d2f35190f927dd7387fe0abdf2ad304a84fcfebdb39"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-4ebdes",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "젤렌스키도 성탄·새해 휴전 동의…\"지속적인 평화 협상 기회\"",
-   "representative": {
-    "id": "3d3036a282205b9218ea81518183eceff32d8adc1fc9ced1932206f5db7e6f02",
-    "title": "젤렌스키도 성탄·새해 휴전 동의…\"지속적인 평화 협상 기회\"",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Yd3dVQ1FpUVZGZ0tlVlQ5UC0tRnQ0am4tX21YbUJBU21rSzFGMDlhNVU1WjJDamIyYjZNYW4yZ1IzbVZmSVlkQnA2eFYzRUFJd2hoZUQzcFZleXU3Q1hteUFqVkR5Zw?oc=5",
-    "source": "SBS",
-    "domain": "정치·정책",
-    "published": 1797030900000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797113373442,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "77cacdad245c89a807feae1547f6c78de08d5620ea9e0c1c4a51749220ddf06f",
-     "title": "젤렌스키도 성탄·새해 휴전 동의…\"지속적인 평화 협상 기회\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRktmSHZPWkRVZ0pvYUhEcWJNVFMxQlBobHFZOU5fYllWVWxmRi05MVY1eXVQQTR4ZzFtS19nWkphbXFFVGJjbUtMczUwRk1qSE5TeG5TZTF5NmfSAWBBVV95cUxQM1pzaXBtTWJmQUo1ZzlrUDRLYzZRcnRCOHNVRTFJNXdZVlhPbENsZjRpOEVIZUNnVmxRLWFGZzFCY0VnM0RXZkxzYl93bk85RkVON2pFM3h3WmZ3dnFTNDk?oc=5",
-     "source": "연합뉴스",
-     "domain": "정치·정책",
-     "published": 1797030112000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1797054753182,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "3d3036a282205b9218ea81518183eceff32d8adc1fc9ced1932206f5db7e6f02",
-    "77cacdad245c89a807feae1547f6c78de08d5620ea9e0c1c4a51749220ddf06f"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-8nolxy",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "1년보다 9개월 금리 더 높아…은행권 단기예금 경쟁",
-   "representative": {
-    "id": "2c696aaf32e57afc74ea398f80fbf9543069917afd56fc5e6624f2bb6a85da39",
-    "title": "1년보다 9개월 금리 더 높아…은행권 단기예금 경쟁",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0ajJ5d2ZYT3kxdlNrdVZxbHU1V0hWUTRfNG1DY01BX1c0Vmg3WDN3czRjVW5wTnFFekVoeElqTDA1dnVCa2ZOZFF2TGM2aUxZSEVNTi01VDBvN0RKLUFraHJYT2I?oc=5",
-    "source": "서울경제TV",
-    "domain": "거시",
-    "published": 1797030005000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "2c696aaf32e57afc74ea398f80fbf9543069917afd56fc5e6624f2bb6a85da39"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-19a1qrr",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "트럼프 “푸틴, 연말연시 두 차례 휴전 동의”⋯우크라도 지지",
-   "representative": {
-    "id": "348a22aae450fcd120a2e2d935149c02dc5e79c7da65fa3130434eabb85aeddd",
-    "title": "트럼프 “푸틴, 연말연시 두 차례 휴전 동의”⋯우크라도 지지",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUZVlFMWQyb256eW56MXNsZXA5b1VLQWF3Q0NISlZNTFZDbjJibWE3dFFKYnFfVUZsc2FyUTNQemxlSWVYNzVkbURvaF9iQU00emJxWg?oc=5",
-    "source": "이투데이",
-    "domain": "정치·정책",
-    "published": 1797030000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "348a22aae450fcd120a2e2d935149c02dc5e79c7da65fa3130434eabb85aeddd"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1dc9rls",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "한준호 논란 얼마나 심각하길래…'용혜인 사태'의 98% [신현보의 딥데이터]",
-   "representative": {
-    "id": "3dcf53c1402462e3830b0073c3d53e77106cb243413c5e5d487ea93a205035f5",
-    "title": "한준호 논란 얼마나 심각하길래…'용혜인 사태'의 98% [신현보의 딥데이터]",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6MHhZb0NDN0t1SGRsWXJ5SXI0U3NLcUhZdXRycUNXTnJGbkhOUVh6Y2NmQllTNmpVaXg1b1cyaVp5QjFnS2N2blRBdkZEdERVZ0ZCSkxrb2ZKdw?oc=5",
-    "source": "한국경제",
-    "domain": "정치·정책",
-    "published": 1797026404000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797054753182,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "3dcf53c1402462e3830b0073c3d53e77106cb243413c5e5d487ea93a205035f5"
    ],
    "method": "title_similarity"
   }
@@ -11318,24 +11043,6 @@
      "source": "SEC EDGAR",
      "domain": "기업·주가",
      "published": 1793836800000
-    }
-   ]
-  },
-  {
-   "item_id": "8fc6eca334daaff1cc14b5e4504e1b5d6d23fa28cff2ddd87aa3740d8df330d5",
-   "ticker": "MSFT",
-   "summary": "마이크로소프트 수시공시 (8-K)",
-   "sentiment": "unknown",
-   "content_basis": "excerpt",
-   "analysis_kind": "rule",
-   "sources": [
-    {
-     "id": "8fc6eca334daaff1cc14b5e4504e1b5d6d23fa28cff2ddd87aa3740d8df330d5",
-     "title": "마이크로소프트 수시공시 (8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
-     "source": "SEC EDGAR",
-     "domain": "기업·주가",
-     "published": 1793750400000
     }
    ]
   }
