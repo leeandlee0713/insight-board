@@ -468,7 +468,7 @@
       }
     ],
     "auto": {
-      "updated_at": "2026-12-20T17:26:41.635Z",
+      "updated_at": "2026-12-20T21:39:34.033Z",
       "published": "2026-12-18"
     }
   },
@@ -527,7 +527,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-20T17:26:41.635Z",
+        "updated_at": "2026-12-20T21:39:34.033Z",
         "published": "2026-12-18"
       }
     },
@@ -571,7 +571,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-20T17:26:41.635Z",
+        "updated_at": "2026-12-20T21:39:34.033Z",
         "published": "2026-12-18"
       }
     },
@@ -615,7 +615,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-20T17:26:41.635Z",
+        "updated_at": "2026-12-20T21:39:34.033Z",
         "published": "2026-11-19"
       }
     },
@@ -708,7 +708,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-20T17:26:41.635Z",
+        "updated_at": "2026-12-20T21:39:34.033Z",
         "published": "2026-12-18"
       }
     },
@@ -787,7 +787,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-20T17:26:41.635Z",
+        "updated_at": "2026-12-20T21:39:34.033Z",
         "published": "2026-12-16"
       }
     },
@@ -926,7 +926,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-20T17:26:41.635Z",
+        "updated_at": "2026-12-20T21:39:34.033Z",
         "published": "2026-12-16"
       }
     },
@@ -1670,58 +1670,58 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-20T17:26:41.638Z",
+    "collected_at": "2026-12-20T21:39:34.036Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
-      "MAI Image": 0,
-      "Codex": 187,
-      "Seedance": 4,
-      "ElevenLabs": 6,
-      "Grok": 60,
-      "Qwen TTS": 0,
-      "Cursor": 61,
-      "Midjourney": 3,
-      "Gemini CLI": 4,
-      "GPT Image": 1,
-      "Wan 3.0": 0,
-      "Microsoft Copilot": 2,
-      "GitHub Copilot": 10,
-      "DeepSeek": 79,
-      "Perplexity": 47,
-      "Claude Code": 342,
-      "StepFun": 3,
-      "HeyGen": 0,
-      "Kimi": 12,
-      "Gemini TTS": 0,
-      "Claude": 964,
-      "Seedream": 1,
-      "Gemini": 178,
-      "Meta Muse": 22,
-      "Hailuo": 0,
-      "FLUX Video": 0,
-      "Nano Banana": 11,
-      "Grok Imagine": 0,
-      "Mistral": 35,
       "Fish Audio": 1,
-      "Utopai": 1,
+      "Grok": 60,
       "Gemini Omni": 0,
-      "ChatGPT": 211
+      "StepFun": 3,
+      "Hailuo": 0,
+      "Perplexity": 47,
+      "ChatGPT": 212,
+      "Kimi": 12,
+      "Grok Imagine": 0,
+      "Gemini TTS": 0,
+      "Microsoft Copilot": 2,
+      "Nano Banana": 12,
+      "Qwen TTS": 0,
+      "Claude Code": 342,
+      "Seedream": 1,
+      "MAI Image": 0,
+      "Cursor": 62,
+      "Midjourney": 3,
+      "FLUX Video": 0,
+      "Gemini": 180,
+      "Utopai": 1,
+      "ElevenLabs": 6,
+      "Wan 3.0": 0,
+      "Gemini CLI": 4,
+      "Mistral": 34,
+      "Meta Muse": 23,
+      "GitHub Copilot": 10,
+      "Codex": 188,
+      "DeepSeek": 80,
+      "Seedance": 4,
+      "GPT Image": 1,
+      "Claude": 964,
+      "HeyGen": 0
     },
     "headlines": [
       {
         "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
         "url": "https://news.ycombinator.com/item?id=50968353",
         "discuss": "https://news.ycombinator.com/item?id=50968353",
-        "points": 1718,
-        "comments": 510,
+        "points": 1780,
+        "comments": 533,
         "at": "2026-12-19T18:29:30Z"
       },
       {
         "title": "Gemini Helium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
         "discuss": "https://news.ycombinator.com/item?id=50953587",
-        "points": 822,
+        "points": 825,
         "comments": 671,
         "at": "2026-12-18T16:33:12Z"
       },
@@ -1729,8 +1729,8 @@
         "title": "Muse Glimmer 1.5",
         "url": "https://dev.meta.ai/models/muse-glimmer",
         "discuss": "https://news.ycombinator.com/item?id=50957517",
-        "points": 759,
-        "comments": 242,
+        "points": 763,
+        "comments": 244,
         "at": "2026-12-18T21:24:54Z"
       },
       {
@@ -1740,14 +1740,6 @@
         "points": 117,
         "comments": 91,
         "at": "2026-12-19T01:23:13Z"
-      },
-      {
-        "title": "Mistral 5 Flash",
-        "url": "https://docs.mistral.ai/models/mistral-5-flash",
-        "discuss": "https://news.ycombinator.com/item?id=50939643",
-        "points": 83,
-        "comments": 10,
-        "at": "2026-12-17T17:56:25Z"
       }
     ]
   },
@@ -1961,5 +1953,5 @@
       "country": "미국"
     }
   },
-  "rankings_updated_at": "2026-12-20T17:26:41.635Z"
+  "rankings_updated_at": "2026-12-20T21:39:34.033Z"
 }

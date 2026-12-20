@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T17:26:37.760Z",
-  "evidence_signature": "tmr6cm",
+  "generated_at": "2026-12-20T21:38:45.105Z",
+  "evidence_signature": "ek9ah5",
   "mode": "mixed",
   "topics": [
     {
@@ -37,6 +37,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1797742715745,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ca79dd072e9be567a7ababbcc6a2afae46f29763ac4110a5e805c2c802a03a7c",
+          "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 21일 ~ 12월 25일)",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZWRiYnZqN0h1U3hkTzBWdmlOSlRoOWRHZnlqaTVwNzRuY3R4TWVWemdkX2ptS3UyblR6N2lrbWRZaVg0TmJ6VWwxam5hdWJFeDNwOQ?oc=5",
+          "source": "이투데이",
+          "domain": "정치·정책",
+          "published": 1797724920000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797802597292,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -85,21 +100,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "64b444977e118db1be31ee3d251a587a87d53ef1f32020ce8f6a7c3a1ce98222",
-          "title": "관세청-한국무역협회, 한미 관세협상 타결 관련 수출기업 설명회 공동 개최",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bXpQZGloZFQwVFRVU3VaaUhqSGZwLTEyTEhpVTRudWgzdXVvVWs4ZkRleUdRWldUX1gwOEFwVW9sUjEzQ0JKSHNUTmszaXNwY1VOT0JJT1pHYmgtMDUzZWFRakxvZ3M1WVVULU44THhqaGlUMHNtRmR3cw?oc=5",
-          "source": "서울신문",
-          "domain": "정치·정책",
-          "published": 1797573646000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797681891142,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-18",
@@ -112,9 +112,9 @@
           "source_id": "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1"
         },
         {
-          "text": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
+          "text": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 21일 ~ 12월 25일)",
           "type": "보도 제목",
-          "source_id": "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba"
+          "source_id": "ca79dd072e9be567a7ababbcc6a2afae46f29763ac4110a5e805c2c802a03a7c"
         }
       ],
       "why_sources": [
@@ -131,14 +131,9 @@
           "published": 1797754460000
         }
       ],
-      "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "뉴스1은 한은 이어 정부도 내년 성장률 4%대?…22일 경제정책방향 발표라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1"
-      ]
+      "scope": "domestic",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "global-rate-hike",
@@ -269,13 +264,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "8bb41421e523066d25b58e2a856848ab411c7ba22df17bb25f2e42d926394f9b"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "assembly-deadlock-sunset",
@@ -299,6 +289,21 @@
       "term_plain": "정해진 시간이 지나면 법의 효력이 저절로 끝나는 제도다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1",
+          "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50QzFIUGZZbl9LMDhtLW9iUW85SnBDcHN5dW1LQUtCamQtWGxKQVpZajVWRFZleU5LVDZ3THhSc0w2d2ZsUjQ5RW9zdkFXVktjVVp3ckNIN3cwNUgtaVZSd0VNNHBpUUotdnRB?oc=5",
+          "source": "머니투데이",
+          "domain": "정치·정책",
+          "published": 1797793200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797802597292,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "d6d6553a34084e7ca3a481e4e70b2049e710997344312f0a92683aa07dff2e13",
           "title": "국회 파생 속 與, 22·29일 본회의 강행...일몰 법안 강행처리 수순",
@@ -358,35 +363,20 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "28cb1d6aabc4ad571fd8ca016a90aa071a472b89ccfce98702b0f13623c8bf8f",
-          "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
-          "source": "머니투데이",
-          "domain": "정치·정책",
-          "published": 1797714000000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797715027040,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-21",
       "auto": true,
       "facts": [
         {
+          "text": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+          "type": "보도 제목",
+          "source_id": "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1"
+        },
+        {
           "text": "국회 파생 속 與, 22·29일 본회의 강행...일몰 법안 강행처리 수순",
           "type": "보도 제목",
           "source_id": "d6d6553a34084e7ca3a481e4e70b2049e710997344312f0a92683aa07dff2e13"
-        },
-        {
-          "text": "與, 국힘에 국회 복귀 촉구…\"일몰 앞둔 민생법안 처리 시급\"",
-          "type": "보도 제목",
-          "source_id": "f8d425eec9917ea0e2e2c90f620b26c007f396b6fc21f9ab099b141872726347"
         }
       ],
       "why_sources": [
@@ -404,13 +394,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "이데일리는 국회 파생 속 與, 22·29일 본회의 강행...일몰 법안 강행처리 수순이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "d6d6553a34084e7ca3a481e4e70b2049e710997344312f0a92683aa07dff2e13"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "han-jun-ho-hearing",
@@ -540,13 +525,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스TV는 ’척하면 척’에서 세종 이전설까지…한은 독립성 논란이라고 보도했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "ffc8fc83c9ad1557867e9d63dfa5d93ed235c830b6b11cb518b8e3fdeb87cc56"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "next-year-econ-direction",
@@ -582,6 +562,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1797742715745,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ca79dd072e9be567a7ababbcc6a2afae46f29763ac4110a5e805c2c802a03a7c",
+          "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 21일 ~ 12월 25일)",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZWRiYnZqN0h1U3hkTzBWdmlOSlRoOWRHZnlqaTVwNzRuY3R4TWVWemdkX2ptS3UyblR6N2lrbWRZaVg0TmJ6VWwxam5hdWJFeDNwOQ?oc=5",
+          "source": "이투데이",
+          "domain": "정치·정책",
+          "published": 1797724920000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797802597292,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -630,21 +625,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "f1c2bea77c5e3a299b5b3e24f99c85bae7bbb8a5580d858f5754dec21e45f45f",
-          "title": "한은 팀·부장도 지방 이전 반발… \"정부가 금리도 마음대로 할 수 있어\"",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUJ3U2xFMTBqQ1RaT1d0X0NVWHpKQTR4X1g1QVFIeVVRdEtXeWxmVXRnQk9vY3R1bXNQdTFZcFVwWG1FUzBYZkFCem9FYi1DYV9HU3gxYXl4RFVJbFlQTWxjbE5jM25nNDZ0NHpSUHcxM0ZkQ0QtS0JiRGtEd2taQjVGUDEyWkZDN201Q2dn?oc=5",
-          "source": "조선일보",
-          "domain": "거시",
-          "published": 1797557880000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797571311109,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-21",
@@ -656,9 +636,9 @@
           "source_id": "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1"
         },
         {
-          "text": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+          "text": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 21일 ~ 12월 25일)",
           "type": "보도 제목",
-          "source_id": "ddccd969f410af9f35d93c8c8337cf4f8ee70ebb875b51a9f97c815a8904339c"
+          "source_id": "ca79dd072e9be567a7ababbcc6a2afae46f29763ac4110a5e805c2c802a03a7c"
         }
       ],
       "why_sources": [
@@ -676,13 +656,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "뉴스1은 정부가 내년 성장률 4%대 전망과 함께 22일 경제정책방향을 발표한다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "andy-kim-tariff",
@@ -767,16 +742,16 @@
           "form": ""
         },
         {
-          "id": "22daa3811b63a039300ba4d10eb30ea783c818a8c8bd2da05da9f1013fc18f07",
-          "title": "한미 정상회담... 대미투자 상응하는 원잠·우라늄 농축 진전이 관건",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTVKYl9jN0M0dzZfUXJwakczLW93TXZCMWdnaDZjT0hma2oyWk5ydkxaWjhoNkZCUEZWUnB5NE5aa0xWR3BJYnY0TV9ZMEFneG1MaC1CSVowYkdWQ2ZMSllYYkczUjRoakliY3Myc3YxcVQtbjJRVXhJX3FlTmh0R0JuVTlyS01j?oc=5",
-          "source": "조선일보",
-          "domain": "정치·정책",
-          "published": 1797608340000,
+          "id": "6e308251be6a0799a3946114ed381f62c72591072a548886eb30c49f75de7077",
+          "title": "“젠슨 황 사임 후 엔비디아 매일 사들여”…주식투자 성공비법 공개한 아이돌",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhYzBPb1JrdEdGWG1NaW1sa2VhSHlBMmlIT3gtLUJHRzRpSUlFQWIwcC1qUWg3S1BlOVVVbUh6LWI1c2M5WFcxV2xHT1NNZw?oc=5",
+          "source": "전자신문",
+          "domain": "기업·주가",
+          "published": 1797641859000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797631111340,
+          "firstSeen": 1797802597292,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -943,13 +918,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "파이낸셜뉴스는 미 트럼프, 中 무역 휴전 올바른 합의하면 연장이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "1ccf3a0a3ec8d701e7114b2af5c4838e188ea9d5c3aabbf21c495ba30404eabf"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "ai-datacenter-risk",
@@ -1079,13 +1049,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "한국일보는 강릉 AI데이터센터 조사 제동 건 우상호 거부권 놓고 여야 공방이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-tariff-rate",
@@ -1216,8 +1181,8 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 관세에서 무역수지로 통상협상이 옮겨가면서 기업 부담이 커졌다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "연합인포맥스는 통상협상 기준이 관세에서 무역수지로 옮겨가며 기업 부담이 커졌다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
       ]
@@ -1336,17 +1301,17 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "이투데이는 한은 팀부장들이 지방 이전 문제에 반기를 올렸다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "연합뉴스TV는 세종 이전설까지 나오며 한은 독립성 논란이 일었다고 보도했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
-        "7b2a73a72173fa1c5276755960e71f0ecb5f925e86c4d40326f419c3f4c03a82"
+        "ffc8fc83c9ad1557867e9d63dfa5d93ed235c830b6b11cb518b8e3fdeb87cc56"
       ]
     }
   ],
   "coverage": {
     "from": "2026-12-13T21:54:00.000Z",
-    "to": "2026-12-20T15:30:00.000Z",
-    "news_count": 398,
+    "to": "2026-12-20T19:00:00.000Z",
+    "news_count": 401,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1391,11 +1356,40 @@
       "complete": true
     }
   ],
-  "accepted_topics": 9,
-  "model": "gemini-3.5-flash-lite",
+  "accepted_topics": 2,
+  "model": "gemini-4-hydrogen",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 9,
-    "failures": []
+    "returned_topics": 2,
+    "failures": [
+      {
+        "topics": [
+          "assembly-deadlock-sunset",
+          "han-jun-ho-hearing"
+        ],
+        "reason": "HTTP 429"
+      },
+      {
+        "topics": [
+          "domestic-demand-slump",
+          "global-rate-hike"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "next-year-econ-direction",
+          "andy-kim-tariff"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "g20-tariff-clash",
+          "ai-datacenter-risk"
+        ],
+        "reason": "Unexpected end of JSON input"
+      }
+    ]
   }
 }

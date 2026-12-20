@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612201721",
- "generated_at": "2026-12-20T17:21:40.952Z",
+ "briefing_id": "brf-202612202136",
+ "generated_at": "2026-12-20T21:36:37.292Z",
  "mode": "gemini",
  "item_count": 30,
  "market_snapshot": [
@@ -38,8 +38,8 @@
   {
    "symbol": "KRW=X",
    "label": "원/달러",
-   "price": 1344.02,
-   "changePct": 0.38989774286639634
+   "price": 1344.36,
+   "changePct": 0.4152936188448475
   },
   {
    "symbol": "CL=F",
@@ -104,20 +104,20 @@
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 46729.35,
-   "changePct": -0.6748377676469519
+   "price": 46610.57,
+   "changePct": -0.9273095604272696
   },
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6462,
-   "changePct": 0.24823850666197966
+   "price": 0.6465,
+   "changePct": 0.29477900736143425
   },
   {
    "symbol": "AUDCNY=X",
    "label": "호주달러/위안",
-   "price": 4.3192,
-   "changePct": -0.06876553741003155
+   "price": 4.3316,
+   "changePct": 0.21812724535901218
   },
   {
    "symbol": "005930.KS",
@@ -200,8 +200,8 @@
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.7025,
-   "changePct": -0.04027016694279073
+   "price": 6.695,
+   "changePct": -0.15212365053067778
   },
   {
    "symbol": "^TWII",
@@ -212,8 +212,8 @@
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 33.071,
-   "changePct": -0.084292352441806
+   "price": 33.103,
+   "changePct": 0.012387598110707998
   },
   {
    "symbol": "^NSEI",
@@ -278,8 +278,8 @@
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.6782,
-   "changePct": 0.2542504657198519
+   "price": 5.6522,
+   "changePct": -0.20480531112999634
   },
   {
    "symbol": "^AXJO",
@@ -572,8 +572,8 @@
  ],
  "market_regime": {
   "state": "mixed",
-  "label": "글로벌 긴축 기조 및 국내 입법 정체 속 미국 대형 기술주 반등",
-  "summary": "미국과 유럽의 긴축 기조 유지 보도와 국내 정쟁에 따른 법안 처리 지연 등 불확실성이 지속되는 가운데, 미국 증시는 S&P 500과 나스닥을 중심으로 반등하며 자산군별 엇갈린 흐름을 보이고 있습니다.",
+  "label": "글로벌 긴축 기조 및 국내 입법 정쟁 속 미 대형 기술주 반등 혼조",
+  "summary": "미국 증시와 주요 빅테크 종목은 상승세를 보였으나, 글로벌 중앙은행들의 긴축 장기화 우려와 국내 국회 파행에 따른 경제 정책 불확실성이 상존해 위험선호와 회피 신호가 교차하고 있습니다.",
   "sources": [
    {
     "id": "787a9ded9d48b004c092bb20a162db82bf0f2df0221f5913176e88823c4a6273",
@@ -600,26 +600,45 @@
     "published": 1797752217000
    },
    {
+    "id": "7fb10bd0287cb2a91a49c08ffaf846b7dc5e49d3550705d03fe5b9f732c2e056",
+    "title": "매년 반복되는 입법절벽...청구서는 국민·기업에",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wendTRWw3d0tYR0huNGJsYzRoazAtT3l4M3MwR05vVkYxajRZQ0pDM1VuX2xfdEY2am9BNHVVQVpsMlctU1NnU1pLakl4R2VfQk1DVXVYdXR0d1ZubmZSUkVSaHhERVNPUnNV0gFwQVVfeXFMUEVtZ0dQY3oyQnVrcjdEYjQ5VzBrWC1KcGRkeW54dG9JVndCMDJmbXZta2Nmd1B2dFE1UWRzZ3ZJVmtVVFIwT2FrTGFtbEgwSHhYUjNoTkJGRWxGMnI4ZW5rNEM3MHBkRWJwUW5HYndCbw?oc=5",
+    "source": "머니투데이",
+    "domain": "정치·정책",
+    "published": 1797717600000
+   },
+   {
     "id": "28cb1d6aabc4ad571fd8ca016a90aa071a472b89ccfce98702b0f13623c8bf8f",
     "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
     "source": "머니투데이",
     "domain": "정치·정책",
     "published": 1797714000000
+   },
+   {
+    "id": "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5",
+    "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sU1JtbHpMdUFTQkxSSlR6NjNTQ0ttZ3U5NE1KOHZidmF5LThvb0NwdGs0aHlSLVBEZWVkTXd5UGtJb2FvbDBjQnFCUi1XQi03V1lfQlE5RlJYbFpxOGVOMzNxZy04ZW9ETmxIRm9yekdVclRrc0REdnI1RQ?oc=5",
+    "source": "JTBC",
+    "domain": "거시",
+    "published": 1797697574000
    }
   ],
   "quote_symbols": [
    "^GSPC",
    "^IXIC",
    "^KS11",
-   "^TNX"
+   "NVDA",
+   "AAPL",
+   "MSFT",
+   "TSLA"
   ],
   "analysis_kind": "gemini"
  },
  "synthesis_kind": "gemini",
  "synthesis_conclusion": [
   {
-   "text": "미국과 유럽 주요국의 금리 인상 등 글로벌 긴축 기조가 유지된다는 보도가 이어지며 채권 및 외환 시장의 변동성이 지속되고 있습니다.",
+   "text": "미국과 유럽, 일본 중앙은행의 긴축 기조 유지 전망 속에 연준의 금리 동결과 통화정책 경로를 둘러싼 시장의 경계감이 지속되고 있습니다.",
    "sources": [
     {
      "id": "787a9ded9d48b004c092bb20a162db82bf0f2df0221f5913176e88823c4a6273",
@@ -636,6 +655,14 @@
      "source": "이데일리",
      "domain": "거시",
      "published": 1797768004000
+    },
+    {
+     "id": "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5",
+     "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sU1JtbHpMdUFTQkxSSlR6NjNTQ0ttZ3U5NE1KOHZidmF5LThvb0NwdGs0aHlSLVBEZWVkTXd5UGtJb2FvbDBjQnFCUi1XQi03V1lfQlE5RlJYbFpxOGVOMzNxZy04ZW9ETmxIRm9yekdVclRrc0REdnI1RQ?oc=5",
+     "source": "JTBC",
+     "domain": "거시",
+     "published": 1797697574000
     }
    ],
    "quote_symbols": [
@@ -644,7 +671,7 @@
    ]
   },
   {
-   "text": "국회 정쟁으로 인한 일몰 법안 처리 지연과 통상 환경 변화가 기업들의 경영 계획 수립에 불확실성을 가중시키고 있습니다.",
+   "text": "국회 파행으로 일몰 법안과 주요 경제정책 처리가 지연되면서 국내 기업 경영 및 투자 계획에 대한 정책 불확실성이 커지고 있습니다.",
    "sources": [
     {
      "id": "d6d6553a34084e7ca3a481e4e70b2049e710997344312f0a92683aa07dff2e13",
@@ -655,6 +682,14 @@
      "published": 1797752217000
     },
     {
+     "id": "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1",
+     "title": "[이번주 경제]한은 이어 정부도 내년 성장률 4%대?…22일 경제정책방향 발표",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93ZEhvTUxoakEzMGpNMlN4YlZyTW54QW1MWlVRV3FLQ01oWTB5WGRiYmxrYzc3YnBtV216S1ozYmxHRzlSX2hocjViZzA0UUJqbnFUaA?oc=5",
+     "source": "뉴스1",
+     "domain": "정치·정책",
+     "published": 1797734742000
+    },
+    {
      "id": "7fb10bd0287cb2a91a49c08ffaf846b7dc5e49d3550705d03fe5b9f732c2e056",
      "title": "매년 반복되는 입법절벽...청구서는 국민·기업에",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wendTRWw3d0tYR0huNGJsYzRoazAtT3l4M3MwR05vVkYxajRZQ0pDM1VuX2xfdEY2am9BNHVVQVpsMlctU1NnU1pLakl4R2VfQk1DVXVYdXR0d1ZubmZSUkVSaHhERVNPUnNV0gFwQVVfeXFMUEVtZ0dQY3oyQnVrcjdEYjQ5VzBrWC1KcGRkeW54dG9JVndCMDJmbXZta2Nmd1B2dFE1UWRzZ3ZJVmtVVFIwT2FrTGFtbEgwSHhYUjNoTkJGRWxGMnI4ZW5rNEM3MHBkRWJwUW5HYndCbw?oc=5",
@@ -663,20 +698,20 @@
      "published": 1797717600000
     },
     {
+     "id": "6ce253ff311579e7c9415382ff31508985dd94f622e12840f5429ef34339fa80",
+     "title": "기촉법마저 일몰 위기…파병 연장안도 국회 파행에 표류",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00RWs1Z3VRZzFLWnJ4XzdUSjVVWHBUVDNHd0JkMzhEOVlGWVhuYlZrSUpHZkxSVUNORWlyX1pDTmh4VW5rcDd2QnhmeFp0azNhUTF4aXl5RFFjVFNFd2tTMkFLM19JcHUwSk5z0gFwQVVfeXFMTlczRkhiZnF5ZkZvTnJCNXZWNzZPMFNWSC1DR2sxT1RUTFNFZ1NqYWtPQ2V1SXdjOVJhVnkzS3RScUdWSEsta18yMEFKQXRoRXNPRVNWV1c0Y1RjcFFlWTVzVFM1LWtWRmdHeUJZanhaXw?oc=5",
+     "source": "머니투데이",
+     "domain": "정치·정책",
+     "published": 1797716700000
+    },
+    {
      "id": "28cb1d6aabc4ad571fd8ca016a90aa071a472b89ccfce98702b0f13623c8bf8f",
      "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
      "source": "머니투데이",
      "domain": "정치·정책",
      "published": 1797714000000
-    },
-    {
-     "id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae",
-     "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVUZKcUxRS2tEWlF5UVJMQ1pyUzZxcFJGUjRFZHdPbUluWmNRTi1sUjN1WXhuOG9xZTQ0eEF0ZDlxT1h6eVp4X2ZzaHhoQzBpckltY2xSNEdJbThjczZ6dnlZczN0T2JsRHlOd1M0NVc?oc=5",
-     "source": "연합인포맥스",
-     "domain": "정치·정책",
-     "published": 1797659607000
     }
    ],
    "quote_symbols": [
@@ -684,16 +719,8 @@
    ]
   },
   {
-   "text": "거시적 긴축 압박에도 불구하고 엔비디아와 마이크로소프트 등 대형 기술주를 중심으로 미국 증시는 상승세를 기록했습니다.",
+   "text": "미·중 AI 인프라 투자 경쟁과 경영진 이슈 해소 속에서 엔비디아와 마이크로소프트 등 미국 주요 대형 기술주를 중심으로 주가 반등세가 나타났습니다.",
    "sources": [
-    {
-     "id": "7a7cb9884001dc9504b59f83c8190233726411ea752caef469c83a64d48863d6",
-     "title": "엔비디아 웃고 마이크론 울고…아직 환호도 실망도 이르다 [최재원의 마켓워치]",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vTDgyWjRLT0JDS2FGMXFYT1ZRaUgtY3BXVll3Z3ZQdVlJMWhaQmVMVHh5a2JiWmM1SGJyOWh3WlZtYTBORndNRl9qaURSYUJ6VUE?oc=5",
-     "source": "매일경제",
-     "domain": "기업·주가",
-     "published": 1797755089000
-    },
     {
      "id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0",
      "title": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
@@ -701,19 +728,36 @@
      "source": "조선일보",
      "domain": "기업·주가",
      "published": 1797714000000
+    },
+    {
+     "id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
+     "title": "엔비디아 수시공시 (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "source": "SEC EDGAR",
+     "domain": "기업·주가",
+     "published": 1796774400000
+    },
+    {
+     "id": "78f85957c8a3218cf1438fe396eca16b4a851332e3f0d1e5bad8c21c30d88529",
+     "title": "마이크로소프트 수시공시 (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+     "source": "SEC EDGAR",
+     "domain": "기업·주가",
+     "published": 1796774400000
     }
    ],
    "quote_symbols": [
-    "^GSPC",
     "NVDA",
-    "MSFT"
+    "MSFT",
+    "AAPL",
+    "TSLA"
    ]
   }
  ],
  "domain_summaries": [
   {
    "domain": "거시",
-   "summary": "주요국 중앙은행의 긴축 지속 전망과 달러 강세 압력이 상존하는 가운데 미국 증시 지표는 상승세를 나타냈습니다.",
+   "summary": "주요국 중앙은행의 긴축 지속 전망과 연준 금리 동결 속에 자산시장 변동성 경계가 이어지고 있습니다.",
    "sentiment": "neutral",
    "sources": [
     {
@@ -733,21 +777,45 @@
      "published": 1797768004000
     },
     {
-     "id": "c2312cf9410d3be331951f477ddc8d11b40002dd26ac215a11a14ea287ea88fb",
-     "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkQm9lWjZSbTZsQld4SFhhTXRQTXhsejBYMThVZEc3Qk5YWkdUUE00ajlJeVFQRnhJeGlmNHYxcE0wV0hlWFAtNWtyT0JvSVZLallPNFZrdEdoN1B2UFREUGdSR0s2bGFyN0tr?oc=5",
-     "source": "비즈워치",
+     "id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57",
+     "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTXZFWXY3dWl3WEdpTmw4bjBVYXlFVFdzcThTUkowdEdvTk5odE1rTTlwNlczLVo5ZHJhM0JXdUlJYmlRcU1NRHNLUjB4UEtObGZLRGNn?oc=5",
+     "source": "헤럴드경제",
      "domain": "거시",
-     "published": 1797728403000
+     "published": 1797759600000
+    },
+    {
+     "id": "dbbff9473bb24c0def93b8fde8cc1021e9ccac8c758d6eda463bdb91fdd583af",
+     "title": "유동성 파티는 끝났다?…2027년 주식에만 '올인'하면 위험한 이유",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wY2dONFFnOEZlRXBoY21YbWc5QmgyNkVpMGo3amlLdzZwOGtJRmlBdjc5dFdBNTZHVmI2UzJJSVB0THg0by0yM1gyTkNyMkQzVUI2bXNwSXVCeWZSRWNHSk5LSm9vTHRrTW1SdVBMZW9Idkg3Z2lWNNIBeEFVX3lxTE9wY2dONFFnOEZlRXBoY21YbWc5QmgyNkVpMGo3amlLdzZwOGtJRmlBdjc5dFdBNTZHVmI2UzJJSVB0THg0by0yM1gyTkNyMkQzVUI2bXNwSXVCeWZSRWNHSk5LSm9vTHRrTW1SdVBMZW9Idkg3Z2lWNA?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1797733440000
+    },
+    {
+     "id": "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5",
+     "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sU1JtbHpMdUFTQkxSSlR6NjNTQ0ttZ3U5NE1KOHZidmF5LThvb0NwdGs0aHlSLVBEZWVkTXd5UGtJb2FvbDBjQnFCUi1XQi03V1lfQlE5RlJYbFpxOGVOMzNxZy04ZW9ETmxIRm9yekdVclRrc0REdnI1RQ?oc=5",
+     "source": "JTBC",
+     "domain": "거시",
+     "published": 1797697574000
     }
    ],
    "analysis_kind": "gemini"
   },
   {
    "domain": "정치·정책",
-   "summary": "연말 국회 파행으로 일몰 법안 및 민생 법안 처리가 지연되면서 기업 환경에 대한 정책적 불확실성이 커지고 있습니다.",
+   "summary": "국회 정쟁 및 파행으로 민생·일몰 법안 처리가 표류하며 기업 경영환경의 불확실성이 확대되고 있습니다.",
    "sentiment": "negative",
    "sources": [
+    {
+     "id": "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1",
+     "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50QzFIUGZZbl9LMDhtLW9iUW85SnBDcHN5dW1LQUtCamQtWGxKQVpZajVWRFZleU5LVDZ3THhSc0w2d2ZsUjQ5RW9zdkFXVktjVVp3ckNIN3cwNUgtaVZSd0VNNHBpUUotdnRB?oc=5",
+     "source": "머니투데이",
+     "domain": "정치·정책",
+     "published": 1797793200000
+    },
     {
      "id": "d6d6553a34084e7ca3a481e4e70b2049e710997344312f0a92683aa07dff2e13",
      "title": "국회 파생 속 與, 22·29일 본회의 강행...일몰 법안 강행처리 수순",
@@ -763,6 +831,14 @@
      "source": "뉴스1",
      "domain": "정치·정책",
      "published": 1797728789000
+    },
+    {
+     "id": "7fb10bd0287cb2a91a49c08ffaf846b7dc5e49d3550705d03fe5b9f732c2e056",
+     "title": "매년 반복되는 입법절벽...청구서는 국민·기업에",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wendTRWw3d0tYR0huNGJsYzRoazAtT3l4M3MwR05vVkYxajRZQ0pDM1VuX2xfdEY2am9BNHVVQVpsMlctU1NnU1pLakl4R2VfQk1DVXVYdXR0d1ZubmZSUkVSaHhERVNPUnNV0gFwQVVfeXFMUEVtZ0dQY3oyQnVrcjdEYjQ5VzBrWC1KcGRkeW54dG9JVndCMDJmbXZta2Nmd1B2dFE1UWRzZ3ZJVmtVVFIwT2FrTGFtbEgwSHhYUjNoTkJGRWxGMnI4ZW5rNEM3MHBkRWJwUW5HYndCbw?oc=5",
+     "source": "머니투데이",
+     "domain": "정치·정책",
+     "published": 1797717600000
     },
     {
      "id": "6ce253ff311579e7c9415382ff31508985dd94f622e12840f5429ef34339fa80",
@@ -785,16 +861,24 @@
   },
   {
    "domain": "기업·주가",
-   "summary": "AI 인프라 투자와 관련 기술주가 강세를 보인 반면, 완성차의 해외 경쟁 및 지배구조 변동 등 기업별 차별화가 진행되고 있습니다.",
+   "summary": "빅테크를 필두로 한 AI 인프라 투자 모멘텀이 유지되는 가운데 개별 기업의 지배구조 및 수주 변동성이 혼재되어 있습니다.",
    "sentiment": "mixed",
    "sources": [
     {
-     "id": "7a7cb9884001dc9504b59f83c8190233726411ea752caef469c83a64d48863d6",
-     "title": "엔비디아 웃고 마이크론 울고…아직 환호도 실망도 이르다 [최재원의 마켓워치]",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vTDgyWjRLT0JDS2FGMXFYT1ZRaUgtY3BXVll3Z3ZQdVlJMWhaQmVMVHh5a2JiWmM1SGJyOWh3WlZtYTBORndNRl9qaURSYUJ6VUE?oc=5",
-     "source": "매일경제",
+     "id": "46a09789530a7fc19ad772769d64d04e3ac358ba2dd1177de73ddd4b23806e81",
+     "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNDFncGVQMGtENmdJajU2U291Yi1rSXVIM0dCcjZhWXBfdHFTQWhLUFgtcFlIZ3h5di1hdUtlcFpDb1JOY0U4YlY0Z1g5ZDNWRHBJU05ZYTY0Y3fSAWBBVV95cUxPSWNYMDgtR3RkaEpOT3hWV25nZ3dyLXlVRzJLUkFNOFdKMTM3NnA0N0RTbTBOal9JOUJ1RHpHSERCeUtYekt3bzczNnVmbUhOVVZrOW40NWhQOFRiM1h3MC0?oc=5",
+     "source": "연합뉴스",
      "domain": "기업·주가",
-     "published": 1797755089000
+     "published": 1797727925000
+    },
+    {
+     "id": "54bbb31980ed1c7bf22c3b4ad2f4201877ac7d9ea2a53baf592d0b2a902bc300",
+     "title": "'생산중단' 테슬라 사이버트럭 몸값 역주행…중고가 21%↑",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMks1U1lqN25LRU15TGhCeDJydUxiVy1KRU9WWXZTS1hLR25oX24zT2RLdHVCcXpUR2NhWHNyRjNWYzNPcHd6QWpOTURFUW5QNnBYeE9hcFRHQTZ5SEtDetIBYEFVX3lxTFBRMks1U1lqN25LRU15TGhCeDJydUxiVy1KRU9WWXZTS1hLR25oX24zT2RLdHVCcXpUR2NhWHNyRjNWYzNPcHd6QWpOTURFUW5QNnBYeE9hcFRHQTZ5SEtDeg?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1797720842000
     },
     {
      "id": "96a5c9f4fb78681e40c296b5ef3b6566ea690040cf2904637b92ae30e2768ccc",
@@ -811,6 +895,22 @@
      "source": "조선일보",
      "domain": "기업·주가",
      "published": 1797714000000
+    },
+    {
+     "id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
+     "title": "엔비디아 수시공시 (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "source": "SEC EDGAR",
+     "domain": "기업·주가",
+     "published": 1796774400000
+    },
+    {
+     "id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
+     "title": "테슬라 수시공시 (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+     "source": "SEC EDGAR",
+     "domain": "기업·주가",
+     "published": 1796601600000
     }
    ],
    "analysis_kind": "gemini"
@@ -818,37 +918,31 @@
  ],
  "cross_insights": [
   {
-   "id": "cross-bza8xo",
-   "title": "글로벌 긴축 기조와 반도체·빅테크 인프라 투자 지속의 충돌",
+   "id": "cross-9na8la",
+   "title": "AI 데이터센터 정책 공방과 기술주 인프라 투자 가속화",
    "domains": [
-    "거시",
+    "정치·정책",
     "기업·주가"
    ],
-   "trigger": "주요국 중앙은행의 긴축 기조 유지 보도와 미·중 AI 인프라 투자 경쟁 가속화 보도가 공존함.",
-   "channel": "고금리 환경이 밸류에이션 부담을 줄 수 있으나, 빅테크의 AI 설비투자 수요가 하드웨어 및 소프트웨어 기업 실적을 지지하는 경로입니다.",
-   "impact": "엔비디아와 마이크로소프트 등 핵심 AI 밸류체인 기업들의 잉여현금흐름 및 자본적 지출 지속 능력이 주가 방어의 주요 가설로 검증될 가능성이 있습니다.",
-   "summary": "고금리 장기화 우려 속에서도 AI 인프라 확장에 따른 기술주 반등이 확인되며 상반된 동인이 시장에 작용하고 있습니다.",
+   "trigger": "강릉 AI 데이터센터 조사 관련 정치권 공방과 미·중 중심의 AI 인프라 투자 확대가 동시 전개되었습니다.",
+   "channel": "국내외 데이터센터 인프라 인허가 리스크 및 AI 하드웨어 장비 수요 경로를 통해 전달됩니다.",
+   "impact": "글로벌 AI 칩 수요 지속 기대에도 불구하고 국내외 인프라 착공 속도에 따라 반도체 수혜 강도가 차별화될 가능성이 있습니다.",
+   "summary": "AI 인프라 경쟁 가열 속 정치권의 데이터센터 조사 논란이 발생하며 관련 기술 기업의 인프라 투자 집행에 영향을 미칠 가능성이 있습니다.",
    "affected_tickers": [
     "NVDA",
-    "MSFT"
+    "MSFT",
+    "005930.KS",
+    "000660.KS"
    ],
    "sentiment": "mixed",
    "sources": [
     {
-     "id": "787a9ded9d48b004c092bb20a162db82bf0f2df0221f5913176e88823c4a6273",
-     "title": "“물가잡기 급하다”… 美-유럽-日 ‘긴축의 시대’",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zRXRjSjRsNEtjUHl0VU5SUzNHMVVrNmI0WUZYUi1YM3JwOGkzYWNkZ3BnNlBORXo2UnFXelh4N1lhU3JPUWd3b3RFSFppcVNWT2VCV2wtUThSbzlHRVFPc21TenZtaFRkanZjYllpVE10d2paQWfSAWZBVV95cUxQa3hkLUhPUEw0UEJzTXF3LTVzVHZxMFUyaWdBWDhlSkE4cVFpY0tNYWJLekhJTFItR2hENVI5aUc3Z2s2ckotLUdVRm5yMHhXUVE2UXR1R2Q0Ymhpc09aUlVUUU1DNmc?oc=5",
-     "source": "동아일보",
-     "domain": "거시",
-     "published": 1797780600000
-    },
-    {
-     "id": "2bb8bc04a03521411661f9380033765d2a763aa48a952ab0813187e8fc7e0a28",
-     "title": "美·유럽·日 줄줄이 금리 인상…내년에도 글로벌 긴축 이어진다",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSWhHTlJhd1lGM0s0dW5zSWV6cVdBSmtJUVdpWm5EQ0FsQU15YVo3Yzd1eXhCd05DVm5XOUx2c2FNdHJrWmVvbk5YaVJnc09EeDhQTFQ2LVlsbEFkcGp0TE5GWlhJMW9sMGdsT3laU3QyM0U?oc=5",
-     "source": "이데일리",
-     "domain": "거시",
-     "published": 1797768004000
+     "id": "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d",
+     "title": "강릉 AI데이터센터 조사 제동 건 우상호… 거부권 놓고 여야 공방",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NRUt2WHZIakpmZ0YtY2NJMDIwbnEyWVZBMHpxNzA0Unp0c09KWTl5TnVoZjI5QVNaT2tLeXlvNThTbzMyZlp6UGU1WEYtRkhlQWFiRDVlbE1jaFRJcmdoTzVHWVJmZ3FpbmhPbUhB0gFzQVVfeXFMTTVuMzRoZlN4NmFYbWVBN1d0enJjSzRTUmpFVFJKaElEQzFvR29Qd3IyQ2dCR2tIZzllbUNMaHd2elptakhhTm53N2J3bTBkdFI5X0otTzF1dU12Zmc1LWVKQ1hoSjM1dHR2bXVTa184WU5rbw?oc=5",
+     "source": "한국일보",
+     "domain": "정치·정책",
+     "published": 1797759360000
     },
     {
      "id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0",
@@ -862,28 +956,28 @@
    "analysis_kind": "gemini"
   },
   {
-   "id": "cross-10rzp2s",
-   "title": "국회 정쟁 및 통상 협상 환경 변화에 따른 완성차 산업 영향",
+   "id": "cross-ruw0u0",
+   "title": "국회 입법 파행 장기화와 국내 완성차 글로벌 경쟁 부담",
    "domains": [
-    "기업·주가",
-    "정치·정책"
+    "정치·정책",
+    "기업·주가"
    ],
-   "trigger": "국회 일몰 법안 처리 지연과 통상 협상의 무역수지 중심 재편 보도, 해외 시장 경쟁 격화 보도가 동시 발생함.",
-   "channel": "정책적 지원 지연 및 무역 규제 압박이 완성차 업체의 해외 판로와 수익성 관리에 직접적인 영향을 주는 경로입니다.",
-   "impact": "현대차의 해외 시장 판매 점유율 방어와 원격진단 등 서비스 차별화 전략의 성과가 향후 실적의 핵심 변수로 작용할 가능성이 있습니다.",
-   "summary": "무역 환경 딜레마와 정책 공백 우려 속에서 현대차 등 완성차 업체의 해외 판매 동향에 대한 모니터링이 요구됩니다.",
+   "trigger": "국회 파행으로 인한 입법 절벽과 현대차·기아의 해외 주요 공장 진출국 내 판매 급감 보도가 나타났습니다.",
+   "channel": "국내 정책 지원 지연 및 해외 시장 점유율 경쟁 심화 경로로 완성차 수익성에 전이됩니다.",
+   "impact": "중국 전기차 업체의 해외 잠식 대응과 미래차 전략 수립에 대한 불확실성이 가중될 가능성이 있습니다.",
+   "summary": "국회 정쟁으로 인한 정책 지원 공백과 신흥 시장 내 경쟁 심화가 맞물리며 국내 완성차 기업의 부담 요인으로 작용할 수 있습니다.",
    "affected_tickers": [
     "005380.KS"
    ],
    "sentiment": "negative",
    "sources": [
     {
-     "id": "46a09789530a7fc19ad772769d64d04e3ac358ba2dd1177de73ddd4b23806e81",
-     "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNDFncGVQMGtENmdJajU2U291Yi1rSXVIM0dCcjZhWXBfdHFTQWhLUFgtcFlIZ3h5di1hdUtlcFpDb1JOY0U4YlY0Z1g5ZDNWRHBJU05ZYTY0Y3fSAWBBVV95cUxPSWNYMDgtR3RkaEpOT3hWV25nZ3dyLXlVRzJLUkFNOFdKMTM3NnA0N0RTbTBOal9JOUJ1RHpHSERCeUtYekt3bzczNnVmbUhOVVZrOW40NWhQOFRiM1h3MC0?oc=5",
-     "source": "연합뉴스",
-     "domain": "기업·주가",
-     "published": 1797727925000
+     "id": "7fb10bd0287cb2a91a49c08ffaf846b7dc5e49d3550705d03fe5b9f732c2e056",
+     "title": "매년 반복되는 입법절벽...청구서는 국민·기업에",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wendTRWw3d0tYR0huNGJsYzRoazAtT3l4M3MwR05vVkYxajRZQ0pDM1VuX2xfdEY2am9BNHVVQVpsMlctU1NnU1pLakl4R2VfQk1DVXVYdXR0d1ZubmZSUkVSaHhERVNPUnNV0gFwQVVfeXFMUEVtZ0dQY3oyQnVrcjdEYjQ5VzBrWC1KcGRkeW54dG9JVndCMDJmbXZta2Nmd1B2dFE1UWRzZ3ZJVmtVVFIwT2FrTGFtbEgwSHhYUjNoTkJGRWxGMnI4ZW5rNEM3MHBkRWJwUW5HYndCbw?oc=5",
+     "source": "머니투데이",
+     "domain": "정치·정책",
+     "published": 1797717600000
     },
     {
      "id": "96a5c9f4fb78681e40c296b5ef3b6566ea690040cf2904637b92ae30e2768ccc",
@@ -894,12 +988,12 @@
      "published": 1797715861000
     },
     {
-     "id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae",
-     "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVUZKcUxRS2tEWlF5UVJMQ1pyUzZxcFJGUjRFZHdPbUluWmNRTi1sUjN1WXhuOG9xZTQ0eEF0ZDlxT1h6eVp4X2ZzaHhoQzBpckltY2xSNEdJbThjczZ6dnlZczN0T2JsRHlOd1M0NVc?oc=5",
-     "source": "연합인포맥스",
+     "id": "28cb1d6aabc4ad571fd8ca016a90aa071a472b89ccfce98702b0f13623c8bf8f",
+     "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
+     "source": "머니투데이",
      "domain": "정치·정책",
-     "published": 1797659607000
+     "published": 1797714000000
     }
    ],
    "analysis_kind": "gemini"
@@ -907,37 +1001,31 @@
  ],
  "top_insights": [
   {
-   "id": "cross-bza8xo",
-   "title": "글로벌 긴축 기조와 반도체·빅테크 인프라 투자 지속의 충돌",
+   "id": "cross-9na8la",
+   "title": "AI 데이터센터 정책 공방과 기술주 인프라 투자 가속화",
    "domains": [
-    "거시",
+    "정치·정책",
     "기업·주가"
    ],
-   "trigger": "주요국 중앙은행의 긴축 기조 유지 보도와 미·중 AI 인프라 투자 경쟁 가속화 보도가 공존함.",
-   "channel": "고금리 환경이 밸류에이션 부담을 줄 수 있으나, 빅테크의 AI 설비투자 수요가 하드웨어 및 소프트웨어 기업 실적을 지지하는 경로입니다.",
-   "impact": "엔비디아와 마이크로소프트 등 핵심 AI 밸류체인 기업들의 잉여현금흐름 및 자본적 지출 지속 능력이 주가 방어의 주요 가설로 검증될 가능성이 있습니다.",
-   "summary": "고금리 장기화 우려 속에서도 AI 인프라 확장에 따른 기술주 반등이 확인되며 상반된 동인이 시장에 작용하고 있습니다.",
+   "trigger": "강릉 AI 데이터센터 조사 관련 정치권 공방과 미·중 중심의 AI 인프라 투자 확대가 동시 전개되었습니다.",
+   "channel": "국내외 데이터센터 인프라 인허가 리스크 및 AI 하드웨어 장비 수요 경로를 통해 전달됩니다.",
+   "impact": "글로벌 AI 칩 수요 지속 기대에도 불구하고 국내외 인프라 착공 속도에 따라 반도체 수혜 강도가 차별화될 가능성이 있습니다.",
+   "summary": "AI 인프라 경쟁 가열 속 정치권의 데이터센터 조사 논란이 발생하며 관련 기술 기업의 인프라 투자 집행에 영향을 미칠 가능성이 있습니다.",
    "affected_tickers": [
     "NVDA",
-    "MSFT"
+    "MSFT",
+    "005930.KS",
+    "000660.KS"
    ],
    "sentiment": "mixed",
    "sources": [
     {
-     "id": "787a9ded9d48b004c092bb20a162db82bf0f2df0221f5913176e88823c4a6273",
-     "title": "“물가잡기 급하다”… 美-유럽-日 ‘긴축의 시대’",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zRXRjSjRsNEtjUHl0VU5SUzNHMVVrNmI0WUZYUi1YM3JwOGkzYWNkZ3BnNlBORXo2UnFXelh4N1lhU3JPUWd3b3RFSFppcVNWT2VCV2wtUThSbzlHRVFPc21TenZtaFRkanZjYllpVE10d2paQWfSAWZBVV95cUxQa3hkLUhPUEw0UEJzTXF3LTVzVHZxMFUyaWdBWDhlSkE4cVFpY0tNYWJLekhJTFItR2hENVI5aUc3Z2s2ckotLUdVRm5yMHhXUVE2UXR1R2Q0Ymhpc09aUlVUUU1DNmc?oc=5",
-     "source": "동아일보",
-     "domain": "거시",
-     "published": 1797780600000
-    },
-    {
-     "id": "2bb8bc04a03521411661f9380033765d2a763aa48a952ab0813187e8fc7e0a28",
-     "title": "美·유럽·日 줄줄이 금리 인상…내년에도 글로벌 긴축 이어진다",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSWhHTlJhd1lGM0s0dW5zSWV6cVdBSmtJUVdpWm5EQ0FsQU15YVo3Yzd1eXhCd05DVm5XOUx2c2FNdHJrWmVvbk5YaVJnc09EeDhQTFQ2LVlsbEFkcGp0TE5GWlhJMW9sMGdsT3laU3QyM0U?oc=5",
-     "source": "이데일리",
-     "domain": "거시",
-     "published": 1797768004000
+     "id": "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d",
+     "title": "강릉 AI데이터센터 조사 제동 건 우상호… 거부권 놓고 여야 공방",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NRUt2WHZIakpmZ0YtY2NJMDIwbnEyWVZBMHpxNzA0Unp0c09KWTl5TnVoZjI5QVNaT2tLeXlvNThTbzMyZlp6UGU1WEYtRkhlQWFiRDVlbE1jaFRJcmdoTzVHWVJmZ3FpbmhPbUhB0gFzQVVfeXFMTTVuMzRoZlN4NmFYbWVBN1d0enJjSzRTUmpFVFJKaElEQzFvR29Qd3IyQ2dCR2tIZzllbUNMaHd2elptakhhTm53N2J3bTBkdFI5X0otTzF1dU12Zmc1LWVKQ1hoSjM1dHR2bXVTa184WU5rbw?oc=5",
+     "source": "한국일보",
+     "domain": "정치·정책",
+     "published": 1797759360000
     },
     {
      "id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0",
@@ -951,28 +1039,28 @@
    "analysis_kind": "gemini"
   },
   {
-   "id": "cross-10rzp2s",
-   "title": "국회 정쟁 및 통상 협상 환경 변화에 따른 완성차 산업 영향",
+   "id": "cross-ruw0u0",
+   "title": "국회 입법 파행 장기화와 국내 완성차 글로벌 경쟁 부담",
    "domains": [
-    "기업·주가",
-    "정치·정책"
+    "정치·정책",
+    "기업·주가"
    ],
-   "trigger": "국회 일몰 법안 처리 지연과 통상 협상의 무역수지 중심 재편 보도, 해외 시장 경쟁 격화 보도가 동시 발생함.",
-   "channel": "정책적 지원 지연 및 무역 규제 압박이 완성차 업체의 해외 판로와 수익성 관리에 직접적인 영향을 주는 경로입니다.",
-   "impact": "현대차의 해외 시장 판매 점유율 방어와 원격진단 등 서비스 차별화 전략의 성과가 향후 실적의 핵심 변수로 작용할 가능성이 있습니다.",
-   "summary": "무역 환경 딜레마와 정책 공백 우려 속에서 현대차 등 완성차 업체의 해외 판매 동향에 대한 모니터링이 요구됩니다.",
+   "trigger": "국회 파행으로 인한 입법 절벽과 현대차·기아의 해외 주요 공장 진출국 내 판매 급감 보도가 나타났습니다.",
+   "channel": "국내 정책 지원 지연 및 해외 시장 점유율 경쟁 심화 경로로 완성차 수익성에 전이됩니다.",
+   "impact": "중국 전기차 업체의 해외 잠식 대응과 미래차 전략 수립에 대한 불확실성이 가중될 가능성이 있습니다.",
+   "summary": "국회 정쟁으로 인한 정책 지원 공백과 신흥 시장 내 경쟁 심화가 맞물리며 국내 완성차 기업의 부담 요인으로 작용할 수 있습니다.",
    "affected_tickers": [
     "005380.KS"
    ],
    "sentiment": "negative",
    "sources": [
     {
-     "id": "46a09789530a7fc19ad772769d64d04e3ac358ba2dd1177de73ddd4b23806e81",
-     "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNDFncGVQMGtENmdJajU2U291Yi1rSXVIM0dCcjZhWXBfdHFTQWhLUFgtcFlIZ3h5di1hdUtlcFpDb1JOY0U4YlY0Z1g5ZDNWRHBJU05ZYTY0Y3fSAWBBVV95cUxPSWNYMDgtR3RkaEpOT3hWV25nZ3dyLXlVRzJLUkFNOFdKMTM3NnA0N0RTbTBOal9JOUJ1RHpHSERCeUtYekt3bzczNnVmbUhOVVZrOW40NWhQOFRiM1h3MC0?oc=5",
-     "source": "연합뉴스",
-     "domain": "기업·주가",
-     "published": 1797727925000
+     "id": "7fb10bd0287cb2a91a49c08ffaf846b7dc5e49d3550705d03fe5b9f732c2e056",
+     "title": "매년 반복되는 입법절벽...청구서는 국민·기업에",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wendTRWw3d0tYR0huNGJsYzRoazAtT3l4M3MwR05vVkYxajRZQ0pDM1VuX2xfdEY2am9BNHVVQVpsMlctU1NnU1pLakl4R2VfQk1DVXVYdXR0d1ZubmZSUkVSaHhERVNPUnNV0gFwQVVfeXFMUEVtZ0dQY3oyQnVrcjdEYjQ5VzBrWC1KcGRkeW54dG9JVndCMDJmbXZta2Nmd1B2dFE1UWRzZ3ZJVmtVVFIwT2FrTGFtbEgwSHhYUjNoTkJGRWxGMnI4ZW5rNEM3MHBkRWJwUW5HYndCbw?oc=5",
+     "source": "머니투데이",
+     "domain": "정치·정책",
+     "published": 1797717600000
     },
     {
      "id": "96a5c9f4fb78681e40c296b5ef3b6566ea690040cf2904637b92ae30e2768ccc",
@@ -983,12 +1071,12 @@
      "published": 1797715861000
     },
     {
-     "id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae",
-     "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVUZKcUxRS2tEWlF5UVJMQ1pyUzZxcFJGUjRFZHdPbUluWmNRTi1sUjN1WXhuOG9xZTQ0eEF0ZDlxT1h6eVp4X2ZzaHhoQzBpckltY2xSNEdJbThjczZ6dnlZczN0T2JsRHlOd1M0NVc?oc=5",
-     "source": "연합인포맥스",
+     "id": "28cb1d6aabc4ad571fd8ca016a90aa071a472b89ccfce98702b0f13623c8bf8f",
+     "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
+     "source": "머니투데이",
      "domain": "정치·정책",
-     "published": 1797659607000
+     "published": 1797714000000
     }
    ],
    "analysis_kind": "gemini"
@@ -1024,14 +1112,14 @@
  ],
  "policy_issues": [
   {
-   "id": "policy-aq663",
-   "label": "일몰 위기 민생·기업 법안 처리",
+   "id": "policy-19682zk",
+   "label": "기업구조조정촉진법 및 일몰 민생법안 처리",
    "stage": "proposed",
-   "summary": "여당이 22일과 29일 본회의를 통해 기촉법 등 일몰을 앞둔 법안 처리를 추진하고 있으나 여야 대치로 처리가 지연되고 있습니다.",
+   "summary": "여당이 기촉법 및 일몰 위기 법안 처리를 위해 본회의 강행을 추진 중이나 여야 대치로 처리가 표류하고 있습니다.",
    "beneficiaries": [],
    "adversely_affected": [
     "금융",
-    "구조조정 대상 기업"
+    "한계기업"
    ],
    "sources": [
     {
@@ -1051,6 +1139,14 @@
      "published": 1797728789000
     },
     {
+     "id": "7fb10bd0287cb2a91a49c08ffaf846b7dc5e49d3550705d03fe5b9f732c2e056",
+     "title": "매년 반복되는 입법절벽...청구서는 국민·기업에",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wendTRWw3d0tYR0huNGJsYzRoazAtT3l4M3MwR05vVkYxajRZQ0pDM1VuX2xfdEY2am9BNHVVQVpsMlctU1NnU1pLakl4R2VfQk1DVXVYdXR0d1ZubmZSUkVSaHhERVNPUnNV0gFwQVVfeXFMUEVtZ0dQY3oyQnVrcjdEYjQ5VzBrWC1KcGRkeW54dG9JVndCMDJmbXZta2Nmd1B2dFE1UWRzZ3ZJVmtVVFIwT2FrTGFtbEgwSHhYUjNoTkJGRWxGMnI4ZW5rNEM3MHBkRWJwUW5HYndCbw?oc=5",
+     "source": "머니투데이",
+     "domain": "정치·정책",
+     "published": 1797717600000
+    },
+    {
      "id": "6ce253ff311579e7c9415382ff31508985dd94f622e12840f5429ef34339fa80",
      "title": "기촉법마저 일몰 위기…파병 연장안도 국회 파행에 표류",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00RWs1Z3VRZzFLWnJ4XzdUSjVVWHBUVDNHd0JkMzhEOVlGWVhuYlZrSUpHZkxSVUNORWlyX1pDTmh4VW5rcDd2QnhmeFp0azNhUTF4aXl5RFFjVFNFd2tTMkFLM19JcHUwSk5z0gFwQVVfeXFMTlczRkhiZnF5ZkZvTnJCNXZWNzZPMFNWSC1DR2sxT1RUTFNFZ1NqYWtPQ2V1SXdjOVJhVnkzS3RScUdWSEsta18yMEFKQXRoRXNPRVNWV1c0Y1RjcFFlWTVzVFM1LWtWRmdHeUJZanhaXw?oc=5",
@@ -1063,10 +1159,10 @@
    "note": ""
   },
   {
-   "id": "policy-11dzky7",
-   "label": "2027년 경제정책방향 발표",
+   "id": "policy-1jhuej9",
+   "label": "2027년 경제정책방향",
    "stage": "statement",
-   "summary": "정부가 일자리와 주거 등 국민 살림 개선을 기준으로 한 2027년 경제정책방향을 22일 발표할 예정입니다.",
+   "summary": "정부가 국민살림, 일자리, 주거 등을 주요 기준으로 삼는 새해 경제정책방향을 발표할 예정이라고 밝혔습니다.",
    "beneficiaries": [],
    "adversely_affected": [],
    "sources": [
@@ -1099,10 +1195,10 @@
    "note": ""
   },
   {
-   "id": "policy-uljluy",
-   "label": "지역 산업은행 설립 법안",
+   "id": "policy-1x03j5q",
+   "label": "지역별 미니 산업은행 설립 법안",
    "stage": "proposed",
-   "summary": "지역 자금 공급을 위한 미니 산업은행 설립 관련 법안 7건이 발의되어 있는 상태입니다.",
+   "summary": "지역 금융 활성화를 목적으로 총 22조 원 규모의 자본금이 수반되는 7건의 지역 산업은행 설립 법안이 발의되었습니다.",
    "beneficiaries": [
     "지역 중소기업"
    ],
@@ -4263,6 +4359,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1lpnfa3",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+   "representative": {
+    "id": "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1",
+    "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50QzFIUGZZbl9LMDhtLW9iUW85SnBDcHN5dW1LQUtCamQtWGxKQVpZajVWRFZleU5LVDZ3THhSc0w2d2ZsUjQ5RW9zdkFXVktjVVp3ckNIN3cwNUgtaVZSd0VNNHBpUUotdnRB?oc=5",
+    "source": "머니투데이",
+    "domain": "정치·정책",
+    "published": 1797793200000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797802597292,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-3z28pg",
    "domain": "거시",
    "domains": [
@@ -4728,6 +4852,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1ndfa0y",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 21일 ~ 12월 25일)",
+   "representative": {
+    "id": "ca79dd072e9be567a7ababbcc6a2afae46f29763ac4110a5e805c2c802a03a7c",
+    "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (12월 21일 ~ 12월 25일)",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYZWRiYnZqN0h1U3hkTzBWdmlOSlRoOWRHZnlqaTVwNzRuY3R4TWVWemdkX2ptS3UyblR6N2lrbWRZaVg0TmJ6VWwxam5hdWJFeDNwOQ?oc=5",
+    "source": "이투데이",
+    "domain": "정치·정책",
+    "published": 1797724920000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797802597292,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ca79dd072e9be567a7ababbcc6a2afae46f29763ac4110a5e805c2c802a03a7c"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-16osivz",
    "domain": "기업·주가",
    "domains": [
@@ -4976,6 +5128,34 @@
    "related": [],
    "item_ids": [
     "c8cde8cc84de94ff3bd94fba0395a3d717ee2655c04511a06fbd09e8f32cc3c3"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-nfvznm",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "“젠슨 황 사임 후 엔비디아 매일 사들여”…주식투자 성공비법 공개한 아이돌",
+   "representative": {
+    "id": "6e308251be6a0799a3946114ed381f62c72591072a548886eb30c49f75de7077",
+    "title": "“젠슨 황 사임 후 엔비디아 매일 사들여”…주식투자 성공비법 공개한 아이돌",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhYzBPb1JrdEdGWG1NaW1sa2VhSHlBMmlIT3gtLUJHRzRpSUlFQWIwcC1qUWg3S1BlOVVVbUh6LWI1c2M5WFcxV2xHT1NNZw?oc=5",
+    "source": "전자신문",
+    "domain": "기업·주가",
+    "published": 1797641859000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1797802597292,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "6e308251be6a0799a3946114ed381f62c72591072a548886eb30c49f75de7077"
    ],
    "method": "title_similarity"
   },
@@ -11171,8 +11351,8 @@
   },
   {
    "symbol": "005380.KS",
-   "driver_tag": "해외경쟁·원격진단",
-   "summary": "내년 전 승용 차종 원격진단 서비스 도입 소식과 함께 해외 공장 진출국 내 중국 완성차 업체의 점유율 확대 부담이 보고되었습니다.",
+   "driver_tag": "원격진단 확대",
+   "summary": "내년 전 승용 차종 대상 원격진단 서비스 확대 계획이 발표된 가운데 주가는 2.83% 상승 마감했습니다.",
    "sources": [
     {
      "id": "46a09789530a7fc19ad772769d64d04e3ac358ba2dd1177de73ddd4b23806e81",
@@ -11204,17 +11384,9 @@
   },
   {
    "symbol": "NVDA",
-   "driver_tag": "CEO복귀·보수조정",
-   "summary": "젠슨 황 CEO의 복귀 및 기본급 1달러 조정 등 임원 보상안 공시와 AI 인프라 투자 지속 보도가 이어졌습니다.",
+   "driver_tag": "CEO 복귀 및 보",
+   "summary": "젠슨 황 CEO의 복귀와 1달러 기본급 조정 공시 후 리더십 불확실성이 일부 완화되며 주가가 2.50% 상승했습니다.",
    "sources": [
-    {
-     "id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0",
-     "title": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZFk2N2VDQjMteXNfMExpdE5rTWVyT3Z5eFZRNnl1U0UxTHQwT0hpTkRnZXNMclY5UUFzb3dnaVdKVWhUVzlIdWZOMzRqNk9BRmxPblNOSXFJOXJGTmZTM1pFcnFHQ3NiV0RpazZkQkHSAXRBVV95cUxQSF9jN0c5eHR3aC1pSVFybU9QekRVUV9SV3dTVmZzRnNFV3pmX284MXRoLUNtLUFuVEFValpoVmV4TF95THhONHhqZEJrRDB0M05vZjVMd2R5RXhGTTFTQXNUcHh2TmhTd0VOak9WZjdxZjZGLQ?oc=5",
-     "source": "조선일보",
-     "domain": "기업·주가",
-     "published": 1797714000000
-    },
     {
      "id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
      "title": "엔비디아 수시공시 (8-K)",
@@ -11230,6 +11402,14 @@
      "source": "SEC EDGAR",
      "domain": "기업·주가",
      "published": 1795392000000
+    },
+    {
+     "id": "e46e223f505c7fec781cddd8e4de9afcc2a3493a596fc43b49d078119cb58f73",
+     "title": "엔비디아 수시공시 (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+     "source": "SEC EDGAR",
+     "domain": "기업·주가",
+     "published": 1794441600000
     }
    ],
    "analysis_kind": "gemini",
@@ -11237,8 +11417,8 @@
   },
   {
    "symbol": "AAPL",
-   "driver_tag": "선순위채권발행",
-   "summary": "복수 트랜치의 변동 및 고정 금리 선순위 무담보 채권 발행을 완료하여 유동성을 확보했습니다.",
+   "driver_tag": "대규모 회사채 발행",
+   "summary": "변동 및 고정금리 선순위 무담보 회사채 발행을 완료한 가운데 기술주 강세에 힘입어 주가가 2.75% 상승했습니다.",
    "sources": [
     {
      "id": "bfc22d56245c2f933d5cdd267de4e49f7327ba4bcad91e3117d9f6c3cc202225",
@@ -11254,8 +11434,8 @@
   },
   {
    "symbol": "MSFT",
-   "driver_tag": "주총안건가결",
-   "summary": "정기 주주총회에서 이사 선임 및 임원 보상안이 승인되었으며 기후 공시 및 이사회 의장 분리 관련 주주 제안은 부결되었습니다.",
+   "driver_tag": "주총 안건 승인",
+   "summary": "연례 주주총회에서 이사 선임 및 보수 안건이 가결되고 주주제안이 부결된 가운데 주가는 2.95% 상승했습니다.",
    "sources": [
     {
      "id": "78f85957c8a3218cf1438fe396eca16b4a851332e3f0d1e5bad8c21c30d88529",
@@ -11271,8 +11451,8 @@
   },
   {
    "symbol": "TSLA",
-   "driver_tag": "합병철회·중고가",
-   "summary": "SpaceX와의 잠재적 기업결합 논의가 밸류에이션 이견으로 종료된 가운데, 사이버트럭의 생산 중단에 따른 중고가 반등 소식이 전해졌습니다.",
+   "driver_tag": "SpaceX 합병 ",
+   "summary": "SpaceX와의 사업결합 협상 결렬 공시 및 사이버트럭 생산중단 보도에도 불구하고 주가는 4.60% 상승 마감했습니다.",
    "sources": [
     {
      "id": "54bbb31980ed1c7bf22c3b4ad2f4201877ac7d9ea2a53baf592d0b2a902bc300",
@@ -11299,10 +11479,10 @@
   {
    "item_id": "2473528e97407eecaf3616eb1fc0baffd1f673340baf3317b0a384bd0793c09f",
    "ticker": "NVDA",
-   "summary": "10-Q 공시로 R&D 및 판관비 지출 내역, 유동성 자산 및 미국 국채 보유 현황 등 상세 재무 항목이 보고되었습니다.",
-   "sentiment": "neutral",
+   "summary": "엔비디아 분기보고서 (10-Q)",
+   "sentiment": "unknown",
    "content_basis": "excerpt",
-   "analysis_kind": "gemini",
+   "analysis_kind": "rule",
    "sources": [
     {
      "id": "2473528e97407eecaf3616eb1fc0baffd1f673340baf3317b0a384bd0793c09f",
@@ -11317,7 +11497,7 @@
   {
    "item_id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
    "ticker": "NVDA",
-   "summary": "젠슨 황 CEO의 복귀 후 기본급 1달러 조정과 주요 임원진 대상 2년 분기별 분할 리텐션 RSU 부여를 보고했습니다.",
+   "summary": "엔비디아는 젠슨 황 CEO의 복귀에 따라 기본급을 1달러로 삭감하고 주요 임원진에게 RSU 유지 보상을 지급하기로 결정했습니다.",
    "sentiment": "positive",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -11335,7 +11515,7 @@
   {
    "item_id": "78f85957c8a3218cf1438fe396eca16b4a851332e3f0d1e5bad8c21c30d88529",
    "ticker": "MSFT",
-   "summary": "2026년 정기 주주총회 결과 11명의 이사 선임 및 임원 보상안이 승인되고 외부 주주 제안 4건은 모두 부결되었습니다.",
+   "summary": "마이크로소프트는 2026년 정기 주주총회에서 11명의 이사 선임 및 임원 보수를 승인하고 기후 및 인권 관련 주주제안을 부결했습니다.",
    "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -11353,8 +11533,8 @@
   {
    "item_id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
    "ticker": "TSLA",
-   "summary": "SpaceX와의 잠재적 기업결합 협상이 가치평가 이견으로 최종 결렬되어 특별위원회가 해산되었습니다.",
-   "sentiment": "neutral",
+   "summary": "테슬라는 SpaceX와의 기업결합 추진 협상이 가치평가 이견 등으로 합의에 이르지 못해 최종 종료되었다고 공시했습니다.",
+   "sentiment": "negative",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
    "sources": [
@@ -11371,7 +11551,7 @@
   {
    "item_id": "3d224f416c7f694f2d92a5cc9584cb4ef5c4bd7bc6d03405b423b36a2601558e",
    "ticker": "TSLA",
-   "summary": "정기 주주총회에서 일론 머스크를 포함한 이사 3인의 재선임과 임원 보상안, 회계법인 선임안이 가결되었습니다.",
+   "summary": "테슬라는 정기 주주총회에서 일론 머스크를 포함한 이사 선임안과 임원 보수안, 감사인 선임안을 원안대로 가결했습니다.",
    "sentiment": "positive",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -11389,7 +11569,7 @@
   {
    "item_id": "7cfc5e2b5482ada1c30c6267ca122bca70242dd95c4d5ffbcfcfdff539e5a4cd",
    "ticker": "NVDA",
-   "summary": "이사회 결의를 통해 젠슨 황이 사장, CEO 및 등기이사로 즉시 복귀하였음을 공식화했습니다.",
+   "summary": "엔비디아 이사회는 젠슨 황을 사장 겸 최고경영자 및 이사회 이사로 즉시 복귀 발령했습니다.",
    "sentiment": "positive",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -11407,7 +11587,7 @@
   {
    "item_id": "b06471bb76458a2c63c09118ca1415c864351e79ad4326f37ea3770ac3407456",
    "ticker": "NVDA",
-   "summary": "2026년 10월 25일로 종료된 회계연도 3분기 실적 발표 자료 및 CFO 논평을 공시했습니다.",
+   "summary": "엔비디아는 2026년 10월 25일로 종료된 분기 실적 보도자료와 CFO 코멘터리를 공시했습니다.",
    "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -11425,7 +11605,7 @@
   {
    "item_id": "e46e223f505c7fec781cddd8e4de9afcc2a3493a596fc43b49d078119cb58f73",
    "ticker": "NVDA",
-   "summary": "젠슨 황 CEO의 사임과 콜렛 크레스 CFO의 임시 CEO 대행 선임 및 하비 존스 이사회 의장 선임을 보고했습니다.",
+   "summary": "엔비디아는 젠슨 황 CEO의 사임을 수리하고 콜렛 크레스 CFO를 임시 CEO로 임명했습니다.",
    "sentiment": "negative",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -11443,7 +11623,7 @@
   {
    "item_id": "bfc22d56245c2f933d5cdd267de4e49f7327ba4bcad91e3117d9f6c3cc202225",
    "ticker": "AAPL",
-   "summary": "만기 2028년부터 2036년까지의 총 7개 시리즈로 구성된 대규모 선순위 무담보 외화채권 발행을 완료했습니다.",
+   "summary": "애플은 2028년부터 2036년까지 만기가 도래하는 고정 및 변동금리 선순위 채권 발행을 완료했습니다.",
    "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
