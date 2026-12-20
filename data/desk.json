@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T21:23:38.535Z",
-  "evidence_signature": "18n17x4",
+  "generated_at": "2026-12-20T05:01:30.308Z",
+  "evidence_signature": "5988gm",
   "mode": "mixed",
   "topics": [
     {
@@ -26,6 +26,21 @@
       "term_plain": "국내 소비자와 기업이 물건을 사고 투자하는 경제 활동이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1",
+          "title": "[이번주 경제]한은 이어 정부도 내년 성장률 4%대?…22일 경제정책방향 발표",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93ZEhvTUxoakEzMGpNMlN4YlZyTW54QW1MWlVRV3FLQ01oWTB5WGRiYmxrYzc3YnBtV216S1ozYmxHRzlSX2hocjViZzA0UUJqbnFUaA?oc=5",
+          "source": "뉴스1",
+          "domain": "정치·정책",
+          "published": 1797734742000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797742715745,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba",
           "title": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
@@ -85,21 +100,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "58766826514d24adf1f931477ecd458f9e3bf848a500496251def2fab6cc7c0a",
-          "title": "챗GPT·마라탕 넣고 고사리 뺀다…소비자물가지수 5년 만에 개편",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY2ZMdUNQN08ycHlWV2ZZd0w4aS02WTZCYmVkUTJDNDUtdmFoVFZBMUl0YmVrbWYwMEhwOGs0cmdwU3hEQUkwTURQZ1FCWmRFYmV1OWxOa3RTd9IBWEFVX3lxTE1QMVZJZDFlWGZuS3lxTVNjSlVNOHlwb2s0LXpkdkZrNWdpZndlM242QkI5RC1pRGlrcks1WEkzaWFRendtQmY0WEpicUY5RTA2Ymc3QjBmSlU?oc=5",
-          "source": "아주경제",
-          "domain": "거시",
-          "published": 1797562800000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797571311109,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-18",
@@ -107,14 +107,14 @@
       "refreshed_on": "2026-12-20",
       "facts": [
         {
+          "text": "[이번주 경제]한은 이어 정부도 내년 성장률 4%대?…22일 경제정책방향 발표",
+          "type": "보도 제목",
+          "source_id": "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1"
+        },
+        {
           "text": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
           "type": "보도 제목",
           "source_id": "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba"
-        },
-        {
-          "text": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
-          "type": "보도 제목",
-          "source_id": "ddccd969f410af9f35d93c8c8337cf4f8ee70ebb875b51a9f97c815a8904339c"
         }
       ],
       "why_sources": [
@@ -134,10 +134,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "매일경제는 정부 내년 경제 전망과 한은 금융안정 점검을 전했다.",
+      "today_note": "뉴스1은 한은에 이어 정부도 내년 성장률 4%대 전망을 낼지 주목된다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "ddccd969f410af9f35d93c8c8337cf4f8ee70ebb875b51a9f97c815a8904339c"
+        "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1"
       ]
     },
     {
@@ -163,6 +163,21 @@
       "term_plain": "중앙은행이 정하는 금융 거래의 기준이 되는 금리다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "c2312cf9410d3be331951f477ddc8d11b40002dd26ac215a11a14ea287ea88fb",
+          "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkQm9lWjZSbTZsQld4SFhhTXRQTXhsejBYMThVZEc3Qk5YWkdUUE00ajlJeVFQRnhJeGlmNHYxcE0wV0hlWFAtNWtyT0JvSVZLallPNFZrdEdoN1B2UFREUGdSR0s2bGFyN0tr?oc=5",
+          "source": "비즈워치",
+          "domain": "거시",
+          "published": 1797728403000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797742715745,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "8bb41421e523066d25b58e2a856848ab411c7ba22df17bb25f2e42d926394f9b",
           "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
@@ -222,35 +237,20 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "c92fe74a91ed61f5e52f45d419b9634566ddc32be0eca9e29808abf66d4af977",
-          "title": "일본은행, 기준금리 1.5%로 인상‥37년 만에 가장 빠른 속도",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMzVkUlVic0J1YVhydS0xbVEySDZBbTE3cGxPbFNoQndOMGcwRnZYeXN2TmxGNkZtaTIxRC1Na05Lam1CWnctRmZRRGhQTmdQTVFNRGJrTUY5aHduZzQ4ZTZyZnk5RFFkaHk2MVZsUkc1TnllaFHSAXZBVV95cUxNUkJmeEtZaFY5XzhZdEIwTXBQXzhyQ3E5Y2dkU0JIQXBERUVUaXFsNHJwdC1xWktzZWU4YmJYMEgxNHV1LWZWNHdoU2FjY2JtSXl0OGlWdzZPNmJ0bHZ0NDFVdzJFdmZDckVyR2pBN1kyZDRGR19R?oc=5",
-          "source": "MBC",
-          "domain": "거시",
-          "published": 1797570740000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797597862297,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-20",
       "auto": true,
       "facts": [
         {
+          "text": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
+          "type": "보도 제목",
+          "source_id": "c2312cf9410d3be331951f477ddc8d11b40002dd26ac215a11a14ea287ea88fb"
+        },
+        {
           "text": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
           "type": "보도 제목",
           "source_id": "8bb41421e523066d25b58e2a856848ab411c7ba22df17bb25f2e42d926394f9b"
-        },
-        {
-          "text": "'전 세계적 재긴축'…미국 이어 유로존·일본도 금리인상",
-          "type": "보도 제목",
-          "source_id": "eb8890f4ced918b4275b6d5a1cc42cec7510a44adf208f4a3ff80c09575548ca"
         }
       ],
       "why_sources": [
@@ -267,7 +267,7 @@
           "published": 1797577213000
         }
       ],
-      "scope": "international",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
       "today_note": "연합뉴스는 일본은행이 기준금리를 1.5%로 다시 올렸다고 전했다.",
@@ -535,8 +535,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한국일보는 조국의 강 건넜더니 한준호의 강이라고 보도했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "fe0c2d364fe4b65b9775688a641071fe99bc65dffc7b4e9bb5b4f3759b8633e0"
+      ]
     },
     {
       "id": "chip-half",
@@ -711,7 +716,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 관세에서 무역수지로 통상협상이 옮겨갔다고 전했다.",
+      "today_note": "연합인포맥스는 '관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
@@ -739,6 +744,21 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527",
+          "title": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14UnpQZUNPb0l1cW13b3FWajlZTUNnaFhtalNCMzB4Yk1PazFtQzAwMW9naTV5cFU0SVNpamN2bDVaLU1VSm9SbkwxY21hWE11REFHQTZTV3NibkJfSmpGczcxS3k1dmZ4NWI0SdIBckFVX3lxTE84RWs4ME4tZVYxRW03MGtjUEZXZ0hldnNBSkItTC1LZm4xR2tfaW50SVZJWjJnVjNpRDNkVFZBOEtndjkyLTNtdS1SMVdsUEVfUzhYQkVKc2JSSFNUNDZBc1p5enpaZkcxcjJzbVZ0eWpEQQ?oc=5",
+          "source": "머니투데이",
+          "domain": "정치·정책",
+          "published": 1797714900000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797742715745,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0",
           "title": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
@@ -798,21 +818,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "cd1ebbfcfbb565657f6c17e01abeaaf711d19037e713c3e108006aab23b2980e",
-          "title": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdTJqY1RQdWd4OWJLUTBRQW1xUlF0NDJ2RGxLNVM3cFRnanpvOHNkenBNX1d4LTVfX2J3SkVkVmxZelE3akI3MzM4YlVXTTNwdlhnZlMweGJxQmNVMEtzU9IBYEFVX3lxTE5xdTJqY1RQdWd4OWJLUTBRQW1xUlF0NDJ2RGxLNVM3cFRnanpvOHNkenBNX1d4LTVfX2J3SkVkVmxZelE3akI3MzM4YlVXTTNwdlhnZlMweGJxQmNVMEtzUw?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1797575244000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797597862297,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -820,14 +825,14 @@
       "refreshed_on": "2026-12-13",
       "facts": [
         {
+          "text": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
+          "type": "보도 제목",
+          "source_id": "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527"
+        },
+        {
           "text": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
           "type": "보도 제목",
           "source_id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0"
-        },
-        {
-          "text": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-          "type": "보도 제목",
-          "source_id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
         }
       ],
       "why_sources": [
@@ -844,13 +849,13 @@
           "published": 1797026646000
         }
       ],
-      "scope": "international",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 관세에서 무역수지로 통상협상이 옮겨갔다고 전했다.",
+      "today_note": "머니투데이는 투자·고용·M&A까지...사업 불확실성 또 국회가 키운다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
+        "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527"
       ]
     },
     {
@@ -983,7 +988,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "파이낸셜뉴스는 미 트럼프 대통령이 중국 무역 휴전을 올바른 합의하면 연장하겠다고 전했다.",
+      "today_note": "파이낸셜뉴스에 따르면 美 트럼프는 中 무역 휴전 올바른 합의하면 연장한다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "1ccf3a0a3ec8d701e7114b2af5c4838e188ea9d5c3aabbf21c495ba30404eabf"
@@ -1012,6 +1017,36 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "beb4e3d6ab40e40cfc588e5e4b835efe383d801aff6b891c5590083956a7d6d6",
+          "title": "원·달러 환율 출렁인 이유, 美 증시 펀드 하나 때문이었다?",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUFmR2JucjVIN09VVUNiSHFCdndkczQ3ZU5YWVMyYUhvdWZDazR4dm5zczNES2NnY0VBb1M5WG5FLTVmNjMwWmo2Rk1rWWI0TDJEanRBbkx3NUNKeG80Wng2cXkyQkFzeV8xcHJVOG1YSGF0ZDR2NmxZeU5pRXFmM0xiVEhSZTBSMDF3?oc=5",
+          "source": "조선일보",
+          "domain": "거시",
+          "published": 1797728725000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797742715745,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "5481aceec85369b2bc8cee2f69d7a134ff710ebab4fcc7b68d82e3f3e8d69822",
+          "title": "유가 상승에 증시 충격…코스피·코스닥 5%대 하락 마감",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43LXJSODYzcXN2Tjd4QUVqM0hXWWRMSk1Ec0I4OWl1NFZYLTdFandCSW1PQUtyalF5X1phVG96aGwxeGdGdDZuUFpYaUpBblg1djU4NzhEbWRIOVlxUGVBVnM4cm9TbFdvVHBfanJn?oc=5",
+          "source": "KBS",
+          "domain": "기업·주가",
+          "published": 1797725596000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797742715745,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "446c90b1b1302bdfeaccbb67a57db580725611c3ce1eff121aab3e2a5b1adbe9",
           "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YXk2SmhZWXZiSHN3eXFPMm8xWlFWekVLc0R1S2JwbkZpdXQzaVJyeHE4ZXhvYUI2eUNmc3BhU2ZZN2h2X05ON1Z2NFU2RTdQb1FsZDdZazhVY1Et?oc=5",
@@ -1022,6 +1057,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1797631111340,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "b68cc29a7c31b2a73fb95c6137472614356b2f605eb71d4a6ec2d95865010175",
+          "title": "[증시-마감] 美 증시훈풍에도 갈피 못잡은 코스피…사흘만에 소폭 하락",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52S01OclBEWVNndW9JWEc3alJ3TmExQmpwZi1nS0JfREhCelNvRHNqa0pnb1p0TS0tYVBYakp5Nk5JQmtOOXRzTFgyc0sxbjFRYXRBaHZ1Z00wVHpBcjd2UElmQVcxeE00YjV6dHFxaHQ?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1797576930000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797742715745,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1040,51 +1090,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "ad133a4436b3638e91552ecc5c04e52830f05f14d7c96be7f7f41ba421c18008",
-          "title": "현대차 '새만금 AI 데이터센터' 건립…내년 3월 착공 본궤도",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOLWlzdmpXaHc1YjZTTzNRcWhWbWJKS2FseEZZQzM1NGZFSnhXSmdaQmdycVVwZ3BGUHhvMVFxWGJ3R1NjTjd3LVhUYWVmb0s0c3UzcjM4X1dPLW1nMktpa9IBYEFVX3lxTFBOLWlzdmpXaHc1YjZTTzNRcWhWbWJKS2FseEZZQzM1NGZFSnhXSmdaQmdycVVwZ3BGUHhvMVFxWGJ3R1NjTjd3LVhUYWVmb0s0c3UzcjM4X1dPLW1nMktpaw?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797558512000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797631111340,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0cd7411faa238a745c39d5b954e9b0c7da8fd7a7f80017e59fbeb70c2e1e9c2c",
-          "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
-          "source": "MBC",
-          "domain": "기업·주가",
-          "published": 1797550797000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797571311109,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "24f389d2d2d9aab7a43503c8f29fd7ac66202dd97110f2635584113f97b2f20c",
-          "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
-          "source": "MBC",
-          "domain": "기업·주가",
-          "published": 1797541949000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797545064128,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-11",
@@ -1092,14 +1097,14 @@
       "refreshed_on": "2026-12-20",
       "facts": [
         {
-          "text": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
+          "text": "원·달러 환율 출렁인 이유, 美 증시 펀드 하나 때문이었다?",
           "type": "보도 제목",
-          "source_id": "446c90b1b1302bdfeaccbb67a57db580725611c3ce1eff121aab3e2a5b1adbe9"
+          "source_id": "beb4e3d6ab40e40cfc588e5e4b835efe383d801aff6b891c5590083956a7d6d6"
         },
         {
-          "text": "현대차그룹, 새만금 AI 데이터센터 투자",
+          "text": "유가 상승에 증시 충격…코스피·코스닥 5%대 하락 마감",
           "type": "보도 제목",
-          "source_id": "17636bce7c3ac80aa79d666f904a9385e6590657198166016fd8054441da9ea5"
+          "source_id": "5481aceec85369b2bc8cee2f69d7a134ff710ebab4fcc7b68d82e3f3e8d69822"
         }
       ],
       "why_sources": [
@@ -1116,10 +1121,10 @@
           "published": 1797558512000
         }
       ],
-      "scope": "shared",
+      "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 현대차그룹이 새만금에 인공지능 데이터센터 투자를 한다고 전했다.",
+      "today_note": "연합뉴스는 현대차그룹이 새만금 AI 데이터센터에 투자한다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "17636bce7c3ac80aa79d666f904a9385e6590657198166016fd8054441da9ea5"
@@ -1254,10 +1259,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 관세가 무역수지로 이동하면서 통상협상에서 기업 부담이 커졌다고 전했다.",
+      "today_note": "서울신문은 관세청과 한국무역협회가 한미 관세협상 타결 관련 수출기업 설명회를 공동 개최했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
+        "64b444977e118db1be31ee3d251a587a87d53ef1f32020ce8f6a7c3a1ce98222"
       ]
     },
     {
@@ -1358,7 +1363,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "이투데이는 한은 팀부장들이 지방이전과 기준금리를 언급하며 반기를 들었다고 전했다.",
+      "today_note": "이투데이는 한은 팀부장들이 오늘은 지방이전, 내일은 기준금리 주무를건가라며 반기를 들었다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "7b2a73a72173fa1c5276755960e71f0ecb5f925e86c4d40326f419c3f4c03a82"
@@ -1366,9 +1371,9 @@
     }
   ],
   "coverage": {
-    "from": "2026-12-12T22:00:00.000Z",
-    "to": "2026-12-19T21:00:00.000Z",
-    "news_count": 406,
+    "from": "2026-12-13T05:21:59.000Z",
+    "to": "2026-12-20T04:00:00.000Z",
+    "news_count": 400,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1413,11 +1418,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 8,
+  "accepted_topics": 9,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 8,
+    "returned_topics": 9,
     "failures": []
   }
 }

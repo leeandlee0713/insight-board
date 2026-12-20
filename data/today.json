@@ -1,40 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T17:05:01.813Z",
+ "generated_at": "2026-12-20T04:59:18.790Z",
  "model": "gemini-3.5-flash",
- "headline": "코스피가 5,150.48로 내리고 세계 주요국은 금리를 올린다.",
- "summary": "코스피는 전일 대비 0.06% 내린 5,150.48로 마감했다. 미국에 이어 유로존과 일본도 금리를 올리며 세계적으로 재긴축(돈줄 죄기)이 일어났다.",
+ "headline": "미국 증시는 상승하고 코스피는 소폭 내렸다.",
+ "summary": "코스피 지수는 전일 대비 -0.06% 내린 5,150.48을 기록했다. 한국은행에 이어 정부도 내년 성장률을 4%대로 전망할지 22일 경제정책방향을 발표한다.",
  "sources": [
   {
-   "title": "코스피, 0.06% 내린 5,150.48 마감…코스닥은 0.47% 상승 마감",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54U2lQZlJfM3RGWWhJTm92dlF3cFh5X2hsNEFxQ1l0eHdNTG14YmZwRHItNi1YWmJyRlpQYm0yZlFKY3dmLWk4YUZtSkpwbkxqcmlKSjlQWHFHMkc4YUlJY3hRZnh5M1E?oc=5",
-   "source": "연합뉴스TV",
-   "published": 1797575760000
-  },
-  {
-   "title": "'전 세계적 재긴축'…미국 이어 유로존·일본도 금리인상",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YWUJCaE9xOHlyZl9WcmI3WnQxa0NaTzZqNDVOeVY3OXJQVGo3d1owUXZrdWFPZ0pRaVFXOEtDOXFkZVlOV2NIX0wtRnRkbnlNNVZTaEd3S1lIdTNUanVOd3NTaWRGcTAxQlE?oc=5",
-   "source": "SBS",
-   "published": 1797577213000
+   "title": "[이번주 경제]한은 이어 정부도 내년 성장률 4%대?…22일 경제정책방향 발표",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93ZEhvTUxoakEzMGpNMlN4YlZyTW54QW1MWlVRV3FLQ01oWTB5WGRiYmxrYzc3YnBtV216S1ozYmxHRzlSX2hocjViZzA0UUJqbnFUaA?oc=5",
+   "source": "뉴스1",
+   "published": 1797734742000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한미 정상회담에서 원자력 잠수함 논의가 진전될 수 있을까?",
-    "hint": "대미 투자에 상응하는 원잠과 우라늄 농축 진전이 주요 안건이다.",
+    "q": "지역마다 미니 산업은행을 세우는 법안이 나온 이유는 무엇인가?",
+    "hint": "자본금만 22조 원 규모인 설립 법안 7건이 국회에 제출됐다.",
     "sources": [
      {
-      "title": "한미 정상회담... 대미투자 상응하는 원잠·우라늄 농축 진전이 관건",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTVKYl9jN0M0dzZfUXJwakczLW93TXZCMWdnaDZjT0hma2oyWk5ydkxaWjhoNkZCUEZWUnB5NE5aa0xWR3BJYnY0TV9ZMEFneG1MaC1CSVowYkdWQ2ZMSllYYkczUjRoakliY3Myc3YxcVQtbjJRVXhJX3FlTmh0R0JuVTlyS01j?oc=5",
-      "source": "조선일보",
-      "published": 1797608340000
+      "title": "지역마다 ‘미니 산업은행’…설립 법안 7건, 자본금만 22조",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zWTlvLXgtYmU5Z2E4ZmlwRUQzeFRjZ01hM1UxakROQ091eHFBRTdvTlhQYUVqMmY2QXY5ejNCc2RJaEVRNmpQam1PVnpMaGJzRGc?oc=5",
+      "source": "매일경제",
+      "published": 1797733826000
      }
     ]
    },
    {
-    "q": "트럼프가 방위비 상향을 요구하면 한미 관계는 어떻게 될까?",
-    "hint": "트럼프가 주한미군을 고리로 돈을 더 내라고 압박했다.",
+    "q": "한미정상회담에서 방위비 분담금 요구가 나온 까닭은 무엇인가?",
+    "hint": "트럼프 대통령이 주한미군을 고리로 방위비를 더 내라고 압박한 보도가 나왔다.",
     "sources": [
      {
       "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
@@ -47,26 +41,26 @@
   ],
   "주식": [
    {
-    "q": "삼성전자가 올해 D램 매출 1위를 다시 가져올까?",
-    "hint": "삼성전자가 SK하이닉스를 제치고 연간 D램 매출 1위를 탈환한다는 전망이 나왔다.",
+    "q": "테슬라 사이버트럭의 중고 가격이 21% 오른 까닭은 무엇인가?",
+    "hint": "생산중단 소식이 나오면서 중고 시장에서 몸값이 올랐다.",
     "sources": [
      {
-      "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrctIBYEFVX3lxTE5HcEUzRHE5cHM4QjVHbkpkZklKNEhFM2FCaHlCRmVlY2xfcEJ3Y05UbU8wN2pKYnZjcG4wUURkN1hYd1pPckw5TVBvWHI5RUVjcE84MUcyQ3ltZE9WbDZrcg?oc=5",
+      "title": "'생산중단' 테슬라 사이버트럭 몸값 역주행…중고가 21%↑",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMks1U1lqN25LRU15TGhCeDJydUxiVy1KRU9WWXZTS1hLR25oX24zT2RLdHVCcXpUR2NhWHNyRjNWYzNPcHd6QWpOTURFUW5QNnBYeE9hcFRHQTZ5SEtDetIBYEFVX3lxTFBRMks1U1lqN25LRU15TGhCeDJydUxiVy1KRU9WWXZTS1hLR25oX24zT2RLdHVCcXpUR2NhWHNyRjNWYzNPcHd6QWpOTURFUW5QNnBYeE9hcFRHQTZ5SEtDeg?oc=5",
       "source": "연합뉴스",
-      "published": 1797572402000
+      "published": 1797720842000
      }
     ]
    },
    {
-    "q": "마이크론 실적 발표 후 주가는 왜 떨어졌을까?",
-    "hint": "마이크론이 사상 최대 실적을 냈지만 주가는 6% 급락했다.",
+    "q": "현대차와 기아가 해외 현지 공장 시장에서 어려움을 겪는 이유는 무엇인가?",
+    "hint": "중국 자동차 업체들이 시장을 넓히면서 판매가 줄었다.",
     "sources": [
      {
-      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...마이크론, 사상 최대 실적에도 6% 급락·반도체 랠리 제동",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2YXk2SmhZWXZiSHN3eXFPMm8xWlFWekVLc0R1S2JwbkZpdXQzaVJyeHE4ZXhvYUI2eUNmc3BhU2ZZN2h2X05ON1Z2NFU2RTdQb1FsZDdZazhVY1Et?oc=5",
-      "source": "뉴스핌",
-      "published": 1797602940000
+      "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODNWNlpjQnplb2dJbHFISFJrQk9ITDcwM2JOSTZya2drck83bHNXeWRScGNrZllZc185NVNDM010YU1TemdYYnMzemdyeERJYzlONmVBdjFObUHSAWBBVV95cUxQbjRMc1NCMEFkZ2hnamlHQnZaZTRpM0dSSHE2Nkt0cDBGV0hpXzlSMVFCOE5idEIydGZZay1lU0o2XzQySld5Tzl1dVZBU0hTS3BMS3hncG5DX242Nl9XMWI?oc=5",
+      "source": "연합뉴스",
+      "published": 1797715861000
      }
     ]
    }
