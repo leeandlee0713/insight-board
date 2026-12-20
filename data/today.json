@@ -1,10 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T12:15:30.848Z",
+ "generated_at": "2026-12-20T17:22:40.916Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 증시는 오르고 한국 증시는 살짝 내렸다.",
- "summary": "S&P 500 지수는 7,301.33으로 마감했다. 주요국들은 금리를 올려 긴축(돈줄을 죄는 것)을 이어간다.",
+ "headline": "미국 증시는 오르고 세계 주요국의 긴축(돈줄 죄기) 보도가 나온다.",
+ "summary": "나스닥 지수가 24,888.18로 상승하고 미 연준은 금리를 동결한다는 보도가 나온다. 미국과 유럽 및 일본이 금리를 올리며 긴축(돈줄 죄기)을 이어간다는 소식도 전해진다.",
  "sources": [
+  {
+   "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sU1JtbHpMdUFTQkxSSlR6NjNTQ0ttZ3U5NE1KOHZidmF5LThvb0NwdGs0aHlSLVBEZWVkTXd5UGtJb2FvbDBjQnFCUi1XQi03V1lfQlE5RlJYbFpxOGVOMzNxZy04ZW9ETmxIRm9yekdVclRrc0REdnI1RQ?oc=5",
+   "source": "JTBC",
+   "published": 1797697574000
+  },
   {
    "title": "美·유럽·日 줄줄이 금리 인상…내년에도 글로벌 긴축 이어진다",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSWhHTlJhd1lGM0s0dW5zSWV6cVdBSmtJUVdpWm5EQ0FsQU15YVo3Yzd1eXhCd05DVm5XOUx2c2FNdHJrWmVvbk5YaVJnc09EeDhQTFQ2LVlsbEFkcGp0TE5GWlhJMW9sMGdsT3laU3QyM0U?oc=5",
@@ -15,34 +21,40 @@
  "questions": {
   "정치": [
    {
-    "q": "여당이 국회 복귀를 촉구한 이유는 무엇인가?",
-    "hint": "일몰(기한이 끝남)을 앞둔 민생법안 처리가 시급하다고 밝혔다.",
+    "q": "김민석 의원이 탄핵 비판에 대해 정면돌파에 나선 이유는 무엇인가?",
+    "hint": "김민석 의원이 민주주의 성장통이라며 심판 과정에서 여론이 변할 것이라 말해서이다.",
+    "sources": [
+     {
+      "title": "탄핵 비판 '정면돌파' 나선 김민석 \"민주주의 성장통... 심판 과정서 여론 변할 것\"",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1URmxQVGhkZzJZR05FNlNaQ1BJREdPUWF3U3d4TUNVeGdneUM1Z19FaVRlMUNWN3FZSGxHYnZlWUtObkNuVUkwSGxvNGpiUDE2bUM0VURvSXZTMk9LVV9qSkRsY1B2UWNYQmhjNWVn0gFzQVVfeXFMTXpaMVBlSXh3NTFlci1adndNS1lJdlFkcUI3S2hBZmVFcktnYlc5RmQ3dlZwVm1MT0ZaQlBhcElES1lKNVAxYUttcjBUa2tQZUJ5YTMwY0V0OTc4bzEydXgwS2VNUnRGYVR2bmlrZGdjTl9Dcw?oc=5",
+      "source": "한국일보",
+      "published": 1797759540000
+     }
+    ]
+   },
+   {
+    "q": "국회 파행으로 일몰(기한 만료) 법안 처리가 지연되고 있는가?",
+    "hint": "여당이 국힘에 복귀를 촉구하며 일몰 법안 처리를 추진하고 있어서이다.",
     "sources": [
      {
       "title": "與, 국힘에 국회 복귀 촉구…\"일몰 앞둔 민생법안 처리 시급\"",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WDcxbEt1WDVrcG11TTBoZW5JSk84dlBTOWlNbFItV210MWJhMmw1Q1RuQVpkWmNlRGtiQ044bnVCQl83dEsxYXYyajlBU1p5VVo4U0lxeTZuZw?oc=5",
       "source": "뉴스1",
       "published": 1797728789000
-     }
-    ]
-   },
-   {
-    "q": "정부는 내년 경제정책 방향을 언제 알리나?",
-    "hint": "정부가 22일에 경제정책방향을 발표한다고 전했다.",
-    "sources": [
+     },
      {
-      "title": "[이번주 경제]한은 이어 정부도 내년 성장률 4%대?…22일 경제정책방향 발표",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93ZEhvTUxoakEzMGpNMlN4YlZyTW54QW1MWlVRV3FLQ01oWTB5WGRiYmxrYzc3YnBtV216S1ozYmxHRzlSX2hocjViZzA0UUJqbnFUaA?oc=5",
-      "source": "뉴스1",
-      "published": 1797734742000
+      "title": "국회 파생 속 與, 22·29일 본회의 강행...일몰 법안 강행처리 수순",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXcxZ09vLVpYVDJVMlpMOENCM2tqd2hKRFg3dUtMSUhlWlNzUzB5UUY0elBsQjZmcmZ4THhVa2RGRmNDbWQtYXF2Ri1qanljZzVwWkJETUNlZjFsWVNCTW1ybUNyeHpiOTVtekI3Mkl3YmtCR0tMc0dUNXVJQWJyVw?oc=5",
+      "source": "이데일리",
+      "published": 1797752217000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "테슬라 사이버트럭 중고가는 얼마나 올랐나?",
-    "hint": "생산이 중단된 뒤 중고가가 21% 올랐다.",
+    "q": "생산 중단된 테슬라 사이버트럭의 중고 가격이 상승했는가?",
+    "hint": "테슬라 사이버트럭 중고가가 21% 올랐다는 소식이 나와서이다.",
     "sources": [
      {
       "title": "'생산중단' 테슬라 사이버트럭 몸값 역주행…중고가 21%↑",
@@ -53,14 +65,14 @@
     ]
    },
    {
-    "q": "2027년 주식에 올인하면 왜 위험한가?",
-    "hint": "유동성(자금 흐름) 잔치가 끝나 주식만 사면 위험하다.",
+    "q": "현대차는 정비 대기를 줄이기 위해 내년에 어떤 기술을 도입하나?",
+    "hint": "현대차가 내년에 전 승용 차종에 원격진단을 도입하기로 해서이다.",
     "sources": [
      {
-      "title": "유동성 파티는 끝났다?…2027년 주식에만 '올인'하면 위험한 이유",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wY2dONFFnOEZlRXBoY21YbWc5QmgyNkVpMGo3amlLdzZwOGtJRmlBdjc5dFdBNTZHVmI2UzJJSVB0THg0by0yM1gyTkNyMkQzVUI2bXNwSXVCeWZSRWNHSk5LSm9vTHRrTW1SdVBMZW9Idkg3Z2lWNNIBeEFVX3lxTE9wY2dONFFnOEZlRXBoY21YbWc5QmgyNkVpMGo3amlLdzZwOGtJRmlBdjc5dFdBNTZHVmI2UzJJSVB0THg0by0yM1gyTkNyMkQzVUI2bXNwSXVCeWZSRWNHSk5LSm9vTHRrTW1SdVBMZW9Idkg3Z2lWNA?oc=5",
-      "source": "뉴시스",
-      "published": 1797733440000
+      "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNDFncGVQMGtENmdJajU2U291Yi1rSXVIM0dCcjZhWXBfdHFTQWhLUFgtcFlIZ3h5di1hdUtlcFpDb1JOY0U4YlY0Z1g5ZDNWRHBJU05ZYTY0Y3fSAWBBVV95cUxPSWNYMDgtR3RkaEpOT3hWV25nZ3dyLXlVRzJLUkFNOFdKMTM3NnA0N0RTbTBOal9JOUJ1RHpHSERCeUtYekt3bzczNnVmbUhOVVZrOW40NWhQOFRiM1h3MC0?oc=5",
+      "source": "연합뉴스",
+      "published": 1797727925000
      }
     ]
    }
