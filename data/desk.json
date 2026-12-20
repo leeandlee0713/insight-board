@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:01:30.308Z",
-  "evidence_signature": "5988gm",
-  "mode": "mixed",
+  "generated_at": "2026-12-20T12:19:54.309Z",
+  "evidence_signature": "wqyeis",
+  "mode": "gemini",
   "topics": [
     {
       "id": "domestic-demand-slump",
@@ -134,7 +134,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스1은 한은에 이어 정부도 내년 성장률 4%대 전망을 낼지 주목된다고 전했다.",
+      "today_note": "뉴스1은 내년 성장률 전망과 경제정책방향 발표 일정을 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "5feba668ebabbcbf6da74a4ec46cab57a52b259423b8d3cfefb1347df84fbcb1"
@@ -404,8 +404,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "JTBC는 미 연준이 금리를 동결했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5"
+      ]
     },
     {
       "id": "han-jun-ho-hearing",
@@ -537,7 +542,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국일보는 조국의 강 건넜더니 한준호의 강이라고 보도했다.",
+      "today_note": "한국일보는 조국의 강을 건넜더니 한준호의 강이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "fe0c2d364fe4b65b9775688a641071fe99bc65dffc7b4e9bb5b4f3759b8633e0"
@@ -716,10 +721,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 '관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마라고 전했다.",
+      "today_note": "한국경제는 삼성전자의 '반격'…하이닉스에 내줬던 왕좌 되찾는다라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
+        "b3551fc9e686a246d5bbbb4f57a2f242217b455cda0047657b7a2dea4ce6403c"
       ]
     },
     {
@@ -744,6 +749,21 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57",
+          "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTXZFWXY3dWl3WEdpTmw4bjBVYXlFVFdzcThTUkowdEdvTk5odE1rTTlwNlczLVo5ZHJhM0JXdUlJYmlRcU1NRHNLUjB4UEtObGZLRGNn?oc=5",
+          "source": "헤럴드경제",
+          "domain": "거시",
+          "published": 1797759600000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797768842364,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527",
           "title": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
@@ -803,21 +823,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "eb8890f4ced918b4275b6d5a1cc42cec7510a44adf208f4a3ff80c09575548ca",
-          "title": "'전 세계적 재긴축'…미국 이어 유로존·일본도 금리인상",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YWUJCaE9xOHlyZl9WcmI3WnQxa0NaTzZqNDVOeVY3OXJQVGo3d1owUXZrdWFPZ0pRaVFXOEtDOXFkZVlOV2NIX0wtRnRkbnlNNVZTaEd3S1lIdTNUanVOd3NTaWRGcTAxQlE?oc=5",
-          "source": "SBS",
-          "domain": "거시",
-          "published": 1797577213000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797597862297,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -825,14 +830,14 @@
       "refreshed_on": "2026-12-13",
       "facts": [
         {
+          "text": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+          "type": "보도 제목",
+          "source_id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57"
+        },
+        {
           "text": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
           "type": "보도 제목",
           "source_id": "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527"
-        },
-        {
-          "text": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
-          "type": "보도 제목",
-          "source_id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0"
         }
       ],
       "why_sources": [
@@ -852,7 +857,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "머니투데이는 투자·고용·M&A까지...사업 불확실성 또 국회가 키운다고 전했다.",
+      "today_note": "머니투데이는 투자·고용·M&A까지...사업 불확실성 또 국회가 키운다라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527"
@@ -988,7 +993,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "파이낸셜뉴스에 따르면 美 트럼프는 中 무역 휴전 올바른 합의하면 연장한다고 전했다.",
+      "today_note": "파이낸셜뉴스는 미 트럼프, 中 무역 휴전 올바른 합의하면 연장이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "1ccf3a0a3ec8d701e7114b2af5c4838e188ea9d5c3aabbf21c495ba30404eabf"
@@ -1016,6 +1021,36 @@
       "term_plain": "수많은 컴퓨터와 데이터를 모아 두고 관리하는 시설이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57",
+          "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTXZFWXY3dWl3WEdpTmw4bjBVYXlFVFdzcThTUkowdEdvTk5odE1rTTlwNlczLVo5ZHJhM0JXdUlJYmlRcU1NRHNLUjB4UEtObGZLRGNn?oc=5",
+          "source": "헤럴드경제",
+          "domain": "거시",
+          "published": 1797759600000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797768842364,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d",
+          "title": "강릉 AI데이터센터 조사 제동 건 우상호… 거부권 놓고 여야 공방",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NRUt2WHZIakpmZ0YtY2NJMDIwbnEyWVZBMHpxNzA0Unp0c09KWTl5TnVoZjI5QVNaT2tLeXlvNThTbzMyZlp6UGU1WEYtRkhlQWFiRDVlbE1jaFRJcmdoTzVHWVJmZ3FpbmhPbUhB0gFzQVVfeXFMTTVuMzRoZlN4NmFYbWVBN1d0enJjSzRTUmpFVFJKaElEQzFvR29Qd3IyQ2dCR2tIZzllbUNMaHd2elptakhhTm53N2J3bTBkdFI5X0otTzF1dU12Zmc1LWVKQ1hoSjM1dHR2bXVTa184WU5rbw?oc=5",
+          "source": "한국일보",
+          "domain": "정치·정책",
+          "published": 1797759360000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797768842364,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "beb4e3d6ab40e40cfc588e5e4b835efe383d801aff6b891c5590083956a7d6d6",
           "title": "원·달러 환율 출렁인 이유, 美 증시 펀드 하나 때문이었다?",
@@ -1060,36 +1095,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "b68cc29a7c31b2a73fb95c6137472614356b2f605eb71d4a6ec2d95865010175",
-          "title": "[증시-마감] 美 증시훈풍에도 갈피 못잡은 코스피…사흘만에 소폭 하락",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52S01OclBEWVNndW9JWEc3alJ3TmExQmpwZi1nS0JfREhCelNvRHNqa0pnb1p0TS0tYVBYakp5Nk5JQmtOOXRzTFgyc0sxbjFRYXRBaHZ1Z00wVHpBcjd2UElmQVcxeE00YjV6dHFxaHQ?oc=5",
-          "source": "연합인포맥스",
-          "domain": "기업·주가",
-          "published": 1797576930000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797742715745,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "17636bce7c3ac80aa79d666f904a9385e6590657198166016fd8054441da9ea5",
-          "title": "현대차그룹, 새만금 AI 데이터센터 투자",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUtIBYEFVX3lxTE5GcEhSeHV0VEhBT3hvVkk5UUdlemZtdFh4bFEzdjZveW9SeDU5eThYNDhKcFFJdFpzdHEtZUZTclhOa2JsMWdMcGlndUpOdkUxa2JzU1dUUTZiSFFXVEsyUg?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797560694000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797631111340,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-11",
@@ -1097,14 +1102,14 @@
       "refreshed_on": "2026-12-20",
       "facts": [
         {
-          "text": "원·달러 환율 출렁인 이유, 美 증시 펀드 하나 때문이었다?",
+          "text": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
           "type": "보도 제목",
-          "source_id": "beb4e3d6ab40e40cfc588e5e4b835efe383d801aff6b891c5590083956a7d6d6"
+          "source_id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57"
         },
         {
-          "text": "유가 상승에 증시 충격…코스피·코스닥 5%대 하락 마감",
+          "text": "강릉 AI데이터센터 조사 제동 건 우상호… 거부권 놓고 여야 공방",
           "type": "보도 제목",
-          "source_id": "5481aceec85369b2bc8cee2f69d7a134ff710ebab4fcc7b68d82e3f3e8d69822"
+          "source_id": "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d"
         }
       ],
       "why_sources": [
@@ -1124,10 +1129,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 현대차그룹이 새만금 AI 데이터센터에 투자한다고 전했다.",
+      "today_note": "한국일보는 강릉 AI데이터센터 조사 제동 건 우상호 거부권 놓고 여야 공방이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "17636bce7c3ac80aa79d666f904a9385e6590657198166016fd8054441da9ea5"
+        "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d"
       ]
     },
     {
@@ -1330,6 +1335,21 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
+        },
+        {
+          "id": "46a8fe452f8474cba7e994322ca95c5a80d09a36818ac4c5fbeff35cf7f629ea",
+          "title": "\"금리 개입보다 더 심각\"…지방 이전이 촉발한 한국은행 독립성 논란",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaExuS3Z2YkRCVWk2d1owZXVhVzFrd2o3SE5TVmxJaEdBWGt0cm4yNnJOLTEtWE9ZdUpPUGtDNmFScDN6cFNZOE91c1RwOVk3cFk3bUpGZC1VRlFQelpJN9IBeEFVX3lxTE1hNVJMMnFKaFNVOGtHQWlnQWJGOE01WFRTV29zYldBZDRKNDNpVkhDRkhPbTBZMW9QSU9XZWZxZmdIWmpjN1V0MTJDX1pQT2pQUE9Ydi1DYXY1ZHVjV1huLVR6eHhSZlktRXduM2g2R1VRanNDWWdwSA?oc=5",
+          "source": "뉴시스",
+          "domain": "거시",
+          "published": 1797491457000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797768842364,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
         }
       ],
       "added_on": "2026-12-20",
@@ -1371,9 +1391,9 @@
     }
   ],
   "coverage": {
-    "from": "2026-12-13T05:21:59.000Z",
-    "to": "2026-12-20T04:00:00.000Z",
-    "news_count": 400,
+    "from": "2026-12-13T15:02:00.000Z",
+    "to": "2026-12-20T12:00:04.000Z",
+    "news_count": 393,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1418,11 +1438,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 9,
+  "accepted_topics": 10,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 9,
+    "returned_topics": 10,
     "failures": []
   }
 }
