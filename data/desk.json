@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T21:38:45.105Z",
-  "evidence_signature": "ek9ah5",
+  "generated_at": "2026-12-21T05:46:34.406Z",
+  "evidence_signature": "b1rsco",
   "mode": "mixed",
   "topics": [
     {
@@ -132,8 +132,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "세계일보는 경제지표가 호황인데 소비는 부진하다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba"
+      ]
     },
     {
       "id": "global-rate-hike",
@@ -158,6 +163,21 @@
       "term_plain": "중앙은행이 정하는 금융 거래의 기준이 되는 금리다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d",
+          "title": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kNk1IUVVjYll3SUJmdHVRdXhvQm9XWUlmZS1hRHRKR1U5a0prZmZDelE4cF9DeHV5WjdQOWNxYzJraFY1LUhZMVNNa215eC1BQi1DdA?oc=5",
+          "source": "이투데이",
+          "domain": "거시",
+          "published": 1797814500000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797831582081,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "c2312cf9410d3be331951f477ddc8d11b40002dd26ac215a11a14ea287ea88fb",
           "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
@@ -217,21 +237,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "c9ecc81da7030d170eb76402d07bf8f26f63b8ad01c81c551dbbb36c4eb1f3e0",
-          "title": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZMndpVWZVblAzTlA3d002NU1YZDZJQUhpZ2JDTnNiZUZVWC03LVFPekFoa0lWTl8yTVc2Y2tCOXVDcnByLXdmSFBvbjBZNzVxeGNDekM1UVE5dWPSAWBBVV95cUxOcXUyamNUUHVneDliS1EwUUFtcVJRdDQydkRsSzVTN3BUZ2p6bzhzZHpwTV9XeC01X19id0pFZFZsWXpRN2pCNzMzOGJVV00zcHZYZ2ZTMHhicUJjVTBLc1M?oc=5",
-          "source": "연합뉴스",
-          "domain": "거시",
-          "published": 1797575244000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797631111340,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-20",
@@ -239,14 +244,14 @@
       "refreshed_on": "2026-12-21",
       "facts": [
         {
+          "text": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
+          "type": "보도 제목",
+          "source_id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d"
+        },
+        {
           "text": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
           "type": "보도 제목",
           "source_id": "c2312cf9410d3be331951f477ddc8d11b40002dd26ac215a11a14ea287ea88fb"
-        },
-        {
-          "text": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
-          "type": "보도 제목",
-          "source_id": "8bb41421e523066d25b58e2a856848ab411c7ba22df17bb25f2e42d926394f9b"
         }
       ],
       "why_sources": [
@@ -264,8 +269,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 일본은행이 기준금리를 1.5%로 다시 올렸다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "8bb41421e523066d25b58e2a856848ab411c7ba22df17bb25f2e42d926394f9b"
+      ]
     },
     {
       "id": "assembly-deadlock-sunset",
@@ -394,8 +404,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "이데일리는 국회 파생 속 與, 22·29일 본회의 강행...일몰 법안 강행처리 수순이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "d6d6553a34084e7ca3a481e4e70b2049e710997344312f0a92683aa07dff2e13"
+      ]
     },
     {
       "id": "han-jun-ho-hearing",
@@ -525,8 +540,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한국일보는 [메아리] '조국의 강' 건넜더니 '한준호의 강'이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "fe0c2d364fe4b65b9775688a641071fe99bc65dffc7b4e9bb5b4f3759b8633e0"
+      ]
     },
     {
       "id": "next-year-econ-direction",
@@ -682,6 +702,21 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d",
+          "title": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kNk1IUVVjYll3SUJmdHVRdXhvQm9XWUlmZS1hRHRKR1U5a0prZmZDelE4cF9DeHV5WjdQOWNxYzJraFY1LUhZMVNNa215eC1BQi1DdA?oc=5",
+          "source": "이투데이",
+          "domain": "거시",
+          "published": 1797814500000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797831582081,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57",
           "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTXZFWXY3dWl3WEdpTmw4bjBVYXlFVFdzcThTUkowdEdvTk5odE1rTTlwNlczLVo5ZHJhM0JXdUlJYmlRcU1NRHNLUjB4UEtObGZLRGNn?oc=5",
@@ -740,21 +775,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "6e308251be6a0799a3946114ed381f62c72591072a548886eb30c49f75de7077",
-          "title": "“젠슨 황 사임 후 엔비디아 매일 사들여”…주식투자 성공비법 공개한 아이돌",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhYzBPb1JrdEdGWG1NaW1sa2VhSHlBMmlIT3gtLUJHRzRpSUlFQWIwcC1qUWg3S1BlOVVVbUh6LWI1c2M5WFcxV2xHT1NNZw?oc=5",
-          "source": "전자신문",
-          "domain": "기업·주가",
-          "published": 1797641859000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797802597292,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -762,14 +782,14 @@
       "refreshed_on": "2026-12-13",
       "facts": [
         {
+          "text": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
+          "type": "보도 제목",
+          "source_id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d"
+        },
+        {
           "text": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
           "type": "보도 제목",
           "source_id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57"
-        },
-        {
-          "text": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
-          "type": "보도 제목",
-          "source_id": "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527"
         }
       ],
       "why_sources": [
@@ -918,8 +938,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "파이낸셜뉴스는 미 트럼프, 中 무역 휴전 올바른 합의하면 연장이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "1ccf3a0a3ec8d701e7114b2af5c4838e188ea9d5c3aabbf21c495ba30404eabf"
+      ]
     },
     {
       "id": "ai-datacenter-risk",
@@ -1049,8 +1074,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한국일보는 강릉 AI데이터센터 조사 제동 건 우상호 거부권 놓고 여야 공방이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d"
+      ]
     },
     {
       "id": "us-tariff-rate",
@@ -1073,6 +1103,21 @@
       "term_plain": "다른 나라에서 들어오는 물건에 붙이는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d",
+          "title": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kNk1IUVVjYll3SUJmdHVRdXhvQm9XWUlmZS1hRHRKR1U5a0prZmZDelE4cF9DeHV5WjdQOWNxYzJraFY1LUhZMVNNa215eC1BQi1DdA?oc=5",
+          "source": "이투데이",
+          "domain": "거시",
+          "published": 1797814500000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797831582081,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae",
           "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
@@ -1132,21 +1177,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "64b444977e118db1be31ee3d251a587a87d53ef1f32020ce8f6a7c3a1ce98222",
-          "title": "관세청-한국무역협회, 한미 관세협상 타결 관련 수출기업 설명회 공동 개최",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bXpQZGloZFQwVFRVU3VaaUhqSGZwLTEyTEhpVTRudWgzdXVvVWs4ZkRleUdRWldUX1gwOEFwVW9sUjEzQ0JKSHNUTmszaXNwY1VOT0JJT1pHYmgtMDUzZWFRakxvZ3M1WVVULU44THhqaGlUMHNtRmR3cw?oc=5",
-          "source": "서울신문",
-          "domain": "정치·정책",
-          "published": 1797573646000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797681891142,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-09",
@@ -1154,14 +1184,14 @@
       "refreshed_on": "2026-12-21",
       "facts": [
         {
+          "text": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
+          "type": "보도 제목",
+          "source_id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d"
+        },
+        {
           "text": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
           "type": "보도 제목",
           "source_id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
-        },
-        {
-          "text": "'전 세계적 재긴축'…미국 이어 유로존·일본도 금리인상",
-          "type": "보도 제목",
-          "source_id": "eb8890f4ced918b4275b6d5a1cc42cec7510a44adf208f4a3ff80c09575548ca"
         }
       ],
       "why_sources": [
@@ -1178,11 +1208,11 @@
           "published": 1797643120000
         }
       ],
-      "scope": "both",
+      "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합인포맥스는 통상협상 기준이 관세에서 무역수지로 옮겨가며 기업 부담이 커졌다고 전했다.",
-      "model": "gemini-4-hydrogen",
+      "today_note": "연합인포맥스는 통상협상이 무역수지로 옮겨가면서 기업의 부담이 커졌다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
       ]
@@ -1301,17 +1331,17 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스TV는 세종 이전설까지 나오며 한은 독립성 논란이 일었다고 보도했다.",
-      "model": "gemini-4-hydrogen",
+      "today_note": "이투데이는 한은 팀부장들이 지방이전과 기준금리에 반기를 1고 있다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "ffc8fc83c9ad1557867e9d63dfa5d93ed235c830b6b11cb518b8e3fdeb87cc56"
+        "7b2a73a72173fa1c5276755960e71f0ecb5f925e86c4d40326f419c3f4c03a82"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-12-13T21:54:00.000Z",
-    "to": "2026-12-20T19:00:00.000Z",
-    "news_count": 401,
+    "from": "2026-12-14T06:20:44.000Z",
+    "to": "2026-12-21T03:00:19.000Z",
+    "news_count": 399,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1337,7 +1367,7 @@
         "CL=F",
         "^TNX"
       ],
-      "observed": false,
+      "observed": true,
       "plain": "에너지 비용과 돈을 빌리는 비용이 동시에 오를 수 있다. 다만 원인이 물가인지 수요 회복인지는 추가 자료가 필요하다.",
       "action": "운송·제조 기업의 원가와 소비자물가 발표를 함께 확인한다.",
       "complete": true
@@ -1356,40 +1386,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 2,
-  "model": "gemini-4-hydrogen",
+  "accepted_topics": 8,
+  "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 2,
-    "failures": [
-      {
-        "topics": [
-          "assembly-deadlock-sunset",
-          "han-jun-ho-hearing"
-        ],
-        "reason": "HTTP 429"
-      },
-      {
-        "topics": [
-          "domestic-demand-slump",
-          "global-rate-hike"
-        ],
-        "reason": "Unexpected end of JSON input"
-      },
-      {
-        "topics": [
-          "next-year-econ-direction",
-          "andy-kim-tariff"
-        ],
-        "reason": "Unexpected end of JSON input"
-      },
-      {
-        "topics": [
-          "g20-tariff-clash",
-          "ai-datacenter-risk"
-        ],
-        "reason": "Unexpected end of JSON input"
-      }
-    ]
+    "returned_topics": 9,
+    "failures": []
   }
 }

@@ -1,40 +1,66 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T21:37:35.857Z",
- "model": "gemini-3.5-flash",
- "headline": "나스닥 상승 속에 세계 주요국의 금리 인상 기조가 지속된다.",
- "summary": "나스닥 지수가 24,888.18로 전일 대비 +1.92% 상승했다. 미국과 유럽 및 일본이 금리를 올리면서 긴축(돈줄 죄기) 기조가 이어진다는 보도가 나왔다.",
+ "generated_at": "2026-12-21T05:39:45.180Z",
+ "model": "gemini-3.5-flash-lite",
+ "headline": "코스피가 5,286.77로 오른 가운데 국내외 시장은 다양한 경제 정책과 기업 소식을 주시하고 있다.",
+ "summary": "코스피는 전일 대비 +2.65% 오른 5,286.77로 마감했다. 기업 4곳 중 3곳이 내년 노사관계가 더 불안해질 것으로 보았다.",
  "sources": [
   {
-   "title": "美·유럽·日 줄줄이 금리 인상…내년에도 글로벌 긴축 이어진다",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSWhHTlJhd1lGM0s0dW5zSWV6cVdBSmtJUVdpWm5EQ0FsQU15YVo3Yzd1eXhCd05DVm5XOUx2c2FNdHJrWmVvbk5YaVJnc09EeDhQTFQ2LVlsbEFkcGp0TE5GWlhJMW9sMGdsT3laU3QyM0U?oc=5",
-   "source": "이데일리",
-   "published": 1797768004000
+   "title": "기업 4곳 중 3곳 \"내년 노사관계 더 불안\"…최근 10년간 최고",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIak1LcXF3S3hpd0VQcE8xQTNjZ2JnQUJVZDR3Mk5VNHdfSWdWUkNYWG9SV2R4a3pNQUlTNEJEZFdRMUZLT2JzeVFtU3BPVWU4dF9iQlg5SUNMa0RHYXo3NNIBYEFVX3lxTFBIak1LcXF3S3hpd0VQcE8xQTNjZ2JnQUJVZDR3Mk5VNHdfSWdWUkNYWG9SV2R4a3pNQUlTNEJEZFdRMUZLT2JzeVFtU3BPVWU4dF9iQlg5SUNMa0RHYXo3NA?oc=5",
+   "source": "연합뉴스",
+   "published": 1797822019000
   }
  ],
  "questions": {
-  "주식": [
+  "정치": [
    {
-    "q": "현대차가 내년부터 승용차 전 차종에 원격진단을 도입함을 알고 있는가?",
-    "hint": "차량 정비 대기 시간을 대폭 줄이겠다는 계획을 밝혔다.",
+    "q": "내년 노사관계가 더 불안해질 것이라는 전망에 대해 어떻게 생각하는가",
+    "hint": "기업의 다수가 내년 노사관계 불안을 우려하고 있다는 보도가 있다.",
     "sources": [
      {
-      "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNDFncGVQMGtENmdJajU2U291Yi1rSXVIM0dCcjZhWXBfdHFTQWhLUFgtcFlIZ3h5di1hdUtlcFpDb1JOY0U4YlY0Z1g5ZDNWRHBJU05ZYTY0Y3fSAWBBVV95cUxPSWNYMDgtR3RkaEpOT3hWV25nZ3dyLXlVRzJLUkFNOFdKMTM3NnA0N0RTbTBOal9JOUJ1RHpHSERCeUtYekt3bzczNnVmbUhOVVZrOW40NWhQOFRiM1h3MC0?oc=5",
+      "title": "기업 4곳 중 3곳 \"내년 노사관계 더 불안\"…최근 10년간 최고",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIak1LcXF3S3hpd0VQcE8xQTNjZ2JnQUJVZDR3Mk5VNHdfSWdWUkNYWG9SV2R4a3pNQUlTNEJEZFdRMUZLT2JzeVFtU3BPVWU4dF9iQlg5SUNMa0RHYXo3NNIBYEFVX3lxTFBIak1LcXF3S3hpd0VQcE8xQTNjZ2JnQUJVZDR3Mk5VNHdfSWdWUkNYWG9SV2R4a3pNQUlTNEJEZFdRMUZLT2JzeVFtU3BPVWU4dF9iQlg5SUNMa0RHYXo3NA?oc=5",
       "source": "연합뉴스",
-      "published": 1797727925000
+      "published": 1797822019000
      }
     ]
    },
    {
-    "q": "생산 중단된 테슬라 사이버트럭의 중고가가 21% 올랐음을 들어보았는가?",
-    "hint": "제품 신차 생산 중단에도 중고 시장에서 가격 상승이 나타났다.",
+    "q": "국회 정쟁이 기업 경영에 미치는 영향에 대해 어떻게 보는가",
+    "hint": "국회 파행으로 기업 경영계획에 차질이 생긴다는 지적이 있다.",
     "sources": [
      {
-      "title": "'생산중단' 테슬라 사이버트럭 몸값 역주행…중고가 21%↑",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRMks1U1lqN25LRU15TGhCeDJydUxiVy1KRU9WWXZTS1hLR25oX24zT2RLdHVCcXpUR2NhWHNyRjNWYzNPcHd6QWpOTURFUW5QNnBYeE9hcFRHQTZ5SEtDetIBYEFVX3lxTFBRMks1U1lqN25LRU15TGhCeDJydUxiVy1KRU9WWXZTS1hLR25oX24zT2RLdHVCcXpUR2NhWHNyRjNWYzNPcHd6QWpOTURFUW5QNnBYeE9hcFRHQTZ5SEtDeg?oc=5",
-      "source": "연합뉴스",
-      "published": 1797720842000
+      "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50QzFIUGZZbl9LMDhtLW9iUW85SnBDcHN5dW1LQUtCamQtWGxKQVpZajVWRFZleU5LVDZ3THhSc0w2d2ZsUjQ5RW9zdkFXVktjVVp3ckNIN3cwNUgtaVZSd0VNNHBpUUotdnRB?oc=5",
+      "source": "머니투데이",
+      "published": 1797793200000
+     }
+    ]
+   }
+  ],
+  "주식": [
+   {
+    "q": "현대차그룹의 최근 주가 흐름과 조직 개편을 어떻게 보는지 궁금하다",
+    "hint": "현대차그룹 관련 다양한 기대감과 조직 개편 소식이 전해졌다.",
+    "sources": [
+     {
+      "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ejhGYUhUWWV5Q3lBV1RJLUJEd2N0YTI2UUtRZ2xpLTBIQUFDdm9NNEk0U09KNzZzOUYtZ2U4bHVWRzZPQzhEU0xRc180TlpwM1dLVEJOUy1nYzlrSEpHVW1IRXZ1NWta0gFuQVVfeXFMTkFqWnF4LTVPVTN0Vk4ybmowdVdtVUxNZlFPQ1ZuUmJrcXJmUW8tZjRjQ2JnMzVJNGNUV1lxWFJqQWFwUXNnRmFPRktaZmd0OW9mV0ZoeGlYcUJRVGpDdjN0X282UHlaUVJHR1ZqaEE?oc=5",
+      "source": "머니투데이",
+      "published": 1797820216000
+     }
+    ]
+   },
+   {
+    "q": "엔비디아와 마이크론의 엇갈린 주가 흐름을 어떻게 해석하는가",
+    "hint": "반도체 기업들의 주가가 엇갈리는 모습을 보이고 있다.",
+    "sources": [
+     {
+      "title": "엔비디아 웃고 마이크론 울고…아직 환호도 실망도 이르다 [최재원의 마켓워치]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vTDgyWjRLT0JDS2FGMXFYT1ZRaUgtY3BXVll3Z3ZQdVlJMWhaQmVMVHh5a2JiWmM1SGJyOWh3WlZtYTBORndNRl9qaURSYUJ6VUE?oc=5",
+      "source": "매일경제",
+      "published": 1797755089000
      }
     ]
    }
