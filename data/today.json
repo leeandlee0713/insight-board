@@ -1,62 +1,69 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T13:59:29.622Z",
- "model": "rule",
+ "generated_at": "2026-12-22T23:07:11.289Z",
+ "model": "gemini-3.5-flash",
+ "headline": "미국 기술주 하락과 정치권 갈등으로 시장이 어수선하다.",
+ "summary": "코스피 지수는 5,173.41을 기록했다. 미국에서는 엔비디아 신용등급(기업의 신뢰도)이 떨어져 주가가 내린 것으로 보도됐다.",
+ "sources": [
+  {
+   "title": "엔비디아 신용등급 강등…주가도 하락",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblE5a0lTZ1lDZWRyUkJlM3p3cHFzZXNKeVJ5ZUphdHh4NDJ6VFhnSUU5dURFcEJuLU04M3dYZVZYRnpjUWZmUmgxbGdDSWc2TEk5dGtIVi1SUmhtNE5oQjM2b1lKRS15ZVZKSjZYeVFad3k5M0w0alJycDZ0OUJROHBpbWJDQQ?oc=5",
+   "source": "SBS",
+   "published": 1797974317000
+  }
+ ],
  "questions": {
   "정치": [
    {
-    "q": "트럼프가 무연탄에 100% 관세를 매긴다고 한다.",
-    "hint": "미국 무역정책 변화를 살펴보기 좋다.",
+    "q": "연말 국회에서 민생 법안 처리가 계속 미뤄지는 이유는 무엇일까?",
+    "hint": "여당과 야당의 정치 갈등으로 법안 처리가 늦어지고 있다.",
     "sources": [
      {
-      "title": "트럼프, 중간선거 져도 무역전쟁 유지...무연탄 100% 관세",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52MEpmRURmeEU5WGdxM0xPZWdSUGl4U0o5TXdnTmJLQ0xJMENPT1cySmVoakU1cU5vbGpRbTNmY2o0VmxGN1BxN3FJM1pJQ2JPOXF0VlhXS0E4Zw?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": 1797898429000
+      "title": "‘曺 탄핵’ 정쟁에 민생법안 줄줄이 밀려…갈등만 남은 연말 국회",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKUmdlVGY0blRIQ0p2NG9JeFBxYXdXVHBPRVAyUDZ4NlJmdFlCSndXSGJzTURUamdRSkU2dkpZV09STnlnQzFTZ2FfUzdFSzl4UlHSAVNBVV95cUxNcGFUNXY0ZDZJZno0VzgzSncyclRYQmRyQ2I4N0QxMFhRTGpvX0VVX3pxZFE3R0hoVk93RWZ5XzdITUZ4RkJ1bU40ZVZ0M1pfdi03WQ?oc=5",
+      "source": "서울경제",
+      "published": 1797976200000
      }
     ]
    },
    {
-    "q": "국회에서 조희대 탄핵안 처리 뒤 정쟁이 이어지고 있다.",
-    "hint": "정치적 갈등이 국회에서 어떻게 다뤄지는지 이야기할 수 있다.",
+    "q": "미국 트럼프가 수입 무연탄(석탄의 한 종류)에 높은 관세를 붙이는 이유는 무엇일까?",
+    "hint": "미국이 다른 나라 무연탄에 100% 관세를 부과하기로 했다.",
     "sources": [
      {
-      "title": "조희대 탄핵안 처리 뒤 첫 본회의…與 법안처리 시도, 野 필버 대응",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YQ1NHNHFwMndUVmFWUWNtSDV5UEtFMUJYcjFFMGNxUWllc2JsTHlDZmhONDd1emlBMXFZU25fZ3RLcy1YUmtTS2hpYmFZdDZwZjZSUjBaOE5mZw?oc=5",
-      "source": "뉴스1",
-      "published": 1797886800000
+      "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 적용",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TME8zZkw4ckZvYmpqRzlEY0VoRDk3WkZhWU9tUnB3R3VTTVdVYWQ3YVdFQm9OOHFwMDhndXhXeE1kVGdDckhObm5UREVuWnpEM3fSAVNBVV95cUxPQVdVWHQxbU5lZmtIWGF4UUZ2bEFOZFBkV0VOb2U4ZU1BTVh2ZGNmUVpiZUJDR2dxWXotVmw1M3JybEl6eGgtUlMzemx5VU5DcGlfQQ?oc=5",
+      "source": "서울경제",
+      "published": 1797922577000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "KB자산운용이 AI 데이터센터 10개 기업에 투자하는 ETF(상장지수펀드)를 출시했다.",
-    "hint": "새로 나온 AI 관련 투자 상품에 대해 의견을 나눌 수 있다.",
+    "q": "엔비디아의 신용등급(기업의 신뢰 등급)이 떨어진 까닭은 무엇일까?",
+    "hint": "신용등급 하락 발표로 주가가 함께 하락했다.",
     "sources": [
      {
-      "title": "KB자산운용, 국내 AI 데이터센터 10개 기업 투자 ETF 출시",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ak1zd1NYdDBhZ0RxWXptZlM4U0Jodmt6Z2Jrel9HYlZqWDVpMUhxRHNLUS11WU1BSnpSNFQ0NWdVbFlaa19ZcmktZldrcjVWLVYyOXpoQTNmMzhE?oc=5",
-      "source": "뉴스핌",
-      "published": 1797898440000
+      "title": "엔비디아 신용등급 강등…주가도 하락",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblE5a0lTZ1lDZWRyUkJlM3p3cHFzZXNKeVJ5ZUphdHh4NDJ6VFhnSUU5dURFcEJuLU04M3dYZVZYRnpjUWZmUmgxbGdDSWc2TEk5dGtIVi1SUmhtNE5oQjM2b1lKRS15ZVZKSjZYeVFad3k5M0w0alJycDZ0OUJROHBpbWJDQQ?oc=5",
+      "source": "SBS",
+      "published": 1797974317000
      }
     ]
    },
    {
-    "q": "삼성전자의 4분기 실적 추정치가 밑돌 것이라는 전망이 나왔다.",
-    "hint": "반도체 출하량 조정이 주가에 미치는 영향을 이야기할 수 있다.",
+    "q": "현대차와 기아 같은 자동차 관련 주식이 계속 오르는 수치적 배경은 무엇일까?",
+    "hint": "현대차와 기아 주가가 오름세를 이어가고 있다.",
     "sources": [
      {
-      "title": "삼성전자, 4분기 실적 추정치 밑돌듯…\"반도체 출하량 조정 때문\"-다올",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CZjZhY2FsVHpaSUpwdFEtLWwyMnUxNGQ2c3BIUFF3dXNIMHNvRGpHWGJfeC1sMm5ieEhLQ1QzeWZXZVAxQjVoVHd6X3Y0U0lNTkE2MEtkYlR1WW5IR2tZam5RYzlCSkVO0gFuQVVfeXFMTW8zbkJpTUhpQlk3UWFHRXRoVm1zRk9VdnVzQkFGa0xkYTU3Q0FiaUpEU0tfMi1wVGhKdjJtZ0JsZFFMNTFsU0ZfUXl2Um9JTjUzem12ZHQ1SUVUTzhNeVZDc1l4Q2Q4QUN0RHQwSVE?oc=5",
-      "source": "머니투데이",
-      "published": 1797897598000
+      "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nZ0J0OGZ5eFoxRkw3Rzc0Z0NYWmFJdnNnRDNvdGNtQ0xvMU1FTXF1SnVVMnNrZVI1cXNONS16bEpzY1VkTnRlWkhoeXpfSGIzMktzb0dETndTRXPSAWBBVV95cUxOdkNTRHFZczdkMmx4V0ZmQmdvbE55TURPTHE4TU5QNnN5YmViMGRSN0ViNFdFZGlWdXFfaWRxZGRFaHRFUzNHTGk1RkVXRHFqS0x2QWhoVWliZ2FlYW0wNFg?oc=5",
+      "source": "연합뉴스",
+      "published": 1797922900000
      }
     ]
    }
   ]
- },
- "headline": "VIX 공포지수 +4.12%, 오늘 가장 크게 움직인 지표",
- "summary": "세계 핵심 지표 10개 가운데 6개가 올랐다. 코스피는 전일 대비 -2.21%다.",
- "sources": []
+ }
 }

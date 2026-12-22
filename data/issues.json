@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-22",
- "model": "gemini-4-hydrogen",
+ "reviewed_at": "2026-12-23",
+ "model": "gemini-3.5-flash",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -335,37 +335,31 @@
    "added_on": "2026-12-19"
   },
   {
-   "id": "yoon_poll_supreme_court",
-   "title": "윤석열 여론조사 상고심과 김건희 무죄 확정",
-   "what": "김건희 여사의 명태균 여론조사 관련 사건은 무죄가 확정됐다는 보도가 나왔다. 윤석열 전 대통령의 여론조사 무상 수수 사건 상고심 선고는 24일로 잡혔다고 전해졌다.",
+   "id": "trump_anthracite_tariff",
+   "title": "트럼프 수입 무연탄 관세 발표",
+   "what": "트럼프가 수입 무연탄에 100% 관세를 매긴다는 보도가 나왔다. 한국에는 15%를 적용한다는 소식이 전해졌다.",
    "sides": [
     {
-     "who": "2심 재판부",
-     "says": "앞서 2심에서 무죄를 선고했다."
+     "who": "트럼프",
+     "says": "수입 무연탄에 100% 관세를 적용한다."
     },
     {
-     "who": "대법원",
-     "says": "윤석열 전 대통령 사건의 상고심을 24일에 선고할 예정이다."
+     "who": "한국",
+     "says": "15% 관세를 적용받는다."
     }
    ],
-   "why": "전직 대통령 부부의 사법 판단은 여야 정국과 국민 여론에 큰 파장을 줄 수 있다.",
-   "next": "오는 24일 대법원의 상고심 선고 결과에 관심이 모인다.",
+   "why": "수입 무연탄 관세를 강화하려는 의도로 풀이된다.",
+   "next": "한국에 미칠 관세 영향을 지켜봐야 한다.",
    "heat": 3,
    "sources": [
     {
-     "title": "윤석열 '명태균 여론조사' 상고심 24일 선고...2심은 무죄",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZX1hqR3oyVE51TG8teGdwS3ZocjVKSTdxVjYzQUJMbUVJZV8zdXBuT0VWTTRJbEt3S2Zqdm9hXzdQNjFvX0YyaTh3d2NBYzluNVQ1LThOWFhFdw?oc=5",
-     "source": "파이낸셜뉴스",
-     "published": 1797319633000
-    },
-    {
-     "title": "김건희는 무죄 확정…윤석열 ‘여론조사 무상 수수’ 24일 대법 선고",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbUl3SjgtR3pvWk1NZ0pUWVlBUkI1OEk5WFhZbWJpa1lva1ZaZTR3aTNTN19ZTHZrSUxSaWtTaUxtbHd2VTltUThTMVRoVEsxQnVYcw?oc=5",
-     "source": "JTBC",
-     "published": 1797318480000
+     "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 적용",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TME8zZkw4ckZvYmpqRzlEY0VoRDk3WkZhWU9tUnB3R3VTTVdVYWQ3YVdFQm9OOHFwMDhndXhXeE1kVGdDckhObm5UREVuWnpEM3fSAVNBVV95cUxPQVdVWHQxbU5lZmtIWGF4UUZ2bEFOZFBkV0VOb2U4ZU1BTVh2ZGNmUVpiZUJDR2dxWXotVmw1M3JybEl6eGgtUlMzemx5VU5DcGlfQQ?oc=5",
+     "source": "서울경제",
+     "published": 1797922577000
     }
    ],
-   "added_on": "2026-12-16"
+   "added_on": "2026-12-23"
   }
  ],
  "international": [
@@ -688,39 +682,43 @@
    "added_on": "2026-12-16"
   },
   {
-   "id": "eu_india_fta",
-   "title": "EU·인도 자유무역협정 서명",
-   "what": "EU와 인도가 20억명 시장을 묶는 FTA에 서명했다는 보도가 나왔다. 내년 중반에 발효될 것이라는 전망이 전해졌다.",
+   "id": "xi_trump_north_korea_talks",
+   "title": "시진핑의 트럼프 대상 북미대화 주선 언급",
+   "what": "시진핑이 G20에서 트럼프에게 북미대화를 주선할 용의가 있다고 말했다는 보도가 나왔다. 北은 의지가 별로 없다는 발언도 전해졌다.",
    "sides": [
     {
-     "who": "EU·인도",
-     "says": "20억명 규모의 시장을 하나로 묶는 FTA에 서명했다고 전해졌다."
+     "who": "시진핑",
+     "says": "트럼프에게 북미대화를 주선할 용의가 있다."
+    },
+    {
+     "who": "北",
+     "says": "북미대화 의지가 별로 없다고 알려졌다."
     }
    ],
-   "why": "거대 경제권이 자유무역협정을 맺으면서 세계 무역에 큰 변화가 생길 수 있기 때문이다.",
-   "next": "협정이 내년 중반에 예정대로 발효되는지 지켜봐야 한다.",
-   "heat": 1,
+   "why": "G20 대화에서 북미대화 가능성을 꺼낸 것으로 풀이된다.",
+   "next": "트럼프와 北이 실제로 호응할지 지켜봐야 한다.",
+   "heat": 3,
    "sources": [
     {
-     "title": "EU·인도, 20억명 시장 묶는 FTA 서명…내년 중반 발효 전망",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjE2TW0wOGtodEZ6dUF4VS1MQlQteFdxand4V2E3WmprNVBzSXRVYXpJYWNlc3phZmpPN2c5WEQ4bFFscTdxRjVtdHhrT1lkQjBMcTJ4Y0JwUHdHS1hCTWV5VnhOMlFsTi1GcWtvMktGamJ6VHphM3ZXMUYtV3M3TA?oc=5",
-     "source": "이데일리",
-     "published": 1797468466000
+     "title": "\"시진핑, G20서 트럼프에 '북미대화 주선 용의…北은 의지 별로 없어'\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pVDFpZHBoUjdGN1Q1anRJVDhLNnZ6eDNqcUNfX21VSV9JSUlGQWRRaU1mUm5UeHlaRkRmTDU5ZkV3eDRIaWlRYXFFX1JmYXRId1g2aVRBYjZpRTlVUGw5UNIBeEFVX3lxTE5RX2lwNUNUUWRqWnpKSkRuTGRFWTIxeXpKUU4xUDBhQWMyY2ROU2pvTEFKOU84Q25iY185d3d2aDVWWnVkdEJwcmcxVUx1ZnJBRElsZDJ6anZNRERtQ2dTbmlRdVJnNFllcEl1NHFWTnJBZjhNWXF2Vw?oc=5",
+     "source": "뉴시스",
+     "published": 1797929617000
     }
    ],
-   "added_on": "2026-12-22"
+   "added_on": "2026-12-23"
   }
  ],
  "changes": [
   {
    "side": "domestic",
-   "removed": "강금실 국정원장 후보 청문회 공방",
-   "added": "한미 마러라고 정상회담과 방위비 압박"
+   "removed": "윤석열 여론조사 상고심과 김건희 무죄 확정",
+   "added": "트럼프 수입 무연탄 관세 발표"
   },
   {
    "side": "international",
-   "removed": "트럼프와 이스라엘 새 총리 회동 추진",
-   "added": "EU·인도 자유무역협정 서명"
+   "removed": "EU·인도 자유무역협정 서명",
+   "added": "시진핑의 트럼프 대상 북미대화 주선 언급"
   }
  ],
  "history": [
@@ -924,6 +922,21 @@
      "side": "international",
      "removed": "트럼프와 이스라엘 새 총리 회동 추진",
      "added": "EU·인도 자유무역협정 서명"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "윤석열 여론조사 상고심과 김건희 무죄 확정",
+     "added": "트럼프 수입 무연탄 관세 발표"
+    },
+    {
+     "side": "international",
+     "removed": "EU·인도 자유무역협정 서명",
+     "added": "시진핑의 트럼프 대상 북미대화 주선 언급"
     }
    ]
   }

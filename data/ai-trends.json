@@ -468,7 +468,7 @@
       }
     ],
     "auto": {
-      "updated_at": "2026-12-22T14:05:39.309Z",
+      "updated_at": "2026-12-22T23:09:53.929Z",
       "published": "2026-12-20"
     }
   },
@@ -527,7 +527,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-22T14:05:39.309Z",
+        "updated_at": "2026-12-22T23:09:53.929Z",
         "published": "2026-12-20"
       }
     },
@@ -571,7 +571,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-22T14:05:39.309Z",
+        "updated_at": "2026-12-22T23:09:53.929Z",
         "published": "2026-12-21"
       }
     },
@@ -615,7 +615,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-22T14:05:39.309Z",
+        "updated_at": "2026-12-22T23:09:53.929Z",
         "published": "2026-11-19"
       }
     },
@@ -659,7 +659,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-22T14:05:39.309Z",
+        "updated_at": "2026-12-22T23:09:53.929Z",
         "published": "2026-12-21"
       }
     },
@@ -708,7 +708,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-22T14:05:39.309Z",
+        "updated_at": "2026-12-22T23:09:53.929Z",
         "published": "2026-12-20"
       }
     },
@@ -787,7 +787,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-22T00:43:21.440Z",
+        "updated_at": "2026-12-22T23:09:53.929Z",
         "published": "2026-12-16"
       }
     },
@@ -926,7 +926,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-22T14:05:39.309Z",
+        "updated_at": "2026-12-22T23:09:53.929Z",
         "published": "2026-12-21"
       }
     },
@@ -1670,84 +1670,92 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-22T14:05:39.311Z",
+    "collected_at": "2026-12-22T23:09:53.934Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
-      "Perplexity": 49,
-      "DeepSeek": 82,
-      "Grok": 62,
-      "Claude Code": 356,
-      "Cursor": 64,
-      "Mistral": 36,
-      "Codex": 202,
-      "Claude": 1018,
-      "ChatGPT": 220,
-      "Hailuo": 0,
-      "Seedream": 1,
-      "Meta Muse": 22,
+      "Gemini": 181,
+      "Claude": 1039,
+      "ChatGPT": 222,
+      "Meta Muse": 21,
+      "Kimi": 15,
       "ElevenLabs": 6,
-      "GitHub Copilot": 10,
+      "Gemini Omni": 0,
       "Microsoft Copilot": 2,
-      "Gemini CLI": 4,
+      "Grok Imagine": 0,
       "Seedance": 4,
-      "Qwen TTS": 0,
-      "MAI Image": 0,
+      "FLUX Video": 0,
+      "Mistral": 40,
       "StepFun": 3,
       "Nano Banana": 12,
+      "Gemini TTS": 0,
+      "DeepSeek": 86,
+      "Codex": 204,
+      "Gemini CLI": 4,
+      "Cursor": 65,
+      "Grok": 63,
+      "GitHub Copilot": 12,
       "Wan 3.0": 0,
-      "FLUX Video": 0,
       "GPT Image": 1,
-      "HeyGen": 0,
-      "Grok Imagine": 0,
-      "Kimi": 14,
-      "Fish Audio": 1,
+      "Perplexity": 46,
+      "MAI Image": 0,
       "Midjourney": 3,
+      "Hailuo": 0,
+      "Claude Code": 360,
+      "Seedream": 1,
+      "Qwen TTS": 0,
+      "Fish Audio": 1,
       "Utopai": 1,
-      "Gemini": 176,
-      "Gemini Omni": 0,
-      "Gemini TTS": 0
+      "HeyGen": 0
     },
     "headlines": [
-      {
-        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-        "url": "https://news.ycombinator.com/item?id=50968353",
-        "discuss": "https://news.ycombinator.com/item?id=50968353",
-        "points": 1887,
-        "comments": 560,
-        "at": "2026-12-19T18:29:30Z"
-      },
       {
         "title": "Unexpected goal drift during use of an internal model",
         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
         "discuss": "https://news.ycombinator.com/item?id=50982847",
-        "points": 577,
-        "comments": 617,
+        "points": 583,
+        "comments": 623,
         "at": "2026-12-20T23:00:07Z"
       },
       {
         "title": "Anthropic to block Claude from being used to pretrain new AI models",
         "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
         "discuss": "https://news.ycombinator.com/item?id=50984048",
-        "points": 566,
-        "comments": 131,
+        "points": 568,
+        "comments": 134,
         "at": "2026-12-21T01:30:52Z"
+      },
+      {
+        "title": "Anthropic is speedrunning the \"trust\" problem",
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "discuss": "https://news.ycombinator.com/item?id=51010557",
+        "points": 237,
+        "comments": 118,
+        "at": "2026-12-22T18:00:00Z"
+      },
+      {
+        "title": "Google got Gemini back to the frontier",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "discuss": "https://news.ycombinator.com/item?id=51012173",
+        "points": 151,
+        "comments": 50,
+        "at": "2026-12-22T19:47:35Z"
       },
       {
         "title": "Japan favoured by AI models when tested on open-ended cultural questions",
         "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
         "discuss": "https://news.ycombinator.com/item?id=50993159",
-        "points": 89,
-        "comments": 122,
+        "points": 96,
+        "comments": 137,
         "at": "2026-12-21T16:49:21Z"
       },
       {
-        "title": "Epic Games prohibits AI models to train on their content",
-        "url": "https://legal.epicgames.com/epicgames/tos/preview",
-        "discuss": "https://news.ycombinator.com/item?id=50988148",
-        "points": 63,
-        "comments": 65,
-        "at": "2026-12-21T09:38:13Z"
+        "title": "A Language Model Built by Hand",
+        "url": "https://www.vals.ai/research/hand-built-language-model",
+        "discuss": "https://news.ycombinator.com/item?id=51005287",
+        "points": 94,
+        "comments": 33,
+        "at": "2026-12-22T11:50:33Z"
       }
     ]
   },
@@ -1961,5 +1969,5 @@
       "country": "미국"
     }
   },
-  "rankings_updated_at": "2026-12-22T14:05:39.309Z"
+  "rankings_updated_at": "2026-12-22T23:09:53.929Z"
 }
