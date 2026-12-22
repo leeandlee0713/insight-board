@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:27:27.622Z",
-  "evidence_signature": "1nzrqmj",
+  "generated_at": "2026-12-22T00:41:00.610Z",
+  "evidence_signature": "mpbqf0",
   "mode": "mixed",
   "topics": [
     {
@@ -26,6 +26,21 @@
       "term_plain": "국내 소비자와 기업이 물건을 사고 투자하는 경제 활동이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "48be239a6d3ef085b8c7e0e4d9362a1cc4e3c169c52f332bc05894015f310528",
+          "title": "[환율마감] 원·달러 사흘째 하락, 반도체 수출발 네고",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13dDZhd2V4SmxZSHQ2bWc2TDZaOUxVYWNhNHNhNVpzWGJaaGhRN2hlUVVNNnNoTndTazRNRHFycG56NXRxOU1LTkFGT29EeEtWb010Ng?oc=5",
+          "source": "이투데이",
+          "domain": "거시",
+          "published": 1797836700000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "5ca2322b27ace849d81126a65ed2f5ae6b3bcbe32ad9690f7a82fa9ef0aa824b",
           "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
@@ -85,21 +100,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba",
-          "title": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56VXRHRDNYdHlHeWNVcUkxUElCNW9mNmUyc0tOUlVuaXR5OVZQZGRjcDlmWHdTUjFUMGpVb2tyTWZ4TUpxYmRfN0FrbjAwa1o0Ym5WYkZpeUc?oc=5",
-          "source": "세계일보",
-          "domain": "거시",
-          "published": 1797667200000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797681891142,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-18",
@@ -107,14 +107,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
+          "text": "[환율마감] 원·달러 사흘째 하락, 반도체 수출발 네고",
+          "type": "보도 제목",
+          "source_id": "48be239a6d3ef085b8c7e0e4d9362a1cc4e3c169c52f332bc05894015f310528"
+        },
+        {
           "text": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
           "type": "보도 제목",
           "source_id": "5ca2322b27ace849d81126a65ed2f5ae6b3bcbe32ad9690f7a82fa9ef0aa824b"
-        },
-        {
-          "text": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",
-          "type": "보도 제목",
-          "source_id": "094645a847f4e0cc3ade44dcb01b75991fcb95f68a9181f1d8400ecbf4dbddef"
         }
       ],
       "why_sources": [
@@ -132,13 +132,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "094645a847f4e0cc3ade44dcb01b75991fcb95f68a9181f1d8400ecbf4dbddef"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "global-rate-hike",
@@ -275,13 +270,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)라고 보도했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "8bb41421e523066d25b58e2a856848ab411c7ba22df17bb25f2e42d926394f9b"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "assembly-deadlock-sunset",
@@ -305,6 +295,36 @@
       "term_plain": "정해진 시간이 지나면 법의 효력이 저절로 끝나는 제도다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "c51b1e690031c59a365647acb9e547fbb9a5f33e1861a3801ff294ab74c926c6",
+          "title": "조희대 탄핵안 처리 뒤 첫 본회의…與 법안처리 시도, 野 필버 대응",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YQ1NHNHFwMndUVmFWUWNtSDV5UEtFMUJYcjFFMGNxUWllc2JsTHlDZmhONDd1emlBMXFZU25fZ3RLcy1YUmtTS2hpYmFZdDZwZjZSUjBaOE5mZw?oc=5",
+          "source": "뉴스1",
+          "domain": "정치·정책",
+          "published": 1797886800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "b4fb2d05ba674a62afe64de4dd4d99be3992f96936078c627f7c52dfd8a0e45a",
+          "title": "민주당, 조희대 탄핵 여파 속 본회의 강행 예고…與野 연말 '강대강' 대치",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JUkd0d3RLdWVSSXV3V29lQjdTc2lnb0J1a29mb0tZQXI0clF5ZmxUV1c1R2w1cDhIZDEyWnpoSjRVaHJ1VEJyQ0JmOEZWMUFNV3VIcW5URVFtd3VHWDRVZ9IBeEFVX3lxTE92ZXgxa1dCak56WlJISk9MVUFKbU9tTFpjUERCVlVYWVNmSW1yQ0ZELVBoOUdMcXZ2d09pWGs2VlAxX0Zhb3QzNFVYVV9hXzEySXVMRGFMZG5PTDM3VTJEWDZ3b0xvM3doMlZvdmFfT2Njczl5V3p4Xw?oc=5",
+          "source": "뉴시스",
+          "domain": "정치·정책",
+          "published": 1797883200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "5ce92a38419d16a09fc9f6c4cc4a7a95c7437f14d66d07ec50786438b1f0ef55",
           "title": "정치 리스크에 커진 불확실성...정쟁 늪 빠진 국회, 기업 발목 잡혔다",
@@ -349,36 +369,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "f8d425eec9917ea0e2e2c90f620b26c007f396b6fc21f9ab099b141872726347",
-          "title": "與, 국힘에 국회 복귀 촉구…\"일몰 앞둔 민생법안 처리 시급\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WDcxbEt1WDVrcG11TTBoZW5JSk84dlBTOWlNbFItV210MWJhMmw1Q1RuQVpkWmNlRGtiQ044bnVCQl83dEsxYXYyajlBU1p5VVo4U0lxeTZuZw?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1797728789000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797768842364,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "6ce253ff311579e7c9415382ff31508985dd94f622e12840f5429ef34339fa80",
-          "title": "기촉법마저 일몰 위기…파병 연장안도 국회 파행에 표류",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00RWs1Z3VRZzFLWnJ4XzdUSjVVWHBUVDNHd0JkMzhEOVlGWVhuYlZrSUpHZkxSVUNORWlyX1pDTmh4VW5rcDd2QnhmeFp0azNhUTF4aXl5RFFjVFNFd2tTMkFLM19JcHUwSk5z0gFwQVVfeXFMTlczRkhiZnF5ZkZvTnJCNXZWNzZPMFNWSC1DR2sxT1RUTFNFZ1NqYWtPQ2V1SXdjOVJhVnkzS3RScUdWSEsta18yMEFKQXRoRXNPRVNWV1c0Y1RjcFFlWTVzVFM1LWtWRmdHeUJZanhaXw?oc=5",
-          "source": "머니투데이",
-          "domain": "정치·정책",
-          "published": 1797716700000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797742715745,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-21",
@@ -386,14 +376,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
-          "text": "정치 리스크에 커진 불확실성...정쟁 늪 빠진 국회, 기업 발목 잡혔다",
+          "text": "조희대 탄핵안 처리 뒤 첫 본회의…與 법안처리 시도, 野 필버 대응",
           "type": "보도 제목",
-          "source_id": "5ce92a38419d16a09fc9f6c4cc4a7a95c7437f14d66d07ec50786438b1f0ef55"
+          "source_id": "c51b1e690031c59a365647acb9e547fbb9a5f33e1861a3801ff294ab74c926c6"
         },
         {
-          "text": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+          "text": "민주당, 조희대 탄핵 여파 속 본회의 강행 예고…與野 연말 '강대강' 대치",
           "type": "보도 제목",
-          "source_id": "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1"
+          "source_id": "b4fb2d05ba674a62afe64de4dd4d99be3992f96936078c627f7c52dfd8a0e45a"
         }
       ],
       "why_sources": [
@@ -443,6 +433,21 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "ea84f9433babbede583d355c8f03a95dd096646e622a9fbbe5ede5e5132717a9",
+          "title": "삼성전자, 4분기 실적 추정치 밑돌듯…\"반도체 출하량 조정 때문\"-다올",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CZjZhY2FsVHpaSUpwdFEtLWwyMnUxNGQ2c3BIUFF3dXNIMHNvRGpHWGJfeC1sMm5ieEhLQ1QzeWZXZVAxQjVoVHd6X3Y0U0lNTkE2MEtkYlR1WW5IR2tZam5RYzlCSkVO0gFuQVVfeXFMTW8zbkJpTUhpQlk3UWFHRXRoVm1zRk9VdnVzQkFGa0xkYTU3Q0FiaUpEU0tfMi1wVGhKdjJtZ0JsZFFMNTFsU0ZfUXl2Um9JTjUzem12ZHQ1SUVUTzhNeVZDc1l4Q2Q4QUN0RHQwSVE?oc=5",
+          "source": "머니투데이",
+          "domain": "기업·주가",
+          "published": 1797897598000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "ddb8c05c0d6429dd338a9adb9c051843bed196cf432a9767123eb0c6de3ad913",
           "title": "해외 상장 SK하이닉스 ‘무기한 선물’, 11월 98조원 거래…본주 맞먹어",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ09IU3J2ckJPdExVU1E3QVNkTmx6d0VIMWVtSnlXaFYyNE5OZkdLN2NkdEkwTDRJSTRvaHVxUkVwYW9JNG9hSlJzVGpmd296RTVaRDRBdjJiTjlyRjJzM2w0Ukp3S00?oc=5",
@@ -453,6 +458,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1797866261435,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ca562398345b5f72c13eaf4e4b5779d8d7dcd40450e70c03b0a5cb09cbd26465",
+          "title": "코스피, 5,300선 턱밑 마감…현대차그룹주 강세",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VSTNCMmlKXzVZbkZ1VnNaVnJVRVdfOWxXR0gwMVozRG4wX08teVBCdC03SkFyNm5keDR4S2tHZEQtRjEyU2pweUpadFZMNnNjUkVQWHM4UEF6ekRiYnhGUEYxTjRHaGM?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "기업·주가",
+          "published": 1797839820000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -473,46 +493,16 @@
           "form": ""
         },
         {
-          "id": "5ca2322b27ace849d81126a65ed2f5ae6b3bcbe32ad9690f7a82fa9ef0aa824b",
-          "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9feWtYb3NydUtIVUhTc2xQYnVFZEw3dVVJMkxkRDIxX3Vvb2NNcWZHRG1uYnBaMnctbmhmbTFPaGFjdHZGN2NoY29tdnEtZnZ2UlE?oc=5",
-          "source": "매일경제",
-          "domain": "거시",
-          "published": 1797836691000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797866261435,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "094645a847f4e0cc3ade44dcb01b75991fcb95f68a9181f1d8400ecbf4dbddef",
-          "title": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RDFrOW1uNXNDOGJnWDB1cEFVNUYzM1BocWNlU2tMSDZ6UTdWUnBidXNvNVd3RTdyZXZOcWxINzFLZTVSQmZfUUY4SjByc0ZEMU9hcllUei0zLUXSAWBBVV95cUxPaFVRaHZxZkNpR2VIQWZ3em95X3psSDk1RnFNM2NHWmNpbEVDSTk5MUxLZGJVXzFRakx2VGtBdmVjeXE0UXpPRWUySkxNRWJfaWdUTDJNZFVxbXNnOEl1WTc?oc=5",
+          "id": "6883f57be800cc41c011b17660c8a5edc7fe6f2d634512f8badc7b5ebc49f3d4",
+          "title": "산타랠리 기대 키우나…코스피 2.7% 오른 5,290 마감(종합)",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMlpHN2RuWjdUelRFOFdBOV9JcFlNd0thZGRqT2xEVVNPNjlEVjhSY3JobGFwc1VDbG4yWnBPLUNKTWtMbkdsS2RCeTREVFAtbFNpQTVTTVNtOU3SAWBBVV95cUxPU1lDTkVja1lMLTN5ZEpoc3JXdXJjRTVnNjVfNVhjM0xuMFppWnhEUnRfZ3p3cW44TXhZLVhVYldtQW5OVjRQU0NtdVI0dWFGS1poWnFJS2xIMHZsdURGdGY?oc=5",
           "source": "연합뉴스",
           "domain": "기업·주가",
-          "published": 1797835960000,
+          "published": 1797837977000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797866261435,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "addb075acb28a8cc3849b6c399ce0e97527e41df94cf489d6e24d50405e36755",
-          "title": "코스피 2.7% 올라 5,290 마감…코스닥도 1.6%↑",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1eGpFTUY2WC1aRVM3LUVnTk5nWVJmd1J6LXo4ZUNQMTgyeU52NmJjYjVPU3cxN3hjSmhYTE4tWkM1YXhPZFlJRlVfX01vUG56OW5hcjJXWnlVVV9vZVRsTXhsTnpaZw?oc=5",
-          "source": "KBS",
-          "domain": "기업·주가",
-          "published": 1797835380000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797866261435,
+          "firstSeen": 1797899694794,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -522,14 +512,14 @@
       "auto": true,
       "facts": [
         {
+          "text": "삼성전자, 4분기 실적 추정치 밑돌듯…\"반도체 출하량 조정 때문\"-다올",
+          "type": "보도 제목",
+          "source_id": "ea84f9433babbede583d355c8f03a95dd096646e622a9fbbe5ede5e5132717a9"
+        },
+        {
           "text": "해외 상장 SK하이닉스 ‘무기한 선물’, 11월 98조원 거래…본주 맞먹어",
           "type": "보도 제목",
           "source_id": "ddb8c05c0d6429dd338a9adb9c051843bed196cf432a9767123eb0c6de3ad913"
-        },
-        {
-          "text": "SK하이닉스 해외 무기한 선물 한달 98조원…본주 거래액 맞먹어",
-          "type": "보도 제목",
-          "source_id": "1a0a9ab36dc8fb0c967779e8865d891eaaa10c7094ee8c850510fee90a310720"
         }
       ],
       "why_sources": [
@@ -711,6 +701,66 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "6b4d79d48f4c0258111f4985655574e193e2d3ae444706c1c07bd15a4196c4dd",
+          "title": "KB자산운용, 국내 AI 데이터센터 10개 기업 투자 ETF 출시",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ak1zd1NYdDBhZ0RxWXptZlM4U0Jodmt6Z2Jrel9HYlZqWDVpMUhxRHNLUS11WU1BSnpSNFQ0NWdVbFlaa19ZcmktZldrcjVWLVYyOXpoQTNmMzhE?oc=5",
+          "source": "뉴스핌",
+          "domain": "기업·주가",
+          "published": 1797898440000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "6bf2dac96306f67a1d710576dcd78f3a491d1d8dd5de9ceb0d09319b4bf46c0e",
+          "title": "트럼프, 중간선거 져도 무역전쟁 유지...무연탄 100% 관세",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52MEpmRURmeEU5WGdxM0xPZWdSUGl4U0o5TXdnTmJLQ0xJMENPT1cySmVoakU1cU5vbGpRbTNmY2o0VmxGN1BxN3FJM1pJQ2JPOXF0VlhXS0E4Zw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "정치·정책",
+          "published": 1797898429000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "cc97e6a91d98837afd789b7487bd46d8bc47f280b0b07c0fcc7256df0e8a47a5",
+          "title": "KB자산운용, 국내 AI 데이터센터 핵심 기업에 투자하는 ETF 출시",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uM3ZXdWRmSWkwSnN3VHBZRWNLMWFSR253OEg3ZWJzSGZSeGhVVUpwR3dvb0FzREZkdmVUd09oUGxOeWtSNHhjT0RhVnNsd3VQTW9pVA?oc=5",
+          "source": "이투데이",
+          "domain": "기업·주가",
+          "published": 1797897300000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "521192a915e06d730c97a43423e03a511273800a7163d55005d098c0eaef3a1d",
+          "title": "[이재명 경제학②] 국가가 투자자가 된다…하이브리드 재정 시대",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYWEdnaHc5dEhJT2RpeWdtQi1rUTdLNjI1aGd3eWdQS2EzVng5MGhyNjlUeGlzak03eGJsZ1l2TzBmQVhvd01pa0tFRk90LUpaVFpkU1hzTlVPUG1mZG5pRmxFcUlwNDhsZS04NWcza0Q?oc=5",
+          "source": "연합인포맥스",
+          "domain": "정치·정책",
+          "published": 1797895801000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d",
           "title": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kNk1IUVVjYll3SUJmdHVRdXhvQm9XWUlmZS1hRHRKR1U5a0prZmZDelE4cF9DeHV5WjdQOWNxYzJraFY1LUhZMVNNa215eC1BQi1DdA?oc=5",
@@ -724,66 +774,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57",
-          "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTXZFWXY3dWl3WEdpTmw4bjBVYXlFVFdzcThTUkowdEdvTk5odE1rTTlwNlczLVo5ZHJhM0JXdUlJYmlRcU1NRHNLUjB4UEtObGZLRGNn?oc=5",
-          "source": "헤럴드경제",
-          "domain": "거시",
-          "published": 1797759600000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797768842364,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "08faff8071dc7b53baa727de032045beb3533fbab2d09ec23d86c74a87f33df7",
-          "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uVURfQ2poNExPU3IzcG5XTUxoV0R3WGpnZGtRWjFpd21GRF9uMndjQ3VSemczQTQ2dmVkS012VnV2UllnVE1xWlBnZXRmdU5mbjBKbENBYw?oc=5",
-          "source": "헤럴드경제",
-          "domain": "거시",
-          "published": 1797759600000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797866261435,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527",
-          "title": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14UnpQZUNPb0l1cW13b3FWajlZTUNnaFhtalNCMzB4Yk1PazFtQzAwMW9naTV5cFU0SVNpamN2bDVaLU1VSm9SbkwxY21hWE11REFHQTZTV3NibkJfSmpGczcxS3k1dmZ4NWI0SdIBckFVX3lxTE84RWs4ME4tZVYxRW03MGtjUEZXZ0hldnNBSkItTC1LZm4xR2tfaW50SVZJWjJnVjNpRDNkVFZBOEtndjkyLTNtdS1SMVdsUEVfUzhYQkVKc2JSSFNUNDZBc1p5enpaZkcxcjJzbVZ0eWpEQQ?oc=5",
-          "source": "머니투데이",
-          "domain": "정치·정책",
-          "published": 1797714900000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797742715745,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0",
-          "title": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZFk2N2VDQjMteXNfMExpdE5rTWVyT3Z5eFZRNnl1U0UxTHQwT0hpTkRnZXNMclY5UUFzb3dnaVdKVWhUVzlIdWZOMzRqNk9BRmxPblNOSXFJOXJGTmZTM1pFcnFHQ3NiV0RpazZkQkHSAXRBVV95cUxQSF9jN0c5eHR3aC1pSVFybU9QekRVUV9SV3dTVmZzRnNFV3pmX284MXRoLUNtLUFuVEFValpoVmV4TF95THhONHhqZEJrRDB0M05vZjVMd2R5RXhGTTFTQXNUcHh2TmhTd0VOak9WZjdxZjZGLQ?oc=5",
-          "source": "조선일보",
-          "domain": "기업·주가",
-          "published": 1797714000000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797715027040,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -791,14 +781,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
-          "text": "미국 금리인상ㆍ강달러에 신흥국 투자 셈법 변화⋯옥석 가리기 본격화",
+          "text": "KB자산운용, 국내 AI 데이터센터 10개 기업 투자 ETF 출시",
           "type": "보도 제목",
-          "source_id": "0e9250b1a34d50b2f3dfd939c621679d7ccc043a3cba0e9375054ecb7876791d"
+          "source_id": "6b4d79d48f4c0258111f4985655574e193e2d3ae444706c1c07bd15a4196c4dd"
         },
         {
-          "text": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+          "text": "트럼프, 중간선거 져도 무역전쟁 유지...무연탄 100% 관세",
           "type": "보도 제목",
-          "source_id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57"
+          "source_id": "6bf2dac96306f67a1d710576dcd78f3a491d1d8dd5de9ceb0d09319b4bf46c0e"
         }
       ],
       "why_sources": [
@@ -841,6 +831,21 @@
       "term_plain": "자국 산업을 지키려고 수입품에 높은 관세를 매기거나 수입을 막는 정책이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "6bf2dac96306f67a1d710576dcd78f3a491d1d8dd5de9ceb0d09319b4bf46c0e",
+          "title": "트럼프, 중간선거 져도 무역전쟁 유지...무연탄 100% 관세",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52MEpmRURmeEU5WGdxM0xPZWdSUGl4U0o5TXdnTmJLQ0xJMENPT1cySmVoakU1cU5vbGpRbTNmY2o0VmxGN1BxN3FJM1pJQ2JPOXF0VlhXS0E4Zw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "정치·정책",
+          "published": 1797898429000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5",
           "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
@@ -900,21 +905,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "1ccf3a0a3ec8d701e7114b2af5c4838e188ea9d5c3aabbf21c495ba30404eabf",
-          "title": "美 트럼프, 中 무역 휴전 \"올바른 합의하면 연장\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ySlgzSmZoNnZPWDAyTEVfcDdHV1VYcTU2XzlCeUpjOU9hSmZoM05YUEFVV2NOLU5zeGJ6U2FNWkFxRm03YUhFSzhNVXN5Y1RaT3J6Nm1HN3YyUQ?oc=5",
-          "source": "파이낸셜뉴스",
-          "domain": "정치·정책",
-          "published": 1797553407000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797571311109,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-15",
@@ -922,14 +912,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
+          "text": "트럼프, 중간선거 져도 무역전쟁 유지...무연탄 100% 관세",
+          "type": "보도 제목",
+          "source_id": "6bf2dac96306f67a1d710576dcd78f3a491d1d8dd5de9ceb0d09319b4bf46c0e"
+        },
+        {
           "text": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
           "type": "보도 제목",
           "source_id": "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5"
-        },
-        {
-          "text": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-          "type": "보도 제목",
-          "source_id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
         }
       ],
       "why_sources": [
@@ -941,13 +931,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합인포맥스는 '관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "ai-datacenter-risk",
@@ -972,76 +957,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57",
-          "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTXZFWXY3dWl3WEdpTmw4bjBVYXlFVFdzcThTUkowdEdvTk5odE1rTTlwNlczLVo5ZHJhM0JXdUlJYmlRcU1NRHNLUjB4UEtObGZLRGNn?oc=5",
-          "source": "헤럴드경제",
-          "domain": "거시",
-          "published": 1797759600000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797768842364,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "08faff8071dc7b53baa727de032045beb3533fbab2d09ec23d86c74a87f33df7",
-          "title": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uVURfQ2poNExPU3IzcG5XTUxoV0R3WGpnZGtRWjFpd21GRF9uMndjQ3VSemczQTQ2dmVkS012VnV2UllnVE1xWlBnZXRmdU5mbjBKbENBYw?oc=5",
-          "source": "헤럴드경제",
-          "domain": "거시",
-          "published": 1797759600000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797866261435,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d",
-          "title": "강릉 AI데이터센터 조사 제동 건 우상호… 거부권 놓고 여야 공방",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NRUt2WHZIakpmZ0YtY2NJMDIwbnEyWVZBMHpxNzA0Unp0c09KWTl5TnVoZjI5QVNaT2tLeXlvNThTbzMyZlp6UGU1WEYtRkhlQWFiRDVlbE1jaFRJcmdoTzVHWVJmZ3FpbmhPbUhB0gFzQVVfeXFMTTVuMzRoZlN4NmFYbWVBN1d0enJjSzRTUmpFVFJKaElEQzFvR29Qd3IyQ2dCR2tIZzllbUNMaHd2elptakhhTm53N2J3bTBkdFI5X0otTzF1dU12Zmc1LWVKQ1hoSjM1dHR2bXVTa184WU5rbw?oc=5",
-          "source": "한국일보",
-          "domain": "정치·정책",
-          "published": 1797759360000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797768842364,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "beb4e3d6ab40e40cfc588e5e4b835efe383d801aff6b891c5590083956a7d6d6",
-          "title": "원·달러 환율 출렁인 이유, 美 증시 펀드 하나 때문이었다?",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUFmR2JucjVIN09VVUNiSHFCdndkczQ3ZU5YWVMyYUhvdWZDazR4dm5zczNES2NnY0VBb1M5WG5FLTVmNjMwWmo2Rk1rWWI0TDJEanRBbkx3NUNKeG80Wng2cXkyQkFzeV8xcHJVOG1YSGF0ZDR2NmxZeU5pRXFmM0xiVEhSZTBSMDF3?oc=5",
-          "source": "조선일보",
-          "domain": "거시",
-          "published": 1797728725000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797742715745,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "5481aceec85369b2bc8cee2f69d7a134ff710ebab4fcc7b68d82e3f3e8d69822",
-          "title": "유가 상승에 증시 충격…코스피·코스닥 5%대 하락 마감",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43LXJSODYzcXN2Tjd4QUVqM0hXWWRMSk1Ec0I4OWl1NFZYLTdFandCSW1PQUtyalF5X1phVG96aGwxeGdGdDZuUFpYaUpBblg1djU4NzhEbWRIOVlxUGVBVnM4cm9TbFdvVHBfanJn?oc=5",
-          "source": "KBS",
+          "id": "6b4d79d48f4c0258111f4985655574e193e2d3ae444706c1c07bd15a4196c4dd",
+          "title": "KB자산운용, 국내 AI 데이터센터 10개 기업 투자 ETF 출시",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ak1zd1NYdDBhZ0RxWXptZlM4U0Jodmt6Z2Jrel9HYlZqWDVpMUhxRHNLUS11WU1BSnpSNFQ0NWdVbFlaa19ZcmktZldrcjVWLVYyOXpoQTNmMzhE?oc=5",
+          "source": "뉴스핌",
           "domain": "기업·주가",
-          "published": 1797725596000,
+          "published": 1797898440000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797742715745,
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "cc97e6a91d98837afd789b7487bd46d8bc47f280b0b07c0fcc7256df0e8a47a5",
+          "title": "KB자산운용, 국내 AI 데이터센터 핵심 기업에 투자하는 ETF 출시",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uM3ZXdWRmSWkwSnN3VHBZRWNLMWFSR253OEg3ZWJzSGZSeGhVVUpwR3dvb0FzREZkdmVUd09oUGxOeWtSNHhjT0RhVnNsd3VQTW9pVA?oc=5",
+          "source": "이투데이",
+          "domain": "기업·주가",
+          "published": 1797897300000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "3fe2f4110086a257ffda0693bc6a1176cce2ebcbec6a16cc6d478de90f0df4fe",
+          "title": "KB운용, 'RISE 코리아AI데이터센터TOP10' ETF 출시",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1bE40TXV4eW9wNTB3enNtQzUtSExEWnJocnA1YVZsdXdiemNpd1g3cWxLcTQ1ZzFmQXAxQWw0WXhwMzlJMjB0NEV6NDRSbzFRV2k1V0YtQ1ZCVGJJMVYtdQ?oc=5",
+          "source": "아시아경제",
+          "domain": "기업·주가",
+          "published": 1797896794000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "1f1282ddf242c5e54cc0efee8c6034ea10640c021c6086d1efc1f4b04ec471a5",
+          "title": "빅테크 반등에도 데이터센터주 약세… 네비우스 6.4% 급락",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xZUprWE1ydWlZM3lqQWUwY3J5MXR1OVNyQld4c19GdF9YNjBhYWEtZXVxLWJobXZIVF8xaFh2dkJqTmdzOGdjcXAxUlNTYVJsdUNXWTNmMHcxZ3F4VFluRi1HZTZINHhYNnJYSnd3NlDSAXRBVV95cUxNY0JGZWl2aFdNcS1kMTRUUmJhOHl2ajNXdWh3WUF5WS0tWVRlLTdtaFJHaExjZDRnWHNLdWMxSmtQQVZ5MG5meENjZEJ2Szhfc0tTY1B6cFNzOEY1c25FMldKdHEwakVyMHZvcEFlaGNmZ3pjTw?oc=5",
+          "source": "조선일보",
+          "domain": "기업·주가",
+          "published": 1797890353000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "848c1614df86c37606b3e48aa045b016d49771671c2eef0f480e53b80405082e",
+          "title": "[증시-마감] 코스피, 2.7% 상승…외인은 12거래일째 '팔자'",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoS0pkX1MydjNmQTlya1JvZTk3NkF5TnM5QVVzeEFpcjBNVFY5b0J3cmlrMkpjZV8tZUdMaVdjV2djMFppNWh6cTRyMnFuZFllcEhvb0VFY2I0aVVEa0h4WkJTcEJTUTJJeVlVdnV5Z0o?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1797835990000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1052,14 +1037,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
-          "text": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+          "text": "KB자산운용, 국내 AI 데이터센터 10개 기업 투자 ETF 출시",
           "type": "보도 제목",
-          "source_id": "09739a3be96c7600ae0aaa507686e913adafae14391b1d5b9e48d8eb469a3b57"
+          "source_id": "6b4d79d48f4c0258111f4985655574e193e2d3ae444706c1c07bd15a4196c4dd"
         },
         {
-          "text": "‘월남개미’는 언제 돈 버나…“금리 여전히 높아, 증시 투자 매력 제한적” [투자360]",
+          "text": "KB자산운용, 국내 AI 데이터센터 핵심 기업에 투자하는 ETF 출시",
           "type": "보도 제목",
-          "source_id": "08faff8071dc7b53baa727de032045beb3533fbab2d09ec23d86c74a87f33df7"
+          "source_id": "cc97e6a91d98837afd789b7487bd46d8bc47f280b0b07c0fcc7256df0e8a47a5"
         }
       ],
       "why_sources": [
@@ -1083,13 +1068,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "한국일보는 강릉 AI데이터센터 조사 제동 건 우상호… 거부권 놓고 여야 공방이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "6013ed541a43eb87e577145ae04bfd3c844895237842dad56459f34c44072c8d"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "hyundai-motor-robotics",
@@ -1112,6 +1092,21 @@
       "term_plain": "로봇을 만들고 움직이는 기술을 연구하는 산업 분야",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "ca562398345b5f72c13eaf4e4b5779d8d7dcd40450e70c03b0a5cb09cbd26465",
+          "title": "코스피, 5,300선 턱밑 마감…현대차그룹주 강세",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VSTNCMmlKXzVZbkZ1VnNaVnJVRVdfOWxXR0gwMVozRG4wX08teVBCdC03SkFyNm5keDR4S2tHZEQtRjEyU2pweUpadFZMNnNjUkVQWHM4UEF6ekRiYnhGUEYxTjRHaGM?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "기업·주가",
+          "published": 1797839820000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1797899694794,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "e322c4c9001709361e00bc5b23f59b129ff31767ee672c1842c9390218d13e78",
           "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
@@ -1171,35 +1166,20 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "d1bb7de8cb50f682a65505a9f5d8165a75605ef7c1a6bd7a6ad12a381a85bac1",
-          "title": "[단독] \"3대 리스크 넘자\"…현대차그룹 조직 개편",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3N2NlT2duSXdIUXdlNlJ3TS1ScS1TN2NZTTl2WXRzQ0xjbURWenZGSm5Udnpyb1dHWkNaWndDNGNnSTQyTjR4RzVENmJxNnRWbDRYUEI5SUJrdw?oc=5",
-          "source": "한국경제",
-          "domain": "기업·주가",
-          "published": 1797758344000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797831582081,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-22",
       "auto": true,
       "facts": [
         {
+          "text": "코스피, 5,300선 턱밑 마감…현대차그룹주 강세",
+          "type": "보도 제목",
+          "source_id": "ca562398345b5f72c13eaf4e4b5779d8d7dcd40450e70c03b0a5cb09cbd26465"
+        },
+        {
           "text": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
           "type": "보도 제목",
           "source_id": "e322c4c9001709361e00bc5b23f59b129ff31767ee672c1842c9390218d13e78"
-        },
-        {
-          "text": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
-          "type": "보도 제목",
-          "source_id": "d6a6bdbddd1bca854c64d9dbea20fcf405cb7e8f4dbbe69ecde769576c6710b6"
         }
       ],
       "why_sources": [
@@ -1222,11 +1202,11 @@
           "published": 1797758344000
         }
       ],
-      "scope": "shared",
+      "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "머니투데이는 로봇 기대감에 현대차그룹 주가가 나란히 강세를 보였다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "머니투데이는 현대차그룹이 로봇 기대감 속에 나란히 강세를 보였다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "d6a6bdbddd1bca854c64d9dbea20fcf405cb7e8f4dbbe69ecde769576c6710b6"
       ]
@@ -1365,17 +1345,17 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 한 총리가 새해 경제정책 첫 기준으로 국민살림을 꼽았다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "뉴시스는 한 총리가 새해 경제정책 첫 기준은 국민살림이며 일자리와 주거 등에 구체적 변화를 만들겠다고 말했다고 보도했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "56e24f94442f2ac621f2d5cf71e28ce4e24880954773402db0e55e4bdcd21613"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-12-14T15:49:00.000Z",
-    "to": "2026-12-21T09:54:00.000Z",
-    "news_count": 398,
+    "from": "2026-12-15T00:47:00.000Z",
+    "to": "2026-12-22T00:14:00.000Z",
+    "news_count": 401,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1420,18 +1400,39 @@
       "complete": true
     }
   ],
-  "accepted_topics": 6,
-  "model": "gemini-3.5-flash-lite",
+  "accepted_topics": 2,
+  "model": "gemini-4-hydrogen",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 7,
+    "returned_topics": 2,
     "failures": [
       {
         "topics": [
           "assembly-deadlock-sunset",
           "semiconductor-export-rally"
         ],
-        "reason": "HTTP 503"
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "domestic-demand-slump",
+          "global-rate-hike"
+        ],
+        "reason": "HTTP 429"
+      },
+      {
+        "topics": [
+          "g20-tariff-clash",
+          "ai-datacenter-risk"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "next-year-econ-direction",
+          "andy-kim-tariff"
+        ],
+        "reason": "Unexpected end of JSON input"
       }
     ]
   }

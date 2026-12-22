@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-21",
- "model": "gemini-3.5-flash",
+ "reviewed_at": "2026-12-22",
+ "model": "gemini-4-hydrogen",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -27,43 +27,49 @@
    ]
   },
   {
-   "id": "kang_geumsil_hearing",
-   "title": "강금실 국정원장 후보 청문회 공방",
-   "what": "국회에서 강금실 국정원장 후보자 인사청문회가 열렸다는 보도가 나왔다. 여야는 후보자의 친중 논란과 안보관, 가족법인 이해충돌 문제를 두고 맞섰다.",
+   "id": "rok_us_summit_mar_a_lago",
+   "title": "한미 마러라고 정상회담과 방위비 압박",
+   "what": "한미 정상회담이 마러라고에서 열렸다는 보도가 나왔다. 트럼프가 주한미군을 고리로 돈을 더 내라고 압박했다는 소식이 전해졌다.",
    "sides": [
     {
-     "who": "야당",
-     "says": "후보자의 안보관이 흔들린다고 비판했다. 친중 논란과 이해충돌 의혹을 집중 추궁했다."
+     "who": "미국 측",
+     "says": "트럼프가 주한미군을 고리로 비용을 더 내라고 압박했다는 보도가 나왔다. 루비오는 전작권에 대해 오늘 발표가 없다고 밝혔다."
     },
     {
-     "who": "여당",
-     "says": "야당의 주장이 황당하다고 반박했다. 후보자의 자질을 옹호하며 맞섰다."
+     "who": "한국 측 분석",
+     "says": "대미투자에 맞는 원잠과 우라늄 농축 진전이 관건이라는 보도가 나왔다."
     }
    ],
-   "why": "국가정보원장 임명을 둘러싼 여야 갈등이 크다. 향후 국회 청문 경과보고서 채택에 영향을 미친다.",
-   "next": "여야가 청문회 이후 임명 동의 여부를 두고 협상할 전망이다.",
-   "heat": 3,
+   "why": "주한미군 비용과 대미투자, 안보 문제가 한미 회담에서 함께 다뤄졌기 때문이다.",
+   "next": "전작권과 원잠, 우라늄 농축 논의가 앞으로 어떻게 풀리는지 지켜봐야 한다.",
+   "heat": 2,
    "sources": [
     {
-     "title": "강금실 인사청문회‥'친중 논란' 여야 공방",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvX3ZZNXMyRV9MaVZhTDhMNkdQTTZ6RkkzLVF0NDdHOGdFdThEWlYyN0REbHp3TDEwaEluQTNvaFFLRS1pLVRRbmZTcVJGeGVrVzktOGUxTUZNelBhRWRxZXljc1A3bk42ZGZUajZoUm9nb1ByOHd2eNIBeEFVX3lxTE8xbjl4TkFydE5HdklFVGw1MzVEa3U3czVYM2NsX0RHVU8wUkRkYnhkLVVSODhZU05semhMWTNOTzdTS1hkZzcyM1lQcWNyc1prcmVXM09tN0hPc1FNdXotdld3cW96aU9DTjltcHZ1eFhLTkpHUkpMdw?oc=5",
-     "source": "MBC",
-     "published": 1796976100000
+     "title": "‘겨울 백악관’ 초청장… 한미, 마러라고 회담",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtbkVvMEgtdXBQUVE5VlZ4aFpwQkZrX0RoSDAwejVkenBiYmhGV3dPRF9ieHJtMllMWld6MFNwSEZHUEI0YS1RSkNOTzFDMXdxN1NRWjhleERXQUE0TVhvdW01RFpoUFJ1NDR5V0JoNHk4cE1mZU1v0gFmQVVfeXFMTVJ2RnhwcGdGdFpnLVJyQnBnRDBSNEY3am44ZFB2R2otRmVWdlFaWHNRZVdrS2J0ZDRkeDRPRWxwZmEwVVRCVEZNd1YyR0I2YVVDa3VFWTJNbmlIQW1CYmxybFZKalhB?oc=5",
+     "source": "동아일보",
+     "published": 1797449400000
     },
     {
-     "title": "강금실 안보관 놓고 여야 공방…與 \"황당 주장\" 野 \"흔들리는 안보관\"",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVm55aEdxVUhIUVoxdEJZWTFLbnJqSDJ0ZHA0emtaQVUxeFNHdDd6aUk1UkhQYkJScmp0bUhGNFBjc2o5Zy1ncE9icEhuVWVLMjduU01wNXAwQQ?oc=5",
-     "source": "뉴스1",
-     "published": 1796959306000
+     "title": "[한미정상회담] '전작권' 헤그세스 배석안해…루비오 \"오늘 발표 없다\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uT1pFOWJobFlyVFAxdjRLNk94WW1TSFI3MnZIWDhUQ1VtbXJUUEV3dFVaY201QW0wWWxCRElldWtPM3A3ZVRpZnBCYThrNHZXUC13UER3OWwxa0XSAWBBVV95cUxOSzkzeWxpMTBydXVYQ2tIZ2FsR1BsbTBhUE1ERVlXZnpfTkFGTkZvd0ctY0hFUS1OZExtdmMwTjJ4ajZPNFlWVEZGQUpQTF9Rclpob1UyZXdoMkxjM2pDUEg?oc=5",
+     "source": "연합뉴스",
+     "published": 1797647781000
     },
     {
-     "title": "오늘 강금실 국정원장 후보자 인사청문회…親中 논란·가족법인 이해충돌 등 공방",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WDVCZFdEZTZNaW1qT0lvRy0zWjRNV0JhcmtxMTBuczR0TjlMS1MtU3BRQmI1SkdxRVROOEM5OGFWYkJ1eWd2Uk9DMTBkU3VkQ2xwWHZqT2g1Zmlsc0Z2ZtIBeEFVX3lxTE9DaWctZldwNlBNV3VseTlPbnNqOVB1NVZ2NEhJY0VldlFXMW9tdVdZTXR1ZFFHa1Nqbk92R1RSWWQxSGoxdWNxWFJMZzlaR09BdmpEc1UwYjZtTVpDS2JUQWpQTjRYUUFUcWMyQzNXc2pvT2NaMnNPZg?oc=5",
-     "source": "뉴시스",
-     "published": 1796932800000
+     "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTlk1M255b0ZWRkpQOHN4OTl0VEFveldiVENCNDJSUTVZVEYxV2hCMW9fc1ZwYW9zaG1NN3VPd2lCSGNqMFRWX1cxTjBGWC1oUGhrMExmZEZ5S0nSAWBBVV95cUxOZmZLRFg5a09ZSmhiWnRCS3dHc0NCbGxzdE4xNkR6aWxnOURNa0cwQklUN3B4MlZDcnFZcVRGbmxlM0JiYzRialdaeXhuX2ZZS2Zkem1xSzgteHZ2akpKSnM?oc=5",
+     "source": "연합뉴스",
+     "published": 1797643120000
+    },
+    {
+     "title": "한미 정상회담... 대미투자 상응하는 원잠·우라늄 농축 진전이 관건",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTVKYl9jN0M0dzZfUXJwakczLW93TXZCMWdnaDZjT0hma2oyWk5ydkxaWjhoNkZCUEZWUnB5NE5aa0xWR3BJYnY0TV9ZMEFneG1MaC1CSVowYkdWQ2ZMSllYYkczUjRoakliY3Myc3YxcVQtbjJRVXhJX3FlTmh0R0JuVTlyS01j?oc=5",
+     "source": "조선일보",
+     "published": 1797608340000
     }
    ],
-   "added_on": "2026-12-12"
+   "added_on": "2026-12-22"
   },
   {
    "id": "han_appointment_enforcement",
@@ -682,30 +688,41 @@
    "added_on": "2026-12-16"
   },
   {
-   "id": "trump_israel_meeting",
-   "title": "트럼프와 이스라엘 새 총리 회동 추진",
-   "what": "트럼프 대통령이 아이젠코트 이스라엘 새 총리와 다음 주에 만난다는 보도가 나왔다.",
+   "id": "eu_india_fta",
+   "title": "EU·인도 자유무역협정 서명",
+   "what": "EU와 인도가 20억명 시장을 묶는 FTA에 서명했다는 보도가 나왔다. 내년 중반에 발효될 것이라는 전망이 전해졌다.",
    "sides": [
     {
-     "who": "트럼프 대통령 측",
-     "says": "이스라엘 새 총리와 첫 회동을 추진한다."
+     "who": "EU·인도",
+     "says": "20억명 규모의 시장을 하나로 묶는 FTA에 서명했다고 전해졌다."
     }
    ],
-   "why": "대이란 공세의 분수령이 될 수 있다.",
-   "next": "다음 주 첫 회동에서 나올 합의 내용을 확인해야 한다.",
-   "heat": 3,
+   "why": "거대 경제권이 자유무역협정을 맺으면서 세계 무역에 큰 변화가 생길 수 있기 때문이다.",
+   "next": "협정이 내년 중반에 예정대로 발효되는지 지켜봐야 한다.",
+   "heat": 1,
    "sources": [
     {
-     "title": "트럼프, 아이젠코트 이스라엘 새 총리와 다음 주 첫 회동…대이란 공세 분수령",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXhBaVNWT3MwWUFMSDVsQURPeDNraXZqSVZYNXQ3UnpMVkxzbTFfOTlZemg4b0FlcVJnbjFXOXZUMFh6bjVlc0JFRi1icGNyOG9uOENHTFBUUDZzQXhFQXFnOEszZUREamw0X3FMU283LUI3MEtPbzhaUmFkX1NIbzhn?oc=5",
-     "source": "한겨레",
-     "published": 1797198840000
+     "title": "EU·인도, 20억명 시장 묶는 FTA 서명…내년 중반 발효 전망",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjE2TW0wOGtodEZ6dUF4VS1MQlQteFdxand4V2E3WmprNVBzSXRVYXpJYWNlc3phZmpPN2c5WEQ4bFFscTdxRjVtdHhrT1lkQjBMcTJ4Y0JwUHdHS1hCTWV5VnhOMlFsTi1GcWtvMktGamJ6VHphM3ZXMUYtV3M3TA?oc=5",
+     "source": "이데일리",
+     "published": 1797468466000
     }
    ],
-   "added_on": "2026-12-14"
+   "added_on": "2026-12-22"
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "side": "domestic",
+   "removed": "강금실 국정원장 후보 청문회 공방",
+   "added": "한미 마러라고 정상회담과 방위비 압박"
+  },
+  {
+   "side": "international",
+   "removed": "트럼프와 이스라엘 새 총리 회동 추진",
+   "added": "EU·인도 자유무역협정 서명"
+  }
+ ],
  "history": [
   {
    "date": "2026-12-08",
@@ -894,6 +911,21 @@
   {
    "date": "2026-12-21",
    "changes": []
+  },
+  {
+   "date": "2026-12-22",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "강금실 국정원장 후보 청문회 공방",
+     "added": "한미 마러라고 정상회담과 방위비 압박"
+    },
+    {
+     "side": "international",
+     "removed": "트럼프와 이스라엘 새 총리 회동 추진",
+     "added": "EU·인도 자유무역협정 서명"
+    }
+   ]
   }
  ]
 }
