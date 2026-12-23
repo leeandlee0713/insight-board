@@ -1,66 +1,66 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T23:07:11.289Z",
+ "generated_at": "2026-12-23T05:59:24.361Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 기술주 하락과 정치권 갈등으로 시장이 어수선하다.",
- "summary": "코스피 지수는 5,173.41을 기록했다. 미국에서는 엔비디아 신용등급(기업의 신뢰도)이 떨어져 주가가 내린 것으로 보도됐다.",
+ "headline": "코스피 지수가 내리고 엔비디아 신용등급도 하락했다.",
+ "summary": "코스피는 5,222.21로 전일 대비 -1.29% 하락했다. S&P는 엔비디아 신용등급을 'AA-'로 강등했다고 발표했다.",
  "sources": [
   {
-   "title": "엔비디아 신용등급 강등…주가도 하락",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblE5a0lTZ1lDZWRyUkJlM3p3cHFzZXNKeVJ5ZUphdHh4NDJ6VFhnSUU5dURFcEJuLU04M3dYZVZYRnpjUWZmUmgxbGdDSWc2TEk5dGtIVi1SUmhtNE5oQjM2b1lKRS15ZVZKSjZYeVFad3k5M0w0alJycDZ0OUJROHBpbWJDQQ?oc=5",
-   "source": "SBS",
-   "published": 1797974317000
+   "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qT1JkTU1NajBEdnZTSGFRYTB6eExBQ0NDWVEtWURRNFo5Wl9wc1BjTTJoMEFQenFsQlFRWno4MV9fUWpHUG9QLWk1bzdxX1J1Z0NmTEZUOW5mWjjSAWBBVV95cUxQR3BSWGRidG1kR01vRDNZRnF0Q1RsWnd4OXdSSU0tazQxOVVIdk1HdU5adnJsajE3V01RR3J1UlRfbmtUQXBLd3UxR3RxbHlBbG9jVWY0M0NEQm1yODA1dVE?oc=5",
+   "source": "연합뉴스",
+   "published": 1797968181000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "연말 국회에서 민생 법안 처리가 계속 미뤄지는 이유는 무엇일까?",
-    "hint": "여당과 야당의 정치 갈등으로 법안 처리가 늦어지고 있다.",
+    "q": "尹상고심 생중계 소식 들었어?",
+    "hint": "2심에서 무죄를 받은 상고심(대법원 재판)을 생중계로 보여준다.",
     "sources": [
      {
-      "title": "‘曺 탄핵’ 정쟁에 민생법안 줄줄이 밀려…갈등만 남은 연말 국회",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKUmdlVGY0blRIQ0p2NG9JeFBxYXdXVHBPRVAyUDZ4NlJmdFlCSndXSGJzTURUamdRSkU2dkpZV09STnlnQzFTZ2FfUzdFSzl4UlHSAVNBVV95cUxNcGFUNXY0ZDZJZno0VzgzSncyclRYQmRyQ2I4N0QxMFhRTGpvX0VVX3pxZFE3R0hoVk93RWZ5XzdITUZ4RkJ1bU40ZVZ0M1pfdi03WQ?oc=5",
-      "source": "서울경제",
-      "published": 1797976200000
+      "title": "'명태균 무상 여론조사' 尹상고심 내일 생중계…2심은 무죄",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NSEEzSkJTYzVONHloLTV2eWZ6NXdoY2lWc1VqQTlWeEkyNTZDcDh1LTlWZVMxNTljYVQ2TkRvSVhRYnpLTk9velVaU0hCVEpvM0RJVi1xeUMtdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": 1798004554000
      }
     ]
    },
    {
-    "q": "미국 트럼프가 수입 무연탄(석탄의 한 종류)에 높은 관세를 붙이는 이유는 무엇일까?",
-    "hint": "미국이 다른 나라 무연탄에 100% 관세를 부과하기로 했다.",
+    "q": "李대통령 지지율이 20%대로 나왔다는 소식 봤니?",
+    "hint": "KSOI 정기여론조사에서 취임 후 가장 낮은 20%대를 기록했다고 발표했다.",
     "sources": [
      {
-      "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 적용",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TME8zZkw4ckZvYmpqRzlEY0VoRDk3WkZhWU9tUnB3R3VTTVdVYWQ3YVdFQm9OOHFwMDhndXhXeE1kVGdDckhObm5UREVuWnpEM3fSAVNBVV95cUxPQVdVWHQxbU5lZmtIWGF4UUZ2bEFOZFBkV0VOb2U4ZU1BTVh2ZGNmUVpiZUJDR2dxWXotVmw1M3JybEl6eGgtUlMzemx5VU5DcGlfQQ?oc=5",
-      "source": "서울경제",
-      "published": 1797922577000
+      "title": "李대통령 지지율 또 20%대…취임 후 최저 [KSOI 정기여론조사]",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZHd2TTl6d08zQkJUZWFuUHVWU003N2tqaDZDZnZIZ3Q0c1ZKaTZjTlRXYTN2bDBUQVFQSFdXZ01nczRoaWNPTnlvc0Jxc05pNlNFbGRR?oc=5",
+      "source": "헤럴드경제",
+      "published": 1797991574000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "엔비디아의 신용등급(기업의 신뢰 등급)이 떨어진 까닭은 무엇일까?",
-    "hint": "신용등급 하락 발표로 주가가 함께 하락했다.",
+    "q": "엔비디아 신용등급이 떨어진 걸 들었어?",
+    "hint": "S&P가 엔비디아 신용등급을 'AA-'로 낮춰서 주가도 함께 떨어졌다.",
     "sources": [
      {
-      "title": "엔비디아 신용등급 강등…주가도 하락",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblE5a0lTZ1lDZWRyUkJlM3p3cHFzZXNKeVJ5ZUphdHh4NDJ6VFhnSUU5dURFcEJuLU04M3dYZVZYRnpjUWZmUmgxbGdDSWc2TEk5dGtIVi1SUmhtNE5oQjM2b1lKRS15ZVZKSjZYeVFad3k5M0w0alJycDZ0OUJROHBpbWJDQQ?oc=5",
-      "source": "SBS",
-      "published": 1797974317000
+      "title": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qT1JkTU1NajBEdnZTSGFRYTB6eExBQ0NDWVEtWURRNFo5Wl9wc1BjTTJoMEFQenFsQlFRWno4MV9fUWpHUG9QLWk1bzdxX1J1Z0NmTEZUOW5mWjjSAWBBVV95cUxQR3BSWGRidG1kR01vRDNZRnF0Q1RsWnd4OXdSSU0tazQxOVVIdk1HdU5adnJsajE3V01RR3J1UlRfbmtUQXBLd3UxR3RxbHlBbG9jVWY0M0NEQm1yODA1dVE?oc=5",
+      "source": "연합뉴스",
+      "published": 1797968181000
      }
     ]
    },
    {
-    "q": "현대차와 기아 같은 자동차 관련 주식이 계속 오르는 수치적 배경은 무엇일까?",
-    "hint": "현대차와 기아 주가가 오름세를 이어가고 있다.",
+    "q": "SK하이닉스가 미국에 새 공간을 만든다며?",
+    "hint": "SK하이닉스가 미국 실리콘밸리에 AI 칩 테스트베드(시험 공간)를 구축한다.",
     "sources": [
      {
-      "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nZ0J0OGZ5eFoxRkw3Rzc0Z0NYWmFJdnNnRDNvdGNtQ0xvMU1FTXF1SnVVMnNrZVI1cXNONS16bEpzY1VkTnRlWkhoeXpfSGIzMktzb0dETndTRXPSAWBBVV95cUxOdkNTRHFZczdkMmx4V0ZmQmdvbE55TURPTHE4TU5QNnN5YmViMGRSN0ViNFdFZGlWdXFfaWRxZGRFaHRFUzNHTGk1RkVXRHFqS0x2QWhoVWliZ2FlYW0wNFg?oc=5",
+      "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZUtBYjM1NXNOUmRDYUhCQnpsNUp3M1FyeDhta0d2aTN3V1FlVzF4bGZ1aHRKbHRCUHhnX1paS2ZKekhzSmtnVld1MnFCczJvVnNzYXFUdjl2SWPSAWBBVV95cUxOUjJXZGQ4QWEwOEgyckJ4QWFNZzRyYXJVLUlBSHRxdzMtcDdkWm5JVG83enlOM1A5MW4tX0xCc1NIeDI2ZXlzTnF1cWoxYURXQXVJV2szaGQ4U3VEVllibGc?oc=5",
       "source": "연합뉴스",
-      "published": 1797922900000
+      "published": 1797933317000
      }
     ]
    }
