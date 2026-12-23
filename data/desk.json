@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:03:10.857Z",
-  "evidence_signature": "1aatuhz",
+  "generated_at": "2026-12-23T13:47:38.517Z",
+  "evidence_signature": "1ksc6qx",
   "mode": "mixed",
   "topics": [
     {
@@ -37,6 +37,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1798005556840,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ce5f7aab977e9eb53d7d5a9bd799957be6712b90a6e92a7ade91a906d6a6c136",
+          "title": "반도체 호황에 기업실적 개선…양극화·한계기업은 증가",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lQVVhTXFTaXBST0ZTMEdJVWVQeUk5a016bGVORTFBN2pDZDl5NXY4aWk1UjJ0ZFNObS03amtKTk5nUTJBZ0J1WEtNcXhsODBJcWlV0gFYQVVfeXFMTndfdWtrYUswOEp6WXpjdXNKS3p6SGFiOFFHTXRsZGhoRnA4Y1J5VjhJS01wT0lRTUlSWTdpNjMzdzdPemFNemtzYzlCYTFyY24wTTVVUEhFQw?oc=5",
+          "source": "SBS Biz",
+          "domain": "기업·주가",
+          "published": 1797992280000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -85,21 +100,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140",
-          "title": "반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qSjItRFowRmRjYTYxbERHN0MxVDNJRzFlVmtOLU9yTm43V2FhU1lJRlRQSUN4UjAyRTBlN0I0d3hDR2pIakhuaWdYR05YTFRyalHSAVNBVV95cUxPWnhIeU56LXY4MWR6U3VKOVJQMDlpSllkeWo1SEdSVXRhVmt4N2tjZ1pwR2hnZEhfUVFFVS1pdjU5bDBIdkgtaTMtdmtGX0hLUDhZdw?oc=5",
-          "source": "서울경제",
-          "domain": "거시",
-          "published": 1797975817000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798005556840,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-18",
@@ -112,9 +112,9 @@
           "source_id": "1bef028116300712a75be05eab02cc3f35ea950489e6e0754ae0d452a36e36ea"
         },
         {
-          "text": "12월 美 CB 소비자 신뢰지수 92.2·10.2P↓…\"코로나 이래 최대 낙폭\"",
+          "text": "반도체 호황에 기업실적 개선…양극화·한계기업은 증가",
           "type": "보도 제목",
-          "source_id": "807cf870750cec0e0d5b1a27a9e13eaed344c1f1aff465a5ddabb37fd8bf258d"
+          "source_id": "ce5f7aab977e9eb53d7d5a9bd799957be6712b90a6e92a7ade91a906d6a6c136"
         }
       ],
       "why_sources": [
@@ -134,10 +134,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울경제는 반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]라고 전했다",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "SBS Biz는 반도체 호황으로 기업 실적이 좋아졌지만 양극화와 한계기업은 늘었다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
-        "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140"
+        "ce5f7aab977e9eb53d7d5a9bd799957be6712b90a6e92a7ade91a906d6a6c136"
       ]
     },
     {
@@ -270,8 +270,8 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울경제는 트럼프, 수입 무연탄에 100% 관세…한국은 15% 적용이라고 전했다",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "서울경제는 트럼프가 수입 무연탄에 100% 관세를 매기고 한국에는 15%를 적용한다고 보도했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "7aa8054406880e11c301fecbd2a1d247a0464cc8041c1e7e788b41c9f2c1abbc"
       ]
@@ -299,76 +299,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "3f0c05758719aa992b2de60218bf04b0a6bbc53d413ab17363060fbe5b5898cd",
-          "title": "‘曺 탄핵’ 정쟁에 민생법안 줄줄이 밀려…갈등만 남은 연말 국회",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKUmdlVGY0blRIQ0p2NG9JeFBxYXdXVHBPRVAyUDZ4NlJmdFlCSndXSGJzTURUamdRSkU2dkpZV09STnlnQzFTZ2FfUzdFSzl4UlHSAVNBVV95cUxNcGFUNXY0ZDZJZno0VzgzSncyclRYQmRyQ2I4N0QxMFhRTGpvX0VVX3pxZFE3R0hoVk93RWZ5XzdITUZ4RkJ1bU40ZVZ0M1pfdi03WQ?oc=5",
-          "source": "서울경제",
+          "id": "bfaec8724fc0f5736be027ebfef5f3f0d7ff3d987464d1aa32ea76c69cb46baa",
+          "title": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1loZHFRWmxjVkxTbnZmNDJQRDZtdFlHZVpzcG9oT0I0QzBObUJWTlhQZDJfWkFtTzdxcnRhem8zZEwtYWtaRks4SE8wZlNzVEtid1hyVll5LU1aOWlKRGotYWNpaFUzMDBxXy1iT21sYUFORUhrTUNiMUstTU9wNVk3MnBNUWE2dUNNUE1n?oc=5",
+          "source": "조선일보",
           "domain": "정치·정책",
-          "published": 1797976200000,
+          "published": 1798011385000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797980759172,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "2401f0616aed65233df9af8e0bc045099657dcb0cbeacc9bc78349f81808eaa0",
-          "title": "일몰 앞둔 '기촉법' 오늘 본회의 표결…與 주도 처리 전망",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52TllBVG9JZl9YU3BzelhkVWlUQWR6c2ZhcXd2dTNZeURkZ19sek5wQXhVQ19USm5fWnlYNDBFTFZmc3hTWUNYSUgyRFlxbTdmXzlSYVhlMFVsYjjSAWBBVV95cUxNQlEzN0Zwa1pJWFZ3ZkFRWlhoMS0zMVh6SXlxWFZfSERtTUNxYnlPbVpMNHBBMy0yTV9uRk9WLXBNWUxKeXlwRzB0eV9WbENiYzJCM2I5WWZHVnJMQjd5LUY?oc=5",
+          "id": "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e",
+          "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
           "source": "연합뉴스",
           "domain": "정치·정책",
-          "published": 1797969601000,
+          "published": 1798009216000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798005556840,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "9cd5071b17e3c2ae34f1f13d4252dc04827e181d48ff055c5438191f13e4b3f4",
-          "title": "민생 법안 미뤄둔 국회…야 “역사의 죄인들” 여 “내란당 조용히”",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9heVYyaU01V2VKd2JnT1lCSjB4WWhoM1RkUHVqZXVTZXE4YldYVHkteHo0d3hLcjVUWTB4MFRLRFAzanV6SHJLckM0ZkVpWVp6T2tqMkVLT2luX0Zaci1iLW1Yb1ZSR292QlZ6X0liS1Q5XzVV?oc=5",
-          "source": "한겨레",
+          "id": "daeeb68913225b0c659657c774e418d1293dbddd9b19076f76816bca4db0812c",
+          "title": "기업구조조정 촉진법, 與 주도 국회 본회의 통과",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aN2RmWk0yX3BHUXpNUVRoamg3U0pwMFhjR0g1dkxaMEVTazFKTGtmWThXTFUwQkNSVVlTdjFTZ0p6VFNjUHpua1p1QQ?oc=5",
+          "source": "뉴스1",
           "domain": "정치·정책",
-          "published": 1797933120000,
+          "published": 1798008064000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797947964362,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "15f0a795d2fe9f734df1ab58dbd6ea583519e43f931751d617e6bc33e255eaf5",
-          "title": "기업 워크아웃제 연장법, 본회의 상정…국힘 '曺탄핵 반대' 필버(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9INE9FVXhsZnR2NVhtR28wV2NZRFBnN1FUeFdEQlhsYV9SM2prR0hOQldaRE5vNU05Q05ZSkZOczZaZzZ5WTNYYjFJWHg4VUZaSmNRYThTdGdHZ1nSAWBBVV95cUxPeVFCeGxDRW1ZaEFrekI3RXdrVUJwbE5fMXhndFBzOGprSmk3Sk9wNllUVFJOMjdUMVpzUVAwaVBuZ2N4Q3lXLWJhOW8yVGF3d0g4cm1VdzlhYXdvVW5xT0E?oc=5",
-          "source": "연합뉴스",
+          "id": "0011904280fb6eb78efb4efa06fddbcdcfef14652fc27de6b104a64332b93eaa",
+          "title": "기촉법 국회 본회의 통과…국민의힘, 나머지 8개 법안도 필리버스터 예고",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04d0dfVXVlMlI3d0ZPTEZYWnpHdHh4ZVdzclViUGJJZHRrMUVhYzJ3VHJyZUdiMUh0eWRESWthcGo5TVlZSVFnOGVWMkdLREVqdzdNbk1IZ2taMmk2?oc=5",
+          "source": "뉴스핌",
           "domain": "정치·정책",
-          "published": 1797922901000,
+          "published": 1798008060000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797947964362,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "28c693b6a1ac5a74cbf3e09da93d3ebb3c8711fdeec8e05c7308f032c8baae1d",
-          "title": "'워크아웃 법적 근거' 기업구조조정촉진법 국회 본회의 상정…野 필버 돌입",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Kak1ldFc2QnpPbTB0WVp0MERlT1ZzVGtHRDFIMDFKWGl0Y3pQVHRaSWNNeklSNVpjWUFTNDJlLU5iSGxZNGJsendrcUNqQmtCaktNQlNZVGVzSkpUdkxHR9IBeEFVX3lxTE83dUxXNUM4OGoyYTBLNkxPYl9uQnh6R3pzRjJSY1FPYm5Da29LYVNZNmV0bkgwWVozMzVYclRFMmdlbzB2SURUMFRlbGg0MW1WQmlpbVFWNUlOUm9RSHdnRkZtaDFydmsxYnBDUWN4MjhTRXRwUjZNZQ?oc=5",
-          "source": "뉴시스",
+          "id": "155cf29f8fd4d43930f6241175997eb65290aa587793f6276b4d80cd4c6768e7",
+          "title": "일몰 이틀 앞두고 기촉법 국회 통과…기업 워크아웃 공백 피했다",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QUWczTVFGc3ZldzAzd0Znb21DTkRUeHhWckVCT2FmeUZmU3RYMEJTVEgtNHZBd0VPSmUyVEktLU9wVHMzdTQ2MjlOMjBMMGUyZS1nUQ?oc=5",
+          "source": "이투데이",
           "domain": "정치·정책",
-          "published": 1797920614000,
+          "published": 1798007880000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797947964362,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -379,14 +379,14 @@
       "refreshed_on": "2026-12-23",
       "facts": [
         {
-          "text": "‘曺 탄핵’ 정쟁에 민생법안 줄줄이 밀려…갈등만 남은 연말 국회",
+          "text": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
           "type": "보도 제목",
-          "source_id": "3f0c05758719aa992b2de60218bf04b0a6bbc53d413ab17363060fbe5b5898cd"
+          "source_id": "bfaec8724fc0f5736be027ebfef5f3f0d7ff3d987464d1aa32ea76c69cb46baa"
         },
         {
-          "text": "일몰 앞둔 '기촉법' 오늘 본회의 표결…與 주도 처리 전망",
+          "text": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
           "type": "보도 제목",
-          "source_id": "2401f0616aed65233df9af8e0bc045099657dcb0cbeacc9bc78349f81808eaa0"
+          "source_id": "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e"
         }
       ],
       "why_sources": [
@@ -404,13 +404,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 기업 워크아웃제 연장법이 본회의에 상정되었다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "15f0a795d2fe9f734df1ab58dbd6ea583519e43f931751d617e6bc33e255eaf5"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "semiconductor-export-rally",
@@ -435,76 +430,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "63b9509872093cd977373638f4472d75d0e88908afa4193658b12be6ce6bb357",
-          "title": "이천 반도체교육센터, 교육사업 성과는?…취업실적 공유",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBOTA5SjVZYkRoTTZlQkJMMGtOajc1dHJIYjQ1UVdOZDVzckhaX21CaGxZeWtNWm5SaENJTVZ5SWxQbEpGeFdPVEhSUjZuRUd6YW9qazlodjJwRkJHM2Q0YTdiMlJoa3ZhenhWMnlvWVNOSFpYbGM3UNIBeEFVX3lxTFBBOTA5SjVZYkRoTTZlQkJMMGtOajc1dHJIYjQ1UVdOZDVzckhaX21CaGxZeWtNWm5SaENJTVZ5SWxQbEpGeFdPVEhSUjZuRUd6YW9qazlodjJwRkJHM2Q0YTdiMlJoa3ZhenhWMnlvWVNOSFpYbGM3UA?oc=5",
-          "source": "뉴시스",
+          "id": "8d34aae7cef258c3250f6a5da985dc1a16d43979e85d4901ac9c0b482cfdcf62",
+          "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
+          "source": "조선일보",
           "domain": "기업·주가",
-          "published": 1798000679000,
+          "published": 1798024686000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798005556840,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "1bef028116300712a75be05eab02cc3f35ea950489e6e0754ae0d452a36e36ea",
-          "title": "美 초당적 수출통제 입법과 한국 활로[포럼]",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZ2NXVzJBOUpYNFowNV8xOWZnUy1ncGlJYWktRkN5VUI0ZlZ6UVNIdWZsa09jbHR3U0ZXSThrY2p6N2ZjY016RVo0RXkzYkwz?oc=5",
-          "source": "문화일보",
-          "domain": "정치·정책",
-          "published": 1797992390000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798005556840,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "86d82bef860a8e12fbc54e9f7bf6a5005348f60ef48c8180dede6a93371e6a79",
-          "title": "반도체·조선 현금성자산 83.6조원…실적 양극화에 돈줄까지 격차",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzZl96dXF2NE0yWXNWeVJrYkV5aGFMQXVvTnV5V1dQM09hWUJTRFA2c3ZOWFltemhWaXhPaHMwc1J6aHNuTHBxay1fNDFlSFJsbVM4WFlObUNxQnZjbFBHMXZJYmRJemxNTGNZ0gFwQVVfeXFMUF85V0YwaEEtakNYVVpxQXl1VThvNFFRc3RrNVVBRTlJNVgwaWpTaVVXZWVfb0s0dktZZVJZWVU3ZUpkYXlzUjhTbU94YWQ4NVZPSXNFWXNFeDliSGZzWmE5LUdPVkhtQW1saFVDTk9YZg?oc=5",
-          "source": "머니투데이",
+          "id": "c3536a0963b013a87e9e91587872371c0e744253342641fb049a94ca4b6bfe47",
+          "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
+          "source": "전자신문",
           "domain": "기업·주가",
-          "published": 1797991200000,
+          "published": 1798015330000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798005556840,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "379359a412c76a339dfe19c812d47947eb44e4550a24668104bf62e3c730c54c",
-          "title": "AI 기업 회사채 위험 프리미엄 두 배…반도체 실적도 경고등",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RUWQzbmtiTG94eVJmdlRDYnBoeDBBTk1wZEZ6RnhQUTIwb2hjWGxzb0pUcEFDVkVyWHE4Y29vZU9BSmlrU0p4UmkxU1lGSWJTTl9YemVrdmx5Zw?oc=5",
-          "source": "한국경제",
+          "id": "6375d606915b09066e0ed3184bf963c3b7f2bb040b3170298a8261cec8b80ee5",
+          "title": "코스피, 기관 매수에 1% 반등‥5,220선 마감",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QaXZ3LTZWNTA0aDRPWW1lTXZyR2pEbjFnSG5XaUNyeWY0Ty1XQVF5VEdYRFZ2YVNIa25xQ0JER3VzZ0tIMEFYV3d1aTJGTlVUazdNZnVJWU5KeVMxSDdYdHQzOGx5N0VTYmxPV1gzSHlpdWRsU1HSAXZBVV95cUxPam04SklkMnBIVThvOVZWemJRRUNQanRhZmx2MFA3N3BPZGp5NmN1cURlYzBiWUpldDlsaTVkd3lvWUR3MHIzazViTGZQSGJSUndJMzhwVHZOMkVxdjRoaTZsMU9vQTMxTk1KU1E5NmFFMEZxd1dR?oc=5",
+          "source": "MBC",
           "domain": "기업·주가",
-          "published": 1797987054000,
+          "published": 1798010485000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798005556840,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "bfc6d150b2bbc484a4abf6c8915c52f0070bb7e8a99c044faabcc2d2c8a3cd2b",
-          "title": "美 대중 반도체 수출규제에 日장비업계 촉각…실적 악화 우려",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FN2o0QlhoajFhVTlXc3Rnb0NDX2xzWGJFal9RN25qMWxhcWNQQlJvR0NicjY4dmRqQ1liQmJMVkpKS215OHJnbFJFb0ctMFJ2RlZINFN6Sk1NeHfSAWBBVV95cUxPWTlmM3VEU0NDQUc3SWZ1bFh4bFQwN19yS0F0Y0U3R1IxM1E5aEwtVUVUUVpHQmt2N1dqWFA4SEhZaEc1ZGZRSkEyaDJLelhja1d6TXdObEdSU2NNN2V1aWw?oc=5",
+          "id": "95b717f4a007222100fc563f54af7a04c3c672ab9c451302a64e3ba9d5681528",
+          "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqWlMwSmlfTDVpNTlvVXVIWTctYkNQZGQxSTM1eWdlR1hDUUVTa05OcnYtREE1QW82WTM5RnhlTmFJMDl0NGxMOVZzZ3lzcTBDdm92MDlkeF9DUknSAWBBVV95cUxQUkUzVlZVbFpRS1lXNFBjXzdqRmNId3VjbkxGLTJGYjE1WHlRcDM3NkNyTlh2VTJ2VXlOc1NuUnlUeEtuLVJHdTNCM3dDOXhObTNpQ0l3WFByMTEwM19RTUc?oc=5",
           "source": "연합뉴스",
           "domain": "기업·주가",
-          "published": 1797983806000,
+          "published": 1798007734000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798005556840,
+          "firstSeen": 1798033630407,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "d16dc4c1d43fb6d1a7322a3b51bd26a4c825d28021079a92d3d8cfb88552a34d",
+          "title": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZDlVTGlsRHBmenA5WHduNVpVT1dDSm9QQ1lhaldWbGdJMldoRURJQW9VRnIwby1URU42YnpwVlB0bXY3RDA4SkNjMmdady0zTXBqMVBKbFNpOExva25aNDU1Y29MZzQ?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "기업·주가",
+          "published": 1798007640000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -515,14 +510,14 @@
       "refreshed_on": "2026-12-23",
       "facts": [
         {
-          "text": "이천 반도체교육센터, 교육사업 성과는?…취업실적 공유",
+          "text": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
           "type": "보도 제목",
-          "source_id": "63b9509872093cd977373638f4472d75d0e88908afa4193658b12be6ce6bb357"
+          "source_id": "8d34aae7cef258c3250f6a5da985dc1a16d43979e85d4901ac9c0b482cfdcf62"
         },
         {
-          "text": "美 초당적 수출통제 입법과 한국 활로[포럼]",
+          "text": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
           "type": "보도 제목",
-          "source_id": "1bef028116300712a75be05eab02cc3f35ea950489e6e0754ae0d452a36e36ea"
+          "source_id": "c3536a0963b013a87e9e91587872371c0e744253342641fb049a94ca4b6bfe47"
         }
       ],
       "why_sources": [
@@ -540,13 +535,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "한국경제는 AI 기업 회사채 위험 프리미엄이 두 배가 되었고 반도체 실적에도 경고등이 켜졌다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "379359a412c76a339dfe19c812d47947eb44e4550a24668104bf62e3c730c54c"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "next-year-econ-direction",
@@ -679,8 +669,8 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울경제는 반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "서울경제는 정부가 반도체 훈풍과 내수로 3.9% 성장을 자신했지만 물가와 고용은 변수라고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140"
       ]
@@ -707,6 +697,21 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "95b717f4a007222100fc563f54af7a04c3c672ab9c451302a64e3ba9d5681528",
+          "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqWlMwSmlfTDVpNTlvVXVIWTctYkNQZGQxSTM1eWdlR1hDUUVTa05OcnYtREE1QW82WTM5RnhlTmFJMDl0NGxMOVZzZ3lzcTBDdm92MDlkeF9DUknSAWBBVV95cUxQUkUzVlZVbFpRS1lXNFBjXzdqRmNId3VjbkxGLTJGYjE1WHlRcDM3NkNyTlh2VTJ2VXlOc1NuUnlUeEtuLVJHdTNCM3dDOXhObTNpQ0l3WFByMTEwM19RTUc?oc=5",
+          "source": "연합뉴스",
+          "domain": "기업·주가",
+          "published": 1798007734000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798033630407,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "eb702104be579b5648e65ceae8a351df531ab8785dfceaf73962be80c87bbacd",
           "title": "고용·인플레이션 불안 지속에 미국 소비자 신뢰 지수 급락",
@@ -766,21 +771,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "1d4038dd4a0eaf8c6e80ac914f88385a11d6133d8d5a09db8ee97ae46ccaca21",
-          "title": "반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUWVSenFNN3lGRUxabGd5VzFkdVFaVkdRTThhTlBNVDlEZkRHcm5wRXlRTlBEY2E4RWxhVWN5U0d5VzNxRjlEdVo5MXVRdE9MSXdmWnh6T1I2UQ?oc=5",
-          "source": "한국경제",
-          "domain": "거시",
-          "published": 1797930313000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -788,14 +778,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
+          "text": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+          "type": "보도 제목",
+          "source_id": "95b717f4a007222100fc563f54af7a04c3c672ab9c451302a64e3ba9d5681528"
+        },
+        {
           "text": "고용·인플레이션 불안 지속에 미국 소비자 신뢰 지수 급락",
           "type": "보도 제목",
           "source_id": "eb702104be579b5648e65ceae8a351df531ab8785dfceaf73962be80c87bbacd"
-        },
-        {
-          "text": "[그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축",
-          "type": "보도 제목",
-          "source_id": "3f0d042dc5cac99500156a18881231f1ff0cab509d3e371eb8d15660dc682704"
         }
       ],
       "why_sources": [
@@ -812,14 +802,9 @@
           "published": 1797728725000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 [그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "3f0d042dc5cac99500156a18881231f1ff0cab509d3e371eb8d15660dc682704"
-      ]
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "g20-tariff-clash",
@@ -975,6 +960,21 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "e96f6c465a242a1faa69b706fb2a3ccc547b913add239a15e06263dfd950c86c",
+          "title": "엔비디아 급락에 인버스 ETF 40%↑…\"추격 매수 위험\"",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtdUwyVGhubmZlZTVsdWUwMVk5MUt4SU1TaDVQek5LUzBMdzd1bzBwZE5mOURuWTRDcVVvOWNvNVMwcTB3OEczQmUtOTFaRDlScmxnSDlNdHVNV3RKc052MzE4Nk5ZeWFSekNIMno4RzE?oc=5",
+          "source": "연합인포맥스",
+          "domain": "기업·주가",
+          "published": 1798005755000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798033630407,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "33fd69bc089858ce2f6346d4f1bdd1366ef9ca8f3879a6f2530fd81769689c47",
           "title": "덮친 악재에 뉴욕증시 '휘청'....승승장구하던 엔비디아의 추락 [자막뉴스]",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EU0ZnNkZZTTJTd2JvUkxBNU5EZ3FXbElhQTUwV2pJaExQTG1MeFgtLUNjLUZjM2VXblptRE15aWF5bFNiQUs0N0M5czI4X1hiRm1Qb3BCeDcteXRsajhrMmlvWlJjeFhQYTBVX0ZOMHRpX0cwVWc?oc=5",
@@ -1033,21 +1033,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "6bf23ab894d0a863ae769358d3d6639167e1e051027917119ea98173e2ad558d",
-          "title": "[美특징주]제프 킬버그 “엔비디아 주가 급락, 매력적 매수 기회”",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnhEMm5UT1VLWWR4X3BRSTU5cWZfS3NSbV9EV2c1RVdmVmZ3dVByRmwyOXNUUTZVXzEtdHAyS0p4cXBiSnc5OHRPZ1BjdV9KbmpGdnZnYXE5bE5kMHNfdC1MWGZFanpFYjZyeVllRlFEWXBUMF9YR08tWVF6LXNzWg?oc=5",
-          "source": "이데일리",
-          "domain": "기업·주가",
-          "published": 1797971478000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797980759172,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-11",
@@ -1055,14 +1040,14 @@
       "refreshed_on": "2026-12-23",
       "facts": [
         {
+          "text": "엔비디아 급락에 인버스 ETF 40%↑…\"추격 매수 위험\"",
+          "type": "보도 제목",
+          "source_id": "e96f6c465a242a1faa69b706fb2a3ccc547b913add239a15e06263dfd950c86c"
+        },
+        {
           "text": "덮친 악재에 뉴욕증시 '휘청'....승승장구하던 엔비디아의 추락 [자막뉴스]",
           "type": "보도 제목",
           "source_id": "33fd69bc089858ce2f6346d4f1bdd1366ef9ca8f3879a6f2530fd81769689c47"
-        },
-        {
-          "text": "美 대중 수출통제 충격 확산…AI 데이터센터 관련주 줄줄이 급락",
-          "type": "보도 제목",
-          "source_id": "3801c1d93a71eca80de5388d5a711bb8fb298cdf9f2c47db2964ea49131db81f"
         }
       ],
       "why_sources": [
@@ -1210,13 +1195,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)에서 현대차그룹주가 올랐다고 알렸다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "47e71a1d4fca5663bafc2f0c4fc631822dd6dcec01634e8f9faae2c8644c0e17"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "next-year-economic-policy",
@@ -1345,19 +1325,14 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "뉴스1은 경제계 \"정부 경제정책방향, 긍정 평가…규제 개혁·노동 유연화 나서야\"라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "7bc39f2a1f61a6062a81b4c316ca33bd739b816a3ec0eb2ea92033854141903d"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     }
   ],
   "coverage": {
-    "from": "2026-12-16T06:31:28.000Z",
-    "to": "2026-12-23T05:42:34.000Z",
-    "news_count": 407,
+    "from": "2026-12-16T15:45:47.000Z",
+    "to": "2026-12-23T11:18:06.000Z",
+    "news_count": 415,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1402,18 +1377,32 @@
       "complete": true
     }
   ],
-  "accepted_topics": 8,
-  "model": "gemini-3.5-flash-lite",
+  "accepted_topics": 3,
+  "model": "gemini-4-hydrogen",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 8,
+    "returned_topics": 3,
     "failures": [
+      {
+        "topics": [
+          "assembly-deadlock-sunset",
+          "semiconductor-export-rally"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
       {
         "topics": [
           "g20-tariff-clash",
           "ai-datacenter-risk"
         ],
-        "reason": "HTTP 503"
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "hyundai-motor-robotics",
+          "next-year-economic-policy"
+        ],
+        "reason": "Unexpected end of JSON input"
       }
     ]
   }
