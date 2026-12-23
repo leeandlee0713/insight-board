@@ -1,66 +1,78 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T13:47:15.735Z",
- "model": "gemini-3.5-flash",
- "headline": "주가 지수가 오르내리고 한국은행의 집값 분석이 나왔다.",
- "summary": "코스피 지수는 5,223.44를 기록하고 WTI 유가는 2.86% 내린 81.93이 되었다. 한국은행은 기준금리(기준 이자율)를 0.75%p 올리면 서울 아파트값이 11.3% 내릴 수 있다고 전했다.",
+ "generated_at": "2026-12-23T22:55:45.903Z",
+ "model": "gemini-4-hydrogen",
+ "headline": "국내외 주가지수는 올랐고 VIX 공포지수(불안 점수)는 내렸다.",
+ "summary": "S&P 500(미국 주가지수)은 0.40% 올랐고 코스피는 5,223.44다. 미국 물가가 3.8%로 올라 내년 금리(이자율) 인상 압박이 크다는 보도가 나왔다.",
  "sources": [
   {
-   "title": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\"",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhVEdTYUo2VkxTcXM5N21sQWhrTGptYUYwODRTVFNSWWpHdWpCSjdaOEY4aXNMb3Z4VEg3YlZVbWh4bFk1TVFHVGtDTDdYamJxbFZ2VFVnODFXa05aemJ2QWUwUkpHZFNQaVZURkJrVDBDMlI3QnfSAXZBVV95cUxNN1RVNU0weUplbzFDQnFaWkFKMTNfRDZ4UkFQYVFTc1VDYUYta0FxVURibEQ0ZUNUcXJ4Sml1cmp1MUVZa25fb0pLTVRvOEEwX2t3OW5PR0ZQbHk3bXc4MzFfcnhzNW5Fa1I0SFNTVFRKcWx4SC1n?oc=5",
-   "source": "MBC",
-   "published": 1798004202000
+   "title": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZDlVTGlsRHBmenA5WHduNVpVT1dDSm9QQ1lhaldWbGdJMldoRURJQW9VRnIwby1URU42YnpwVlB0bXY3RDA4SkNjMmdady0zTXBqMVBKbFNpOExva25aNDU1Y29MZzQ?oc=5",
+   "source": "연합뉴스TV",
+   "published": 1798007640000
+  },
+  {
+   "title": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hemt4UHFaY3B5Uk16UDQ0cGx3Rm5VOVVFMzNUTnN3Y2U2OFgzUzJVaHFFd1lvd0R5UUVOYlZhM3ZlRjh0cW1yT0RyYnQwSi1vbm5YNHdRMVVvZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": 1798035421000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "기업구조조정 촉진법 연장안이 국회를 통과한 이유는 무엇일까?",
-    "hint": "기업의 워크아웃(재무 구조 개선) 제도가 2030년까지 연장되었기 때문이다.",
+    "q": "워크아웃(빚 갚기를 미뤄 회사를 살리는 제도) 연장이 국회에서 통과됐는데 필요할까?",
+    "hint": "부실 기업을 살리는 제도가 4년 연장됐지만 국회 대립은 이어진다는 보도가 나왔다.",
     "sources": [
      {
-      "title": "[속보]기촉법 국회 통과…기업 워크아웃제 2030년까지 연장",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXBtc2VEaUdpeXplcE5YSVBqNFBaSzYwaG1UbVNhU1Rtc3BrSHFIaXZ0LThjSW1QZzJNUVFBdE5fRUNxTVdxemlfTGtYamotZ1pxbjI0b2NBamZSY3FURW03SEMycEZOMGNRYjdfeWZPdDZYMVAwUGktVUVlR3Zobw?oc=5",
-      "source": "이데일리",
-      "published": 1798007385000
+      "title": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1loZHFRWmxjVkxTbnZmNDJQRDZtdFlHZVpzcG9oT0I0QzBObUJWTlhQZDJfWkFtTzdxcnRhem8zZEwtYWtaRks4SE8wZlNzVEtid1hyVll5LU1aOWlKRGotYWNpaFUzMDBxXy1iT21sYUFORUhrTUNiMUstTU9wNVk3MnBNUWE2dUNNUE1n?oc=5",
+      "source": "조선일보",
+      "published": 1798011385000
+     },
+     {
+      "title": "기촉법 국회 본회의 통과…국민의힘, 나머지 8개 법안도 필리버스터 예고",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04d0dfVXVlMlI3d0ZPTEZYWnpHdHh4ZVdzclViUGJJZHRrMUVhYzJ3VHJyZUdiMUh0eWRESWthcGo5TVlZSVFnOGVWMkdLREVqdzdNbk1IZ2taMmk2?oc=5",
+      "source": "뉴스핌",
+      "published": 1798008060000
      }
     ]
    },
    {
-    "q": "한동훈 제명 가처분 심문에서 어떤 주장이 맞섰을까?",
-    "hint": "여론 조작이라는 주장과 부당한 징계라는 입장이 서로 대립했다.",
+    "q": "여론조사에서 이 대통령 지지율이 20%대로 내려갔는데 민심을 돌릴 수 있을까?",
+    "hint": "KSOI 여론조사에서 취임 후 가장 낮은 수치가 나왔다는 보도가 이어진다.",
     "sources": [
      {
-      "title": "한동훈 '제명 가처분' 첫 심문…장동혁 \"여론 조작\" vs 韓측 \"부당 징계\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HMjViTWRJbWU5YWV1UlRyVjZJZ1Eza3cyX0JNTElPOUpLR3NkczEtMkpQSHFjM3B4MVBPV0sySERzU2FUZ095cU9CM0RUaHZvRmxSTGxLY0FZWV8y?oc=5",
-      "source": "뉴스핌",
-      "published": 1798020480000
+      "title": "李대통령 지지율 또 20%대…취임 후 최저 [KSOI 정기여론조사]",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZHd2TTl6d08zQkJUZWFuUHVWU003N2tqaDZDZnZIZ3Q0c1ZKaTZjTlRXYTN2bDBUQVFQSFdXZ01nczRoaWNPTnlvc0Jxc05pNlNFbGRR?oc=5",
+      "source": "헤럴드경제",
+      "published": 1797991574000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "SK하이닉스가 서울 강남 땅을 매입한 목적은 무엇일까?",
-    "hint": "옛 르메르디앙호텔 부지를 인수해 새 사옥(회사 건물)을 지으려 한다.",
+    "q": "코스피가 5,223.44로 올랐는데 코스닥은 왜 반대로 내렸을까?",
+    "hint": "코스피는 오르고 코스닥은 내려 시장마다 흐름이 달랐다는 보도가 나왔다.",
     "sources": [
      {
-      "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
-      "source": "조선일보",
-      "published": 1798024686000
+      "title": "코스피, 0.97% 상승한 5,223.44에 마감…코스닥은 하락 마감",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZDlVTGlsRHBmenA5WHduNVpVT1dDSm9QQ1lhaldWbGdJMldoRURJQW9VRnIwby1URU42YnpwVlB0bXY3RDA4SkNjMmdady0zTXBqMVBKbFNpOExva25aNDU1Y29MZzQ?oc=5",
+      "source": "연합뉴스TV",
+      "published": 1798007640000
      }
     ]
    },
    {
-    "q": "엔비디아 주가가 하락세를 보인 까닭은 무엇일까?",
-    "hint": "미국의 수출 규제와 악재가 겹치며 관련 주식이 영향을 받았다.",
+    "q": "엔비디아 주가 하락에 인버스 ETF(주가가 내리면 버는 상품)를 따라 사도 될까?",
+    "hint": "해당 상품이 40% 올랐지만 추격 매수(오른 뒤 따라 사는 것)는 위험하다는 경고가 나왔다.",
     "sources": [
      {
-      "title": "덮친 악재에 뉴욕증시 '휘청'....승승장구하던 엔비디아의 추락 [자막뉴스]",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EU0ZnNkZZTTJTd2JvUkxBNU5EZ3FXbElhQTUwV2pJaExQTG1MeFgtLUNjLUZjM2VXblptRE15aWF5bFNiQUs0N0M5czI4X1hiRm1Qb3BCeDcteXRsajhrMmlvWlJjeFhQYTBVX0ZOMHRpX0cwVWc?oc=5",
-      "source": "YTN",
-      "published": 1797980280000
+      "title": "엔비디아 급락에 인버스 ETF 40%↑…\"추격 매수 위험\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtdUwyVGhubmZlZTVsdWUwMVk5MUt4SU1TaDVQek5LUzBMdzd1bzBwZE5mOURuWTRDcVVvOWNvNVMwcTB3OEczQmUtOTFaRDlScmxnSDlNdHVNV3RKc052MzE4Nk5ZeWFSekNIMno4RzE?oc=5",
+      "source": "연합인포맥스",
+      "published": 1798005755000
      }
     ]
    }

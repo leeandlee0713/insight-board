@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:47:38.517Z",
-  "evidence_signature": "1ksc6qx",
-  "mode": "mixed",
+  "generated_at": "2026-12-23T23:05:15.266Z",
+  "evidence_signature": "12ej84z",
+  "mode": "gemini",
   "topics": [
     {
       "id": "domestic-demand-slump",
@@ -14,7 +14,7 @@
       ],
       "title": "수출 호황에도 주춤한 내수",
       "plain": "수출은 늘었지만 사람들의 소비는 줄어들었다. 정부는 내수(국내 소비와 투자)가 주춤하다고 평가했다.",
-      "why_today": "정부가 내년 성장을 위해 민생 사업에 50조 원을 푼다. 반도체 수출 호조에도 내수 소비 회복은 변수다.",
+      "why_today": "정부가 반도체 호황을 바탕으로 성장을 다짐했지만 소비 회복은 변수다. 내수 침체를 극복하기 위해 민생 정책 강화가 요구된다.",
       "think_about": [
         "소비가 주춤한 이유는 무엇인가?",
         "수출 호황이 내수로 이어지려면 무엇이 필요한가?",
@@ -104,7 +104,7 @@
       ],
       "added_on": "2026-12-18",
       "auto": true,
-      "refreshed_on": "2026-12-23",
+      "refreshed_on": "2026-12-24",
       "facts": [
         {
           "text": "美 초당적 수출통제 입법과 한국 활로[포럼]",
@@ -119,23 +119,23 @@
       ],
       "why_sources": [
         {
+          "title": "반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qSjItRFowRmRjYTYxbERHN0MxVDNJRzFlVmtOLU9yTm43V2FhU1lJRlRQSUN4UjAyRTBlN0I0d3hDR2pIakhuaWdYR05YTFRyalHSAVNBVV95cUxPWnhIeU56LXY4MWR6U3VKOVJQMDlpSllkeWo1SEdSVXRhVmt4N2tjZ1pwR2hnZEhfUVFFVS1pdjU5bDBIdkgtaTMtdmtGX0hLUDhZdw?oc=5",
+          "source": "서울경제",
+          "published": 1797975817000
+        },
+        {
           "title": "반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kUWVSenFNN3lGRUxabGd5VzFkdVFaVkdRTThhTlBNVDlEZkRHcm5wRXlRTlBEY2E4RWxhVWN5U0d5VzNxRjlEdVo5MXVRdE9MSXdmWnh6T1I2UQ?oc=5",
           "source": "한국경제",
           "published": 1797930313000
-        },
-        {
-          "title": "[2027 경제정책] 정부, 내년 3.9% 성장 전망…민생 회복에 50조원 투입",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ERVREbDhsYk1HWmNHME9xdFZJb3NBclk3Z3R5ZzdQQmY0b1ZCQkU4eGp0WS1iSC11ZUNHRUVQUC1WSUFDR2hHS3g1NTAwU0R0MHl0THVDenNiYWpyOHBNMlUtV3lFOVU?oc=5",
-          "source": "연합뉴스TV",
-          "published": 1797904920000
         }
       ],
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "SBS Biz는 반도체 호황으로 기업 실적이 좋아졌지만 양극화와 한계기업은 늘었다고 전했다.",
-      "model": "gemini-4-hydrogen",
+      "today_note": "SBS Biz는 반도체 호황에 기업실적 개선…양극화·한계기업은 증간라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "ce5f7aab977e9eb53d7d5a9bd799957be6712b90a6e92a7ade91a906d6a6c136"
       ]
@@ -151,7 +151,7 @@
       ],
       "title": "미국 관세 합의 유지 논의",
       "plain": "한국 정부가 미국에 15% 관세 합의를 지켜야 한다고 전했다. 미국 무역장벽에 선제 대응하기 위해 협상에 나섰다.",
-      "why_today": "한국 통상본부장이 미국 무역대표부(USTR) 대표를 만났다. 15% 관세 합의 유지와 통상 압력 대응 방안을 논의했다.",
+      "why_today": "백악관 무역고문이 관세를 한중일 등의 보호주의에 맞서는 방어 수단이라고 주장했다. 미국 측의 관세 압박 정책 기조가 계속 이어지고 있다.",
       "think_about": [
         "관세율이 바뀌면 수출 기업에 어떤 영향이 올까?",
         "수출 규제가 늘어나면 기업은 어떻게 대처해야 할까?",
@@ -164,76 +164,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "eb702104be579b5648e65ceae8a351df531ab8785dfceaf73962be80c87bbacd",
-          "title": "고용·인플레이션 불안 지속에 미국 소비자 신뢰 지수 급락",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZNnFtX2w1dW1IWndnSmNEemN0TEwyWnRLSEhTMHJuSFNXUm03S1hmeEs0OTgxNWg3d2JSZVR2ZldxT0VqdHQ1RDN4N01Pbk9vQWNxYWhZZFpibmxSNVE?oc=5",
-          "source": "YTN",
-          "domain": "거시",
-          "published": 1797957420000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797980759172,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "3f0d042dc5cac99500156a18881231f1ff0cab509d3e371eb8d15660dc682704",
-          "title": "[그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VUDAyaW9BdDRieHNPOFBwVHJoTWpNQUI1aHhIeVl5U1EwcXFONTJoMmpyd0ZCbi1QNjVOUUdtQlJjbHJJeVliVFZqdXpIc3VzTEZyd29XZWdlWFB2aVQ4Q9IBYEFVX3lxTE1VUDAyaW9BdDRieHNPOFBwVHJoTWpNQUI1aHhIeVl5U1EwcXFONTJoMmpyd0ZCbi1QNjVOUUdtQlJjbHJJeVliVFZqdXpIc3VzTEZyd29XZWdlWFB2aVQ4Qw?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797937997000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "2b8f40926a49bed10b6f0032f367a699b816293055b1dbe02cf7ca0466be43eb",
-          "title": "미국은 왜 다시 금리를 올릴까? 오건영이 본 시장의 결정적 변화 (1부) I 스튜디오경향",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83bE90bGFtMmhrX044dTJielMtV0dWdURaWENzWGpPTWEyY1BmZXUtQks4YUV3dW1UemJ3bUhhc0o5NEZrMFhoOUZNb0lfUHdXVWpVc0IxQnFacG1ORjg2Q1R3?oc=5",
-          "source": "경향신문",
-          "domain": "거시",
-          "published": 1797935078000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0776948871f254e4a9f90b3614903df9c6cce68f550e845935fe3f107a64eb63",
-          "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZUtBYjM1NXNOUmRDYUhCQnpsNUp3M1FyeDhta0d2aTN3V1FlVzF4bGZ1aHRKbHRCUHhnX1paS2ZKekhzSmtnVld1MnFCczJvVnNzYXFUdjl2SWPSAWBBVV95cUxOUjJXZGQ4QWEwOEgyckJ4QWFNZzRyYXJVLUlBSHRxdzMtcDdkWm5JVG83enlOM1A5MW4tX0xCc1NIeDI2ZXlzTnF1cWoxYURXQXVJV2szaGQ4U3VEVllibGc?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797933317000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798005556840,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "7aa8054406880e11c301fecbd2a1d247a0464cc8041c1e7e788b41c9f2c1abbc",
-          "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 적용",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TME8zZkw4ckZvYmpqRzlEY0VoRDk3WkZhWU9tUnB3R3VTTVdVYWQ3YVdFQm9OOHFwMDhndXhXeE1kVGdDckhObm5UREVuWnpEM3fSAVNBVV95cUxPQVdVWHQxbU5lZmtIWGF4UUZ2bEFOZFBkV0VOb2U4ZU1BTVh2ZGNmUVpiZUJDR2dxWXotVmw1M3JybEl6eGgtUlMzemx5VU5DcGlfQQ?oc=5",
-          "source": "서울경제",
+          "id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934",
+          "title": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3VxVVZwSHF3dXRlZS1zRmhaT1hENUZxU0FUa3JsNmZ4SXo3Q1lfd1UtajVtSWtKbjBGaUNhVkRBdDJ4YWZQRVJhUHU0dXhwQml5MzVMZEI?oc=5",
+          "source": "뉴스1",
           "domain": "정치·정책",
-          "published": 1797922577000,
+          "published": 1798065894000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797947964362,
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "5a6d74b6ff61cc6de4262caaec3e6a579ae3c8affd1e939d3e4cc7d08f154d0c",
+          "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcF9TZkpQRHczR2o3clNmeEpPS3U1Q203OVpNZjUxR0ExWDR5RDZxSldUWl92WmZSSjl2NFlyeDUzUnlESzZDR3JXczFGM3hoTExkbg?oc=5",
+          "source": "이투데이",
+          "domain": "정치·정책",
+          "published": 1798064160000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f0026376ef09ba0d8695de4ef8b24fa411085a03b83cc970e522b29cb09ac221",
+          "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 미 방어수단\"",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BQWV3ZVFFT05uMU1YY3NYdUhMRUk0aFdReDQzRDVqaWNRXzNESzlqRnNnLTFUMVRGUzFDQ25vTFpLWV8yaGd0MFdMMmRaYklETWozNnNjOHBfNUsxcE1XdEMzM2R1TzA?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "정치·정책",
+          "published": 1798061640000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "98259e16d2d94ec6332d1a0410158beed050742b66b273db0ee8c69a43e8e4eb",
+          "title": "백악관 무역고문 \"관세, 한·중·일 등 보호주의 맞선 방어 수단\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fT3E1WXI0S2JKMUlYZzZ6eTRvMktQbU1NaldyeUprU0VnS3pfaTdrS29oYTJFVjhVemtOMGdXVnNvTVJIb2ZFT2xreEE5V2dEeTN3NTJfcDZlVFhzWWFocDNRUVp2UEVZOXU4Xy1IeDVKOHBTOGfSAXZBVV95cUxOc3l3YTZxczE2d0FVMTJsYmNSTWgyUTdMQ3hEYy1ZZUZva2lUV1RqaHBodFhqMWFUMkYzQmFIOFM0UDJsRmszUDFYTUtiRWZZNHYxQ0NSRm1uR0gzS0lTc0pLMGF0cTF0ZVJ0emVDOWZrXzZodGln?oc=5",
+          "source": "MBC",
+          "domain": "정치·정책",
+          "published": 1798057965000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "c75c9533a65ae21a89f5d862d782e2313f6a2af1551a6933308574878d2af91b",
+          "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9STzJ0V3pINm5nOUhKa1ByVG5HbzMxeEZwS01WMW9aVU1XaWRpN3QzUUlzaHlCTWoyQlloWGhjMlBraVI2dnJZZnUyeElxUzVVSzF3X1I5VDU3ODjSAWBBVV95cUxOVEhNSHlMLVNSVHYtcHZfbFlmUmlrczYyRHhISl91dnBtc1NNS1RxbkdOdDAyVUVkZXZCWlBnWUF2dVZHYnlCcktDSE44TGhWMEYzcksteUp1TVBPc09PajE?oc=5",
+          "source": "연합뉴스",
+          "domain": "정치·정책",
+          "published": 1798057397000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -241,39 +241,40 @@
       ],
       "added_on": "2026-12-23",
       "auto": true,
+      "refreshed_on": "2026-12-24",
       "facts": [
         {
-          "text": "고용·인플레이션 불안 지속에 미국 소비자 신뢰 지수 급락",
+          "text": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
           "type": "보도 제목",
-          "source_id": "eb702104be579b5648e65ceae8a351df531ab8785dfceaf73962be80c87bbacd"
+          "source_id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934"
         },
         {
-          "text": "[그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축",
+          "text": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
           "type": "보도 제목",
-          "source_id": "3f0d042dc5cac99500156a18881231f1ff0cab509d3e371eb8d15660dc682704"
+          "source_id": "5a6d74b6ff61cc6de4262caaec3e6a579ae3c8affd1e939d3e4cc7d08f154d0c"
         }
       ],
       "why_sources": [
         {
-          "title": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야”",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3J0M3paY3lHa1F1Yzg0QTBwUmtQTlhEd2JFM25KX25YT1h4VXVaV2FUNGxtazlKaHk4OHJzUWJvMGRFNm53LVY1UllWMm9NNDZwNW1HMENoRnk3a3doNDFpMFpRT0dWUmFuZTJxUHFDY2d1cVNBWnBSVlg0blJIOUx5dk04cXdPNVVqbjFXcTAxVmpQQk1GdzdR0gGaAUFVX3lxTE9DcnQzelpjeUdrUXVjODRBMHBSa1BOWER3YkUzbkpfblhPWHhVdVpXYVQ0bG1rOUpoeTg4cnNRYm8wZEU2bnctVjVSWVYyb000NnA1bUcwQ2hGeTdrd2g0MWkwWlFPR1ZSYW5lMnFQcUNjZ3VxU0FacFJWWDRuUkg5THl2TThxd081VWpuMVdxMDFWalBCTUZ3N1E?oc=5",
-          "source": "조선비즈",
-          "published": 1797911880000
+          "title": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3VxVVZwSHF3dXRlZS1zRmhaT1hENUZxU0FUa3JsNmZ4SXo3Q1lfd1UtajVtSWtKbjBGaUNhVkRBdDJ4YWZQRVJhUHU0dXhwQml5MzVMZEI?oc=5",
+          "source": "뉴스1",
+          "published": 1798065894000
         },
         {
-          "title": "美 USTR 대표 만난 박정성 본부장 \"301조 조사에도 관세합의 유지돼야\"",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmN3JuYzBXZGlRYzhUN2RTc1FYQzRmMThNVUozYXo0dkc0VDJQQjV0bUdTYkU3dGUwd3NlTTF0WW4tOUJHWVI5eTV1eWRFbS12Mkt0Tw?oc=5",
+          "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcF9TZkpQRHczR2o3clNmeEpPS3U1Q203OVpNZjUxR0ExWDR5RDZxSldUWl92WmZSSjl2NFlyeDUzUnlESzZDR3JXczFGM3hoTExkbg?oc=5",
           "source": "이투데이",
-          "published": 1797905460000
+          "published": 1798064160000
         }
       ],
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울경제는 트럼프가 수입 무연탄에 100% 관세를 매기고 한국에는 15%를 적용한다고 보도했다.",
-      "model": "gemini-4-hydrogen",
+      "today_note": "뉴스1은 트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "7aa8054406880e11c301fecbd2a1d247a0464cc8041c1e7e788b41c9f2c1abbc"
+        "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934"
       ]
     },
     {
@@ -286,7 +287,7 @@
       ],
       "title": "국회 파행과 일몰 법안 수순",
       "plain": "국회가 멈춰서 정해진 기한이 지나면 사라지는 법안들이 위험해졌다. 여야 갈등으로 중요한 민생 법안 처리가 미뤄지고 있다.",
-      "why_today": "국회가 정치 갈등으로 법안 처리를 못 하고 있다. 기업구조조정촉진법 연장안을 놓고 필리버스터(무제한 토론)가 진행 중이다.",
+      "why_today": "기업구조조정 촉진법(기업 워크아웃 연장 법안)이 국회 본회의를 통과했다. 법안 일몰을 이틀 앞두고 기업 재무 개선 지원 공백을 피했다.",
       "think_about": [
         "일몰 법안이 처리되지 못하면 국민 삶에 어떤 영향이 생길까?",
         "여야 합의 없이 법안을 처리하는 방식은 적절할까?",
@@ -344,6 +345,21 @@
           "form": ""
         },
         {
+          "id": "b879aea4b47614d86d62ecdcd2a89f7231b5130499736bfa769ca593b6d2e658",
+          "title": "기업구조조정 촉진법, 與 주도 국회 본회의 통과",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52VVM1andMVjVhWXpkSzdJU1NZNXQ3QVVzNl9MSjg1Q05XUXdEbGdOMXhwRlM2Vnlob3Frb0N2NW96MVc2TzU1a1hMMA?oc=5",
+          "source": "뉴스1",
+          "domain": "정치·정책",
+          "published": 1798008061000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "0011904280fb6eb78efb4efa06fddbcdcfef14652fc27de6b104a64332b93eaa",
           "title": "기촉법 국회 본회의 통과…국민의힘, 나머지 8개 법안도 필리버스터 예고",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04d0dfVXVlMlI3d0ZPTEZYWnpHdHh4ZVdzclViUGJJZHRrMUVhYzJ3VHJyZUdiMUh0eWRESWthcGo5TVlZSVFnOGVWMkdLREVqdzdNbk1IZ2taMmk2?oc=5",
@@ -357,26 +373,11 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "155cf29f8fd4d43930f6241175997eb65290aa587793f6276b4d80cd4c6768e7",
-          "title": "일몰 이틀 앞두고 기촉법 국회 통과…기업 워크아웃 공백 피했다",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QUWczTVFGc3ZldzAzd0Znb21DTkRUeHhWckVCT2FmeUZmU3RYMEJTVEgtNHZBd0VPSmUyVEktLU9wVHMzdTQ2MjlOMjBMMGUyZS1nUQ?oc=5",
-          "source": "이투데이",
-          "domain": "정치·정책",
-          "published": 1798007880000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798033630407,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-21",
       "auto": true,
-      "refreshed_on": "2026-12-23",
+      "refreshed_on": "2026-12-24",
       "facts": [
         {
           "text": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
@@ -391,21 +392,26 @@
       ],
       "why_sources": [
         {
-          "title": "‘曺 탄핵’ 정쟁에 민생법안 줄줄이 밀려…갈등만 남은 연말 국회",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKUmdlVGY0blRIQ0p2NG9JeFBxYXdXVHBPRVAyUDZ4NlJmdFlCSndXSGJzTURUamdRSkU2dkpZV09STnlnQzFTZ2FfUzdFSzl4UlHSAVNBVV95cUxNcGFUNXY0ZDZJZno0VzgzSncyclRYQmRyQ2I4N0QxMFhRTGpvX0VVX3pxZFE3R0hoVk93RWZ5XzdITUZ4RkJ1bU40ZVZ0M1pfdi03WQ?oc=5",
-          "source": "서울경제",
-          "published": 1797976200000
+          "title": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1loZHFRWmxjVkxTbnZmNDJQRDZtdFlHZVpzcG9oT0I0QzBObUJWTlhQZDJfWkFtTzdxcnRhem8zZEwtYWtaRks4SE8wZlNzVEtid1hyVll5LU1aOWlKRGotYWNpaFUzMDBxXy1iT21sYUFORUhrTUNiMUstTU9wNVk3MnBNUWE2dUNNUE1n?oc=5",
+          "source": "조선일보",
+          "published": 1798011385000
         },
         {
-          "title": "기업 워크아웃제 연장법, 본회의 상정…국힘 '曺탄핵 반대' 필버(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9INE9FVXhsZnR2NVhtR28wV2NZRFBnN1FUeFdEQlhsYV9SM2prR0hOQldaRE5vNU05Q05ZSkZOczZaZzZ5WTNYYjFJWHg4VUZaSmNRYThTdGdHZ1nSAWBBVV95cUxPeVFCeGxDRW1ZaEFrekI3RXdrVUJwbE5fMXhndFBzOGprSmk3Sk9wNllUVFJOMjdUMVpzUVAwaVBuZ2N4Q3lXLWJhOW8yVGF3d0g4cm1VdzlhYXdvVW5xT0E?oc=5",
+          "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
           "source": "연합뉴스",
-          "published": 1797922901000
+          "published": 1798009216000
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 기촉법이 일몰 이틀 앞두고 국회를 통과해 기업 워크아웃제가 4년 연장됐다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e"
+      ]
     },
     {
       "id": "semiconductor-export-rally",
@@ -417,7 +423,7 @@
       ],
       "title": "반도체 수출 호조와 증시 상승",
       "plain": "반도체 수출이 좋아지면서 관련 기업들의 주가와 전체 증시가 함께 오르고 있다. 환율도 내려가면서 시장에 활기가 돌고 있다.",
-      "why_today": "코스피가 반도체주 하락 여파로 5,170선까지 내렸다. 삼성전자와 SK하이닉스 주가가 동반 약세를 보였다.",
+      "why_today": "반도체 수출 호조에 따라 관련 기업의 실적과 현금 보유량이 크게 개선됐다. 하지만 기업 간 실적 양극화와 현금 격차는 더 커졌다.",
       "think_about": [
         "반도체 실적이 계속 좋아질까",
         "환율 하락이 수출 기업에 어떤 영향을 줄까",
@@ -507,7 +513,7 @@
       ],
       "added_on": "2026-12-22",
       "auto": true,
-      "refreshed_on": "2026-12-23",
+      "refreshed_on": "2026-12-24",
       "facts": [
         {
           "text": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
@@ -522,21 +528,26 @@
       ],
       "why_sources": [
         {
-          "title": "코스피, 5,170선 하락 마감…반도체주 흔들",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuZ1BGZGRHYkN2Si1hdTdyVm1YQ0g4SHl1bmNLclotRjRsZWpKak1WOHFuTWVyMlBITTkxaGU3Szl3a1dzV0Y5a0hBbHBGRDBaWlZleEFTa211UnVkTkNnY0tiNVhvYUU?oc=5",
-          "source": "연합뉴스TV",
-          "published": 1797926400000
+          "title": "반도체 호황에 기업실적 개선…양극화·한계기업은 증가",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lQVVhTXFTaXBST0ZTMEdJVWVQeUk5a016bGVORTFBN2pDZDl5NXY4aWk1UjJ0ZFNObS03amtKTk5nUTJBZ0J1WEtNcXhsODBJcWlV0gFYQVVfeXFMTndfdWtrYUswOEp6WXpjdXNKS3p6SGFiOFFHTXRsZGhoRnA4Y1J5VjhJS01wT0lRTUlSWTdpNjMzdzdPemFNemtzYzlCYTFyY24wTTVVUEhFQw?oc=5",
+          "source": "SBS Biz",
+          "published": 1797992280000
         },
         {
-          "title": "코스피, 어제 상승분 대부분 반납‥삼성전자 3%↓·SK하이닉스 5%↓",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XTTBKMHR3eVNpdVJzS3A2d0g2RFlnWl9mWGlONTFpZ3lzMk1SR19oVWxTcklzcXNVVEhYOEJISG1IbUFzSnVLV3R0c0VFaE1UZmxaR3BtUzhPeE1nRHExUUNqYl84UVZOalk2WllOTHJDLUN6V0HSAXZBVV95cUxNR0ExZnRSemEtclAxMDNhU3hiQUdLTUhCTEk5QS1LbTFEN2RJUkEtMlFnLWVlQkNIV3gyamRIbHlMQUlzOTV1aDZMTU1mWjJkMWlJa3JHQzB4SXpxMXc4ejVyMDR1c2Q0Wmt1SWFqRlFtdmEyTFV3?oc=5",
-          "source": "MBC",
-          "published": 1797923160000
+          "title": "반도체·조선 현금성자산 83.6조원…실적 양극화에 돈줄까지 격차",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzZl96dXF2NE0yWXNWeVJrYkV5aGFMQXVvTnV5V1dQM09hWUJTRFA2c3ZOWFltemhWaXhPaHMwc1J6aHNuTHBxay1fNDFlSFJsbVM4WFlObUNxQnZjbFBHMXZJYmRJemxNTGNZ0gFwQVVfeXFMUF85V0YwaEEtakNYVVpxQXl1VThvNFFRc3RrNVVBRTlJNVgwaWpTaVVXZWVfb0s0dktZZVJZWVU3ZUpkYXlzUjhTbU94YWQ4NVZPSXNFWXNFeDliSGZzWmE5LUdPVkhtQW1saFVDTk9YZg?oc=5",
+          "source": "머니투데이",
+          "published": 1797991200000
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "전자신문은 코스피가 0.97% 올라 5200선에 마감했고 외국인이 14거래일 만에 순매수했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "c3536a0963b013a87e9e91587872371c0e744253342641fb049a94ca4b6bfe47"
+      ]
     },
     {
       "id": "next-year-econ-direction",
@@ -549,7 +560,7 @@
       ],
       "title": "내년 정부 경제정책방향 발표",
       "plain": "정부가 내년 나라 경제를 어떻게 이끌지 정책 방향을 발표한다. 경제 성장률 전망과 살림살이 지원책이 함께 다뤄진다.",
-      "why_today": "정부가 내년 경제정책방향을 발표하며 국민 살림과 일자리를 최우선 과제로 제시했다. 공공기관 이전과 민생 경제를 살리기 위한 구체적인 대책들이 윤곽을 드러내고 있다.",
+      "why_today": "정부가 내년 경제정책방향을 내놓으며 성장과 민생을 함께 챙기겠다고 표명했다. 경제계는 규제 개혁과 노동 유연화 지원을 함께 주문했다.",
       "think_about": [
         "내년 경제 성장률 전망은 실제 살림살이에 어떤 도움을 줄까?",
         "정부가 가장 먼저 해결해야 할 경제 과제는 무엇일까?",
@@ -561,6 +572,21 @@
       "term_plain": "정부가 새해에 경제를 어떻게 운용할지 정해서 알려주는 계획이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3",
+          "title": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hemt4UHFaY3B5Uk16UDQ0cGx3Rm5VOVVFMzNUTnN3Y2U2OFgzUzJVaHFFd1lvd0R5UUVOYlZhM3ZlRjh0cW1yT0RyYnQwSi1vbm5YNHdRMVVvZw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "거시",
+          "published": 1798035421000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140",
           "title": "반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]",
@@ -620,57 +646,42 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "21b5bf13abd512b330031fc6bf6978487f1b0e42218d9e433ccee305e38f9c11",
-          "title": "정부, 2027년 경제정책방향 발표",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxSUVJaUhMUzUtc185Qjd5ZXB5VVc4TFZ3T1V1QklXSVVzNHZXVzdVMGRSN0pVWnVJNGRxRW9kQ19XUGdHVEthWFlFVWZ0U0hudnRleTZjb01XT1NB?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1797917640000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-21",
       "auto": true,
-      "refreshed_on": "2026-12-22",
+      "refreshed_on": "2026-12-24",
       "facts": [
+        {
+          "text": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
+          "type": "보도 제목",
+          "source_id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3"
+        },
         {
           "text": "반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]",
           "type": "보도 제목",
           "source_id": "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140"
-        },
-        {
-          "text": "중기중앙회 “정부 경제정책방향, 지속가능 성장 의지 확인”",
-          "type": "보도 제목",
-          "source_id": "30ee313d1fd023549e7ca47f7da3aa24699aeed89e2906d18636267e97b51a1a"
         }
       ],
       "why_sources": [
         {
-          "title": "내년 경제정책·공공기관 이전 이번주 윤곽",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iMzZKbzlQNEtzdlpmQXFDVWFRd2ZiNlhMUF9USVMwUnZzUTNXckQ0X0QyNnllVnZkc29rcTNFU3FlYXU3N2g1WktCQ181aUw5QzdDamhrQnFNQQ?oc=5",
-          "source": "한국경제",
-          "published": 1797757823000
+          "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KLVF0VEdfVTFLQi1wZG5QZ05aTTJkWjlHOFNFOXJJbEFmSndZQ2tzS3l0TzVpUVNPbUlMcDlRXzc2aC1PUGRreHdJTHFmdmxRYzZNdlI0d1YycjQ?oc=5",
+          "source": "연합뉴스",
+          "published": 1797927905000
         },
         {
-          "title": "韓총리 \"새해 경제정책 기준은 국민 살림…정년연장, 청년 목소리 듣겠다\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4teXd6bUlVbXlGai05MVJvSkFENGh5REpjUmNQVERVb2txaGJMNE1nT3VBczMzRU40R1dPa3ZXMXM4UGVHQVhvLWxBQVZMWVZHMjV5Wl9LLVNncXM?oc=5",
+          "title": "경제계 \"정부 경제정책방향, 긍정 평가…규제 개혁·노동 유연화 나서야\"",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43MjcxWXJzTzlQUW9zM0JUcDFCR0s0MVdmcjRjVlJyLXNNRzN2b2QxOVhRVjR6WF92cG1reHlzY0VFTktEZHgyNEF0ekoyb0NCSElWNGJOUTNZcWtuT2JoQ2lFT0o?oc=5",
           "source": "뉴스1",
-          "published": 1797753046000
+          "published": 1797923486000
         }
       ],
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "서울경제는 정부가 반도체 훈풍과 내수로 3.9% 성장을 자신했지만 물가와 고용은 변수라고 전했다.",
-      "model": "gemini-4-hydrogen",
+      "today_note": "서울경제는 반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140"
       ]
@@ -698,76 +709,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "95b717f4a007222100fc563f54af7a04c3c672ab9c451302a64e3ba9d5681528",
-          "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqWlMwSmlfTDVpNTlvVXVIWTctYkNQZGQxSTM1eWdlR1hDUUVTa05OcnYtREE1QW82WTM5RnhlTmFJMDl0NGxMOVZzZ3lzcTBDdm92MDlkeF9DUknSAWBBVV95cUxQUkUzVlZVbFpRS1lXNFBjXzdqRmNId3VjbkxGLTJGYjE1WHlRcDM3NkNyTlh2VTJ2VXlOc1NuUnlUeEtuLVJHdTNCM3dDOXhObTNpQ0l3WFByMTEwM19RTUc?oc=5",
+          "id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934",
+          "title": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3VxVVZwSHF3dXRlZS1zRmhaT1hENUZxU0FUa3JsNmZ4SXo3Q1lfd1UtajVtSWtKbjBGaUNhVkRBdDJ4YWZQRVJhUHU0dXhwQml5MzVMZEI?oc=5",
+          "source": "뉴스1",
+          "domain": "정치·정책",
+          "published": 1798065894000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "5a6d74b6ff61cc6de4262caaec3e6a579ae3c8affd1e939d3e4cc7d08f154d0c",
+          "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcF9TZkpQRHczR2o3clNmeEpPS3U1Q203OVpNZjUxR0ExWDR5RDZxSldUWl92WmZSSjl2NFlyeDUzUnlESzZDR3JXczFGM3hoTExkbg?oc=5",
+          "source": "이투데이",
+          "domain": "정치·정책",
+          "published": 1798064160000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f0026376ef09ba0d8695de4ef8b24fa411085a03b83cc970e522b29cb09ac221",
+          "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 미 방어수단\"",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BQWV3ZVFFT05uMU1YY3NYdUhMRUk0aFdReDQzRDVqaWNRXzNESzlqRnNnLTFUMVRGUzFDQ25vTFpLWV8yaGd0MFdMMmRaYklETWozNnNjOHBfNUsxcE1XdEMzM2R1TzA?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "정치·정책",
+          "published": 1798061640000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "98259e16d2d94ec6332d1a0410158beed050742b66b273db0ee8c69a43e8e4eb",
+          "title": "백악관 무역고문 \"관세, 한·중·일 등 보호주의 맞선 방어 수단\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fT3E1WXI0S2JKMUlYZzZ6eTRvMktQbU1NaldyeUprU0VnS3pfaTdrS29oYTJFVjhVemtOMGdXVnNvTVJIb2ZFT2xreEE5V2dEeTN3NTJfcDZlVFhzWWFocDNRUVp2UEVZOXU4Xy1IeDVKOHBTOGfSAXZBVV95cUxOc3l3YTZxczE2d0FVMTJsYmNSTWgyUTdMQ3hEYy1ZZUZva2lUV1RqaHBodFhqMWFUMkYzQmFIOFM0UDJsRmszUDFYTUtiRWZZNHYxQ0NSRm1uR0gzS0lTc0pLMGF0cTF0ZVJ0emVDOWZrXzZodGln?oc=5",
+          "source": "MBC",
+          "domain": "정치·정책",
+          "published": 1798057965000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "c75c9533a65ae21a89f5d862d782e2313f6a2af1551a6933308574878d2af91b",
+          "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9STzJ0V3pINm5nOUhKa1ByVG5HbzMxeEZwS01WMW9aVU1XaWRpN3QzUUlzaHlCTWoyQlloWGhjMlBraVI2dnJZZnUyeElxUzVVSzF3X1I5VDU3ODjSAWBBVV95cUxOVEhNSHlMLVNSVHYtcHZfbFlmUmlrczYyRHhISl91dnBtc1NNS1RxbkdOdDAyVUVkZXZCWlBnWUF2dVZHYnlCcktDSE44TGhWMEYzcksteUp1TVBPc09PajE?oc=5",
           "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1798007734000,
+          "domain": "정치·정책",
+          "published": 1798057397000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798033630407,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "eb702104be579b5648e65ceae8a351df531ab8785dfceaf73962be80c87bbacd",
-          "title": "고용·인플레이션 불안 지속에 미국 소비자 신뢰 지수 급락",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZNnFtX2w1dW1IWndnSmNEemN0TEwyWnRLSEhTMHJuSFNXUm03S1hmeEs0OTgxNWg3d2JSZVR2ZldxT0VqdHQ1RDN4N01Pbk9vQWNxYWhZZFpibmxSNVE?oc=5",
-          "source": "YTN",
-          "domain": "거시",
-          "published": 1797957420000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797980759172,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "3f0d042dc5cac99500156a18881231f1ff0cab509d3e371eb8d15660dc682704",
-          "title": "[그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VUDAyaW9BdDRieHNPOFBwVHJoTWpNQUI1aHhIeVl5U1EwcXFONTJoMmpyd0ZCbi1QNjVOUUdtQlJjbHJJeVliVFZqdXpIc3VzTEZyd29XZWdlWFB2aVQ4Q9IBYEFVX3lxTE1VUDAyaW9BdDRieHNPOFBwVHJoTWpNQUI1aHhIeVl5U1EwcXFONTJoMmpyd0ZCbi1QNjVOUUdtQlJjbHJJeVliVFZqdXpIc3VzTEZyd29XZWdlWFB2aVQ4Qw?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797937997000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "2b8f40926a49bed10b6f0032f367a699b816293055b1dbe02cf7ca0466be43eb",
-          "title": "미국은 왜 다시 금리를 올릴까? 오건영이 본 시장의 결정적 변화 (1부) I 스튜디오경향",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83bE90bGFtMmhrX044dTJielMtV0dWdURaWENzWGpPTWEyY1BmZXUtQks4YUV3dW1UemJ3bUhhc0o5NEZrMFhoOUZNb0lfUHdXVWpVc0IxQnFacG1ORjg2Q1R3?oc=5",
-          "source": "경향신문",
-          "domain": "거시",
-          "published": 1797935078000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0776948871f254e4a9f90b3614903df9c6cce68f550e845935fe3f107a64eb63",
-          "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZUtBYjM1NXNOUmRDYUhCQnpsNUp3M1FyeDhta0d2aTN3V1FlVzF4bGZ1aHRKbHRCUHhnX1paS2ZKekhzSmtnVld1MnFCczJvVnNzYXFUdjl2SWPSAWBBVV95cUxOUjJXZGQ4QWEwOEgyckJ4QWFNZzRyYXJVLUlBSHRxdzMtcDdkWm5JVG83enlOM1A5MW4tX0xCc1NIeDI2ZXlzTnF1cWoxYURXQXVJV2szaGQ4U3VEVllibGc?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797933317000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798005556840,
+          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -778,14 +789,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
-          "text": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+          "text": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
           "type": "보도 제목",
-          "source_id": "95b717f4a007222100fc563f54af7a04c3c672ab9c451302a64e3ba9d5681528"
+          "source_id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934"
         },
         {
-          "text": "고용·인플레이션 불안 지속에 미국 소비자 신뢰 지수 급락",
+          "text": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
           "type": "보도 제목",
-          "source_id": "eb702104be579b5648e65ceae8a351df531ab8785dfceaf73962be80c87bbacd"
+          "source_id": "5a6d74b6ff61cc6de4262caaec3e6a579ae3c8affd1e939d3e4cc7d08f154d0c"
         }
       ],
       "why_sources": [
@@ -803,8 +814,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\"이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "c75c9533a65ae21a89f5d862d782e2313f6a2af1551a6933308574878d2af91b"
+      ]
     },
     {
       "id": "g20-tariff-clash",
@@ -829,76 +845,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "437aefd508df5e6e95e492f9f9b2ebf09fa7a85a4b7dc2682c73bc219bbd8b33",
-          "title": "[2027전망] 트럼프 임기 후반·시진핑 4연임 도전…국제질서 '변곡점'",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mbnZNOTRZVnRvRk9MeUdXeDRTTkZVX1N6WDlQWEZ2NzBGaE1RZ0NQQmMwNUlIWEdlTG50OEFud2lEMEhGY0VleHF3U2VmaVNEYkxkc05QOEZzeU3SAWBBVV95cUxOS1J4c2FKSGdFWDdTSnpLMVBLcmNiUmVIU3ZXSUt0STNUNTBaNWh0czJxamY3Q21LT09RR1JEdDlRRFdXZkdXVmU4aVZuWV82WklHTFI0T3I1WEN3Smo3Nm8?oc=5",
+          "id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934",
+          "title": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3VxVVZwSHF3dXRlZS1zRmhaT1hENUZxU0FUa3JsNmZ4SXo3Q1lfd1UtajVtSWtKbjBGaUNhVkRBdDJ4YWZQRVJhUHU0dXhwQml5MzVMZEI?oc=5",
+          "source": "뉴스1",
+          "domain": "정치·정책",
+          "published": 1798065894000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "5a6d74b6ff61cc6de4262caaec3e6a579ae3c8affd1e939d3e4cc7d08f154d0c",
+          "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcF9TZkpQRHczR2o3clNmeEpPS3U1Q203OVpNZjUxR0ExWDR5RDZxSldUWl92WmZSSjl2NFlyeDUzUnlESzZDR3JXczFGM3hoTExkbg?oc=5",
+          "source": "이투데이",
+          "domain": "정치·정책",
+          "published": 1798064160000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f0026376ef09ba0d8695de4ef8b24fa411085a03b83cc970e522b29cb09ac221",
+          "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 미 방어수단\"",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BQWV3ZVFFT05uMU1YY3NYdUhMRUk0aFdReDQzRDVqaWNRXzNESzlqRnNnLTFUMVRGUzFDQ25vTFpLWV8yaGd0MFdMMmRaYklETWozNnNjOHBfNUsxcE1XdEMzM2R1TzA?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "정치·정책",
+          "published": 1798061640000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "98259e16d2d94ec6332d1a0410158beed050742b66b273db0ee8c69a43e8e4eb",
+          "title": "백악관 무역고문 \"관세, 한·중·일 등 보호주의 맞선 방어 수단\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fT3E1WXI0S2JKMUlYZzZ6eTRvMktQbU1NaldyeUprU0VnS3pfaTdrS29oYTJFVjhVemtOMGdXVnNvTVJIb2ZFT2xreEE5V2dEeTN3NTJfcDZlVFhzWWFocDNRUVp2UEVZOXU4Xy1IeDVKOHBTOGfSAXZBVV95cUxOc3l3YTZxczE2d0FVMTJsYmNSTWgyUTdMQ3hEYy1ZZUZva2lUV1RqaHBodFhqMWFUMkYzQmFIOFM0UDJsRmszUDFYTUtiRWZZNHYxQ0NSRm1uR0gzS0lTc0pLMGF0cTF0ZVJ0emVDOWZrXzZodGln?oc=5",
+          "source": "MBC",
+          "domain": "정치·정책",
+          "published": 1798057965000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "c75c9533a65ae21a89f5d862d782e2313f6a2af1551a6933308574878d2af91b",
+          "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞선 美방어수단\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9STzJ0V3pINm5nOUhKa1ByVG5HbzMxeEZwS01WMW9aVU1XaWRpN3QzUUlzaHlCTWoyQlloWGhjMlBraVI2dnJZZnUyeElxUzVVSzF3X1I5VDU3ODjSAWBBVV95cUxOVEhNSHlMLVNSVHYtcHZfbFlmUmlrczYyRHhISl91dnBtc1NNS1RxbkdOdDAyVUVkZXZCWlBnWUF2dVZHYnlCcktDSE44TGhWMEYzcksteUp1TVBPc09PajE?oc=5",
           "source": "연합뉴스",
           "domain": "정치·정책",
-          "published": 1797977480000,
+          "published": 1798057397000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797980759172,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "2c060b151ad3dd7274823ae9a416c78616db0ee88ea9039a09cf82c60b9f634a",
-          "title": "[2027전망] 트럼프 임기 후반·시진핑 4연임 도전…국제질서 '변곡점'",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LUnhzYUpIZ0VYN1NKeksxUEtyY2JSZUhTdldJS3RJM1Q1MFo1aHRzMnFqZjdDbUtPT1FHUkR0OVFEV1dmR1dWZThpVm5ZXzZaSUdMUjRPcjVYQ3dKajc2b9IBYEFVX3lxTE5LUnhzYUpIZ0VYN1NKeksxUEtyY2JSZUhTdldJS3RJM1Q1MFo1aHRzMnFqZjdDbUtPT1FHUkR0OVFEV1dmR1dWZThpVm5ZXzZaSUdMUjRPcjVYQ3dKajc2bw?oc=5",
-          "source": "연합뉴스",
-          "domain": "정치·정책",
-          "published": 1797977480000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798005556840,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "ca7f81e100dc198d95b72bf52c95715f9bf48e0f74b22ab355a86bba37c337a4",
-          "title": "\"시진핑, G20서 트럼프에 '북미대화 주선 용의…北은 의지 별로 없어'\"",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pVDFpZHBoUjdGN1Q1anRJVDhLNnZ6eDNqcUNfX21VSV9JSUlGQWRRaU1mUm5UeHlaRkRmTDU5ZkV3eDRIaWlRYXFFX1JmYXRId1g2aVRBYjZpRTlVUGw5UNIBeEFVX3lxTE5RX2lwNUNUUWRqWnpKSkRuTGRFWTIxeXpKUU4xUDBhQWMyY2ROU2pvTEFKOU84Q25iY185d3d2aDVWWnVkdEJwcmcxVUx1ZnJBRElsZDJ6anZNRERtQ2dTbmlRdVJnNFllcEl1NHFWTnJBZjhNWXF2Vw?oc=5",
-          "source": "뉴시스",
-          "domain": "정치·정책",
-          "published": 1797929617000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "02067a439c738247b67476b6a6dc573b7c368313f3e342aaa242b124e8cbd01e",
-          "title": "“트럼프 자주 만날 필요 없어…한일 공동 대미협상 모색”(종합)",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdzlpQm9wdTlYdnBWeGpnamxCd3pPUFNHVDhnRWZpTEtUVzNENENyWVZ1RzVQNi11ZE9uMnJhTHk3Z2dTSXVFRVRUY1JWSGY5Y2tTZTlHc2hra3c3alVHZWMwcU14UDB4UWJ5TjdleWxoQmV1SFV6b0tyNVZrSWJTQQ?oc=5",
-          "source": "이데일리",
-          "domain": "정치·정책",
-          "published": 1797928828000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "db76410004b8e343450d0b278edf7f4ed85dc839356963348137b5ab90363b9b",
-          "title": "트럼프의 북미대화 의지에도…北호응·韓안보이익은 불투명",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalRXbzFLSXNvaHJvUVNabnRBT2tlclkxTndDbVVteWhlUWk2cTBfcnJUUHZPM2FUUEZyUi1Ld1FGSW9heXBCMm9OX2NSZ1Z3R09NWkdnbkhwbFhUQlJHWm9aQ2RIWjN2N0d3bUowVHJuN1dwNS1xZDFMaWJmYW95ag?oc=5",
-          "source": "이데일리",
-          "domain": "정치·정책",
-          "published": 1797926821000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
+          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -909,14 +925,14 @@
       "refreshed_on": "2026-12-23",
       "facts": [
         {
-          "text": "[2027전망] 트럼프 임기 후반·시진핑 4연임 도전…국제질서 '변곡점'",
+          "text": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
           "type": "보도 제목",
-          "source_id": "437aefd508df5e6e95e492f9f9b2ebf09fa7a85a4b7dc2682c73bc219bbd8b33"
+          "source_id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934"
         },
         {
-          "text": "[2027전망] 트럼프 임기 후반·시진핑 4연임 도전…국제질서 '변곡점'",
+          "text": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단”",
           "type": "보도 제목",
-          "source_id": "2c060b151ad3dd7274823ae9a416c78616db0ee88ea9039a09cf82c60b9f634a"
+          "source_id": "5a6d74b6ff61cc6de4262caaec3e6a579ae3c8affd1e939d3e4cc7d08f154d0c"
         }
       ],
       "why_sources": [
@@ -933,9 +949,14 @@
           "published": 1797977480000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "scope": "both",
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 백악관 무역고문이 관세는 한중일 등 보호주의 맞선 美방어수단이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "c75c9533a65ae21a89f5d862d782e2313f6a2af1551a6933308574878d2af91b"
+      ]
     },
     {
       "id": "ai-datacenter-risk",
@@ -947,7 +968,7 @@
       ],
       "title": "AI 데이터센터 중단과 부채 경고",
       "plain": "인공지능(AI) 데이터센터 건설이 멈추는 일이 일어났다. 일론 머스크는 부채 위기가 왔다고 경고했다.",
-      "why_today": "미국의 대중 수출 규제로 인공지능 주가가 급락했다. AI 데이터센터(정보 저장 거점) 관련 기업들이 타격을 입었다.",
+      "why_today": "미국의 수출 통제 불똥으로 AI 데이터센터 관련주가 하락 압력을 받았다. 주정부의 대형 투자 제동 조치도 악재로 작용했다.",
       "think_about": [
         "AI 투자가 줄어들면 기업에 어떤 영향이 올까",
         "부채 위기가 증시에 계속 악재가 될까",
@@ -1037,7 +1058,7 @@
       ],
       "added_on": "2026-12-11",
       "auto": true,
-      "refreshed_on": "2026-12-23",
+      "refreshed_on": "2026-12-24",
       "facts": [
         {
           "text": "엔비디아 급락에 인버스 ETF 40%↑…\"추격 매수 위험\"",
@@ -1058,145 +1079,154 @@
           "published": 1797978308000
         },
         {
-          "title": "美 수출통제 불똥, AI 데이터센터 관련주 강타",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lUHFrdnVjUUJHTlNlajJNQl9xdmY3Qy05Y3dNbUVzcXBlNDNGQl82bDlYeUNjN0pvVmdTSHVZRjdiZlNsY3lRcVVTT2EyWHFLQlhlblBEV3dPaU3SAWBBVV95cUxOZURoamxxN1NmOHYtZjRwc2J1aTB2Y0FTMlAtYkRkNWdpR1ZLRkJ4Z1ZJNklaZWRvYWNqRFVPaG5JYW1aS1h0cVpJVWZBcXU1UHg2TVBuZ0IycjZSLVBzYkM?oc=5",
-          "source": "연합뉴스",
-          "published": 1797975451000
+          "title": "美 데이터센터 투자에 제동 거는 주정부⋯초대형 사업 40%가 사정권",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FbzEyRHFkdmlCTzJMLWlDd183ZFRMT3BjV0lGUWJRb3o1VEx1bDF2aENneFRkcUhUTWJxeExfeHByQUQ4LXJtR1dNbzdzdnVKTTJ0dg?oc=5",
+          "source": "이투데이",
+          "published": 1797923280000
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 美 수출통제 불똥, AI 데이터센터 관련주 강타라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "7ad56114a7d00337015f240db1a1010300a6ec92122ca7ba5ecc467b1b7b3595"
+      ]
     },
     {
-      "id": "hyundai-motor-robotics",
-      "pattern": "현대차|로봇|아틀라스|조직 개편",
+      "id": "bok-rate-housing-impact",
+      "pattern": "금리|집값|아파트값|한은|하락|인상",
       "quote_symbols": [],
       "roles": [
         "aide"
       ],
-      "title": "현대차 로봇 기대감과 조직 개편",
-      "plain": "현대차가 새로운 로봇 기술에 대한 기대감으로 주가가 강세를 보이고 있다. 불확실한 경영 환경을 이겨내기 위해 대규모 조직 개편에도 나섰다.",
-      "why_today": "현대차그룹 주가가 로봇 사업 기대감에 강세를 보였다. 현대차와 기아 주가가 함께 오름세를 나타냈다.",
+      "title": "금리 인상과 서울 집값 하락",
+      "plain": "한국은행이 금리를 올리면 서울 아파트값이 떨어진다는 분석을 냈다. 금리가 0.75%p 오르면 집값 하락 효과가 커진다.",
+      "why_today": "한국은행이 기준금리 인상 시 서울 집값 하락 효과를 다룬 보고서를 발표했다. 시차를 두고 주택 시장이 영향을 받는다는 점이 확인됐다.",
       "think_about": [
-        "로봇 산업이 완성차 기업의 가치를 얼마나 바꿀까",
-        "경영 환경의 불확실성을 어떻게 해소할까",
-        "새로운 차종 출시가 판매에 도움을 줄까"
+        "금리 인상이 집값 안정에 실제 얼마나 도움을 줄까?",
+        "부동산 하락이 내수 경기 위축으로 이어질 위험은 없을까?",
+        "대출 이자 부담을 줄이기 위해 어떤 대책이 필요할까?"
       ],
-      "judgment": "로봇 사업이 성과를 내면 기업 가치는 뛴다. 물론 경쟁이 치열해지면 이익이 줄어든다.",
-      "conversation_question": "완성차 기업의 로봇 산업 진출이 미래 성장에 어떤 의미인가",
-      "term": "로보틱스",
-      "term_plain": "로봇을 만들고 움직이는 기술을 연구하는 산업 분야",
+      "judgment": "기준금리를 올려 대출 부담이 늘어나면 서울 아파트값은 떨어진다. 물론 주택 공급이 크게 줄어들면 집값 하락 폭은 제한된다.",
+      "conversation_question": "금리 인상으로 인한 집값 하락 효과를 어떻게 생각하십니까?",
+      "term": "기준금리",
+      "term_plain": "중앙은행이 정책으로 정하는 기본 금리를 뜻한다.",
       "fact_ids": [],
       "sources": [
         {
-          "id": "47e71a1d4fca5663bafc2f0c4fc631822dd6dcec01634e8f9faae2c8644c0e17",
-          "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nZ0J0OGZ5eFoxRkw3Rzc0Z0NYWmFJdnNnRDNvdGNtQ0xvMU1FTXF1SnVVMnNrZVI1cXNONS16bEpzY1VkTnRlWkhoeXpfSGIzMktzb0dETndTRXPSAWBBVV95cUxOdkNTRHFZczdkMmx4V0ZmQmdvbE55TURPTHE4TU5QNnN5YmViMGRSN0ViNFdFZGlWdXFfaWRxZGRFaHRFUzNHTGk1RkVXRHFqS0x2QWhoVWliZ2FlYW0wNFg?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797922900000,
+          "id": "149413e58d3bf9fffa90efd0dc99eb47268c8627058749bc871b190baa1e6347",
+          "title": "\"금리 0.75%p 오르면 서울 아파트값 11% 하락\"",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S2FiZkdLMnAycXBfa01mblZ3aF9JTDJPZWFSY04zTDRTUXlUV1dxOGZfR2xuUzNqOGtVN1F2V2FwY25YMl9PeDQ2eWhQZHNvSU5YZWlsMjRFdW9LQXVIdmxTNldZMHFha2o3eGVtTHlyWVdwV24wVTAwSdIBe0FVX3lxTE5LdzYycVlDbF9ybm5DcUJaS1U2WXdST3ZiY24zTlhyLWM0Ymc0MjlVOEFLNmNzR043WVpYODk1V19hNVN6c1ZNc21ud294NVV0Zk5CZklOUm1NWDZyMGNlcF9mMm1ueGJzeTl6Y0pTcERsMGkwaTJwX1lpVQ?oc=5",
+          "source": "MBC",
+          "domain": "거시",
+          "published": 1798062425000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797947964362,
+          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "cb69c45cd392681beb5d82fff5df3b8698097eece2261050a604649b45aba7bf",
-          "title": "코스피 2%대 올라 5,290선 마감…현대차 강세",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yM0RGTWJsOExLVXFSWVJGNjBzdklyamNNTm0wdnJYY0RBM3hYNW8wTUt4M25tTWU4am1DNnJMTWZ4YkE5SmVWMHcwT01xNnZmQW82X0NpczFYZ1nSAWBBVV95cUxPNWgwbzBFelZQVjFudkp1d2IzUnprRkp2M2RFTHBwSjZmNnd5YVA3NnBiaWt4SVhUUDFpUEozRjRvSWJDU0hucTJLSGdnZ1BCRFpZUFppSjQ2OEdCeGNYaXc?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797886376000,
+          "id": "f3d727ca4320d2b9ec32c458bcd9f3b5d63d04a54e6c31a54342ff5db6beff57",
+          "title": "미 물가 상승률 3년 만에 최고치‥\"금리인상 압박\"",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16VDhubGYtd0ZyQjN5TVhmcEZkc0JLYVZaV19mdXJGMlBBcGh2cHlOTkJvOV91c1h6dndzdVhwc0NLR2U1aEJTY0VLWkJ4QjlvcjZ5Ym1RM3pkMTlqbTN0NnZZLWFqVnFuOFVQQ3hCcGhTaEMtNVdfVzZPb9IBe0FVX3lxTE15dEdLb3p4RUsyMVBkSFNZVDFPeGxKSDRxN1NSand2SVpHel9uTEgwblVkdzctVHZpcjNSbkdoWE12S204dDN0UVRJQXh0Q2U2WFE0MkZyNjBvYUdJRzVCUmFLWjRaWWY1QUJZYjZEbHJwUFdTNUxMYnVOZw?oc=5",
+          "source": "MBC",
+          "domain": "거시",
+          "published": 1798060365000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798005556840,
+          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "ca562398345b5f72c13eaf4e4b5779d8d7dcd40450e70c03b0a5cb09cbd26465",
-          "title": "코스피, 5,300선 턱밑 마감…현대차그룹주 강세",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VSTNCMmlKXzVZbkZ1VnNaVnJVRVdfOWxXR0gwMVozRG4wX08teVBCdC03SkFyNm5keDR4S2tHZEQtRjEyU2pweUpadFZMNnNjUkVQWHM4UEF6ekRiYnhGUEYxTjRHaGM?oc=5",
-          "source": "연합뉴스TV",
-          "domain": "기업·주가",
-          "published": 1797839820000,
+          "id": "5f9b64b041e3ed926b54c74d3d0c514ea052e7630460ef7de5fa2db470310948",
+          "title": "美 근원물가 상승률 3년 만에 최고… 연준, 내년 1월 또 금리 올리나",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0FfVHZuanU2MTkyZXhDYmY2M1VYbklXamJJTWp2MmhIdXJLWDI3ZjA0SUc5dmZMRUFsMzlScG9EQXpxMThJX09jdFFISW12bUhMMkFLXzRhcG5EZEp5SVNqQzVPaFhiS1Nla3BIU29fcUpjUEpoU2lob0NnS1gxZnFITUdNcWlL?oc=5",
+          "source": "조선일보",
+          "domain": "거시",
+          "published": 1798040820000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797899694794,
+          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "e322c4c9001709361e00bc5b23f59b129ff31767ee672c1842c9390218d13e78",
-          "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjclZMMEV5NTdjRFlwVzQxVmZibDdmWF9EZDRBQmc2U0VhMnZ1SkFZTEZVSC1zUDFVU0kxRkd4Qmo3ZHRHdmh4eWxEeUFBYlRZcGpOOHcydGlEZTTSAWBBVV95cUxPc2hsZ0IxWXAwZVFtenNJTlV2c1V2MDR5LWFmdWxIcjhNUGhsX2RGUWhVdmFlcGlDZUticjhWdDhKeU9kSjBmV25lamUzWm85RS1vd05PTWptQ2xvUE9BWGQ?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1797827320000,
+          "id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3",
+          "title": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hemt4UHFaY3B5Uk16UDQ0cGx3Rm5VOVVFMzNUTnN3Y2U2OFgzUzJVaHFFd1lvd0R5UUVOYlZhM3ZlRjh0cW1yT0RyYnQwSi1vbm5YNHdRMVVvZw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "거시",
+          "published": 1798035421000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797866261435,
+          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "d6a6bdbddd1bca854c64d9dbea20fcf405cb7e8f4dbbe69ecde769576c6710b6",
-          "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ejhGYUhUWWV5Q3lBV1RJLUJEd2N0YTI2UUtRZ2xpLTBIQUFDdm9NNEk0U09KNzZzOUYtZ2U4bHVWRzZPQzhEU0xRc180TlpwM1dLVEJOUy1nYzlrSEpHVW1IRXZ1NWta0gFuQVVfeXFMTkFqWnF4LTVPVTN0Vk4ybmowdVdtVUxNZlFPQ1ZuUmJrcXJmUW8tZjRjQ2JnMzVJNGNUV1lxWFJqQWFwUXNnRmFPRktaZmd0OW9mV0ZoeGlYcUJRVGpDdjN0X282UHlaUVJHR1ZqaEE?oc=5",
-          "source": "머니투데이",
-          "domain": "기업·주가",
-          "published": 1797820216000,
+          "id": "938b6b3dddeff7b35ac76e6f3f5f1382925e8c20b941260b7bf86df2f523f592",
+          "title": "한은 “금리 인상, 시차 두고 주택 가격 하락 효과”",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qSTJVU0xIb3NqamU0VHRpdGJUMzJaZWpQU0Z4Tl9LLXZwTm5BRGNFVEJTczBVa0V2NXZSRmo3OXRsWFpsSWYtblJwT3VwY053U0tfdEFhMFdSSjkzcUNtbTFMeU8xUQ?oc=5",
+          "source": "KBS",
+          "domain": "거시",
+          "published": 1798021140000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1797831582081,
+          "firstSeen": 1798033630407,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         }
       ],
-      "added_on": "2026-12-22",
+      "added_on": "2026-12-24",
       "auto": true,
-      "refreshed_on": "2026-12-23",
       "facts": [
         {
-          "text": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
+          "text": "\"금리 0.75%p 오르면 서울 아파트값 11% 하락\"",
           "type": "보도 제목",
-          "source_id": "47e71a1d4fca5663bafc2f0c4fc631822dd6dcec01634e8f9faae2c8644c0e17"
+          "source_id": "149413e58d3bf9fffa90efd0dc99eb47268c8627058749bc871b190baa1e6347"
         },
         {
-          "text": "코스피 2%대 올라 5,290선 마감…현대차 강세",
+          "text": "미 물가 상승률 3년 만에 최고치‥\"금리인상 압박\"",
           "type": "보도 제목",
-          "source_id": "cb69c45cd392681beb5d82fff5df3b8698097eece2261050a604649b45aba7bf"
+          "source_id": "f3d727ca4320d2b9ec32c458bcd9f3b5d63d04a54e6c31a54342ff5db6beff57"
         }
       ],
       "why_sources": [
         {
-          "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nZ0J0OGZ5eFoxRkw3Rzc0Z0NYWmFJdnNnRDNvdGNtQ0xvMU1FTXF1SnVVMnNrZVI1cXNONS16bEpzY1VkTnRlWkhoeXpfSGIzMktzb0dETndTRXPSAWBBVV95cUxOdkNTRHFZczdkMmx4V0ZmQmdvbE55TURPTHE4TU5QNnN5YmViMGRSN0ViNFdFZGlWdXFfaWRxZGRFaHRFUzNHTGk1RkVXRHFqS0x2QWhoVWliZ2FlYW0wNFg?oc=5",
-          "source": "연합뉴스",
-          "published": 1797922900000
+          "title": "\"금리 0.75%p 오르면 서울 아파트값 11% 하락\"",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S2FiZkdLMnAycXBfa01mblZ3aF9JTDJPZWFSY04zTDRTUXlUV1dxOGZfR2xuUzNqOGtVN1F2V2FwY25YMl9PeDQ2eWhQZHNvSU5YZWlsMjRFdW9LQXVIdmxTNldZMHFha2o3eGVtTHlyWVdwV24wVTAwSdIBe0FVX3lxTE5LdzYycVlDbF9ybm5DcUJaS1U2WXdST3ZiY24zTlhyLWM0Ymc0MjlVOEFLNmNzR043WVpYODk1V19hNVN6c1ZNc21ud294NVV0Zk5CZklOUm1NWDZyMGNlcF9mMm1ueGJzeTl6Y0pTcERsMGkwaTJwX1lpVQ?oc=5",
+          "source": "MBC",
+          "published": 1798062425000
         },
         {
-          "title": "돌아온 로봇 기대감…현대차그룹 나란히 강세",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ejhGYUhUWWV5Q3lBV1RJLUJEd2N0YTI2UUtRZ2xpLTBIQUFDdm9NNEk0U09KNzZzOUYtZ2U4bHVWRzZPQzhEU0xRc180TlpwM1dLVEJOUy1nYzlrSEpHVW1IRXZ1NWta0gFuQVVfeXFMTkFqWnF4LTVPVTN0Vk4ybmowdVdtVUxNZlFPQ1ZuUmJrcXJmUW8tZjRjQ2JnMzVJNGNUV1lxWFJqQWFwUXNnRmFPRktaZmd0OW9mV0ZoeGlYcUJRVGpDdjN0X282UHlaUVJHR1ZqaEE?oc=5",
-          "source": "머니투데이",
-          "published": 1797820216000
+          "title": "한은 “금리 인상, 시차 두고 주택 가격 하락 효과”",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qSTJVU0xIb3NqamU0VHRpdGJUMzJaZWpQU0Z4Tl9LLXZwTm5BRGNFVEJTczBVa0V2NXZSRmo3OXRsWFpsSWYtblJwT3VwY053U0tfdEFhMFdSSjkzcUNtbTFMeU8xUQ?oc=5",
+          "source": "KBS",
+          "published": 1798021140000
         }
       ],
-      "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "scope": "both",
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "KBS는 한은이 금리 인상 시 시차 두고 주택 가격 하락 효과가 있다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "938b6b3dddeff7b35ac76e6f3f5f1382925e8c20b941260b7bf86df2f523f592"
+      ]
     },
     {
       "id": "next-year-economic-policy",
@@ -1219,6 +1249,21 @@
       "term_plain": "정부가 한 해 동안 물가와 일자리 등을 어떻게 관리할지 미리 알리는 계획",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3",
+          "title": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hemt4UHFaY3B5Uk16UDQ0cGx3Rm5VOVVFMzNUTnN3Y2U2OFgzUzJVaHFFd1lvd0R5UUVOYlZhM3ZlRjh0cW1yT0RyYnQwSi1vbm5YNHdRMVVvZw?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "거시",
+          "published": 1798035421000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798066531456,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "30ee313d1fd023549e7ca47f7da3aa24699aeed89e2906d18636267e97b51a1a",
           "title": "중기중앙회 “정부 경제정책방향, 지속가능 성장 의지 확인”",
@@ -1278,21 +1323,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "4df64154bcce91d2cb03ad5d033b78901f581c4f77a3a8a9a65c6f1c963ca1e1",
-          "title": "[2027 경제정책]정부, 공적 주택 30조 등 K양극화 완화에 내년 50조 투입···경제성장률 3.9% 전망",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hOE9YLXJVMDBGaWtrT1kwTXJ4cFhlMjRDcnhQVlJ4cUZjbWZTOGdvdkptSDZIVkhUdUxWT2ZKdkZZUUZSM0hqLXA3UFVOU1Q0blRlMW1Ra1pBd9IBX0FVX3lxTFBBejQzWFZQMWpLUWJKMExiYmNtTlZ4R1Q5MDZLOEdDOUN5d2h3dk81NTBlY2pTLVVlYzBmeU56bHFWUVlVVVhVanZmTzVSNEQ5NERYNlZXdlkxMC1XbUNR?oc=5",
-          "source": "경향신문",
-          "domain": "정치·정책",
-          "published": 1797903540000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-22",
@@ -1300,14 +1330,14 @@
       "refreshed_on": "2026-12-23",
       "facts": [
         {
+          "text": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
+          "type": "보도 제목",
+          "source_id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3"
+        },
+        {
           "text": "중기중앙회 “정부 경제정책방향, 지속가능 성장 의지 확인”",
           "type": "보도 제목",
           "source_id": "30ee313d1fd023549e7ca47f7da3aa24699aeed89e2906d18636267e97b51a1a"
-        },
-        {
-          "text": "경제계 \"정부 경제정책방향, 긍정 평가…규제 개혁·노동 유연화 나서야\"",
-          "type": "보도 제목",
-          "source_id": "7bc39f2a1f61a6062a81b4c316ca33bd739b816a3ec0eb2ea92033854141903d"
         }
       ],
       "why_sources": [
@@ -1325,14 +1355,19 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "뉴스핌은 정부가 2027년 경제정책방향을 발표했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "21b5bf13abd512b330031fc6bf6978487f1b0e42218d9e433ccee305e38f9c11"
+      ]
     }
   ],
   "coverage": {
-    "from": "2026-12-16T15:45:47.000Z",
-    "to": "2026-12-23T11:18:06.000Z",
-    "news_count": 415,
+    "from": "2026-12-16T23:25:12.000Z",
+    "to": "2026-12-23T22:44:54.000Z",
+    "news_count": 416,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1377,33 +1412,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 3,
-  "model": "gemini-4-hydrogen",
+  "accepted_topics": 10,
+  "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 3,
-    "failures": [
-      {
-        "topics": [
-          "assembly-deadlock-sunset",
-          "semiconductor-export-rally"
-        ],
-        "reason": "Unexpected end of JSON input"
-      },
-      {
-        "topics": [
-          "g20-tariff-clash",
-          "ai-datacenter-risk"
-        ],
-        "reason": "Unexpected end of JSON input"
-      },
-      {
-        "topics": [
-          "hyundai-motor-robotics",
-          "next-year-economic-policy"
-        ],
-        "reason": "Unexpected end of JSON input"
-      }
-    ]
+    "returned_topics": 10,
+    "failures": []
   }
 }

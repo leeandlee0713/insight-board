@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-23",
- "model": "gemini-3.5-flash",
+ "reviewed_at": "2026-12-24",
+ "model": "gemini-4-hydrogen",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -72,43 +72,33 @@
    "added_on": "2026-12-22"
   },
   {
-   "id": "han_appointment_enforcement",
-   "title": "한준호 임명 강행 파장",
-   "what": "이 대통령이 한준호 장관 임명을 강행했다는 보도가 나왔다. 진보 야당에서도 우려 목소리가 나왔다.",
+   "id": "lee_approval_rating_drop",
+   "title": "이 대통령 지지율 20%대 최저 하락",
+   "what": "이 대통령 지지율이 4주 연속 내려가 29.3%를 기록했다는 보도가 나왔다. 취임 뒤 처음으로 20%대로 떨어져 최저치를 기록했다는 여론조사 소식이 전해졌다.",
    "sides": [
     {
-     "who": "여당",
-     "says": "논란이 장관 업무와 무관하다고 밝혔다."
-    },
-    {
-     "who": "야당",
-     "says": "인사 신뢰에 문제가 생겼다고 비판했다."
+     "who": "여론조사 보도",
+     "says": "주간 집계와 정기 여론조사에서 이 대통령 지지율이 취임 후 처음으로 20%대 최저를 기록했다고 전했다."
     }
    ],
-   "why": "대통령 지지율과 여야 대치 정국에 영향을 준다.",
-   "next": "여야 대치가 심해질 가능성이 있다.",
+   "why": "이 대통령 지지율이 4주 연속 하락하며 취임 후 최저 수준으로 내려갔다는 보도가 이어졌다.",
+   "next": "탄핵 정국과 여야 대치 속에서 향후 지지율 추이가 어떻게 변할지 지켜봐야 하는 상황이다.",
    "heat": 2,
    "sources": [
     {
-     "title": "이 대통령, 여론 역행하며 한준호 임명 강행…후폭풍 클 듯",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wX3dOTFI5Y0NIU3F5THZKRHZIS2xtTmhFYmg3YlZySUNnVlRDRk9IU0dsWWJYYXA2VmJTYTVRYzVhUVBGcHl3Sm5QNHNHU1BjLTZxV2hTVkdnQW5EWFVDSjBpd3NwOUNxSjBB?oc=5",
-     "source": "한겨레",
-     "published": 1797301380000
+     "title": "李대통령 지지율 또 20%대…취임 후 최저 [KSOI 정기여론조사]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZHd2TTl6d08zQkJUZWFuUHVWU003N2tqaDZDZnZIZ3Q0c1ZKaTZjTlRXYTN2bDBUQVFQSFdXZ01nczRoaWNPTnlvc0Jxc05pNlNFbGRR?oc=5",
+     "source": "헤럴드경제",
+     "published": 1797991574000
     },
     {
-     "title": "韓임명 강행에 진보야당도 우려…\"인사 신뢰에 문제 생겨\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XZDVqSFoyak1SUUd5YjJON1BweUExUlh0djdjTDN2ZTBOVlByME50ekhHYUowZ09WYS1UNGRDQnBsQ21JYjR5TjlyNlhOT3B4SnVJZkZaRTJSU3fSAWBBVV95cUxNVDVaVHdteEtxcDZLMkZXQmxwODFpVE9zRWRYM2xEcVBybl9lblZUZUtOaHFBRGk2d2I3QlhCZEtpS3p4dzdYc3BMSlZEUHdoMmI3eE1jaTRwd0VQU1JtY0E?oc=5",
-     "source": "연합뉴스",
-     "published": 1797235831000
-    },
-    {
-     "title": "與 \"한준호 논란, 장관 업무와 무관\"…방어막 치며 여론 주시",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBdWJGZWJPbzVsX0wtbEdzMFV3U3N3XzY4OGtFaUxkR1VMQ1VuTk93R3Uwd1ZSeDBadWRVd285YWltN2xLR2hpaVlvQzF5MlgyTmR6ZllwZjB0RTTSAWBBVV95cUxPSmJPNExQbXlKMVJZdy12anM1U3hGR1BWbWNuWWw4ZHl4NkRaT05FZnpXSmoyTmNOV2EwU2dyVUdhUUR5ODN1OEZ1YlYtc2FOb0hScEZmQUNQYnNkRmlhUDE?oc=5",
-     "source": "연합뉴스",
-     "published": 1796957212000
+     "title": "李 지지율 4주 연속 하락, 29.3%… 주간 집계 기준 취임 후 첫 20%대",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84RFpvcUdPWTZjdzBqSXVQYmlGZ1F1VDcyODA0ZXVEZjhBMjRJZHVGbDJOSW93SldyNllRUzNoNkZ0aFlmdHkxWUxOb1NOYWQyOF9Ia0tWT2lnVXcwdHlUUlJHYmI4WGRidDBtd2530gFzQVVfeXFMTXR3anVfcXh6SU9xQ2dPMkVib1RMUGR2S2hBOFdkZC1ZQTdFYnphdjNjZTZVRHl5eGZvemt5QTJ3cFd6ZWZORFg3YkJLRmlQLVgxOS1wVGJMbl9NSmhsalh0T2ZhVjJGVnlCVnRRbmNrWU1mNA?oc=5",
+     "source": "한국일보",
+     "published": 1797811140000
     }
    ],
-   "added_on": "2026-12-17"
+   "added_on": "2026-12-24"
   },
   {
    "id": "trump_tariff_threat",
@@ -263,43 +253,61 @@
    "added_on": "2026-12-18"
   },
   {
-   "id": "lee_xi_summit",
-   "title": "이 대통령·시진핑 회동과 정상외교",
-   "what": "이 대통령이 시진핑 주석과 16분 동안 별도 회동을 했다는 보도가 나왔다. 이 대통령은 영국 총리와도 첫 정상회담을 열었다고 전해졌다.",
+   "id": "corporate_restructuring_act_passage",
+   "title": "기촉법 국회 통과와 필리버스터 대치",
+   "what": "기업 워크아웃제를 4년 연장하는 기업구조조정촉진법이 여당 주도로 국회 본회의를 통과했다는 보도가 나왔다. 국민의힘은 조희대 탄핵에 반대하며 필리버스터에 나섰다고 전해졌다.",
    "sides": [
     {
-     "who": "이 대통령",
-     "says": "시진핑 주석에게 한반도 평화를 위한 건설적인 노력을 당부했고, 영국 총리와는 자유무역협정 개선 협정을 조속히 발효하자고 말했다."
+     "who": "여당",
+     "says": "일몰을 앞두고 기업 워크아웃 공백을 피하기 위해 법안을 본회의에서 처리했다는 보도가 나왔다."
     },
     {
-     "who": "시진핑 주석",
-     "says": "선의의 노력을 계속하겠다고 답했다."
+     "who": "국민의힘",
+     "says": "조희대 탄핵에 반대하며 필리버스터에 들어갔고 나머지 8개 법안도 필리버스터를 예고했다는 소식이 전해졌다."
     }
    ],
-   "why": "주변 강대국과의 관계와 무역 협정은 한반도 안보와 우리 수출 기업에 직접 영향을 미친다.",
-   "next": "한중 교류 확대와 한영 자유무역협정 개선 협정 발효 절차가 이어질지 지켜봐야 한다.",
+   "why": "법안 일몰 이틀을 앞두고 통과되면서 기업 구조조정 공백은 피했지만 연말 국회 여야 대치는 계속되고 있다는 보도가 나왔다.",
+   "next": "국민의힘이 나머지 8개 법안에 대해서도 필리버스터를 예고해 국회 대치가 이어질 수 있다는 전망이 나왔다.",
    "heat": 3,
    "sources": [
     {
-     "title": "이 대통령-시진핑 16분 회동…\"한반도 평화 건설적 노력\" 당부",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XWHU5YnNmS1BKb1BCMVlnc3hTalJvZWluVzdTaVlmT2IxQkp3OUxENlFxNTFFY2ZGMkI2UnRvNjJRNy12OGRoZWpEQ25KemxIN2tYSg?oc=5",
-     "source": "JTBC",
-     "published": 1797371520000
+     "title": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1loZHFRWmxjVkxTbnZmNDJQRDZtdFlHZVpzcG9oT0I0QzBObUJWTlhQZDJfWkFtTzdxcnRhem8zZEwtYWtaRks4SE8wZlNzVEtid1hyVll5LU1aOWlKRGotYWNpaFUzMDBxXy1iT21sYUFORUhrTUNiMUstTU9wNVk3MnBNUWE2dUNNUE1n?oc=5",
+     "source": "조선일보",
+     "published": 1798011385000
     },
     {
-     "title": "이 대통령, 시진핑 만나 “한반도 평화 위한 건설적 역할을”…시진핑 “선의의 노력 지속”",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bmZrSUdoajMxTU9SY2JGLWg0anN6SnhyNFJvdERBTmgtRW5JRjFHeHpOSlpzcExiT29odFFUUFFhWmR0X2NtU2N2bDVBOVFycFVRZ01YSTBReGNCVWdv0gFfQVVfeXFMUDluZmtJR2hqMzFNT1JjYkYtaDRqc3pKeHI0Um90REFOaC1FbklGMUd4ek5KWnNwTGJPb2h0UVRQUWFaZHRfY21TY3ZsNUE5UXJwVVFnTVhJMFF4Y0JVZ28?oc=5",
-     "source": "경향신문",
-     "published": 1797367680000
+     "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
+     "source": "연합뉴스",
+     "published": 1798009216000
     },
     {
-     "title": "李대통령, 英총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GU2F1cV84ajB1ZUZ3TENvR2xEV2p6WVdvZmhtc3Y1eUJuVHlsaWdSNVhieWNFSnNlYWFENUJrZmtyeTZMSWRCdjVhZmJfcVJ1elNxTGJTcjEtdw?oc=5",
-     "source": "한국경제",
-     "published": 1797380599000
+     "title": "기업구조조정 촉진법, 與 주도 국회 본회의 통과",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aN2RmWk0yX3BHUXpNUVRoamg3U0pwMFhjR0g1dkxaMEVTazFKTGtmWThXTFUwQkNSVVlTdjFTZ0p6VFNjUHpua1p1QQ?oc=5",
+     "source": "뉴스1",
+     "published": 1798008064000
+    },
+    {
+     "title": "기촉법 국회 본회의 통과…국민의힘, 나머지 8개 법안도 필리버스터 예고",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04d0dfVXVlMlI3d0ZPTEZYWnpHdHh4ZVdzclViUGJJZHRrMUVhYzJ3VHJyZUdiMUh0eWRESWthcGo5TVlZSVFnOGVWMkdLREVqdzdNbk1IZ2taMmk2?oc=5",
+     "source": "뉴스핌",
+     "published": 1798008060000
+    },
+    {
+     "title": "일몰 이틀 앞두고 기촉법 국회 통과…기업 워크아웃 공백 피했다",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QUWczTVFGc3ZldzAzd0Znb21DTkRUeHhWckVCT2FmeUZmU3RYMEJTVEgtNHZBd0VPSmUyVEktLU9wVHMzdTQ2MjlOMjBMMGUyZS1nUQ?oc=5",
+     "source": "이투데이",
+     "published": 1798007880000
+    },
+    {
+     "title": "기업 워크아웃제 연장법, 본회의 상정…국힘 '曺탄핵 반대' 필버(종합)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9INE9FVXhsZnR2NVhtR28wV2NZRFBnN1FUeFdEQlhsYV9SM2prR0hOQldaRE5vNU05Q05ZSkZOczZaZzZ5WTNYYjFJWHg4VUZaSmNRYThTdGdHZ1nSAWBBVV95cUxPeVFCeGxDRW1ZaEFrekI3RXdrVUJwbE5fMXhndFBzOGprSmk3Sk9wNllUVFJOMjdUMVpzUVAwaVBuZ2N4Q3lXLWJhOW8yVGF3d0g4cm1VdzlhYXdvVW5xT0E?oc=5",
+     "source": "연합뉴스",
+     "published": 1797922901000
     }
    ],
-   "added_on": "2026-12-16"
+   "added_on": "2026-12-24"
   },
   {
    "id": "bok_relocation_conflict",
@@ -649,37 +657,33 @@
    "added_on": "2026-12-18"
   },
   {
-   "id": "us_rate_hike_high_rates",
-   "title": "미국 금리 인상과 고금리 장기화 우려",
-   "what": "미국이 금리를 또 올렸다는 보도가 나왔다. 내년에도 고금리와 관세가 신흥국 증시와 세계 경제의 큰 변수가 될 것이라는 전망이 전해졌다.",
+   "id": "eu_india_fta_signing",
+   "title": "EU·인도 자유무역협정 서명",
+   "what": "유럽연합과 인도가 자유무역협정에 서명했다는 보도가 나왔다. 두 지역이 묶이면서 전 세계 국내총생산의 25%를 차지하고 20억 명 시장을 여는 경제권이 탄생한다고 전해졌다.",
    "sides": [
     {
-     "who": "미국",
-     "says": "금리를 추가로 올리며 긴축 기조를 이어갔다."
-    },
-    {
-     "who": "국내외 시장",
-     "says": "한국도 고금리 장기전에 대비해야 한다고 본다."
+     "who": "보도",
+     "says": "유럽연합과 인도가 20억 명 시장을 묶는 협정에 서명해 전 세계 국내총생산의 25% 규모 경제권이 열린다고 전했다."
     }
    ],
-   "why": "미국 금리가 오르면 한국과 미국의 금리 차이가 커져 국내 대출 이자 부담과 환율 불안이 커질 수 있다.",
-   "next": "고금리 장기화에 맞춘 정부의 금융·민생 대응책이 나올지 지켜봐야 한다.",
-   "heat": 3,
+   "why": "전 세계 국내총생산의 25%를 차지하고 20억 명을 묶는 대형 무역 협정이 성사됐다는 보도가 나왔다.",
+   "next": "이 협정은 내년 중반쯤 실제로 발효될 전망이라는 보도가 나왔다.",
+   "heat": 2,
    "sources": [
     {
-     "title": "미 금리 또 올렸다...한국도 고금리 장기전 대비해야",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95dWdWM1pFV1BBNVM5dzhvMzcwVFBaWXFUNnBBTWlSZ01leFd5WTQ5NjRld3Y2dmpUY215R2c1ZVJJRFJRaFR6N2VZUmE1U3VnR21lOFlRUHJZMkR3aWh0d0pBUHlaM3ZCWTc2WDdYNjVZT0E?oc=5",
-     "source": "이데일리",
-     "published": 1796932821000
+     "title": "EU·인도 FTA 서명… 전 세계 GDP 25% 경제권 탄생",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5USU9UeC04aXpKQnoyN0ZHX0tmQnpVcWRlc2FQQ3J4d1pWS2FsYk1NVXlPaDVQNkdFcFd4aGRlX2xCZUJRX2tSU2hNN1FMQkRLeC0zNE9qaXA?oc=5",
+     "source": "세계일보",
+     "published": 1797503673000
     },
     {
-     "title": "[2027 글로벌 시장] 이머징 증시 5대 변수 ① 고금리·관세 파고 넘을까",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Eclc3X3o3YzY4MWJ1d0NKNExLMEJrUFNsQ3Z4SjlRNVBGZWpQVHlhRkFHemI4alhIcVJGUVFCcUctSWg4c0hpR0tROHkxeV8tRFg1X3phaTlfaVpM?oc=5",
-     "source": "뉴스핌",
-     "published": 1797206520000
+     "title": "EU·인도, 20억명 시장 묶는 FTA 서명…내년 중반 발효 전망",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjE2TW0wOGtodEZ6dUF4VS1MQlQteFdxand4V2E3WmprNVBzSXRVYXpJYWNlc3phZmpPN2c5WEQ4bFFscTdxRjVtdHhrT1lkQjBMcTJ4Y0JwUHdHS1hCTWV5VnhOMlFsTi1GcWtvMktGamJ6VHphM3ZXMUYtV3M3TA?oc=5",
+     "source": "이데일리",
+     "published": 1797468466000
     }
    ],
-   "added_on": "2026-12-16"
+   "added_on": "2026-12-24"
   },
   {
    "id": "xi_trump_north_korea_talks",
@@ -712,31 +716,21 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "윤석열 여론조사 상고심과 김건희 무죄 확정",
-   "added": "트럼프 수입 무연탄 관세 발표"
+   "removed": "이 대통령·시진핑 회동과 정상외교",
+   "added": "기촉법 국회 통과와 필리버스터 대치"
+  },
+  {
+   "side": "domestic",
+   "removed": "한준호 임명 강행 파장",
+   "added": "이 대통령 지지율 20%대 최저 하락"
   },
   {
    "side": "international",
-   "removed": "EU·인도 자유무역협정 서명",
-   "added": "시진핑의 트럼프 대상 북미대화 주선 언급"
+   "removed": "미국 금리 인상과 고금리 장기화 우려",
+   "added": "EU·인도 자유무역협정 서명"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-08",
-   "changes": [
-    {
-     "side": "domestic",
-     "removed": "호남권 반도체 단지 역차별 논쟁",
-     "added": "트럼프 관세 압박 경고"
-    },
-    {
-     "side": "domestic",
-     "removed": "야당의 권한쟁의 심판 청구",
-     "added": "65세 정년 연장 법안 논쟁"
-    }
-   ]
-  },
   {
    "date": "2026-12-09",
    "changes": [
@@ -937,6 +931,26 @@
      "side": "international",
      "removed": "EU·인도 자유무역협정 서명",
      "added": "시진핑의 트럼프 대상 북미대화 주선 언급"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "이 대통령·시진핑 회동과 정상외교",
+     "added": "기촉법 국회 통과와 필리버스터 대치"
+    },
+    {
+     "side": "domestic",
+     "removed": "한준호 임명 강행 파장",
+     "added": "이 대통령 지지율 20%대 최저 하락"
+    },
+    {
+     "side": "international",
+     "removed": "미국 금리 인상과 고금리 장기화 우려",
+     "added": "EU·인도 자유무역협정 서명"
     }
    ]
   }
