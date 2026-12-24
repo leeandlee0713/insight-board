@@ -1,22 +1,28 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T06:02:08.944Z",
+ "generated_at": "2026-12-24T22:54:29.015Z",
  "model": "gemini-3.5-flash",
- "headline": "미국과 중국이 무역 싸움을 쉬기로 하면서 시장이 올랐다.",
- "summary": "코스피는 5,275.48로 전일 대비 +1.00% 올랐다. 미국과 중국은 관세 싸움을 멈추는 무역 휴전을 내년 7월까지 연장했다.",
+ "headline": "코스피 지수가 상승하고 미국과 중국은 무역휴전을 연장했다.",
+ "summary": "코스피 지수는 전일 대비 +1.41% 오른 5,246.43으로 장을 마감했다. 미국과 중국은 무역휴전(무역 갈등을 잠시 멈춤)을 내년 7월 10일까지 6개월 연장하기로 합의했다고 전했다.",
  "sources": [
   {
-   "title": "美·中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pZ1ItV2RhSTBrZHIyZTlLemVDQlZjTzN5VFVtbEU4T2tCLWhGdlh4NHBsRjA5WFJ5cmo1YTNQM3M1ZURLZlRwa09NamZtZw?oc=5",
-   "source": "전자신문",
-   "published": 1798072216000
+   "title": "반도체 투자심리 개선…코스피, 5,246에 장마감",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
+   "source": "연합뉴스TV",
+   "published": 1798106520000
+  },
+  {
+   "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUzVhWGpYRmk4NXpVcVdjU1pfa1dDWmNLNVhJZVR1ZVA3RkxEd0pPWHI2aWhBbVNpR3U4NktiVXg0YThZb2YtZk5OQkM1di1QcmhiVXFvdGtyQkxGZFZhNdIBYEFVX3lxTFBwUzVhWGpYRmk4NXpVcVdjU1pfa1dDWmNLNVhJZVR1ZVA3RkxEd0pPWHI2aWhBbVNpR3U4NktiVXg0YThZb2YtZk5OQkM1di1QcmhiVXFvdGtyQkxGZFZhNQ?oc=5",
+   "source": "연합뉴스",
+   "published": 1798064389000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "윤석열 전 대통령이 여론조사 무상 수수 재판에서 어떤 판결을 받았을까?",
-    "hint": "명태균 여론조사 사건에 대해 무죄가 확정되었다는 보도가 나왔다.",
+    "q": "명태균 여론조사 무상수수 사건 재판 결과는 어떻게 나왔나?",
+    "hint": "윤석열 대통령이 해당 재판에서 무죄를 확정받았다고 전했기 때문이다.",
     "sources": [
      {
       "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정(종합)",
@@ -27,40 +33,40 @@
     ]
    },
    {
-    "q": "힘든 기업을 돕는 법안이 국회를 통과했을까?",
-    "hint": "기업구조조정 촉진법이 통과해 워크아웃(기업 회생 절차) 제도가 4년 더 길어졌다.",
+    "q": "여야 정치권이 한국은행 주소 이전 문제로 다투는 이유는 무엇인가?",
+    "hint": "한국은행 주소지를 세종으로 옮기는 입법안을 두고 대립하고 있기 때문이다.",
     "sources": [
      {
-      "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
-      "source": "연합뉴스",
-      "published": 1798009216000
+      "title": "여야, ’한은 이전’ 입법 공방…“주소지 세종으로“ vs “이전 제외“",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveFRQNHZCbjBpRlFIMzdkLXpkY3lnaDh3ZmFMeWFTOXZFRTM0cE1yVWJaSUc3OU82T1EyaC1DSlB0YVpQTTlOX2tBRTlyWUtLUk8xS3Jrai1oSFp3ZkpQNGoyZ3BoMXM?oc=5",
+      "source": "연합뉴스TV",
+      "published": 1798096680000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "유명 투자자 마이클 버리는 어떤 주식을 팔고 샀을까?",
-    "hint": "마이클 버리가 엔비디아 주식을 팔고 브로드컴 주식을 샀다는 소식이 나왔다.",
+    "q": "SK하이닉스가 내년에 반도체 펀드에 넣기로 한 돈은 얼마인가?",
+    "hint": "SK하이닉스가 AI·반도체 펀드에 13.4조원을 출자한다고 발표했기 때문이다.",
     "sources": [
      {
-      "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Mm9Xb0FiQ3JucXczWEJab3lFbG1mQUJTdFdIMDBKQ1lnUW5Md1JVbTQ5LUk0ell2YkFWVmJ0LVJMSWtuVnF4Um9nVlNJdnZvUERoRXhrVWw5MkXSAWBBVV95cUxQMWc2Z014MEdkSzNfNzVGd3dkcjJ1dTExbzVYQlJuZlQxSUJsdkx4YXktS3dpa25wcGtlOUY5M211alhIRGtXRldfOEo4ZVc3OXpmS05xeTdiTms1akJjZVE?oc=5",
-      "source": "연합뉴스",
-      "published": 1798091132000
+      "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
+      "source": "JTBC",
+      "published": 1798091340000
      }
     ]
    },
    {
-    "q": "SK하이닉스가 강남에 땅을 사서 무엇을 하려고 할까?",
-    "hint": "르메르디앙호텔 부지를 매입해 신사옥을 건립하려고 한다.",
+    "q": "스페이스X가 구매할 예정이라고 알려진 엔비디아 칩 규모는 얼마인가?",
+    "hint": "스페이스X가 내년 엔비디아 AI칩 334조원어치를 산다는 전망이 나왔기 때문이다.",
     "sources": [
      {
-      "title": "SK하이닉스, 강남 르메르디앙호텔 부지 매매계약 체결…신사옥 건립 추진",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EQ040dUJIRElEQXgtNjlxQWc3NUs1WjhjenlDNEtUQU4ya3BwZmZ0bThCT1VCdGdZQ2VRRWFWQ1pxemtLUlpSRmxmZkxKWERQd19jaExKUm81Y19o?oc=5",
-      "source": "뉴스핌",
-      "published": 1798068000000
+      "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUlRpNmhobG5sVk5zcTE4dzB5Snl1Y1FoS1ZTZjdWdS1RMy1PT2taWW82OThyY2ZYdV9jZUFiRFg1VDY5MVI4NmgtXzV3Uy1fTnk4WmxGUVVqQQ?oc=5",
+      "source": "한국경제",
+      "published": 1798101314000
      }
     ]
    }
