@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:03:20.676Z",
-  "evidence_signature": "1pmwg45",
-  "mode": "gemini",
+  "generated_at": "2026-12-24T13:54:56.933Z",
+  "evidence_signature": "5js985",
+  "mode": "mixed",
   "topics": [
     {
       "id": "domestic-demand-slump",
@@ -26,6 +26,36 @@
       "term_plain": "국내 소비자와 기업이 물건을 사고 투자하는 경제 활동이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473",
+          "title": "반도체 투자심리 개선…코스피, 5,246에 장마감",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "기업·주가",
+          "published": 1798106520000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "71310f9b860cc110595550c8c64bb65e6c65723b5ea49b46f51b6df77b2b137b",
+          "title": "정부 '경제정책방향' 두고 온도차…경제계 \"규제·입법\"·시민사회 \"재분배\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HWi1ZSFdHMUFmem50V09SVGFTMFZQZnQwd3VDMWxzbjBLWk95QWxQcjNrQ0RMTnpfdXRlaF9pQklSOHozVE9OaUlXd29Md1FDaTJsZGRqSEJPdlln?oc=5",
+          "source": "뉴스핌",
+          "domain": "정치·정책",
+          "published": 1798097820000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "4c3136de04b00812931b704904eccb24577a54de1a66af7a5242d49ce526f278",
           "title": "증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저",
@@ -70,36 +100,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "1bef028116300712a75be05eab02cc3f35ea950489e6e0754ae0d452a36e36ea",
-          "title": "美 초당적 수출통제 입법과 한국 활로[포럼]",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZ2NXVzJBOUpYNFowNV8xOWZnUy1ncGlJYWktRkN5VUI0ZlZ6UVNIdWZsa09jbHR3U0ZXSThrY2p6N2ZjY016RVo0RXkzYkwz?oc=5",
-          "source": "문화일보",
-          "domain": "정치·정책",
-          "published": 1797992390000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798005556840,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "ce5f7aab977e9eb53d7d5a9bd799957be6712b90a6e92a7ade91a906d6a6c136",
-          "title": "반도체 호황에 기업실적 개선…양극화·한계기업은 증가",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lQVVhTXFTaXBST0ZTMEdJVWVQeUk5a016bGVORTFBN2pDZDl5NXY4aWk1UjJ0ZFNObS03amtKTk5nUTJBZ0J1WEtNcXhsODBJcWlV0gFYQVVfeXFMTndfdWtrYUswOEp6WXpjdXNKS3p6SGFiOFFHTXRsZGhoRnA4Y1J5VjhJS01wT0lRTUlSWTdpNjMzdzdPemFNemtzYzlCYTFyY24wTTVVUEhFQw?oc=5",
-          "source": "SBS Biz",
-          "domain": "기업·주가",
-          "published": 1797992280000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798033630407,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-18",
@@ -107,14 +107,14 @@
       "refreshed_on": "2026-12-24",
       "facts": [
         {
-          "text": "증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저",
+          "text": "반도체 투자심리 개선…코스피, 5,246에 장마감",
           "type": "보도 제목",
-          "source_id": "4c3136de04b00812931b704904eccb24577a54de1a66af7a5242d49ce526f278"
+          "source_id": "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473"
         },
         {
-          "text": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
+          "text": "정부 '경제정책방향' 두고 온도차…경제계 \"규제·입법\"·시민사회 \"재분배\"",
           "type": "보도 제목",
-          "source_id": "c0ca143c2599419904c88dacdfba755a5154484095a59690a9c5abd5b1fd35dc"
+          "source_id": "71310f9b860cc110595550c8c64bb65e6c65723b5ea49b46f51b6df77b2b137b"
         }
       ],
       "why_sources": [
@@ -134,10 +134,10 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "중앙일보는 증시 흔들리고 집값 상승 기대도 꺾였다며 소비심리가 8개월 만에 최저를 기록했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "SBS Biz는 소비심리가 석 달째 악화했고 집값 상승 기대가 9개월 만에 최대폭으로 하락했다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
-        "4c3136de04b00812931b704904eccb24577a54de1a66af7a5242d49ce526f278"
+        "74d6162e332e923f75cf16815fbd86bcd3064094484d86329cf39613b27c72c7"
       ]
     },
     {
@@ -163,6 +163,21 @@
       "term_plain": "외국에서 들여오는 상품에 붙이는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89",
+          "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVDBOSmJEZU5ZSThFS3NGQzFDVmRxUmhSSXBEbjZCRDJQRUJxNzc2QlFadUExX3RLeEdnRzVDeFNDamZ2cWtleEdjbDFLR2NHRVRrTFNYX2dNQQ?oc=5",
+          "source": "한국경제",
+          "domain": "정치·정책",
+          "published": 1798107182000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f",
           "title": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
@@ -222,21 +237,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934",
-          "title": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3VxVVZwSHF3dXRlZS1zRmhaT1hENUZxU0FUa3JsNmZ4SXo3Q1lfd1UtajVtSWtKbjBGaUNhVkRBdDJ4YWZQRVJhUHU0dXhwQml5MzVMZEI?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1798065894000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798066531456,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-23",
@@ -244,14 +244,14 @@
       "refreshed_on": "2026-12-24",
       "facts": [
         {
+          "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+          "type": "보도 제목",
+          "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+        },
+        {
           "text": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
           "type": "보도 제목",
           "source_id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f"
-        },
-        {
-          "text": "미국 물가 3년 만에 최고...1월에 금리 또 올리나",
-          "type": "보도 제목",
-          "source_id": "7db8c44268dc0594a9273b5b1b8f1b594604bb34f46486e0f50651a560dd1f5a"
         }
       ],
       "why_sources": [
@@ -271,8 +271,8 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스핌은 백악관 무역고문이 관세는 한중일 등 보호주의의 유일한 방어수단이라고 말했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "뉴스핌은 백악관 무역고문이 관세를 한중일 등 보호주의의 유일한 방어수단이라고 말했다고 보도했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "ad72baf947f5eb77791fa995a0fda4b6383a9ede24cd9bf8bc0a0fa315356f0f"
       ]
@@ -299,6 +299,21 @@
       "term_plain": "정해진 시간이 지나면 법의 효력이 저절로 끝나는 제도다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "de9733d7687168418bdc95b84b30c5ebcca4a4863c19206833d9ecc400f98cf6",
+          "title": "한병도 \"국회 파행 송구…국힘, 민생법안 처리 막겠다고 본회의 열라니 황당\"",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92TXBUOWw0UkdlZUtuU1lLWXpoZ05xU2puUkk3QkwxTzVzellyREx4UEpWbWxfUXIyV0VlMzRFMFJra1Z2Z1ZvZTl0X0xLU0FkbDl4b0RXWWQ4YTRlWGpabTBKWUhRTlJhb0JNZUFLQkVNSE9MSVJyMtIBeEFVX3lxTE92TXBUOWw0UkdlZUtuU1lLWXpoZ05xU2puUkk3QkwxTzVzellyREx4UEpWbWxfUXIyV0VlMzRFMFJra1Z2Z1ZvZTl0X0xLU0FkbDl4b0RXWWQ4YTRlWGpabTBKWUhRTlJhb0JNZUFLQkVNSE9MSVJyMg?oc=5",
+          "source": "뉴시스",
+          "domain": "정치·정책",
+          "published": 1798074558000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "bfaec8724fc0f5736be027ebfef5f3f0d7ff3d987464d1aa32ea76c69cb46baa",
           "title": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
@@ -358,21 +373,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "0011904280fb6eb78efb4efa06fddbcdcfef14652fc27de6b104a64332b93eaa",
-          "title": "기촉법 국회 본회의 통과…국민의힘, 나머지 8개 법안도 필리버스터 예고",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04d0dfVXVlMlI3d0ZPTEZYWnpHdHh4ZVdzclViUGJJZHRrMUVhYzJ3VHJyZUdiMUh0eWRESWthcGo5TVlZSVFnOGVWMkdLREVqdzdNbk1IZ2taMmk2?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1798008060000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798033630407,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-21",
@@ -380,14 +380,14 @@
       "refreshed_on": "2026-12-24",
       "facts": [
         {
+          "text": "한병도 \"국회 파행 송구…국힘, 민생법안 처리 막겠다고 본회의 열라니 황당\"",
+          "type": "보도 제목",
+          "source_id": "de9733d7687168418bdc95b84b30c5ebcca4a4863c19206833d9ecc400f98cf6"
+        },
+        {
           "text": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
           "type": "보도 제목",
           "source_id": "bfaec8724fc0f5736be027ebfef5f3f0d7ff3d987464d1aa32ea76c69cb46baa"
-        },
-        {
-          "text": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
-          "type": "보도 제목",
-          "source_id": "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e"
         }
       ],
       "why_sources": [
@@ -405,13 +405,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 기촉법이 일몰 이틀 앞두고 국회를 통과했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "semiconductor-export-rally",
@@ -436,76 +431,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f",
-          "title": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VQlo4X2x5VVJRMnMwUE1UQ0Etc19udU1XVHBrT01CR1NKRmZEX29XdEc0azdRSG5mMXlKQUJwZkVRU2UwZngxRUNvSjBTRGNS?oc=5",
-          "source": "문화일보",
+          "id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89",
+          "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVDBOSmJEZU5ZSThFS3NGQzFDVmRxUmhSSXBEbjZCRDJQRUJxNzc2QlFadUExX3RLeEdnRzVDeFNDamZ2cWtleEdjbDFLR2NHRVRrTFNYX2dNQQ?oc=5",
+          "source": "한국경제",
           "domain": "정치·정책",
-          "published": 1798080921000,
+          "published": 1798107182000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798092125908,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "70e96c2ae390519a8e7db3061f8a03665995041addf5f46c32d6b8d31ffaaf8d",
-          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81cjZXT2hXeER1Skc2T2FJWnhVM3JvZ2N4Q1lPbGRWYTRQNkJpTGx6UXEtWTBvWGZXUUUwV3VsQTZ6WlpheTRqOXpkUzJSUQ?oc=5",
-          "source": "전자신문",
+          "id": "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473",
+          "title": "반도체 투자심리 개선…코스피, 5,246에 장마감",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
+          "source": "연합뉴스TV",
           "domain": "기업·주가",
-          "published": 1798068518000,
+          "published": 1798106520000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798092125908,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "ed89a850a5b85b557812d4aaa02fbbb93f4ec7ce7c43a2f37dfd9013bb6013af",
-          "title": "SK하이닉스, 강남 르메르디앙호텔 부지 매매계약 체결…신사옥 건립 추진",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EQ040dUJIRElEQXgtNjlxQWc3NUs1WjhjenlDNEtUQU4ya3BwZmZ0bThCT1VCdGdZQ2VRRWFWQ1pxemtLUlpSRmxmZkxKWERQd19jaExKUm81Y19o?oc=5",
-          "source": "뉴스핌",
-          "domain": "기업·주가",
-          "published": 1798068000000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798092125908,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "d17d4f974f7fe4406f2e915c84bbb9a52c405c9cea77e7a4ce33efdceb16cf2a",
-          "title": "SK하이닉스 “내년 AI·반도체 펀드에 13조4천억 출자”",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10ZDllbEJ4YmltRzFDTVFxSDZPWk5FWFIyOE1CYkhvcWF3NUFYVkVzek4xS0pYVERReEwyb1pjcWw2YnJyNk9UWUppNWtyV3EtZ1dER1pacTVLNXdmSWtnUVZJa1dFZw?oc=5",
+          "id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d",
+          "title": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByRXRUU0FuWTFmaDFOVDBEYkd5aHluWEs0NEowNXV6S0psTzBwOUkwckUzSGpSVWR5LTVINGcxNUVTbkpFLV96Rl94aHRoYmxMY2xrcnZxcjZPUENkNUdoa2RTOGE0dw?oc=5",
           "source": "KBS",
           "domain": "기업·주가",
-          "published": 1798067580000,
+          "published": 1798097160000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798092125908,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "8d34aae7cef258c3250f6a5da985dc1a16d43979e85d4901ac9c0b482cfdcf62",
-          "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
-          "source": "조선일보",
+          "id": "3df215917107eec84c5146de744bf546630e31992a4a89278b7376423cf274cf",
+          "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC3SAZgBQVVfeXFMTmJZWmNseGRoak9VSVpVWU1LdEhxVDA2aTFXc1Qya3BfclZUMUVjQnhhY1laQkhhRW9MT3I0YzhYNVJzdklxT09lUXh2V0dxdlJSczFLdWNEV1NRbzZZUW5CVDJnNWpsWVNuSllIV0VmSzhVMVBCVlpNdTdpb0hLQl92NzlZeWh1LUZ2UEhGOHVkY0pzMV9Sdlk?oc=5",
+          "source": "조선비즈",
           "domain": "기업·주가",
-          "published": 1798024686000,
+          "published": 1798094820000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798033630407,
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "13807def9073ac71ac4ba169a7358f1f53186c2181b305ab8b96a6c20a73154d",
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YcjlUOHdaUkhhWWg5WmN0Nmt3cjJ1amxJc0lwWTJydGIyeWlMR1JMY2YwcmxRT29XTThWUUpoeHJoWXpVbXQ0MkRMSDRIV1VROXA4WkxYaW5pVTjSAWBBVV95cUxNeE5IMmsySTBkeWlYZXR1cG53Wll3NXZ6UXBTQVRuZ3lyUEx4aU1XbXM3YV9BTDlxTUxVbFNXOEYtV2pTUDVnUDlVLUFneXlfemlHWEYyQ3I3TUlhamMwWXQ?oc=5",
+          "source": "연합뉴스",
+          "domain": "기업·주가",
+          "published": 1798094137000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -516,14 +511,14 @@
       "refreshed_on": "2026-12-24",
       "facts": [
         {
-          "text": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
+          "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
           "type": "보도 제목",
-          "source_id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f"
+          "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
         },
         {
-          "text": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화",
+          "text": "반도체 투자심리 개선…코스피, 5,246에 장마감",
           "type": "보도 제목",
-          "source_id": "70e96c2ae390519a8e7db3061f8a03665995041addf5f46c32d6b8d31ffaaf8d"
+          "source_id": "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473"
         }
       ],
       "why_sources": [
@@ -540,14 +535,9 @@
           "published": 1797991200000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "전자신문은 SK하이닉스가 AI·반도체 펀드에 출자한다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "70e96c2ae390519a8e7db3061f8a03665995041addf5f46c32d6b8d31ffaaf8d"
-      ]
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "next-year-econ-direction",
@@ -572,6 +562,21 @@
       "term_plain": "정부가 새해에 경제를 어떻게 운용할지 정해서 알려주는 계획이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "71310f9b860cc110595550c8c64bb65e6c65723b5ea49b46f51b6df77b2b137b",
+          "title": "정부 '경제정책방향' 두고 온도차…경제계 \"규제·입법\"·시민사회 \"재분배\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HWi1ZSFdHMUFmem50V09SVGFTMFZQZnQwd3VDMWxzbjBLWk95QWxQcjNrQ0RMTnpfdXRlaF9pQklSOHozVE9OaUlXd29Md1FDaTJsZGRqSEJPdlln?oc=5",
+          "source": "뉴스핌",
+          "domain": "정치·정책",
+          "published": 1798097820000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3",
           "title": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
@@ -631,21 +636,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "0cb631e65ac99100386ff0ac3179fcc66f221a241727b92d57f1c84915735532",
-          "title": "美 데이터센터 투자에 제동 거는 주정부⋯초대형 사업 40%가 사정권",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FbzEyRHFkdmlCTzJMLWlDd183ZFRMT3BjV0lGUWJRb3o1VEx1bDF2aENneFRkcUhUTWJxeExfeHByQUQ4LXJtR1dNbzdzdnVKTTJ0dg?oc=5",
-          "source": "이투데이",
-          "domain": "기업·주가",
-          "published": 1797923280000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-21",
@@ -653,14 +643,14 @@
       "refreshed_on": "2026-12-24",
       "facts": [
         {
+          "text": "정부 '경제정책방향' 두고 온도차…경제계 \"규제·입법\"·시민사회 \"재분배\"",
+          "type": "보도 제목",
+          "source_id": "71310f9b860cc110595550c8c64bb65e6c65723b5ea49b46f51b6df77b2b137b"
+        },
+        {
           "text": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
           "type": "보도 제목",
           "source_id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3"
-        },
-        {
-          "text": "반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]",
-          "type": "보도 제목",
-          "source_id": "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140"
         }
       ],
       "why_sources": [
@@ -678,13 +668,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "서울경제는 반도체 훈풍 내수로 3.9% 성장 자신한 정부…물가·고용은 변수[Pick코노미]라고 전했다",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "4a37acf9436738ecc6d5fb12c440dcc74686a63b467618bbc34f1e8a1d49c140"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "andy-kim-tariff",
@@ -708,6 +693,36 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89",
+          "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVDBOSmJEZU5ZSThFS3NGQzFDVmRxUmhSSXBEbjZCRDJQRUJxNzc2QlFadUExX3RLeEdnRzVDeFNDamZ2cWtleEdjbDFLR2NHRVRrTFNYX2dNQQ?oc=5",
+          "source": "한국경제",
+          "domain": "정치·정책",
+          "published": 1798107182000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473",
+          "title": "반도체 투자심리 개선…코스피, 5,246에 장마감",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "기업·주가",
+          "published": 1798106520000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f",
           "title": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
@@ -752,36 +767,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "ad72baf947f5eb77791fa995a0fda4b6383a9ede24cd9bf8bc0a0fa315356f0f",
-          "title": "백악관 무역고문 \"관세는 한중일 등 보호주의의 유일한 방어수단\"",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XVVdKdlJvekc2Mi1SUUJCdThOb3ppZHdfU2FRdUdhaVRpclBKRGNfN0o3WHNSMV81MkVSMDJndHY0c2RUNXFQdW8wX3haOU1OQ1N1WjY4alBWVXZQ?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1798069740000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798092125908,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934",
-          "title": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3VxVVZwSHF3dXRlZS1zRmhaT1hENUZxU0FUa3JsNmZ4SXo3Q1lfd1UtajVtSWtKbjBGaUNhVkRBdDJ4YWZQRVJhUHU0dXhwQml5MzVMZEI?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1798065894000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798066531456,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -789,14 +774,14 @@
       "refreshed_on": "2026-12-22",
       "facts": [
         {
-          "text": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
+          "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
           "type": "보도 제목",
-          "source_id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f"
+          "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
         },
         {
-          "text": "미국 물가 3년 만에 최고...1월에 금리 또 올리나",
+          "text": "반도체 투자심리 개선…코스피, 5,246에 장마감",
           "type": "보도 제목",
-          "source_id": "7db8c44268dc0594a9273b5b1b8f1b594604bb34f46486e0f50651a560dd1f5a"
+          "source_id": "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473"
         }
       ],
       "why_sources": [
@@ -813,14 +798,9 @@
           "published": 1797728725000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "YTN은 미국 물가 3년 만에 최고...1월에 금리 또 올리나라고 전했다",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "7db8c44268dc0594a9273b5b1b8f1b594604bb34f46486e0f50651a560dd1f5a"
-      ]
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "g20-tariff-clash",
@@ -844,6 +824,21 @@
       "term_plain": "자국 산업을 지키려고 수입품에 높은 관세를 매기거나 수입을 막는 정책이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89",
+          "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVDBOSmJEZU5ZSThFS3NGQzFDVmRxUmhSSXBEbjZCRDJQRUJxNzc2QlFadUExX3RLeEdnRzVDeFNDamZ2cWtleEdjbDFLR2NHRVRrTFNYX2dNQQ?oc=5",
+          "source": "한국경제",
+          "domain": "정치·정책",
+          "published": 1798107182000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "9f267ffc6d70dcfb433a24bf151ddcf525fd37b48d95b633517ceae2358ea2c1",
           "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…美금리 가장 낮아야\"",
@@ -903,21 +898,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "0f44b6c87e6099feb6d8a320dfd622c4c0cfe687c2dc43552787e52e2fdcf934",
-          "title": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3VxVVZwSHF3dXRlZS1zRmhaT1hENUZxU0FUa3JsNmZ4SXo3Q1lfd1UtajVtSWtKbjBGaUNhVkRBdDJ4YWZQRVJhUHU0dXhwQml5MzVMZEI?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1798065894000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798066531456,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-15",
@@ -925,14 +905,14 @@
       "refreshed_on": "2026-12-23",
       "facts": [
         {
+          "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+          "type": "보도 제목",
+          "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+        },
+        {
           "text": "트럼프 \"美 최대 문제는 중국 아닌 연준…美금리 가장 낮아야\"",
           "type": "보도 제목",
           "source_id": "9f267ffc6d70dcfb433a24bf151ddcf525fd37b48d95b633517ceae2358ea2c1"
-        },
-        {
-          "text": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
-          "type": "보도 제목",
-          "source_id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f"
         }
       ],
       "why_sources": [
@@ -950,13 +930,8 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "뉴스1은 트럼프가 미국의 최대 문제는 중국이 아니라 연준이며 미국의 금리가 가장 낮아야 한다고 말했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "9f267ffc6d70dcfb433a24bf151ddcf525fd37b48d95b633517ceae2358ea2c1"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "ai-datacenter-risk",
@@ -980,6 +955,21 @@
       "term_plain": "수많은 컴퓨터와 데이터를 모아 두고 관리하는 시설이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "9c04d1318909879634948f959f8eb7f6d30f432ff28e040003d7fd722134ac07",
+          "title": "역사책 새로 쓰더니 돈다발 꺼냈다…머스크 승부수에 주가도 '급등' [지금이뉴스]",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iSzR4VVpndXVtR3ItNmxwY0d1di1ReHFRR1ZJSUxxQlVhRE1BdHFJMVp6YWVhM2xSM2JPM1F2TS1lWlkyYVpRTHJuN0lGZWMwcVRnUzd5aVhkdjA3cnpCTE1WSGlmVXhuempRRFAzQ0lrcGVlZGc?oc=5",
+          "source": "YTN",
+          "domain": "기업·주가",
+          "published": 1798086000000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "4c3136de04b00812931b704904eccb24577a54de1a66af7a5242d49ce526f278",
           "title": "증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저",
@@ -1039,21 +1029,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "3801c1d93a71eca80de5388d5a711bb8fb298cdf9f2c47db2964ea49131db81f",
-          "title": "美 대중 수출통제 충격 확산…AI 데이터센터 관련주 줄줄이 급락",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybGk4eFRyRDFENlhaZmxhTVFjcDZLWWNzUnpmaVRrYnlyOE1qVUliZzM1OUNsSUdXYVJLS0JydjVCcm1uRm9oS2F5dGJHV0lzbjlaamZB?oc=5",
-          "source": "헤럴드경제",
-          "domain": "기업·주가",
-          "published": 1797978308000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797980759172,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-11",
@@ -1061,14 +1036,14 @@
       "refreshed_on": "2026-12-24",
       "facts": [
         {
+          "text": "역사책 새로 쓰더니 돈다발 꺼냈다…머스크 승부수에 주가도 '급등' [지금이뉴스]",
+          "type": "보도 제목",
+          "source_id": "9c04d1318909879634948f959f8eb7f6d30f432ff28e040003d7fd722134ac07"
+        },
+        {
           "text": "증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저",
           "type": "보도 제목",
           "source_id": "4c3136de04b00812931b704904eccb24577a54de1a66af7a5242d49ce526f278"
-        },
-        {
-          "text": "삼전, 美반도체 급락에도 1%대 상승마감…SK하이닉스는 0.4%↓(종합)",
-          "type": "보도 제목",
-          "source_id": "a8b903d387d740de4f66c0ea9c5af1af5f70f977cd729377763c668687a5a2e2"
         }
       ],
       "why_sources": [
@@ -1086,13 +1061,8 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "헤럴드경제는 미국의 대중 수출통제 충격이 확산하면서 AI 데이터센터 관련주가 줄줄이 급락했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "3801c1d93a71eca80de5388d5a711bb8fb298cdf9f2c47db2964ea49131db81f"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "bok-rate-housing-impact",
@@ -1116,76 +1086,76 @@
       "fact_ids": [],
       "sources": [
         {
-          "id": "9f267ffc6d70dcfb433a24bf151ddcf525fd37b48d95b633517ceae2358ea2c1",
-          "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…美금리 가장 낮아야\"",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VnlIc3NDVVBuTWJMWkdKckFyRy0wQkpuMTRjenZuSXIyVGE2WTRkdEtuMlJuR2xtVnl2TG42MnVFX2lOUXNFUkJObXE3VjBLMW11cnJSZVE?oc=5",
-          "source": "뉴스1",
-          "domain": "거시",
-          "published": 1798089456000,
+          "id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d",
+          "title": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByRXRUU0FuWTFmaDFOVDBEYkd5aHluWEs0NEowNXV6S0psTzBwOUkwckUzSGpSVWR5LTVINGcxNUVTbkpFLV96Rl94aHRoYmxMY2xrcnZxcjZPUENkNUdoa2RTOGE0dw?oc=5",
+          "source": "KBS",
+          "domain": "기업·주가",
+          "published": 1798097160000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798092125908,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "4c3136de04b00812931b704904eccb24577a54de1a66af7a5242d49ce526f278",
-          "title": "증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sRUtBaGJrQ1hGT185dElSamRQbWhmSmpjN1pXT0tkV0MzQWVweG1HOTZ4YWpLZ25MSzRCT0xiY09leHVxWG43QWRwcUZrNzRXSnlqRVlR?oc=5",
-          "source": "중앙일보",
-          "domain": "거시",
-          "published": 1798077821000,
+          "id": "653b4e1f18f6e68666ee3c97a8984a872b9e7fca0ec69793f82acd2a23a9e59a",
+          "title": "여야, ’한은 이전’ 입법 공방…“주소지 세종으로“ vs “이전 제외“",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBveFRQNHZCbjBpRlFIMzdkLXpkY3lnaDh3ZmFMeWFTOXZFRTM0cE1yVWJaSUc3OU82T1EyaC1DSlB0YVpQTTlOX2tBRTlyWUtLUk8xS3Jrai1oSFp3ZkpQNGoyZ3BoMXM?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "정치·정책",
+          "published": 1798096680000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798092125908,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "7db8c44268dc0594a9273b5b1b8f1b594604bb34f46486e0f50651a560dd1f5a",
-          "title": "미국 물가 3년 만에 최고...1월에 금리 또 올리나",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WZVJRT2IzMjQ2VDliUUhidTlWWVBCSmc5d2NIeEtuTnNEaDllLUYxTzFoY09xcUN0X19DVzhmdEJsQVcxOFo0QkNUMEdfaXlZZ3dWTXQyLVRXemRKZGZValJBYUlVemd6ZWZZSGZwdw?oc=5",
-          "source": "YTN",
+          "id": "108087ab32a6f35e23f8f73974e2d756828f1fbf844a7bcbd93c230d3c40726f",
+          "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uT2NpTjdjdGc3WjA0cWI5M0dWdXJ5R1NwS1lKTUtsb2pUR2toQTVqRkFBZ0Nab3c0NkxtOE9oZnZIOGkzeW1Mb1ZSSERSajFENGgwaGY4VGo5ZU3SAWBBVV95cUxQNGt0T2VxVU1qYUFPMjVhN2g4YWE1WEE1dFBTNk9qV3o0ZEVUNUxVN3ZYTEdMS3A5MnlPYk9WenNueHdpYUt1Z2drbjZ6NjlpcC1ROGcyUlZzUkZ5T3lYNl8?oc=5",
+          "source": "연합뉴스",
           "domain": "거시",
-          "published": 1798077000000,
+          "published": 1798095098000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798092125908,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "149413e58d3bf9fffa90efd0dc99eb47268c8627058749bc871b190baa1e6347",
-          "title": "\"금리 0.75%p 오르면 서울 아파트값 11% 하락\"",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S2FiZkdLMnAycXBfa01mblZ3aF9JTDJPZWFSY04zTDRTUXlUV1dxOGZfR2xuUzNqOGtVN1F2V2FwY25YMl9PeDQ2eWhQZHNvSU5YZWlsMjRFdW9LQXVIdmxTNldZMHFha2o3eGVtTHlyWVdwV24wVTAwSdIBe0FVX3lxTE5LdzYycVlDbF9ybm5DcUJaS1U2WXdST3ZiY24zTlhyLWM0Ymc0MjlVOEFLNmNzR043WVpYODk1V19hNVN6c1ZNc21ud294NVV0Zk5CZklOUm1NWDZyMGNlcF9mMm1ueGJzeTl6Y0pTcERsMGkwaTJwX1lpVQ?oc=5",
-          "source": "MBC",
-          "domain": "거시",
-          "published": 1798062425000,
+          "id": "13807def9073ac71ac4ba169a7358f1f53186c2181b305ab8b96a6c20a73154d",
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YcjlUOHdaUkhhWWg5WmN0Nmt3cjJ1amxJc0lwWTJydGIyeWlMR1JMY2YwcmxRT29XTThWUUpoeHJoWXpVbXQ0MkRMSDRIV1VROXA4WkxYaW5pVTjSAWBBVV95cUxNeE5IMmsySTBkeWlYZXR1cG53Wll3NXZ6UXBTQVRuZ3lyUEx4aU1XbXM3YV9BTDlxTUxVbFNXOEYtV2pTUDVnUDlVLUFneXlfemlHWEYyQ3I3TUlhamMwWXQ?oc=5",
+          "source": "연합뉴스",
+          "domain": "기업·주가",
+          "published": 1798094137000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798066531456,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
         },
         {
-          "id": "74d6162e332e923f75cf16815fbd86bcd3064094484d86329cf39613b27c72c7",
-          "title": "소비심리 석 달째 악화…집값 상승 기대 9개월 만에 최대폭 하락",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yeHU0cllmd1RoOXBpblU3ekNURXp3Uy1qTTJwbTc1MzY1bUJpODZBWG5xVnI2MVRzQUVvQ1duc1BORHZpMjM3dExURVNsaGZkX3hj0gFYQVVfeXFMT2dpT3oyS3E5T0QwZ2MwUnFJa0pHbVBUOWt2LXhVM0JQOHFKSDBtTnowUkZTWDRVYUctVU1qZ0w1WkFIY2lnQV8ydnlnNThMV2tXZW9LZU13WQ?oc=5",
-          "source": "SBS Biz",
-          "domain": "거시",
-          "published": 1798060740000,
+          "id": "3a69d7ed0b6c111696419df1ae1aa6be489f605aa255e05b66c577e75e504977",
+          "title": "코스피, 0.44% 오른 5,246.43에 마감…코스닥은 0.45% 하락",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PRTFYNWJ0em5YeXB1SHlEQWVCVDVDRUlOVkUzNjdsS3pwNy0yOC1PQ09vLVFCM1dDMzZER09tV2JpeFZVZE1UVE5ZNlRrMEdHcFZzcVhGZUtTOElEZEtybm1DVjFWdms?oc=5",
+          "source": "연합뉴스TV",
+          "domain": "기업·주가",
+          "published": 1798094040000,
           "kind": "news",
           "ticker": "",
           "label": "",
-          "firstSeen": 1798092125908,
+          "firstSeen": 1798120290089,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -1195,14 +1165,14 @@
       "auto": true,
       "facts": [
         {
-          "text": "트럼프 \"美 최대 문제는 중국 아닌 연준…美금리 가장 낮아야\"",
+          "text": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
           "type": "보도 제목",
-          "source_id": "9f267ffc6d70dcfb433a24bf151ddcf525fd37b48d95b633517ceae2358ea2c1"
+          "source_id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d"
         },
         {
-          "text": "증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저",
+          "text": "여야, ’한은 이전’ 입법 공방…“주소지 세종으로“ vs “이전 제외“",
           "type": "보도 제목",
-          "source_id": "4c3136de04b00812931b704904eccb24577a54de1a66af7a5242d49ce526f278"
+          "source_id": "653b4e1f18f6e68666ee3c97a8984a872b9e7fca0ec69793f82acd2a23a9e59a"
         }
       ],
       "why_sources": [
@@ -1219,14 +1189,9 @@
           "published": 1798021140000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "MBC는 금리 인상 시 서울 아파트값이 하락한다고 보도했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "149413e58d3bf9fffa90efd0dc99eb47268c8627058749bc871b190baa1e6347"
-      ]
+      "scope": "domestic",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "next-year-economic-policy",
@@ -1249,6 +1214,21 @@
       "term_plain": "정부가 한 해 동안 물가와 일자리 등을 어떻게 관리할지 미리 알리는 계획",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "71310f9b860cc110595550c8c64bb65e6c65723b5ea49b46f51b6df77b2b137b",
+          "title": "정부 '경제정책방향' 두고 온도차…경제계 \"규제·입법\"·시민사회 \"재분배\"",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HWi1ZSFdHMUFmem50V09SVGFTMFZQZnQwd3VDMWxzbjBLWk95QWxQcjNrQ0RMTnpfdXRlaF9pQklSOHozVE9OaUlXd29Md1FDaTJsZGRqSEJPdlln?oc=5",
+          "source": "뉴스핌",
+          "domain": "정치·정책",
+          "published": 1798097820000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3",
           "title": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
@@ -1308,21 +1288,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "5026b2823f124eb14b5b68159c5a3bd4380ddbcbe66d51d193d2b588834b2fc5",
-          "title": "대한상의 “정부 경제정책방향 긍정적…기업 규모별 규제 합리화 기대”",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85ZGZvZTc4ZkpJT1A5VUo4M0QtMV9iZTl4aXl1MHAyaEJsNVEwT2lHZzZ1aVhlYUVYeTl3bnpaVU9NcEtGTDY2UnBsOHZlbmhpVXZrbQ?oc=5",
-          "source": "이투데이",
-          "domain": "정치·정책",
-          "published": 1797916980000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1797947964362,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-22",
@@ -1330,14 +1295,14 @@
       "refreshed_on": "2026-12-23",
       "facts": [
         {
+          "text": "정부 '경제정책방향' 두고 온도차…경제계 \"규제·입법\"·시민사회 \"재분배\"",
+          "type": "보도 제목",
+          "source_id": "71310f9b860cc110595550c8c64bb65e6c65723b5ea49b46f51b6df77b2b137b"
+        },
+        {
           "text": "美 물가 3.8%·성장률 4.3%…내년 금리 인상 압박",
           "type": "보도 제목",
           "source_id": "6775e6d0b3e5b96037334b787a4f137cdc1a1cb1b66a17e22fca9cde4e75f0f3"
-        },
-        {
-          "text": "중기중앙회 “정부 경제정책방향, 지속가능 성장 의지 확인”",
-          "type": "보도 제목",
-          "source_id": "30ee313d1fd023549e7ca47f7da3aa24699aeed89e2906d18636267e97b51a1a"
         }
       ],
       "why_sources": [
@@ -1355,19 +1320,14 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "뉴스핌은 정부가 경제정책방향을 발표했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "21b5bf13abd512b330031fc6bf6978487f1b0e42218d9e433ccee305e38f9c11"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     }
   ],
   "coverage": {
-    "from": "2026-12-17T06:05:30.000Z",
-    "to": "2026-12-24T05:45:32.000Z",
-    "news_count": 408,
+    "from": "2026-12-17T14:11:54.000Z",
+    "to": "2026-12-24T12:00:09.000Z",
+    "news_count": 392,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1412,11 +1372,40 @@
       "complete": true
     }
   ],
-  "accepted_topics": 10,
-  "model": "gemini-3.5-flash-lite",
+  "accepted_topics": 2,
+  "model": "gemini-4-hydrogen",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 10,
-    "failures": []
+    "returned_topics": 2,
+    "failures": [
+      {
+        "topics": [
+          "assembly-deadlock-sunset",
+          "semiconductor-export-rally"
+        ],
+        "reason": "HTTP 503"
+      },
+      {
+        "topics": [
+          "g20-tariff-clash",
+          "ai-datacenter-risk"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "next-year-econ-direction",
+          "andy-kim-tariff"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "bok-rate-housing-impact",
+          "next-year-economic-policy"
+        ],
+        "reason": "Unexpected end of JSON input"
+      }
+    ]
   }
 }
