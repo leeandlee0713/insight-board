@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T22:59:24.535Z",
-  "evidence_signature": "1jwnbyu",
-  "mode": "mixed",
+  "generated_at": "2026-12-25T06:02:41.648Z",
+  "evidence_signature": "16fbe22",
+  "mode": "gemini",
   "topics": [
     {
       "id": "domestic-demand-slump",
@@ -132,8 +132,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스TV는 반도체 투자심리 개선…코스피, 5,246에 장마감이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473"
+      ]
     },
     {
       "id": "us-korea-tariff-talks",
@@ -158,6 +163,21 @@
       "term_plain": "외국에서 들여오는 상품에 붙이는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3",
+          "title": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGJwWWxZSVZPeV8zTWNxa0JMUDlMdk5YQW1IRkNpYWlYZVZPc3JXWVN0M1pmSGluaS1UQ3VrR2FoaVhkY2VubVBSd0VRSVVVSmlGZzdkWDREUDNYdlRiZVBXYmpTTEVDb2U3X3JKY0lKSG1VWHIxeE5pckFQSGtsYQ?oc=5",
+          "source": "이데일리",
+          "domain": "기업·주가",
+          "published": 1798135143000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89",
           "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
@@ -217,21 +237,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "ad72baf947f5eb77791fa995a0fda4b6383a9ede24cd9bf8bc0a0fa315356f0f",
-          "title": "백악관 무역고문 \"관세는 한중일 등 보호주의의 유일한 방어수단\"",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XVVdKdlJvekc2Mi1SUUJCdThOb3ppZHdfU2FRdUdhaVRpclBKRGNfN0o3WHNSMV81MkVSMDJndHY0c2RUNXFQdW8wX3haOU1OQ1N1WjY4alBWVXZQ?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1798069740000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798092125908,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-23",
@@ -239,14 +244,14 @@
       "refreshed_on": "2026-12-25",
       "facts": [
         {
+          "text": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
+          "type": "보도 제목",
+          "source_id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3"
+        },
+        {
           "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
           "type": "보도 제목",
           "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
-        },
-        {
-          "text": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
-          "type": "보도 제목",
-          "source_id": "7b7cdda04b20f107a8beb32401c929c1aabfd37d59e0eb1537d7fce579e63e5f"
         }
       ],
       "why_sources": [
@@ -264,8 +269,13 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한국경제는 관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+      ]
     },
     {
       "id": "assembly-deadlock-sunset",
@@ -320,6 +330,21 @@
           "form": ""
         },
         {
+          "id": "269739bb89c4fa4e94f26cb2470a21aa5506a58d77dfec28a5bed29ba35635ef",
+          "title": "일몰 이틀 앞둔 '기업구조조정 촉진법' 국회 통과‥다른 일몰법은 '제동'",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DSlBaZ1Q3c0I1WXhPOXJFSFVWc000TnZYUUxLZEZMYzhuOU5XNTZoOWloWi0zdkl0VDRIVUZwcWlRRFExMU1jWm51QnA1ajI2LTdxNFhOTTBBNmZwOXpnQjlwenQyTXZCYzA3ZFFzUHIxNzF1M1VaWUVn0gF6QVVfeXFMTTRzM0JkWmVrVUlHaFY3bmNCajZrTjZRbFItOWpGYXVrZUZkMUptTjAzZFVqOWhKRkRSRWluZFVOMzJtV0U3c2J1MzNWVkR2V0pXOUctZ0VfUEFoQ3F6OXRPc1gtS3AwSDhSUUZFbHJTYVVxT3I0aktobHc?oc=5",
+          "source": "MBC",
+          "domain": "정치·정책",
+          "published": 1798010577000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e",
           "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
@@ -345,21 +370,6 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1798033630407,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "b879aea4b47614d86d62ecdcd2a89f7231b5130499736bfa769ca593b6d2e658",
-          "title": "기업구조조정 촉진법, 與 주도 국회 본회의 통과",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52VVM1andMVjVhWXpkSzdJU1NZNXQ3QVVzNl9MSjg1Q05XUXdEbGdOMXhwRlM2Vnlob3Frb0N2NW96MVc2TzU1a1hMMA?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1798008061000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798066531456,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -395,8 +405,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "뉴시스는 한병도가 국회 파행 송구…국힘, 민생법안 처리 막겠다고 본회의 열라니 황당이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "de9733d7687168418bdc95b84b30c5ebcca4a4863c19206833d9ecc400f98cf6"
+      ]
     },
     {
       "id": "semiconductor-export-rally",
@@ -526,8 +541,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한국경제는 관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+      ]
     },
     {
       "id": "consumer-sentiment-slump",
@@ -552,6 +572,21 @@
       "term_plain": "소비자들이 앞으로 살림살이가 좋아질지 나빠질지 느끼는 마음이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1",
+          "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
+          "source": "한겨레",
+          "domain": "거시",
+          "published": 1798165800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d",
           "title": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
@@ -611,35 +646,20 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "3a69d7ed0b6c111696419df1ae1aa6be489f605aa255e05b66c577e75e504977",
-          "title": "코스피, 0.44% 오른 5,246.43에 마감…코스닥은 0.45% 하락",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PRTFYNWJ0em5YeXB1SHlEQWVCVDVDRUlOVkUzNjdsS3pwNy0yOC1PQ09vLVFCM1dDMzZER09tV2JpeFZVZE1UVE5ZNlRrMEdHcFZzcVhGZUtTOElEZEtybm1DVjFWdms?oc=5",
-          "source": "연합뉴스TV",
-          "domain": "기업·주가",
-          "published": 1798094040000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798120290089,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-25",
       "auto": true,
       "facts": [
         {
+          "text": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+          "type": "보도 제목",
+          "source_id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
+        },
+        {
           "text": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
           "type": "보도 제목",
           "source_id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d"
-        },
-        {
-          "text": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
-          "type": "보도 제목",
-          "source_id": "108087ab32a6f35e23f8f73974e2d756828f1fbf844a7bcbd93c230d3c40726f"
         }
       ],
       "why_sources": [
@@ -656,9 +676,14 @@
           "published": 1798060740000
         }
       ],
-      "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "scope": "both",
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한겨레는 월가가 미 연준의 내년 1월 금리 인상을 예상하며 한은에도 압박 요인이 될 것이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
+      ]
     },
     {
       "id": "andy-kim-tariff",
@@ -682,6 +707,21 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3",
+          "title": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGJwWWxZSVZPeV8zTWNxa0JMUDlMdk5YQW1IRkNpYWlYZVZPc3JXWVN0M1pmSGluaS1UQ3VrR2FoaVhkY2VubVBSd0VRSVVVSmlGZzdkWDREUDNYdlRiZVBXYmpTTEVDb2U3X3JKY0lKSG1VWHIxeE5pckFQSGtsYQ?oc=5",
+          "source": "이데일리",
+          "domain": "기업·주가",
+          "published": 1798135143000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89",
           "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
@@ -741,21 +781,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "86b4d53c7d15b5e908d2ac11d2a95b89e3a50caec99ee17e8668a23732be6dd7",
-          "title": "美·中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pZ1ItV2RhSTBrZHIyZTlLemVDQlZjTzN5VFVtbEU4T2tCLWhGdlh4NHBsRjA5WFJ5cmo1YTNQM3M1ZURLZlRwa09NamZtZw?oc=5",
-          "source": "전자신문",
-          "domain": "정치·정책",
-          "published": 1798072216000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798092125908,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -763,14 +788,14 @@
       "refreshed_on": "2026-12-25",
       "facts": [
         {
+          "text": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
+          "type": "보도 제목",
+          "source_id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3"
+        },
+        {
           "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
           "type": "보도 제목",
           "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
-        },
-        {
-          "text": "반도체 투자심리 개선…코스피, 5,246에 장마감",
-          "type": "보도 제목",
-          "source_id": "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473"
         }
       ],
       "why_sources": [
@@ -788,8 +813,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한국경제는 관세는 휴전하고 반도체는 전쟁 중인 미국과 중국의 불안한 6개월 휴전에 대해 보도했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+      ]
     },
     {
       "id": "g20-tariff-clash",
@@ -814,6 +844,21 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3",
+          "title": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGJwWWxZSVZPeV8zTWNxa0JMUDlMdk5YQW1IRkNpYWlYZVZPc3JXWVN0M1pmSGluaS1UQ3VrR2FoaVhkY2VubVBSd0VRSVVVSmlGZzdkWDREUDNYdlRiZVBXYmpTTEVDb2U3X3JKY0lKSG1VWHIxeE5pckFQSGtsYQ?oc=5",
+          "source": "이데일리",
+          "domain": "기업·주가",
+          "published": 1798135143000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89",
           "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVDBOSmJEZU5ZSThFS3NGQzFDVmRxUmhSSXBEbjZCRDJQRUJxNzc2QlFadUExX3RLeEdnRzVDeFNDamZ2cWtleEdjbDFLR2NHRVRrTFNYX2dNQQ?oc=5",
@@ -824,6 +869,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1798120290089,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "f8cde7b6134d71be95ebd1c0f7f44b14a02582aab4538bab23d210bff681cf7f",
+          "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…美금리 가장 낮아야\"",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMUlfMjhlclc5UnBOSF8wTUl4b1h0SmRReDBwdm9KLUtxXzhzTTU3NHdRdHg0QmUzbEU0VlpsRzRNb0F1M3N3MkZJMTlwejhnUkFIbkpucmZOQQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "거시",
+          "published": 1798089491000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -857,36 +917,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "86b4d53c7d15b5e908d2ac11d2a95b89e3a50caec99ee17e8668a23732be6dd7",
-          "title": "美·中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pZ1ItV2RhSTBrZHIyZTlLemVDQlZjTzN5VFVtbEU4T2tCLWhGdlh4NHBsRjA5WFJ5cmo1YTNQM3M1ZURLZlRwa09NamZtZw?oc=5",
-          "source": "전자신문",
-          "domain": "정치·정책",
-          "published": 1798072216000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798092125908,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "ad72baf947f5eb77791fa995a0fda4b6383a9ede24cd9bf8bc0a0fa315356f0f",
-          "title": "백악관 무역고문 \"관세는 한중일 등 보호주의의 유일한 방어수단\"",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XVVdKdlJvekc2Mi1SUUJCdThOb3ppZHdfU2FRdUdhaVRpclBKRGNfN0o3WHNSMV81MkVSMDJndHY0c2RUNXFQdW8wX3haOU1OQ1N1WjY4alBWVXZQ?oc=5",
-          "source": "뉴스핌",
-          "domain": "정치·정책",
-          "published": 1798069740000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798092125908,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-15",
@@ -894,14 +924,14 @@
       "refreshed_on": "2026-12-25",
       "facts": [
         {
+          "text": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
+          "type": "보도 제목",
+          "source_id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3"
+        },
+        {
           "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
           "type": "보도 제목",
           "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
-        },
-        {
-          "text": "트럼프 \"美 최대 문제는 중국 아닌 연준…美금리 가장 낮아야\"",
-          "type": "보도 제목",
-          "source_id": "9f267ffc6d70dcfb433a24bf151ddcf525fd37b48d95b633517ceae2358ea2c1"
         }
       ],
       "why_sources": [
@@ -919,8 +949,13 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한국경제는 관세는 휴전, 반도체는 전쟁이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+      ]
     },
     {
       "id": "ai-datacenter-risk",
@@ -1050,8 +1085,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "뉴시스는 연말 증시 변동성 확대와 AI 수요가 반도체 향방을 가른다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "6e13b0f64122cf9f0c6c928920d483b2f241e853993249e0a9227f33903f47b0"
+      ]
     },
     {
       "id": "bok-rate-housing-impact",
@@ -1074,6 +1114,21 @@
       "term_plain": "중앙은행이 정책으로 정하는 기본 금리를 뜻한다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1",
+          "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
+          "source": "한겨레",
+          "domain": "거시",
+          "published": 1798165800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d",
           "title": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
@@ -1133,21 +1188,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "13807def9073ac71ac4ba169a7358f1f53186c2181b305ab8b96a6c20a73154d",
-          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YcjlUOHdaUkhhWWg5WmN0Nmt3cjJ1amxJc0lwWTJydGIyeWlMR1JMY2YwcmxRT29XTThWUUpoeHJoWXpVbXQ0MkRMSDRIV1VROXA4WkxYaW5pVTjSAWBBVV95cUxNeE5IMmsySTBkeWlYZXR1cG53Wll3NXZ6UXBTQVRuZ3lyUEx4aU1XbXM3YV9BTDlxTUxVbFNXOEYtV2pTUDVnUDlVLUFneXlfemlHWEYyQ3I3TUlhamMwWXQ?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1798094137000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798120290089,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-24",
@@ -1155,14 +1195,14 @@
       "refreshed_on": "2026-12-25",
       "facts": [
         {
+          "text": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+          "type": "보도 제목",
+          "source_id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
+        },
+        {
           "text": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
           "type": "보도 제목",
           "source_id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d"
-        },
-        {
-          "text": "여야, ’한은 이전’ 입법 공방…“주소지 세종으로“ vs “이전 제외“",
-          "type": "보도 제목",
-          "source_id": "653b4e1f18f6e68666ee3c97a8984a872b9e7fca0ec69793f82acd2a23a9e59a"
         }
       ],
       "why_sources": [
@@ -1179,9 +1219,14 @@
           "published": 1797991205000
         }
       ],
-      "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "scope": "both",
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "한겨레는 월가에서 미 연준이 내년 1월 금리를 인상할 것으로 예상하며 한은에도 압박 요인이 될 듯하다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
+      ]
     },
     {
       "id": "corporate-restructuring-law",
@@ -1250,27 +1295,27 @@
           "form": ""
         },
         {
+          "id": "269739bb89c4fa4e94f26cb2470a21aa5506a58d77dfec28a5bed29ba35635ef",
+          "title": "일몰 이틀 앞둔 '기업구조조정 촉진법' 국회 통과‥다른 일몰법은 '제동'",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DSlBaZ1Q3c0I1WXhPOXJFSFVWc000TnZYUUxLZEZMYzhuOU5XNTZoOWloWi0zdkl0VDRIVUZwcWlRRFExMU1jWm51QnA1ajI2LTdxNFhOTTBBNmZwOXpnQjlwenQyTXZCYzA3ZFFzUHIxNzF1M1VaWUVn0gF6QVVfeXFMTTRzM0JkWmVrVUlHaFY3bmNCajZrTjZRbFItOWpGYXVrZUZkMUptTjAzZFVqOWhKRkRSRWluZFVOMzJtV0U3c2J1MzNWVkR2V0pXOUctZ0VfUEFoQ3F6OXRPc1gtS3AwSDhSUUZFbHJTYVVxT3I0aktobHc?oc=5",
+          "source": "MBC",
+          "domain": "정치·정책",
+          "published": 1798010577000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798178325218,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e",
           "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
           "source": "연합뉴스",
           "domain": "정치·정책",
           "published": 1798009216000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798033630407,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "daeeb68913225b0c659657c774e418d1293dbddd9b19076f76816bca4db0812c",
-          "title": "기업구조조정 촉진법, 與 주도 국회 본회의 통과",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aN2RmWk0yX3BHUXpNUVRoamg3U0pwMFhjR0g1dkxaMEVTazFKTGtmWThXTFUwQkNSVVlTdjFTZ0p6VFNjUHpua1p1QQ?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1798008064000,
           "kind": "news",
           "ticker": "",
           "label": "",
@@ -1311,17 +1356,17 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 워크아웃 제도를 4년 더 연장하는 기업구조조정 촉진법이 국무회의를 통과했다고 전했다.",
-      "model": "gemini-4-hydrogen",
+      "today_note": "연합뉴스는 워크아웃 제도가 4년 더 연장되고 기업구조조정 촉진법이 국무회의를 통과했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "7cbad27efca3ede0a4c001bc1ae014406fc09303c20d014c78cb969be1dc3495"
       ]
     }
   ],
   "coverage": {
-    "from": "2026-12-17T23:01:00.000Z",
-    "to": "2026-12-24T21:00:00.000Z",
-    "news_count": 386,
+    "from": "2026-12-18T06:14:00.000Z",
+    "to": "2026-12-25T02:30:00.000Z",
+    "news_count": 358,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1366,33 +1411,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 1,
-  "model": "gemini-4-hydrogen",
+  "accepted_topics": 10,
+  "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 1,
-    "failures": [
-      {
-        "topics": [
-          "domestic-demand-slump",
-          "us-korea-tariff-talks"
-        ],
-        "reason": "timeout"
-      },
-      {
-        "topics": [
-          "assembly-deadlock-sunset",
-          "semiconductor-export-rally"
-        ],
-        "reason": "timeout"
-      },
-      {
-        "topics": [
-          "g20-tariff-clash",
-          "ai-datacenter-risk"
-        ],
-        "reason": "HTTP 503"
-      }
-    ]
+    "returned_topics": 10,
+    "failures": []
   }
 }

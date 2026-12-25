@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-24",
- "model": "gemini-4-hydrogen",
+ "reviewed_at": "2026-12-25",
+ "model": "gemini-3.5-flash",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -230,27 +230,33 @@
    "added_on": "2026-12-12"
   },
   {
-   "id": "us_advisor_semiconductor_remark",
-   "title": "트럼프 경제 책사의 한국 반도체 흑자 발언",
-   "what": "트럼프 경제 책사가 한국의 반도체 흑자가 지속 가능하지 않다고 말했다는 보도가 나왔다.",
+   "id": "yoon_myeong_taekyun_acquittal",
+   "title": "윤석열 명태균 여론조사 무상수수 무죄 확정",
+   "what": "윤석열이 명태균 여론조사 무상수수 혐의에 대해 무죄를 확정받았다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "트럼프 경제 책사",
-     "says": "한국의 반도체 흑자는 지속 가능하지 않다."
+     "who": "윤석열",
+     "says": "김건희에 이어 무죄가 확정되었다는 소식이 전해졌다."
     }
    ],
-   "why": "미국 측에서 한국의 무역 흑자 규모를 문제 삼으려는 것으로 보인다.",
-   "next": "미국의 통상 압박이 더 거세질지 관심이 쏠린다.",
-   "heat": 2,
+   "why": "관련 재판 결과가 모두 무죄로 마무리되었다.",
+   "next": "판결 결과가 정치권에 어떤 영향을 줄지 계속 지켜봐야 한다.",
+   "heat": 3,
    "sources": [
     {
-     "title": "트럼프 경제 책사 \"한국의 반도체 흑자, 지속 가능하지 않다\"",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOWhXelV2MzA5Zm5VdXBBd1k3eGdjbUt3VjlBMUM1RVRfQmVSTUhYU0l3SG8teEtERDZTeUJMdkNrRkZ5aUp2VldVR2dXRUw4TVZCUTZfLU54dEQ3SWlIQ1pDUXJPU3A2ZGlvMjN0Qnk1cEpNbWlDREM1N2VONTNVYjZZMDZrQQ?oc=5",
-     "source": "조선일보",
-     "published": 1797530400000
+     "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정(종합)",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ycVdCVjJBQkJQa3FZS0liMUVxdWE2WGVBTWFFUlBUZnhEVUtlVU9DVUdqMEd6NEJKeFRHRGdma3RzblZfSGVvVE9LRFJMbWMwZGlwWnhLejlhUQ?oc=5",
+     "source": "파이낸셜뉴스",
+     "published": 1798080784000
+    },
+    {
+     "title": "[속보] ‘명태균 무상 여론조사’ 윤석열 무죄 확정",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aEg3QWJPeEpnSUM1MGRabnVuYmhKVlFBNmQ5aFRNLXlVQ0R6d2lRUThWZzBsYTFJZlZhMldheU43SnFIUWdncl9UUXFJamNWb1kwSEFCcUlwZ9IBX0FVX3lxTE5BcVUtX3plaHVCN2RSZXhzUlB3bjRGRkJ3TlJNdHYtb2E4NHNvRHJxNXhQa3djenFkb0hGNklGaUIwQ2trZWJNTGlDREpROGFHdEVEUndiVlJWeEZPVmZJ?oc=5",
+     "source": "경향신문",
+     "published": 1798078080000
     }
    ],
-   "added_on": "2026-12-18"
+   "added_on": "2026-12-25"
   },
   {
    "id": "corporate_restructuring_act_passage",
@@ -450,43 +456,33 @@
    "added_on": "2026-12-12"
   },
   {
-   "id": "g20_us_china_tariff_clash",
-   "title": "G20 미·중 관세와 보호무역 신경전",
-   "what": "G20 정상회의에서 트럼프 대통령과 시진핑 주석이 관세와 무역 정책을 두고 정면으로 맞섰다는 보도가 나왔다. 미·중이 관세와 반도체 통제 해법을 찾는 데도 삐걱거리고 있다고 전해졌다.",
+   "id": "us_china_tech_war_escalation",
+   "title": "미중 관세 휴전 속 반도체 희토류 기술전쟁 확전",
+   "what": "미국과 중국이 6개월 관세 휴전을 했지만 반도체와 희토류 기술전쟁은 확전되고 있다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "트럼프 대통령",
-     "says": "관세 정책으로 역사적인 경제 호황을 이루고 있다고 주장했다."
-    },
-    {
-     "who": "시진핑 주석",
-     "says": "보호무역주의로는 경쟁력을 키울 수 없으며 무역을 자유화해야 한다고 비판했다."
+     "who": "미국과 중국",
+     "says": "관세는 휴전하지만 기술과 자원 전쟁은 계속한다는 소식이 전해졌다."
     }
    ],
-   "why": "미국과 중국의 무역 갈등이 깊어지면 수출 비중이 큰 한국 경제와 반도체 산업도 타격을 입는다.",
-   "next": "미·중 정상회담 이후 관세와 반도체 통제 협상이 어떻게 풀릴지 지켜봐야 한다.",
+   "why": "관세 갈등을 잠시 멈췄어도 기술 주도권 싸움은 멈추지 않고 있다.",
+   "next": "불안한 휴전 속에서 시장 변화를 계속 살펴봐야 한다.",
    "heat": 3,
    "sources": [
     {
-     "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\"...G20에서 신경전",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWi00U2dpTHJGbk1pZzNFbkw1REtvMmUyR2FpV19RYlBIZV9kNXZESGdCYzBUTDZZRGQzMDBNZkhjdUIxWFg3Z1pfUmxDREw3bmMyT2JBbEZlV3E0T1E?oc=5",
-     "source": "YTN",
-     "published": 1797295620000
+     "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVDBOSmJEZU5ZSThFS3NGQzFDVmRxUmhSSXBEbjZCRDJQRUJxNzc2QlFadUExX3RLeEdnRzVDeFNDamZ2cWtleEdjbDFLR2NHRVRrTFNYX2dNQQ?oc=5",
+     "source": "한국경제",
+     "published": 1798107182000
     },
     {
-     "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 키워”",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BaGo1Z0tFcF9GQ2x0dTdwdDZVRUhoRV9Yc0tQcXQtbVZaTTVESkRCVmFQUWU3WERLX1FkbElXU3A5Y1VmMmFlc3ZRVDZmV01YZ1JOclozQ1FmbldMeF84VFVFS0VZOGx0VFA2QmZUdw?oc=5",
-     "source": "한겨레",
-     "published": 1797286560000
-    },
-    {
-     "title": "美中 '관세·반도체 통제' 해법찾기 삐걱",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4S25IUmtEUGNuMzM1LTFYVWw0Z09sd3hNZklGa2R4WUtBUy00YnBZcnhqVVZwaVlJbFNXQTVjNGtwdnl2UWVpNHNjX0o5LVlGMVFBYXp0YWxybGxSc2ZfQ0NMTXQzSHZr0gFuQVVfeXFMTkVqY2RUa29BakFIUXpMOFFkSWxBZkh3cFlUVC1xUldBc3NoU2k2QlFEYXdqX25wR2ZOY3FrTnFzaV96M09peE8yd19Ccks2bTFHay03eVltSTQ1TXgwdl9fazdsS1g2dmtOMF9QT0E?oc=5",
-     "source": "머니투데이",
-     "published": 1797360300000
+     "title": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VQlo4X2x5VVJRMnMwUE1UQ0Etc19udU1XVHBrT01CR1NKRmZEX29XdEc0azdRSG5mMXlKQUJwZkVRU2UwZngxRUNvSjBTRGNS?oc=5",
+     "source": "문화일보",
+     "published": 1798080921000
     }
    ],
-   "added_on": "2026-12-16"
+   "added_on": "2026-12-25"
   },
   {
    "id": "us_mexico_section_301",
@@ -716,36 +712,16 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "이 대통령·시진핑 회동과 정상외교",
-   "added": "기촉법 국회 통과와 필리버스터 대치"
-  },
-  {
-   "side": "domestic",
-   "removed": "한준호 임명 강행 파장",
-   "added": "이 대통령 지지율 20%대 최저 하락"
+   "removed": "트럼프 경제 책사의 한국 반도체 흑자 발언",
+   "added": "윤석열 명태균 여론조사 무상수수 무죄 확정"
   },
   {
    "side": "international",
-   "removed": "미국 금리 인상과 고금리 장기화 우려",
-   "added": "EU·인도 자유무역협정 서명"
+   "removed": "G20 미·중 관세와 보호무역 신경전",
+   "added": "미중 관세 휴전 속 반도체 희토류 기술전쟁 확전"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-09",
-   "changes": [
-    {
-     "side": "domestic",
-     "removed": "SK하이닉스 미국 공장 철회 보도",
-     "added": "사이버 안보 입법 20년째 표류"
-    },
-    {
-     "side": "international",
-     "removed": "미 상원 척 슈머 용퇴 선언",
-     "added": "일본은행 기준금리 1.5% 인상 방침"
-    }
-   ]
-  },
   {
    "date": "2026-12-10",
    "changes": [
@@ -951,6 +927,21 @@
      "side": "international",
      "removed": "미국 금리 인상과 고금리 장기화 우려",
      "added": "EU·인도 자유무역협정 서명"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "트럼프 경제 책사의 한국 반도체 흑자 발언",
+     "added": "윤석열 명태균 여론조사 무상수수 무죄 확정"
+    },
+    {
+     "side": "international",
+     "removed": "G20 미·중 관세와 보호무역 신경전",
+     "added": "미중 관세 휴전 속 반도체 희토류 기술전쟁 확전"
     }
    ]
   }

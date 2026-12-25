@@ -1,40 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T22:54:29.015Z",
+ "generated_at": "2026-12-25T06:00:46.409Z",
  "model": "gemini-3.5-flash",
- "headline": "코스피 지수가 상승하고 미국과 중국은 무역휴전을 연장했다.",
- "summary": "코스피 지수는 전일 대비 +1.41% 오른 5,246.43으로 장을 마감했다. 미국과 중국은 무역휴전(무역 갈등을 잠시 멈춤)을 내년 7월 10일까지 6개월 연장하기로 합의했다고 전했다.",
+ "headline": "주요 주가지수와 원자재 가격이 오르며 시장이 상승세를 나타냈다.",
+ "summary": "코스피는 전일 대비 +0.44% 오른 5,246.43에 장을 마감했다. 반도체 투자심리가 나아지면서 지수가 오름세를 보였다는 보도가 나왔다.",
  "sources": [
   {
    "title": "반도체 투자심리 개선…코스피, 5,246에 장마감",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
    "source": "연합뉴스TV",
    "published": 1798106520000
-  },
-  {
-   "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"(종합)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUzVhWGpYRmk4NXpVcVdjU1pfa1dDWmNLNVhJZVR1ZVA3RkxEd0pPWHI2aWhBbVNpR3U4NktiVXg0YThZb2YtZk5OQkM1di1QcmhiVXFvdGtyQkxGZFZhNdIBYEFVX3lxTFBwUzVhWGpYRmk4NXpVcVdjU1pfa1dDWmNLNVhJZVR1ZVA3RkxEd0pPWHI2aWhBbVNpR3U4NktiVXg0YThZb2YtZk5OQkM1di1QcmhiVXFvdGtyQkxGZFZhNQ?oc=5",
-   "source": "연합뉴스",
-   "published": 1798064389000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "명태균 여론조사 무상수수 사건 재판 결과는 어떻게 나왔나?",
-    "hint": "윤석열 대통령이 해당 재판에서 무죄를 확정받았다고 전했기 때문이다.",
+    "q": "윤석열 전 대통령의 무상 여론조사 수수 혐의 재판 결과는 어떻게 나왔나?",
+    "hint": "대법원에서 무죄 판결이 확정되었다.",
     "sources": [
      {
-      "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ycVdCVjJBQkJQa3FZS0liMUVxdWE2WGVBTWFFUlBUZnhEVUtlVU9DVUdqMEd6NEJKeFRHRGdma3RzblZfSGVvVE9LRFJMbWMwZGlwWnhLejlhUQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": 1798080784000
+      "title": "[속보] ‘명태균 무상 여론조사’ 윤석열 무죄 확정",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aEg3QWJPeEpnSUM1MGRabnVuYmhKVlFBNmQ5aFRNLXlVQ0R6d2lRUThWZzBsYTFJZlZhMldheU43SnFIUWdncl9UUXFJamNWb1kwSEFCcUlwZ9IBX0FVX3lxTE5BcVUtX3plaHVCN2RSZXhzUlB3bjRGRkJ3TlJNdHYtb2E4NHNvRHJxNXhQa3djenFkb0hGNklGaUIwQ2trZWJNTGlDREpROGFHdEVEUndiVlJWeEZPVmZJ?oc=5",
+      "source": "경향신문",
+      "published": 1798078080000
      }
     ]
    },
    {
-    "q": "여야 정치권이 한국은행 주소 이전 문제로 다투는 이유는 무엇인가?",
-    "hint": "한국은행 주소지를 세종으로 옮기는 입법안을 두고 대립하고 있기 때문이다.",
+    "q": "한국은행 주소지 이전을 두고 정치권이 대립하는 이유는 무엇인가?",
+    "hint": "여야가 세종시 이전 추진과 제외를 두고 의견을 달리한다.",
     "sources": [
      {
       "title": "여야, ’한은 이전’ 입법 공방…“주소지 세종으로“ vs “이전 제외“",
@@ -47,26 +41,26 @@
   ],
   "주식": [
    {
-    "q": "SK하이닉스가 내년에 반도체 펀드에 넣기로 한 돈은 얼마인가?",
-    "hint": "SK하이닉스가 AI·반도체 펀드에 13.4조원을 출자한다고 발표했기 때문이다.",
+    "q": "SK하이닉스가 내년 반도체 펀드에 얼마를 내기로 결정했나?",
+    "hint": "AI와 반도체 펀드에 13조 4천억 원을 출자한다.",
     "sources": [
      {
-      "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
-      "source": "JTBC",
-      "published": 1798091340000
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5",
+      "source": "연합뉴스",
+      "published": 1798065886000
      }
     ]
    },
    {
-    "q": "스페이스X가 구매할 예정이라고 알려진 엔비디아 칩 규모는 얼마인가?",
-    "hint": "스페이스X가 내년 엔비디아 AI칩 334조원어치를 산다는 전망이 나왔기 때문이다.",
+    "q": "마이클 버리는 엔비디아 주식을 팔고 어떤 종목을 사들였나?",
+    "hint": "엔비디아를 매도하고 브로드컴 주식을 매수했다.",
     "sources": [
      {
-      "title": "엔비디아 AI칩 334조원어치 구매 전망에…스페이스X 주가 '들썩'",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxUlRpNmhobG5sVk5zcTE4dzB5Snl1Y1FoS1ZTZjdWdS1RMy1PT2taWW82OThyY2ZYdV9jZUFiRFg1VDY5MVI4NmgtXzV3Uy1fTnk4WmxGUVVqQQ?oc=5",
-      "source": "한국경제",
-      "published": 1798101314000
+      "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Mm9Xb0FiQ3JucXczWEJab3lFbG1mQUJTdFdIMDBKQ1lnUW5Md1JVbTQ5LUk0ell2YkFWVmJ0LVJMSWtuVnF4Um9nVlNJdnZvUERoRXhrVWw5MkXSAWBBVV95cUxQMWc2Z014MEdkSzNfNzVGd3dkcjJ1dTExbzVYQlJuZlQxSUJsdkx4YXktS3dpa25wcGtlOUY5M211alhIRGtXRldfOEo4ZVc3OXpmS05xeTdiTms1akJjZVE?oc=5",
+      "source": "연합뉴스",
+      "published": 1798091132000
      }
     ]
    }
