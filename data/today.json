@@ -1,22 +1,28 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T06:00:46.409Z",
+ "generated_at": "2026-12-25T13:45:59.320Z",
  "model": "gemini-3.5-flash",
- "headline": "주요 주가지수와 원자재 가격이 오르며 시장이 상승세를 나타냈다.",
- "summary": "코스피는 전일 대비 +0.44% 오른 5,246.43에 장을 마감했다. 반도체 투자심리가 나아지면서 지수가 오름세를 보였다는 보도가 나왔다.",
+ "headline": "코스피가 5,246.43으로 오르며 주식 시장이 오름세를 보인다.",
+ "summary": "코스피 지수는 전일 대비 +0.44% 오른 5,246.43으로 장을 마감했다. SK하이닉스는 13.4조원 규모의 AI(인공지능) 펀드 출자 소식을 알렸다.",
  "sources": [
   {
    "title": "반도체 투자심리 개선…코스피, 5,246에 장마감",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
    "source": "연합뉴스TV",
    "published": 1798106520000
+  },
+  {
+   "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
+   "source": "JTBC",
+   "published": 1798091340000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "윤석열 전 대통령의 무상 여론조사 수수 혐의 재판 결과는 어떻게 나왔나?",
-    "hint": "대법원에서 무죄 판결이 확정되었다.",
+    "q": "윤석열 전 대통령의 명태균 여론조사 관련 재판 결과는 어떻게 나왔는가?",
+    "hint": "무상 여론조사 혐의에 대해 법원이 무죄를 확정했기 때문이다.",
     "sources": [
      {
       "title": "[속보] ‘명태균 무상 여론조사’ 윤석열 무죄 확정",
@@ -27,8 +33,8 @@
     ]
    },
    {
-    "q": "한국은행 주소지 이전을 두고 정치권이 대립하는 이유는 무엇인가?",
-    "hint": "여야가 세종시 이전 추진과 제외를 두고 의견을 달리한다.",
+    "q": "한국은행 본부를 세종으로 옮기는 법안에 여야는 어떻게 맞서는가?",
+    "hint": "주소지를 세종으로 바꾸자는 안과 이전에서 빼자는 안이 맞서기 때문이다.",
     "sources": [
      {
       "title": "여야, ’한은 이전’ 입법 공방…“주소지 세종으로“ vs “이전 제외“",
@@ -41,26 +47,26 @@
   ],
   "주식": [
    {
-    "q": "SK하이닉스가 내년 반도체 펀드에 얼마를 내기로 결정했나?",
-    "hint": "AI와 반도체 펀드에 13조 4천억 원을 출자한다.",
-    "sources": [
-     {
-      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5",
-      "source": "연합뉴스",
-      "published": 1798065886000
-     }
-    ]
-   },
-   {
-    "q": "마이클 버리는 엔비디아 주식을 팔고 어떤 종목을 사들였나?",
-    "hint": "엔비디아를 매도하고 브로드컴 주식을 매수했다.",
+    "q": "영화 빅쇼트의 실제 인물 마이클 버리는 어떤 주식을 팔았는가?",
+    "hint": "엔비디아 주식을 팔고 브로드컴 주식을 새로 사들였기 때문이다.",
     "sources": [
      {
       "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Mm9Xb0FiQ3JucXczWEJab3lFbG1mQUJTdFdIMDBKQ1lnUW5Md1JVbTQ5LUk0ell2YkFWVmJ0LVJMSWtuVnF4Um9nVlNJdnZvUERoRXhrVWw5MkXSAWBBVV95cUxQMWc2Z014MEdkSzNfNzVGd3dkcjJ1dTExbzVYQlJuZlQxSUJsdkx4YXktS3dpa25wcGtlOUY5M211alhIRGtXRldfOEo4ZVc3OXpmS05xeTdiTms1akJjZVE?oc=5",
       "source": "연합뉴스",
       "published": 1798091132000
+     }
+    ]
+   },
+   {
+    "q": "SK하이닉스가 서울 강남의 옛 호텔 부지를 사들인 이유는 무엇인가?",
+    "hint": "강남 신사옥을 짓기 위해 옛 르메르디앙호텔 부지를 매입했기 때문이다.",
+    "sources": [
+     {
+      "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남 신사옥 추진",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxamgzdzk4TEE5SGQyY1lPZUdDdURqeF8zdHFlSTctaVVsUlRVd05aek9DM1VxaDZyMWpQbWR6Mm9yc3dLVkVndDFZUGl5V2x4d0Y5T01zZ2NkLTTSAWBBVV95cUxPTzNYWWZJTkdCME9KVXdtX3VuanpYQ3JBUEhYbDBWR21pWm4zOHdITWJBOHlrd1lCcnhTVE1jS1MxUG0ycHlETTJVRWxjd19OdVFueU1EUENxLVZwRF8zR3I?oc=5",
+      "source": "연합뉴스",
+      "published": 1798088692000
      }
     ]
    }
