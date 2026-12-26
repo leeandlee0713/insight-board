@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612261300",
- "generated_at": "2026-12-26T13:00:29.840Z",
+ "briefing_id": "brf-202612262149",
+ "generated_at": "2026-12-26T21:49:07.582Z",
  "mode": "rule",
  "item_count": 13,
  "market_snapshot": [
@@ -44,8 +44,8 @@
   {
    "symbol": "CL=F",
    "label": "WTI 유가",
-   "price": 80.93,
-   "changePct": -0.44286002149444004
+   "price": 80.63,
+   "changePct": -0.8119091008661594
   },
   {
    "symbol": "GC=F",
@@ -98,14 +98,14 @@
   {
    "symbol": "BZ=F",
    "label": "브렌트유",
-   "price": 88.22,
-   "changePct": -2.6806414616387886
+   "price": 87.94,
+   "changePct": -2.989521765319836
   },
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 49216.18,
-   "changePct": -1.2835912460298804
+   "price": 49182.15,
+   "changePct": -1.3518476484954411
   },
   {
    "symbol": "AUDUSD=X",
@@ -200,8 +200,8 @@
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6803,
-   "changePct": -0.371356478362983
+   "price": 6.6713,
+   "changePct": -0.5055806586684697
   },
   {
    "symbol": "^TWII",
@@ -261,7 +261,7 @@
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
    "price": 1.2796,
-   "changePct": -0.013331507613900673
+   "changePct": 0.3590315101580588
   },
   {
    "symbol": "^GSPTSE",
@@ -598,21 +598,29 @@
      "published": 1798251536000
     },
     {
-     "id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1",
-     "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
-     "source": "한겨레",
+     "id": "a3a6e19b19b680960cd23b12eb7298d4aefe5c66943f7b91612bf99c176e9310",
+     "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
+     "source": "연합뉴스",
      "domain": "거시",
-     "published": 1798165800000
+     "published": 1798318025000
     }
    ],
    "analysis_kind": "rule"
   },
   {
    "domain": "정치·정책",
-   "summary": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
+   "summary": "한국 '헌법'까지 문제 삼은 미국…보호무역주의, '주권 침해' 새전선",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "3f7aafc3dac98b9628191144b530f0342ac8be358598d0c11559b57840637c19",
+     "title": "한국 '헌법'까지 문제 삼은 미국…보호무역주의, '주권 침해' 새전선",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOMkxDbXJTbXZVb1o0NlBLWHZLVEIyUFp3cVR3YlVTNjRaS1FfM01GVUhabjgyazdacW1HTkkxdDN5ejc4U0ZLZlVPWUx5am1MV3hoeUtZM2l1ZjRtZ0pUOTJObGd5bnNDRTR30gFwQVVfeXFMUEdrWWRkbW55SzJCX3pDa2M5VjJRT3BKZFFsZ09NZzc0RHZxcnZrZGRmOWlLMlRBZTItNVRsR181SlBFTnFKMzRtT1RaSURyYlk1djhpYkYzNWFrQmhGY2tzWlBjejBqNlJSVUg5c2RGcg?oc=5",
+     "source": "머니투데이",
+     "domain": "정치·정책",
+     "published": 1798319100000
+    },
     {
      "id": "b9a2354ef1f24962b69d7167d5c803dc4f1467970919a89928ba02dd0406cd1d",
      "title": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
@@ -620,14 +628,6 @@
      "source": "뉴시스",
      "domain": "정치·정책",
      "published": 1798286848000
-    },
-    {
-     "id": "a0ccd666a4d7f2c3078070459fcd8b7cc28b0ad4a1df9c78030d66e1ad7dd542",
-     "title": "조희대 탄핵 공방, 국회 넘어 거리로…360㎞ 청년 행진 놓고 여야 ‘격돌’",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80VmFpXzdVUmpUTlgzMlA0SkRhLVFhd05nVHY0SllLZ0diSlpMX0F1N1JrdEg1RU04RC0zbnVVYUFqUjJYdzJfOC1wUlFzWUdPeUVOX2t0WktYTk9nN2d2LUFLUmkxU3FaMy1ERW9kVnE?oc=5",
-     "source": "서울신문",
-     "domain": "정치·정책",
-     "published": 1798257334000
     }
    ],
    "analysis_kind": "rule"
@@ -644,6 +644,14 @@
      "source": "서울경제TV",
      "domain": "기업·주가",
      "published": 1798252706000
+    },
+    {
+     "id": "87dee4aea4279750b66a602eab7ced4e111ef944e152cd9ca7b7189cfd6b3b06",
+     "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1798250545000
     }
    ],
    "analysis_kind": "rule"
@@ -668,6 +676,62 @@
  ],
  "policy_issues": [],
  "clustered_signals": [
+  {
+   "id": "cluster-1btfxfg",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+   "representative": {
+    "id": "a3a6e19b19b680960cd23b12eb7298d4aefe5c66943f7b91612bf99c176e9310",
+    "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
+    "source": "연합뉴스",
+    "domain": "거시",
+    "published": 1798318025000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798321747582,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "a3a6e19b19b680960cd23b12eb7298d4aefe5c66943f7b91612bf99c176e9310"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-lzt39t",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+   "representative": {
+    "id": "79ff7cb1aa6832486576b09f35b624c14b61d96f68ac995873f560b23fd420fe",
+    "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYnhBWXJNM0s4QXdiUFhXTFlkSlNZRjlfYS1PQTE1ZjI2NDhvaW93cm9QOU5Rbml0VW5WTlYwZTRHVnd2LWFaRVhvVHZqTmVfaW9ZS3g5SHBCNjjSAWBBVV95cUxQcjdVVXlvTG9MSXl2TVNqak5KT1piVVB1SEZvS0JCWk1sZ1JURGo2VjE0VVhpZVZxSmJxRS00Mi1FczhzMzVwdUlvN29MVDczTVBhUTU1dHBDTy0yMFM4Qm0?oc=5",
+    "source": "연합뉴스",
+    "domain": "거시",
+    "published": 1798318023000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798321747582,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "79ff7cb1aa6832486576b09f35b624c14b61d96f68ac995873f560b23fd420fe"
+   ],
+   "method": "title_similarity"
+  },
   {
    "id": "cluster-1rjvm4k",
    "domain": "거시",
@@ -2203,6 +2267,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-hkut4a",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\"",
+   "representative": {
+    "id": "66f1f668b402d8167c0d49321c50eeb76beaa7f18dc360ce67ac3241b8c70cb0",
+    "title": "역대급 실적에도 반토막 난 엔비디아…\"AI 산업 '돈 버는 공식' 바뀐 탓\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Dc3MxcWdDX2hCd3I2Zy1tZ08yUGM4c2x1VVJ5THJUWnplN0JDY2VsZkxKNHB2cFZnMVdWTWlRZlRJVnBYc1FYblJlbXE5d0hvSDJZVmQ2T2w2VVZtVGFhatIBeEFVX3lxTFBXMXRpV0ZaLXNjUDQtODJsbFhaWGNYQURZMUhxS09tcnVLYUtsNVBJVmhidWNXS3gzSW53UFB1aDFDd2JnZWhQNnBXZzBhbngyczkxWW1OY2ZLWnJRTDFrUWJTZkhUNWZIX2tXY0lBT19wb1RFbDFhdg?oc=5",
+    "source": "뉴시스",
+    "domain": "기업·주가",
+    "published": 1797953400000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798321747582,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "66f1f668b402d8167c0d49321c50eeb76beaa7f18dc360ce67ac3241b8c70cb0"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1fzdtnw",
    "domain": "기업·주가",
    "domains": [
@@ -3013,58 +3105,30 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-zxt7s2",
+   "id": "cluster-10a4q37",
    "domain": "정치·정책",
    "domains": [
     "정치·정책"
    ],
-   "title": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
+   "title": "한국 '헌법'까지 문제 삼은 미국…보호무역주의, '주권 침해' 새전선",
    "representative": {
-    "id": "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527",
-    "title": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14UnpQZUNPb0l1cW13b3FWajlZTUNnaFhtalNCMzB4Yk1PazFtQzAwMW9naTV5cFU0SVNpamN2bDVaLU1VSm9SbkwxY21hWE11REFHQTZTV3NibkJfSmpGczcxS3k1dmZ4NWI0SdIBckFVX3lxTE84RWs4ME4tZVYxRW03MGtjUEZXZ0hldnNBSkItTC1LZm4xR2tfaW50SVZJWjJnVjNpRDNkVFZBOEtndjkyLTNtdS1SMVdsUEVfUzhYQkVKc2JSSFNUNDZBc1p5enpaZkcxcjJzbVZ0eWpEQQ?oc=5",
+    "id": "3f7aafc3dac98b9628191144b530f0342ac8be358598d0c11559b57840637c19",
+    "title": "한국 '헌법'까지 문제 삼은 미국…보호무역주의, '주권 침해' 새전선",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOMkxDbXJTbXZVb1o0NlBLWHZLVEIyUFp3cVR3YlVTNjRaS1FfM01GVUhabjgyazdacW1HTkkxdDN5ejc4U0ZLZlVPWUx5am1MV3hoeUtZM2l1ZjRtZ0pUOTJObGd5bnNDRTR30gFwQVVfeXFMUEdrWWRkbW55SzJCX3pDa2M5VjJRT3BKZFFsZ09NZzc0RHZxcnZrZGRmOWlLMlRBZTItNVRsR181SlBFTnFKMzRtT1RaSURyYlk1djhpYkYzNWFrQmhGY2tzWlBjejBqNlJSVUg5c2RGcg?oc=5",
     "source": "머니투데이",
     "domain": "정치·정책",
-    "published": 1797714900000,
+    "published": 1798319100000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1797742715745,
+    "firstSeen": 1798321747582,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "a8b4bac135eaa53de96635ef38a277c0a3252f5074a3e9230aed198126cfc527"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-16xcx90",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
-   "representative": {
-    "id": "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5",
-    "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sU1JtbHpMdUFTQkxSSlR6NjNTQ0ttZ3U5NE1KOHZidmF5LThvb0NwdGs0aHlSLVBEZWVkTXd5UGtJb2FvbDBjQnFCUi1XQi03V1lfQlE5RlJYbFpxOGVOMzNxZy04ZW9ETmxIRm9yekdVclRrc0REdnI1RQ?oc=5",
-    "source": "JTBC",
-    "domain": "거시",
-    "published": 1797697574000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797715027040,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "0800fa7774bd654aced916a19ec80cbdbddcdf600527a19438f0e69e0251fee5"
+    "3f7aafc3dac98b9628191144b530f0342ac8be358598d0c11559b57840637c19"
    ],
    "method": "title_similarity"
   },
@@ -3177,6 +3241,34 @@
    "related": [],
    "item_ids": [
     "6eafcdeb5a9a7732106f9b9e6cdc549360e567933e79fa2948654515be09c2a3"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-lhe0yd",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
+   "representative": {
+    "id": "87dee4aea4279750b66a602eab7ced4e111ef944e152cd9ca7b7189cfd6b3b06",
+    "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1798250545000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798321747582,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "87dee4aea4279750b66a602eab7ced4e111ef944e152cd9ca7b7189cfd6b3b06"
    ],
    "method": "title_similarity"
   },
@@ -3390,6 +3482,67 @@
    "related": [],
    "item_ids": [
     "f879614ddc401c96dab5f02fbd5c6c66e273b245cb95297ba73fa38c8b89f532"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-101bpsm",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "김건희 이어 윤석열도…‘명태균 여론조사’ 무죄 확정",
+   "representative": {
+    "id": "dbf4d1345180730178b09f0ac474e74600dae89cfb00813184e38b3c46efbea9",
+    "title": "김건희 이어 윤석열도…‘명태균 여론조사’ 무죄 확정",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lSUQ2YXg5UTlMWDZQbTVtbDZ5dlg0cWd2bVV3SWhrV2haX1hkNHpwZnE2Si1rLVdhbEFxWUZfdm1iXzBmd3RkQ3hpSTFneFBJRFlGaw?oc=5",
+    "source": "JTBC",
+    "domain": "정치·정책",
+    "published": 1798109160000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798321747582,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "ad696bb71705768d86e625a7aabb96b2c9f58d659e5010c6fa4d661cad35c30c",
+     "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정(종합)",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ycVdCVjJBQkJQa3FZS0liMUVxdWE2WGVBTWFFUlBUZnhEVUtlVU9DVUdqMEd6NEJKeFRHRGdma3RzblZfSGVvVE9LRFJMbWMwZGlwWnhLejlhUQ?oc=5",
+     "source": "파이낸셜뉴스",
+     "domain": "정치·정책",
+     "published": 1798080784000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798092125908,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "f3edb3be2675560daa3a41bd4aa887fd2f5177aadfa28f5528f074e017d8bccd",
+     "title": "[속보] ‘명태균 무상 여론조사’ 윤석열 무죄 확정",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aEg3QWJPeEpnSUM1MGRabnVuYmhKVlFBNmQ5aFRNLXlVQ0R6d2lRUThWZzBsYTFJZlZhMldheU43SnFIUWdncl9UUXFJamNWb1kwSEFCcUlwZ9IBX0FVX3lxTE5BcVUtX3plaHVCN2RSZXhzUlB3bjRGRkJ3TlJNdHYtb2E4NHNvRHJxNXhQa3djenFkb0hGNklGaUIwQ2trZWJNTGlDREpROGFHdEVEUndiVlJWeEZPVmZJ?oc=5",
+     "source": "경향신문",
+     "domain": "정치·정책",
+     "published": 1798078080000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798092125908,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "dbf4d1345180730178b09f0ac474e74600dae89cfb00813184e38b3c46efbea9",
+    "ad696bb71705768d86e625a7aabb96b2c9f58d659e5010c6fa4d661cad35c30c",
+    "f3edb3be2675560daa3a41bd4aa887fd2f5177aadfa28f5528f074e017d8bccd"
    ],
    "method": "title_similarity"
   },
@@ -3983,51 +4136,6 @@
    "related": [],
    "item_ids": [
     "9c04d1318909879634948f959f8eb7f6d30f432ff28e040003d7fd722134ac07"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-18eabh5",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정(종합)",
-   "representative": {
-    "id": "ad696bb71705768d86e625a7aabb96b2c9f58d659e5010c6fa4d661cad35c30c",
-    "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정(종합)",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ycVdCVjJBQkJQa3FZS0liMUVxdWE2WGVBTWFFUlBUZnhEVUtlVU9DVUdqMEd6NEJKeFRHRGdma3RzblZfSGVvVE9LRFJMbWMwZGlwWnhLejlhUQ?oc=5",
-    "source": "파이낸셜뉴스",
-    "domain": "정치·정책",
-    "published": 1798080784000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798092125908,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "f3edb3be2675560daa3a41bd4aa887fd2f5177aadfa28f5528f074e017d8bccd",
-     "title": "[속보] ‘명태균 무상 여론조사’ 윤석열 무죄 확정",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aEg3QWJPeEpnSUM1MGRabnVuYmhKVlFBNmQ5aFRNLXlVQ0R6d2lRUThWZzBsYTFJZlZhMldheU43SnFIUWdncl9UUXFJamNWb1kwSEFCcUlwZ9IBX0FVX3lxTE5BcVUtX3plaHVCN2RSZXhzUlB3bjRGRkJ3TlJNdHYtb2E4NHNvRHJxNXhQa3djenFkb0hGNklGaUIwQ2trZWJNTGlDREpROGFHdEVEUndiVlJWeEZPVmZJ?oc=5",
-     "source": "경향신문",
-     "domain": "정치·정책",
-     "published": 1798078080000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1798092125908,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "ad696bb71705768d86e625a7aabb96b2c9f58d659e5010c6fa4d661cad35c30c",
-    "f3edb3be2675560daa3a41bd4aa887fd2f5177aadfa28f5528f074e017d8bccd"
    ],
    "method": "title_similarity"
   },
@@ -5218,6 +5326,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1sv877h",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "'해양수도 도약 기대' vs '산은 제외 아쉬움'…부산 여론 희비 교차",
+   "representative": {
+    "id": "4e015da30345213b7c58c684c24c8a1451f1dbe48cc9c4839f95add6312367fa",
+    "title": "'해양수도 도약 기대' vs '산은 제외 아쉬움'…부산 여론 희비 교차",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zSjJYNmVvdUhwa0l1d3gwaklQTkJsUlNTbWs5cEFCUjlKc0hCM2NtZkhWRXlUdW5LVHN4N3A4UU9VQWYwVGxHdElySjNzZkhJcFdKWHp1SXh4WjJXS3NR?oc=5",
+    "source": "뉴스1",
+    "domain": "정치·정책",
+    "published": 1798007758000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798321747582,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "4e015da30345213b7c58c684c24c8a1451f1dbe48cc9c4839f95add6312367fa"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-2o50gn",
    "domain": "기업·주가",
    "domains": [
@@ -5463,9 +5599,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "12b69a0044081be88b58fb0209136e5741e665e02aef86ac8960178b9768b161",
+     "title": "12월 美 CB 소비자 신뢰지수 92.2·10.2P↓…\"코로나 이래 최대 낙폭\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vbnVaSVVHRklweVlZZDE0bURnQk1PWjF5NjFPOTlfdGRMY0FwVDl3V09iUThZUWYzRGJYSlNQejlRbnpvQ2dhenBPZHAxejNSNnJxTTVUZkJlY185bXJUUQ?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1797991555000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798321747582,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "807cf870750cec0e0d5b1a27a9e13eaed344c1f1aff465a5ddabb37fd8bf258d"
+    "807cf870750cec0e0d5b1a27a9e13eaed344c1f1aff465a5ddabb37fd8bf258d",
+    "12b69a0044081be88b58fb0209136e5741e665e02aef86ac8960178b9768b161"
    ],
    "method": "title_similarity"
   },
@@ -5491,9 +5644,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "940065e95de45c6684d701f1e7f37a97ffabeafd829ff20e8bc6c49a6fa28f0b",
+     "title": "기업예금 129조 늘어…은행 유동성 관리에 '경고등'",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlBZckt4aWpNUHQtOEhnTVhkcGE5RU55RXY1Ukl2UEg4QWFHYTRTMTloOXpZZlJXQzcyVV84VDJfVDVwS2dLZjRLRU40dEtvWi1ialhQYXV2M1JVQ2s2cEVJWTFuWTFOVkhmbk1nYk5oNUM4RWw2YzdvQ1hQM09pdg?oc=5",
+     "source": "이데일리",
+     "domain": "거시",
+     "published": 1797991204000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798321747582,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "0bc8e81e8864ec5dcb407a84776c7772daed8d0367c769db740cbe715dc44b3d"
+    "0bc8e81e8864ec5dcb407a84776c7772daed8d0367c769db740cbe715dc44b3d",
+    "940065e95de45c6684d701f1e7f37a97ffabeafd829ff20e8bc6c49a6fa28f0b"
    ],
    "method": "title_similarity"
   },
@@ -7255,6 +7425,34 @@
    "related": [],
    "item_ids": [
     "0ddefbcb5ca80cd94feef868435c8a21c3619677e7b48ee414a737fb82eeef52"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-zsbosj",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[2027 경제정책] 성장률 3배 뛰는데 일자리는 '뒷걸음'…민생 앞세운 이유는",
+   "representative": {
+    "id": "c3493d62205316ac97b8b4c617e07b1c2cc75ce18a90add70c180259bd23e887",
+    "title": "[2027 경제정책] 성장률 3배 뛰는데 일자리는 '뒷걸음'…민생 앞세운 이유는",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WZFg1b1R6VlMzWkZmNmtxYVVaZHRpU1p6LVdVZTYxUVY2NmFua1Y0dDFnOFFJMW5RSVg5YXYyVWkyM3pQQzZTM0xwYUJid0lZempkVUw0em02WGFB?oc=5",
+    "source": "뉴스핌",
+    "domain": "정치·정책",
+    "published": 1797903000000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798321747582,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "c3493d62205316ac97b8b4c617e07b1c2cc75ce18a90add70c180259bd23e887"
    ],
    "method": "title_similarity"
   },
@@ -9308,118 +9506,6 @@
     "7fb10bd0287cb2a91a49c08ffaf846b7dc5e49d3550705d03fe5b9f732c2e056"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1lxatxz",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "기촉법마저 일몰 위기…파병 연장안도 국회 파행에 표류",
-   "representative": {
-    "id": "6ce253ff311579e7c9415382ff31508985dd94f622e12840f5429ef34339fa80",
-    "title": "기촉법마저 일몰 위기…파병 연장안도 국회 파행에 표류",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00RWs1Z3VRZzFLWnJ4XzdUSjVVWHBUVDNHd0JkMzhEOVlGWVhuYlZrSUpHZkxSVUNORWlyX1pDTmh4VW5rcDd2QnhmeFp0azNhUTF4aXl5RFFjVFNFd2tTMkFLM19JcHUwSk5z0gFwQVVfeXFMTlczRkhiZnF5ZkZvTnJCNXZWNzZPMFNWSC1DR2sxT1RUTFNFZ1NqYWtPQ2V1SXdjOVJhVnkzS3RScUdWSEsta18yMEFKQXRoRXNPRVNWV1c0Y1RjcFFlWTVzVFM1LWtWRmdHeUJZanhaXw?oc=5",
-    "source": "머니투데이",
-    "domain": "정치·정책",
-    "published": 1797716700000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797742715745,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "6ce253ff311579e7c9415382ff31508985dd94f622e12840f5429ef34339fa80"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-4i5a52",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
-   "representative": {
-    "id": "96a5c9f4fb78681e40c296b5ef3b6566ea690040cf2904637b92ae30e2768ccc",
-    "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODNWNlpjQnplb2dJbHFISFJrQk9ITDcwM2JOSTZya2drck83bHNXeWRScGNrZllZc185NVNDM010YU1TemdYYnMzemdyeERJYzlONmVBdjFObUHSAWBBVV95cUxQbjRMc1NCMEFkZ2hnamlHQnZaZTRpM0dSSHE2Nkt0cDBGV0hpXzlSMVFCOE5idEIydGZZay1lU0o2XzQySld5Tzl1dVZBU0hTS3BMS3hncG5DX242Nl9XMWI?oc=5",
-    "source": "연합뉴스",
-    "domain": "기업·주가",
-    "published": 1797715861000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797742715745,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "96a5c9f4fb78681e40c296b5ef3b6566ea690040cf2904637b92ae30e2768ccc"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-6yk9do",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
-   "representative": {
-    "id": "28cb1d6aabc4ad571fd8ca016a90aa071a472b89ccfce98702b0f13623c8bf8f",
-    "title": "정쟁에 멈춰 선 국회…기업 경영계획도 '시계제로'",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkOW1va3o4UlhrVFV5WTRFVEx0eFdSU3ZXOFBDREUxY01DYThvV3NQU2JnMXhOUmFGSVBiZ3JTbUZ6ci12MDFBd1ZEcVR2ZGRVN05DY3VXYml6WFVfamJIaktueEw3STdjNUZR0gFwQVVfeXFMTjl5LTNGMVg2YktHbGpzRTQ1MGxQTGVRZHprb2J2TkNYVjgyM0VQNWp2RjJiXzRFV0tuT3lWLTN4SFNCR0w0WlNoT25NUW8wb1B1QkRGZnIzWFFYVTdkRFV2SnctRUVsNy1JOFBRYnJtZw?oc=5",
-    "source": "머니투데이",
-    "domain": "정치·정책",
-    "published": 1797714000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797715027040,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "28cb1d6aabc4ad571fd8ca016a90aa071a472b89ccfce98702b0f13623c8bf8f"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-yc7ebp",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
-   "representative": {
-    "id": "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0",
-    "title": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 ‘올인’",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZFk2N2VDQjMteXNfMExpdE5rTWVyT3Z5eFZRNnl1U0UxTHQwT0hpTkRnZXNMclY5UUFzb3dnaVdKVWhUVzlIdWZOMzRqNk9BRmxPblNOSXFJOXJGTmZTM1pFcnFHQ3NiV0RpazZkQkHSAXRBVV95cUxQSF9jN0c5eHR3aC1pSVFybU9QekRVUV9SV3dTVmZzRnNFV3pmX284MXRoLUNtLUFuVEFValpoVmV4TF95THhONHhqZEJrRDB0M05vZjVMd2R5RXhGTTFTQXNUcHh2TmhTd0VOak9WZjdxZjZGLQ?oc=5",
-    "source": "조선일보",
-    "domain": "기업·주가",
-    "published": 1797714000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797715027040,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [],
@@ -9476,6 +9562,14 @@
      "source": "서울경제TV",
      "domain": "기업·주가",
      "published": 1798252706000
+    },
+    {
+     "id": "87dee4aea4279750b66a602eab7ced4e111ef944e152cd9ca7b7189cfd6b3b06",
+     "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1798250545000
     }
    ],
    "analysis_kind": "rule",

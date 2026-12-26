@@ -1,22 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T13:02:31.810Z",
+ "generated_at": "2026-12-26T21:49:15.890Z",
  "model": "gemini-3.5-flash",
- "headline": "주요 주가지수가 올라 시장에 온기가 돈다.",
- "summary": "S&P 500 지수가 전일 대비 +0.71% 올라 7,430.93을 기록한다. 연준(미국 중앙은행)이 내년 1월에 금리를 올릴 것이라는 전망이 나온다.",
+ "headline": "코스피와 주요 주가 지수가 오르고 미국 금리 움직임에 관심이 모인다.",
+ "summary": "코스피 지수는 전일 대비 +0.44% 오른 5,246.43을 기록한다. 미국 연준(중앙은행)이 1월에 금리를 올릴 수 있다는 전망이 나온다.",
  "sources": [
   {
-   "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
-   "source": "한겨레",
-   "published": 1798165800000
+   "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5",
+   "source": "이데일리",
+   "published": 1798251536000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "한미외교 발표문을 두고 여야가 왜 다툴까?",
-    "hint": "한미외교 발표문의 단어 표기를 놓고 정치권에서 서로 다른 지적이 나온다.",
+    "q": "여야가 한미외교 발표문 단어를 놓고 왜 싸우고 있을까?",
+    "hint": "발표문에 특정 단어가 빠졌다는 주장이 나와 여야 공방이 생겼다.",
     "sources": [
      {
       "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
@@ -27,40 +27,46 @@
     ]
    },
    {
-    "q": "정치권에서 조희대 대법원장 탄핵을 둘러싸고 어떤 반응이 나올까?",
-    "hint": "여야가 조희대 대법원장 탄핵 문제를 두고 말싸움을 이어간다.",
+    "q": "여론 지지 없는 탄핵 추진에 대해 정치권 반응은 어떨까?",
+    "hint": "여당(집권당)의 실수로 탄핵 추진 논란이 커지고 있다는 보도가 나온다.",
     "sources": [
      {
-      "title": "與 이개호 \"조희대 옹호, 전남대 답지 못해\" 일갈...한동훈 \"당신들 시대 끝났다\"",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LMnVLYkFoWldNMXplZkxxWWxCYWc5dDZFSmlzaEUyYW1tNjVGUy1zLWdLM01acVF4VWpOVG9ERnc2MzFOQmVlNE1tNks5U1dhS1UzVURFWE1kbmNiQ2liU3FOTlJqT2VjWmhqenBn0gFzQVVfeXFMUFVDellmYzNJb3l0aFVaSGt1TG5kRjRIcnhDRVFYNmlBREJ6TDJCSjFGVzlZbnFuOEdZaXZTTmRQRWd2M1JEcF9kd2RweGlWQXdLMkpLNGhYOWpWOThfbHNKQVR1SnRERUhHZjR6OGlJVWQtOA?oc=5",
-      "source": "한국일보",
-      "published": 1798171920000
+      "title": "여론 지지 없이 탄핵 추진 되겠나…잇단 실언으로 기름붓는 與",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyUFJjNThGWFE2dHEwNDQtVzRBd0VQTTRDbUY4R3o2YXNkbjR1Vnh2dWplaTBqeFRjdFN4dmNYUEJVSUZLYjh0dUtXTWV2aXRNX2fSAVNBVV95cUxPaGczZzcxSkdXbkxidF9wbnQyUWxVTDgwdGVqZ1pfN0NFQkVDOVBaamd1MVpZNjJRNEtJbS1HSnBleDRvZGdyUHpxUkFfSVY0MlZEWQ?oc=5",
+      "source": "서울경제",
+      "published": 1798243204000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "애플 주가는 최근 왜 껑충 올랐을까?",
-    "hint": "애플이 AI(인공지능) 투자를 아끼면서 주가가 27% 뛰어올랐다.",
+    "q": "애플 주가가 27%나 오른 배경은 무엇일까?",
+    "hint": "AI(인공지능) 투자를 아끼고 주주환원에 집중한 영향이 언급된다.",
     "sources": [
      {
       "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUVZtRS1CNUpMOXZ4bnFMM0YwR2wzbkV6T0N6OTV2aTJ4aUp6MlhKWlRJUjZfTGNLUlRVYV9CdV9JLTFPMTNSb3hpQlV6TnFJT3FJSU1oeVU5VDBXT0RYcVU4ZDE?oc=5",
       "source": "서울경제TV",
       "published": 1798252706000
+     },
+     {
+      "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
+      "source": "연합뉴스",
+      "published": 1798250545000
      }
     ]
    },
    {
-    "q": "트럼프의 무역 정책 발표가 시장에 어떤 영향을 줄까?",
-    "hint": "트럼프가 무역전쟁 우려 발언 하루 만에 물러섰다는 소식이 전해졌다.",
+    "q": "연준이 1월에 금리를 인상하면 시장은 어떻게 움직일까?",
+    "hint": "미국 연준(중앙은행)이 금리를 올리려 해 한국은행의 계산도 복잡해진다.",
     "sources": [
      {
-      "title": "\"대규모 무역전쟁\" 우려하더니…하루 만에 물러선 트럼프",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJSU52Vk4xbXcxcDdhSGx5UXNrc2xmTmlCUjQtZEExbERCaU5yRkczdUtoVjZmRG4yVzVEdzlIMkZieUh1X1RtTnM3UTRHRlNVZzZTZTJBdTdJdw?oc=5",
-      "source": "한국경제",
-      "published": 1798189057000
+      "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5",
+      "source": "이데일리",
+      "published": 1798251536000
      }
     ]
    }

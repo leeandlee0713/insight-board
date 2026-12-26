@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-26",
- "model": "gemini-4-hydrogen",
+ "reviewed_at": "2026-12-27",
+ "model": "gemini-3.5-flash",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -349,31 +349,31 @@
    "added_on": "2026-12-19"
   },
   {
-   "id": "trump_anthracite_tariff",
-   "title": "트럼프 수입 무연탄 관세 발표",
-   "what": "트럼프가 수입 무연탄에 100% 관세를 매긴다는 보도가 나왔다. 한국에는 15%를 적용한다는 소식이 전해졌다.",
+   "id": "us_korea_constitution_dispute",
+   "title": "미국의 한국 헌법 문제 삼기와 주권 침해 논란",
+   "what": "미국이 한국 헌법까지 문제 삼았다는 보도가 나왔다. 미국의 보호무역주의가 주권 침해 논란으로 퍼지고 있다는 소식이 전해졌다.",
    "sides": [
     {
-     "who": "트럼프",
-     "says": "수입 무연탄에 100% 관세를 적용한다."
+     "who": "미국",
+     "says": "보호무역주의를 내세우며 한국 헌법을 문제 삼는다는 소식이 전해졌다."
     },
     {
      "who": "한국",
-     "says": "15% 관세를 적용받는다."
+     "says": "미국의 요구가 주권을 침해한다는 우려가 나온다."
     }
    ],
-   "why": "수입 무연탄 관세를 강화하려는 의도로 풀이된다.",
-   "next": "한국에 미칠 관세 영향을 지켜봐야 한다.",
-   "heat": 3,
+   "why": "통상 갈등이 헌법과 주권 문제로 넓어질 수 있기 때문이다.",
+   "next": "한미 통상 마찰이 어떻게 전개될지 지켜봐야 한다.",
+   "heat": 2,
    "sources": [
     {
-     "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 적용",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TME8zZkw4ckZvYmpqRzlEY0VoRDk3WkZhWU9tUnB3R3VTTVdVYWQ3YVdFQm9OOHFwMDhndXhXeE1kVGdDckhObm5UREVuWnpEM3fSAVNBVV95cUxPQVdVWHQxbU5lZmtIWGF4UUZ2bEFOZFBkV0VOb2U4ZU1BTVh2ZGNmUVpiZUJDR2dxWXotVmw1M3JybEl6eGgtUlMzemx5VU5DcGlfQQ?oc=5",
-     "source": "서울경제",
-     "published": 1797922577000
+     "title": "한국 '헌법'까지 문제 삼은 미국…보호무역주의, '주권 침해' 새전선",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOMkxDbXJTbXZVb1o0NlBLWHZLVEIyUFp3cVR3YlVTNjRaS1FfM01GVUhabjgyazdacW1HTkkxdDN5ejc4U0ZLZlVPWUx5am1MV3hoeUtZM2l1ZjRtZ0pUOTJObGd5bnNDRTR30gFwQVVfeXFMUEdrWWRkbW55SzJCX3pDa2M5VjJRT3BKZFFsZ09NZzc0RHZxcnZrZGRmOWlLMlRBZTItNVRsR181SlBFTnFKMzRtT1RaSURyYlk1djhpYkYzNWFrQmhGY2tzWlBjejBqNlJSVUg5c2RGcg?oc=5",
+     "source": "머니투데이",
+     "published": 1798319100000
     }
    ],
-   "added_on": "2026-12-23"
+   "added_on": "2026-12-27"
   }
  ],
  "international": [
@@ -411,49 +411,31 @@
    "added_on": "2026-12-13"
   },
   {
-   "id": "russia_ukraine_holiday_truce",
-   "title": "러시아·우크라이나 연말연시 휴전 합의",
-   "what": "트럼프 대통령이 제안한 성탄절과 새해 두 차례 휴전에 푸틴 대통령과 젤렌스키 대통령이 모두 동의했다는 보도가 나왔다. 두 나라는 3404명의 포로 교환도 준비하고 있다고 전해졌다.",
+   "id": "iran_us_truce_talk_stalemate",
+   "title": "이란 외무장관의 미국 휴전 협상 난항 발언",
+   "what": "이란 외무장관이 미국과의 휴전 협상에 진전이 없다고 밝혔다는 보도가 나왔다. 미국의 경제 제재도 실패할 것이라고 말했다는 소식이 전해졌다.",
    "sides": [
     {
-     "who": "젤렌스키 대통령",
-     "says": "최대 9일간의 성탄절·새해 휴전 제안을 지지한다고 밝혔다. 지속적인 평화 협상의 기회라고 강조했다."
+     "who": "이란 외무장관",
+     "says": "미국과 휴전 협상에 진전이 없으며 경제 제재도 실패할 것이라고 말했다는 소식이 전해졌다."
     },
     {
-     "who": "트럼프 대통령",
-     "says": "푸틴 대통령이 연말연초 두 차례 휴전에 동의했다고 전했다."
+     "who": "미국",
+     "says": "이란에 경제 제재와 압박을 이어가고 있다는 소식이 전해졌다."
     }
    ],
-   "why": "오래 이어진 전쟁이 잠시 멈출 가능성이 생겼다. 종전 협상으로 이어질지 전 세계가 지켜보고 있다.",
-   "next": "실제 휴전 이행과 포로 맞교환, 추가 평화 협상이 진행될 전망이다.",
-   "heat": 3,
+   "why": "중동 지역 휴전 협상이 멈추면서 긴장이 계속될 수 있기 때문이다.",
+   "next": "미국과 이란의 추가 협상 여부를 지켜봐야 한다.",
+   "heat": 2,
    "sources": [
     {
-     "title": "러시아·우크라 \"연말·연초 두 차례 휴전\" 합의",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kMHNBYy01aUc5RlUxbkxZSU50Um1ENnRFYXo5a0szelBaa3hDQW5yR0xzR0NuT2pmb2s5enJtVG51TjFoNml2QlVlSmpwT1B2X2hBTkIxaWVjbVZ1ckxWRUZkTnAzWG1XMExR0gFmQVVfeXFMTXNvaVQ4MFhpX3kyYlR4UjcyOEllVG9hSEFmenF6ZVd5THJmaDBjQkliVFNJSVRXcmZ1NVRfUXVjUDFBLW12QUFaS3l4RW9rZEN1SmV5TnAyTmZCRGdXSC1wWGJ5N1Vn?oc=5",
-     "source": "SBS",
-     "published": 1797046081000
-    },
-    {
-     "title": "젤렌스키, 트럼프 ‘제안 성탄절·새해 휴전’ 지지…3404명 포로 교환 준비",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xTGxpN0R4MERfYVVjT0hHclpuWHVUREVOVkNJaXRmYmRsODRzbUVuRUp6bmZyZzF3YXBiRDM2Sks3TnQyUGVUM3dQM2pCWWZnQUtZVFZrcUhyMkZEdTRj?oc=5",
-     "source": "경향신문",
-     "published": 1797039720000
-    },
-    {
-     "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전에 동의\"... 젤렌스키도 호응",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGRFBjaTJ0VUUwcHgzMEMzcjU1aTV2UUs4Z1pqdlBXQnBaZVBYa01RSVl0YnhQbmlsc01wbWpveno5TDdqNjhfem5scGJHMUc0RDZoclZZSHY4TTJ3RS02YzkySkt1RFlzRnR6U1F30gFzQVVfeXFMT1B0bFpWb2dIN2pLYnNaNzlKcktsSUdsRzZ6MW5XdFNlUS1MbmwtZDF2VUk2OUFhWlpnNHJZS3ZWd2dwT2FmVWVmNzlwOFpYM2RLVFhTdFRzc01PS3RpbldXNUZTM2JCWGI5SDVhT3JEdkdMaw?oc=5",
-     "source": "한국일보",
-     "published": 1797039360000
-    },
-    {
-     "title": "젤렌스키도 트럼프 '성탄절·새해 휴전' 제안에 동의…최대 9일간",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SZ2lpUUlIOUdFcUJrank5dVhKY2toTE9Sb2VxUWdwTWRjaUFsRnRQdGVZcDJsLXZsSWIzbmdENUxfN3VPNGRPNFJQS3FySjd2YTdqNk5pWE1FaFI5cUE?oc=5",
-     "source": "뉴스1",
-     "published": 1797035518000
+     "title": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13dHhEOUVfYWc4bDBKU1hxZW9tUWFaekYxTlh3T2NhZWVFSDh4SlJWYzNONjVOWXBzVU1CU0haUDVhb3NhamQ4cnI3elNjaGhjM0IwdnE4cnRodjNIa2xNdtIBeEFVX3lxTE1GUnFVdTE5ejR5OXByaUdEU2xMZ1E4LTktcUx3N19yaXRuUjE2Y0xjU015T050WUx4X1VPZjJnMUxuWm84cTdEWjBub3plcVZEOWZFbkpFeS1FaTQ0MkxYN0w0Q21xdnBHYUhZVHJVdnMyeEdBWkpJUQ?oc=5",
+     "source": "뉴시스",
+     "published": 1798286848000
     }
    ],
-   "added_on": "2026-12-12"
+   "added_on": "2026-12-27"
   },
   {
    "id": "us_china_tech_war_escalation",
@@ -709,38 +691,19 @@
    "added_on": "2026-12-23"
   }
  ],
- "changes": [],
- "history": [
+ "changes": [
   {
-   "date": "2026-12-12",
-   "changes": [
-    {
-     "side": "domestic",
-     "removed": "대법원 '계엄은 내란' 판결",
-     "added": "강금실 국정원장 후보 청문회 공방"
-    },
-    {
-     "side": "domestic",
-     "removed": "국민주권의 날 지정과 정치 대립",
-     "added": "미국의 한국산 표적 관세 압박"
-    },
-    {
-     "side": "international",
-     "removed": "푸틴의 도네츠크 완전 해방 주장",
-     "added": "러시아·우크라이나 연말연시 휴전 합의"
-    },
-    {
-     "side": "international",
-     "removed": "대만 지방선거 결과와 정국",
-     "added": "유럽연합의 대중국 무역 방어 강화"
-    },
-    {
-     "side": "international",
-     "removed": "중국 우주 무기 시험 논란",
-     "added": "중국 내년 경제정책 내수·고용 강조"
-    }
-   ]
+   "side": "domestic",
+   "removed": "트럼프 수입 무연탄 관세 발표",
+   "added": "미국의 한국 헌법 문제 삼기와 주권 침해 논란"
   },
+  {
+   "side": "international",
+   "removed": "러시아·우크라이나 연말연시 휴전 합의",
+   "added": "이란 외무장관의 미국 휴전 협상 난항 발언"
+  }
+ ],
+ "history": [
   {
    "date": "2026-12-13",
    "changes": [
@@ -922,6 +885,21 @@
   {
    "date": "2026-12-26",
    "changes": []
+  },
+  {
+   "date": "2026-12-27",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "트럼프 수입 무연탄 관세 발표",
+     "added": "미국의 한국 헌법 문제 삼기와 주권 침해 논란"
+    },
+    {
+     "side": "international",
+     "removed": "러시아·우크라이나 연말연시 휴전 합의",
+     "added": "이란 외무장관의 미국 휴전 협상 난항 발언"
+    }
+   ]
   }
  ]
 }
