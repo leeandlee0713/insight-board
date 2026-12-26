@@ -1,60 +1,60 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T22:54:14.784Z",
- "model": "gemini-3.5-flash",
- "headline": "미국 증시와 코스피 지수가 오르며 연말 주식 시장이 상승세를 보인다.",
- "summary": "코스피 지수는 5,246.43으로 0.44% 올라 장을 마쳤다. 테슬라가 첫 사이버캡을 전달하며 주가가 강보합을 나타냈다.",
+ "generated_at": "2026-12-26T05:52:12.355Z",
+ "model": "gemini-4-hydrogen",
+ "headline": "S&P 500과 코스피가 함께 오르고 시장의 불안감도 크게 줄었다.",
+ "summary": "S&P 500이 7,430.93으로 0.71% 올랐고, 코스피도 5,246.43으로 0.44% 올랐다. 한편 미 연준(미국 중앙은행)이 내년 1월 금리를 올릴 것이라는 전망이 나온다.",
  "sources": [
   {
-   "title": "[美특징주]테슬라, 첫 사이버캡 고객 인도…주가 강보합",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEVjU3lpdGhJbkpic1ZJNXdsSHAzTjlKVXNIelNSY1V4YkxpcEg0MnBIdzdFVzJ1U2lLSXBjUE1kVFBIdU5FdUpZSVBTTS05X0V5WDVPVTgwY0V4NWxuUTByT1FPMUtKNzVVRDh1VTVZTkEyajducEV3a09GYWRibQ?oc=5",
-   "source": "이데일리",
-   "published": 1798130547000
+   "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
+   "source": "한겨레",
+   "published": 1798165800000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "이개호와 한동훈 사이에서 오간 정치적 발언을 들었는가?",
-    "hint": "이개호가 조희대 옹호를 말하자 한동훈이 시대가 끝났다고 되받아쳤다.",
+    "q": "조희대 탄핵(자리에서 물러나게 함)을 두고 360㎞ 청년 행진까지 열린다는데, 어떻게 생각하는가?",
+    "hint": "여야(여당과 야당)가 탄핵 공방을 국회 밖 거리로까지 넓히며 맞서고 있다는 소식이 전해졌다.",
     "sources": [
      {
-      "title": "與 이개호 \"조희대 옹호, 전남대 답지 못해\" 일갈...한동훈 \"당신들 시대 끝났다\"",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LMnVLYkFoWldNMXplZkxxWWxCYWc5dDZFSmlzaEUyYW1tNjVGUy1zLWdLM01acVF4VWpOVG9ERnc2MzFOQmVlNE1tNks5U1dhS1UzVURFWE1kbmNiQ2liU3FOTlJqT2VjWmhqenBn0gFzQVVfeXFMUFVDellmYzNJb3l0aFVaSGt1TG5kRjRIcnhDRVFYNmlBREJ6TDJCSjFGVzlZbnFuOEdZaXZTTmRQRWd2M1JEcF9kd2RweGlWQXdLMkpLNGhYOWpWOThfbHNKQVR1SnRERUhHZjR6OGlJVWQtOA?oc=5",
-      "source": "한국일보",
-      "published": 1798171920000
+      "title": "조희대 탄핵 공방, 국회 넘어 거리로…360㎞ 청년 행진 놓고 여야 ‘격돌’",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80VmFpXzdVUmpUTlgzMlA0SkRhLVFhd05nVHY0SllLZ0diSlpMX0F1N1JrdEg1RU04RC0zbnVVYUFqUjJYdzJfOC1wUlFzWUdPeUVOX2t0WktYTk9nN2d2LUFLUmkxU3FaMy1ERW9kVnE?oc=5",
+      "source": "서울신문",
+      "published": 1798257334000
      }
     ]
    },
    {
-    "q": "무역전쟁 우려 속에서 트럼프가 하루 만에 물러선 일을 아는가?",
-    "hint": "큰 무역전쟁을 걱정하는 목소리가 나오자 트럼프가 태도를 바꾸었다.",
+    "q": "여론 지지 없이 탄핵을 밀어붙이기 어렵다는 지적과 실언(말실수) 논란이 나오는데, 어떻게 보는가?",
+    "hint": "정치권에서 탄핵 추진을 둘러싼 여론과 말실수 문제가 쟁점(서로 다투는 점)으로 떠올랐다.",
     "sources": [
      {
-      "title": "\"대규모 무역전쟁\" 우려하더니…하루 만에 물러선 트럼프",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJSU52Vk4xbXcxcDdhSGx5UXNrc2xmTmlCUjQtZEExbERCaU5yRkczdUtoVjZmRG4yVzVEdzlIMkZieUh1X1RtTnM3UTRHRlNVZzZTZTJBdTdJdw?oc=5",
-      "source": "한국경제",
-      "published": 1798189057000
+      "title": "여론 지지 없이 탄핵 추진 되겠나…잇단 실언으로 기름붓는 與",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyUFJjNThGWFE2dHEwNDQtVzRBd0VQTTRDbUY4R3o2YXNkbjR1Vnh2dWplaTBqeFRjdFN4dmNYUEJVSUZLYjh0dUtXTWV2aXRNX2fSAVNBVV95cUxPaGczZzcxSkdXbkxidF9wbnQyUWxVTDgwdGVqZ1pfN0NFQkVDOVBaamd1MVpZNjJRNEtJbS1HSnBleDRvZGdyUHpxUkFfSVY0MlZEWQ?oc=5",
+      "source": "서울경제",
+      "published": 1798243204000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "테슬라가 첫 사이버캡을 손님에게 넘겨주어 주가가 오른 소식을 보았는가?",
-    "hint": "사이버캡 인도가 이뤄지면서 주가가 강보합을 기록했다.",
+    "q": "AI(인공지능) 투자를 아낀 애플 주가가 27% 올랐다는 보도가 있는데, 이런 전략이 계속 통할까?",
+    "hint": "AI 투자를 아낀 애플의 주가가 27% 올랐다는 보도가 나와 투자자들의 관심을 끈다.",
     "sources": [
      {
-      "title": "[美특징주]테슬라, 첫 사이버캡 고객 인도…주가 강보합",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEVjU3lpdGhJbkpic1ZJNXdsSHAzTjlKVXNIelNSY1V4YkxpcEg0MnBIdzdFVzJ1U2lLSXBjUE1kVFBIdU5FdUpZSVBTTS05X0V5WDVPVTgwY0V4NWxuUTByT1FPMUtKNzVVRDh1VTVZTkEyajducEV3a09GYWRibQ?oc=5",
-      "source": "이데일리",
-      "published": 1798130547000
+      "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUVZtRS1CNUpMOXZ4bnFMM0YwR2wzbkV6T0N6OTV2aTJ4aUp6MlhKWlRJUjZfTGNLUlRVYV9CdV9JLTFPMTNSb3hpQlV6TnFJT3FJSU1oeVU5VDBXT0RYcVU4ZDE?oc=5",
+      "source": "서울경제TV",
+      "published": 1798252706000
      }
     ]
    },
    {
-    "q": "인도산 아이폰 관세 면제가 계속될 것이라는 기대에 애플 주가가 올랐음을 아는가?",
-    "hint": "관세 면제 기대감 덕분에 애플 주가가 강한 모습을 보였다.",
+    "q": "인도산 아이폰 관세(외국 물건에 붙는 세금) 면제가 유지될 것이라는 기대가 있는데, 주가에 좋을까?",
+    "hint": "관세 부담이 줄어들 것이라는 기대가 애플 주가 강세와 함께 거론됐다.",
     "sources": [
      {
       "title": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",

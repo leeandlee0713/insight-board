@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T23:07:41.227Z",
-  "evidence_signature": "hnqpfs",
+  "generated_at": "2026-12-26T06:03:12.499Z",
+  "evidence_signature": "16opgu2",
   "mode": "gemini",
   "topics": [
     {
@@ -134,7 +134,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴스핌은 정부 경제정책방향을 두고 재계와 시민사회가 온도차를 보였다고 전했다.",
+      "today_note": "뉴스핌은 정부 경제정책방향을 두고 경제계와 시민사회가 온도차를 보였다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "71310f9b860cc110595550c8c64bb65e6c65723b5ea49b46f51b6df77b2b137b"
@@ -271,7 +271,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 관세는 휴전이지만 반도체는 전쟁이라고 전했다.",
+      "today_note": "한국경제는 관세는 휴전하고 반도체는 전쟁을 벌이는 미중의 불안한 6개월 휴전을 보도했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
@@ -299,6 +299,21 @@
       "term_plain": "사업이나 펀드에 자금을 대는 일이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "6eafcdeb5a9a7732106f9b9e6cdc549360e567933e79fa2948654515be09c2a3",
+          "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUVZtRS1CNUpMOXZ4bnFMM0YwR2wzbkV6T0N6OTV2aTJ4aUp6MlhKWlRJUjZfTGNLUlRVYV9CdV9JLTFPMTNSb3hpQlV6TnFJT3FJSU1oeVU5VDBXT0RYcVU4ZDE?oc=5",
+          "source": "서울경제TV",
+          "domain": "기업·주가",
+          "published": 1798252706000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798264328883,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "6e13b0f64122cf9f0c6c928920d483b2f241e853993249e0a9227f33903f47b0",
           "title": "연말 증시 변동성 확대…AI 수요가 반도체 향방 가른다",
@@ -358,35 +373,20 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "3df215917107eec84c5146de744bf546630e31992a4a89278b7376423cf274cf",
-          "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC3SAZgBQVVfeXFMTmJZWmNseGRoak9VSVpVWU1LdEhxVDA2aTFXc1Qya3BfclZUMUVjQnhhY1laQkhhRW9MT3I0YzhYNVJzdklxT09lUXh2V0dxdlJSczFLdWNEV1NRbzZZUW5CVDJnNWpsWVNuSllIV0VmSzhVMVBCVlpNdTdpb0hLQl92NzlZeWh1LUZ2UEhGOHVkY0pzMV9Sdlk?oc=5",
-          "source": "조선비즈",
-          "domain": "기업·주가",
-          "published": 1798094820000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798120290089,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-26",
       "auto": true,
       "facts": [
         {
+          "text": "AI 투자 아낀 애플, 주가 27% '껑충'",
+          "type": "보도 제목",
+          "source_id": "6eafcdeb5a9a7732106f9b9e6cdc549360e567933e79fa2948654515be09c2a3"
+        },
+        {
           "text": "연말 증시 변동성 확대…AI 수요가 반도체 향방 가른다",
           "type": "보도 제목",
           "source_id": "6e13b0f64122cf9f0c6c928920d483b2f241e853993249e0a9227f33903f47b0"
-        },
-        {
-          "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
-          "type": "보도 제목",
-          "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
         }
       ],
       "why_sources": [
@@ -406,10 +406,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "조선비즈는 SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통이라고 전했다.",
+      "today_note": "뉴시스는 연말 증시 변동성 확대와 AI 수요가 반도체 향방을 가른다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "3df215917107eec84c5146de744bf546630e31992a4a89278b7376423cf274cf"
+        "6e13b0f64122cf9f0c6c928920d483b2f241e853993249e0a9227f33903f47b0"
       ]
     },
     {
@@ -542,7 +542,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스TV는 반도체 투자심리 개선…코스피, 5,246에 장마감이라고 전했다.",
+      "today_note": "연합뉴스TV는 반도체 투자심리 개선으로 코스피가 5,246에 장마감했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "3079cee6772eb4471e31cf6181acda622342674b0aad70804581c039e05c8473"
@@ -571,6 +571,21 @@
       "term_plain": "소비자들이 앞으로 살림살이가 좋아질지 나빠질지 느끼는 마음이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "98f2c96889e9c0ba6370707a0d2401b8e33f10eb2b6b952a35bca8b46f097a69",
+          "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5",
+          "source": "이데일리",
+          "domain": "거시",
+          "published": 1798251536000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798264328883,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1",
           "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
@@ -630,21 +645,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "4f58a473b1391898bbf6ee8f604bfd92ebb18d66bd65a4c9a02e918f0a54af9e",
-          "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KeGhxeEtVbmpQRVBlREtVMUJPQlR5T3ROY3A2bVEwd2ZUZ2tSQWNMUG5kNmVSenF4YUV1VmtBUlZQeW9FMDd4cFFXS3lIM0p5cFQtVndGMUYyZw?oc=5",
-          "source": "한국경제",
-          "domain": "기업·주가",
-          "published": 1798094565000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798239221752,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-25",
@@ -652,14 +652,14 @@
       "refreshed_on": "2026-12-26",
       "facts": [
         {
+          "text": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+          "type": "보도 제목",
+          "source_id": "98f2c96889e9c0ba6370707a0d2401b8e33f10eb2b6b952a35bca8b46f097a69"
+        },
+        {
           "text": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
           "type": "보도 제목",
           "source_id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
-        },
-        {
-          "text": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
-          "type": "보도 제목",
-          "source_id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d"
         }
       ],
       "why_sources": [
@@ -679,7 +679,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한겨레는 월가가 미 연준 내년 1월 금리 인상을 예상하며 한은에도 압박 요인이 될 듯하다고 전했다.",
+      "today_note": "한겨레는 월가가 미 연준 내년 1월 금리 인상을 예상하며 한은에도 압박요인이 될 것이라고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
@@ -707,6 +707,21 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "6eafcdeb5a9a7732106f9b9e6cdc549360e567933e79fa2948654515be09c2a3",
+          "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUVZtRS1CNUpMOXZ4bnFMM0YwR2wzbkV6T0N6OTV2aTJ4aUp6MlhKWlRJUjZfTGNLUlRVYV9CdV9JLTFPMTNSb3hpQlV6TnFJT3FJSU1oeVU5VDBXT0RYcVU4ZDE?oc=5",
+          "source": "서울경제TV",
+          "domain": "기업·주가",
+          "published": 1798252706000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798264328883,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3",
           "title": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
@@ -766,21 +781,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "7db8c44268dc0594a9273b5b1b8f1b594604bb34f46486e0f50651a560dd1f5a",
-          "title": "미국 물가 3년 만에 최고...1월에 금리 또 올리나",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WZVJRT2IzMjQ2VDliUUhidTlWWVBCSmc5d2NIeEtuTnNEaDllLUYxTzFoY09xcUN0X19DVzhmdEJsQVcxOFo0QkNUMEdfaXlZZ3dWTXQyLVRXemRKZGZValJBYUlVemd6ZWZZSGZwdw?oc=5",
-          "source": "YTN",
-          "domain": "거시",
-          "published": 1798077000000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798092125908,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -788,14 +788,14 @@
       "refreshed_on": "2026-12-25",
       "facts": [
         {
+          "text": "AI 투자 아낀 애플, 주가 27% '껑충'",
+          "type": "보도 제목",
+          "source_id": "6eafcdeb5a9a7732106f9b9e6cdc549360e567933e79fa2948654515be09c2a3"
+        },
+        {
           "text": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
           "type": "보도 제목",
           "source_id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3"
-        },
-        {
-          "text": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
-          "type": "보도 제목",
-          "source_id": "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
         }
       ],
       "why_sources": [
@@ -815,10 +815,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 관세는 휴전이지만 반도체는 전쟁이라며 미중 불안한 6개월 휴전을 보도했다.",
+      "today_note": "이데일리는 인도산 아이폰 관세 면제 유지 기대로 애플 주가가 강세를 보인다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+        "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3"
       ]
     },
     {
@@ -951,10 +951,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전이라고 보도했다.",
+      "today_note": "한국경제는 대규모 무역전쟁 우려하더니 하루 만에 물러선 트럼프라고 보도했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+        "3975c3aff208fd0c808217186b39c0ce7f580ea0785da43b9577234ebb374eb0"
       ]
     },
     {
@@ -1087,10 +1087,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "YTN은 역사책 새로 쓰더니 돈다발 꺼냈다…머스크 승부수에 주가도 '급등' [지금이뉴스]라고 보도했다.",
+      "today_note": "뉴시스는 연말 증시 변동성 확대 AI 수요가 반도체 향방 가른다라고 전했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "9c04d1318909879634948f959f8eb7f6d30f432ff28e040003d7fd722134ac07"
+        "6e13b0f64122cf9f0c6c928920d483b2f241e853993249e0a9227f33903f47b0"
       ]
     },
     {
@@ -1114,6 +1114,21 @@
       "term_plain": "중앙은행이 정책으로 정하는 기본 금리를 뜻한다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "98f2c96889e9c0ba6370707a0d2401b8e33f10eb2b6b952a35bca8b46f097a69",
+          "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5",
+          "source": "이데일리",
+          "domain": "거시",
+          "published": 1798251536000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798264328883,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1",
           "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
@@ -1173,21 +1188,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "262239b0edf3d844b91a86a0844f0e650d929b0ec720e59f84a3e305ae22e50e",
-          "title": "코스피, 기관 매수세에 소폭 상승 마감‥코스닥은 하락",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56bm8xQzJZakRRUzhEUTZPQVBBZGxSY0dkT1lZOVZRT25Yak5MRXlRSG5TelFVRG8yTHVEc0I3QjVaZlVLMEpCa2VPVW5sYmQ2RVdmQXFGNUM3d1YzR0k3UEM1aUxHLUd2MFliOVAzT2ROa0hpLVHSAXZBVV95cUxOSjhmcVY0dlRQdnpSOHRMb2ZoLVBWSzZ3T2xCRDJvUEVLZ0t6R2MxZG1ZSTIwb1BpVWZPcG1TLTY3T2k3NG9aTTRmTDFRcWtsUGgzZWwzMC05amtHQzF6WFB1X3RQVU5jUE9vcHZQN3FyQWY3WnZB?oc=5",
-          "source": "MBC",
-          "domain": "기업·주가",
-          "published": 1798095047000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798152816375,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-24",
@@ -1195,14 +1195,14 @@
       "refreshed_on": "2026-12-26",
       "facts": [
         {
+          "text": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+          "type": "보도 제목",
+          "source_id": "98f2c96889e9c0ba6370707a0d2401b8e33f10eb2b6b952a35bca8b46f097a69"
+        },
+        {
           "text": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
           "type": "보도 제목",
           "source_id": "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
-        },
-        {
-          "text": "코스피 0.44% 상승 마감…코스닥은 0.45% 하락",
-          "type": "보도 제목",
-          "source_id": "d59297d86dfff0e385d1016eebcc9074662c0d168c2f309da0840c54c50abd0d"
         }
       ],
       "why_sources": [
@@ -1222,10 +1222,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한겨레는 월가에서 미 연준 내년 1월 금리 인상을 예상해 한은에도 압박요인이 될 듯하다고 전했다.",
+      "today_note": "이데일리는 미국 물가 상승으로 연준의 금리 인상 가능성이 제기되면서 한국은행의 셈법이 복잡해졌다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
+        "98f2c96889e9c0ba6370707a0d2401b8e33f10eb2b6b952a35bca8b46f097a69"
       ]
     },
     {
@@ -1249,6 +1249,21 @@
       "term_plain": "빚을 갚기 어려운 회사가 채권단과 협의해 회사를 살려내는 과정이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "a0ccd666a4d7f2c3078070459fcd8b7cc28b0ad4a1df9c78030d66e1ad7dd542",
+          "title": "조희대 탄핵 공방, 국회 넘어 거리로…360㎞ 청년 행진 놓고 여야 ‘격돌’",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80VmFpXzdVUmpUTlgzMlA0SkRhLVFhd05nVHY0SllLZ0diSlpMX0F1N1JrdEg1RU04RC0zbnVVYUFqUjJYdzJfOC1wUlFzWUdPeUVOX2t0WktYTk9nN2d2LUFLUmkxU3FaMy1ERW9kVnE?oc=5",
+          "source": "서울신문",
+          "domain": "정치·정책",
+          "published": 1798257334000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798264328883,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "8b4a77edaa1f9837b5fcb6607bf1517e67ebf2f92a9503775e8e3a001e2ba1f0",
           "title": "환율, 유가 상승에도 기업 달러 매도에 9.5원 내린 1,336.1원",
@@ -1308,21 +1323,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "269739bb89c4fa4e94f26cb2470a21aa5506a58d77dfec28a5bed29ba35635ef",
-          "title": "일몰 이틀 앞둔 '기업구조조정 촉진법' 국회 통과‥다른 일몰법은 '제동'",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DSlBaZ1Q3c0I1WXhPOXJFSFVWc000TnZYUUxLZEZMYzhuOU5XNTZoOWloWi0zdkl0VDRIVUZwcWlRRFExMU1jWm51QnA1ajI2LTdxNFhOTTBBNmZwOXpnQjlwenQyTXZCYzA3ZFFzUHIxNzF1M1VaWUVn0gF6QVVfeXFMTTRzM0JkWmVrVUlHaFY3bmNCajZrTjZRbFItOWpGYXVrZUZkMUptTjAzZFVqOWhKRkRSRWluZFVOMzJtV0U3c2J1MzNWVkR2V0pXOUctZ0VfUEFoQ3F6OXRPc1gtS3AwSDhSUUZFbHJTYVVxT3I0aktobHc?oc=5",
-          "source": "MBC",
-          "domain": "정치·정책",
-          "published": 1798010577000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798178325218,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-25",
@@ -1330,14 +1330,14 @@
       "refreshed_on": "2026-12-26",
       "facts": [
         {
+          "text": "조희대 탄핵 공방, 국회 넘어 거리로…360㎞ 청년 행진 놓고 여야 ‘격돌’",
+          "type": "보도 제목",
+          "source_id": "a0ccd666a4d7f2c3078070459fcd8b7cc28b0ad4a1df9c78030d66e1ad7dd542"
+        },
+        {
           "text": "환율, 유가 상승에도 기업 달러 매도에 9.5원 내린 1,336.1원",
           "type": "보도 제목",
           "source_id": "8b4a77edaa1f9837b5fcb6607bf1517e67ebf2f92a9503775e8e3a001e2ba1f0"
-        },
-        {
-          "text": "워크아웃 제도 4년 더 연장…기업구조조정 촉진법 국무회의 통과",
-          "type": "보도 제목",
-          "source_id": "7cbad27efca3ede0a4c001bc1ae014406fc09303c20d014c78cb969be1dc3495"
         }
       ],
       "why_sources": [
@@ -1357,7 +1357,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 워크아웃 제도 4년 더 연장 등을 담은 기업구조조정 촉진법이 국무회의를 통과했다고 전했다.",
+      "today_note": "연합뉴스는 워크아웃 제도가 4년 더 연장되는 기업구조조정 촉진법이 국무회의를 통과했다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "7cbad27efca3ede0a4c001bc1ae014406fc09303c20d014c78cb969be1dc3495"
@@ -1365,9 +1365,9 @@
     }
   ],
   "coverage": {
-    "from": "2026-12-19T00:31:55.000Z",
-    "to": "2026-12-25T14:59:42.000Z",
-    "news_count": 348,
+    "from": "2026-12-19T08:00:00.000Z",
+    "to": "2026-12-26T03:55:34.000Z",
+    "news_count": 350,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
