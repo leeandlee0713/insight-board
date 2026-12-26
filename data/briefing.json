@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612260552",
- "generated_at": "2026-12-26T05:52:08.883Z",
+ "briefing_id": "brf-202612261300",
+ "generated_at": "2026-12-26T13:00:29.840Z",
  "mode": "rule",
- "item_count": 12,
+ "item_count": 13,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -104,8 +104,8 @@
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 48970.28,
-   "changePct": -0.4416083578151486
+   "price": 49216.18,
+   "changePct": -1.2835912460298804
   },
   {
    "symbol": "AUDUSD=X",
@@ -278,8 +278,8 @@
   {
    "symbol": "BRL=X",
    "label": "달러/헤알",
-   "price": 5.6487,
-   "changePct": 0.06200355068510799
+   "price": 5.6436,
+   "changePct": -0.028338690557738744
   },
   {
    "symbol": "^AXJO",
@@ -610,9 +610,17 @@
   },
   {
    "domain": "정치·정책",
-   "summary": "조희대 탄핵 공방, 국회 넘어 거리로…360㎞ 청년 행진 놓고 여야 ‘격돌’",
+   "summary": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "b9a2354ef1f24962b69d7167d5c803dc4f1467970919a89928ba02dd0406cd1d",
+     "title": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13dHhEOUVfYWc4bDBKU1hxZW9tUWFaekYxTlh3T2NhZWVFSDh4SlJWYzNONjVOWXBzVU1CU0haUDVhb3NhamQ4cnI3elNjaGhjM0IwdnE4cnRodjNIa2xNdtIBeEFVX3lxTE1GUnFVdTE5ejR5OXByaUdEU2xMZ1E4LTktcUx3N19yaXRuUjE2Y0xjU015T050WUx4X1VPZjJnMUxuWm84cTdEWjBub3plcVZEOWZFbkpFeS1FaTQ0MkxYN0w0Q21xdnBHYUhZVHJVdnMyeEdBWkpJUQ?oc=5",
+     "source": "뉴시스",
+     "domain": "정치·정책",
+     "published": 1798286848000
+    },
     {
      "id": "a0ccd666a4d7f2c3078070459fcd8b7cc28b0ad4a1df9c78030d66e1ad7dd542",
      "title": "조희대 탄핵 공방, 국회 넘어 거리로…360㎞ 청년 행진 놓고 여야 ‘격돌’",
@@ -620,31 +628,15 @@
      "source": "서울신문",
      "domain": "정치·정책",
      "published": 1798257334000
-    },
-    {
-     "id": "36425cd93c1c53fa920a3c8d42c17c101a36235598f0be6bf48430e7aaeaf2d9",
-     "title": "48시간 성탄절 휴전 끝나자마자 '쾅'…키이우 덮친 미사일",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Cbkk2RXhxQ1kzbXItd1Zxa1BiMlNlcFFQWDFoZmNuVmVORnVQaTIyVkhuOVBlMzFIbnU2RzV0Zjk3M0FMaUVCX3d0WTRWRFVmcmZmZlhrT0ZXYWNZV0pIV2NhRFdieGV5WXc?oc=5",
-     "source": "SBS",
-     "domain": "정치·정책",
-     "published": 1798240611000
     }
    ],
    "analysis_kind": "rule"
   },
   {
    "domain": "기업·주가",
-   "summary": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
+   "summary": "AI 투자 아낀 애플, 주가 27% '껑충'",
    "sentiment": "neutral",
    "sources": [
-    {
-     "id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3",
-     "title": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGJwWWxZSVZPeV8zTWNxa0JMUDlMdk5YQW1IRkNpYWlYZVZPc3JXWVN0M1pmSGluaS1UQ3VrR2FoaVhkY2VubVBSd0VRSVVVSmlGZzdkWDREUDNYdlRiZVBXYmpTTEVDb2U3X3JKY0lKSG1VWHIxeE5pckFQSGtsYQ?oc=5",
-     "source": "이데일리",
-     "domain": "기업·주가",
-     "published": 1798135143000
-    },
     {
      "id": "6eafcdeb5a9a7732106f9b9e6cdc549360e567933e79fa2948654515be09c2a3",
      "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
@@ -1141,6 +1133,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-12vxo9y",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅",
+   "representative": {
+    "id": "3d37005f35aa2c094e2de88e409ea3e30e34fce4807afd734a1ae41aed08d5b6",
+    "title": "반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13OTRkX0FwVjM5ZVlTMERzZTBVbHBKeVA4NHlFS2FPWkVCU2VPT2g1VGlvbG9BSW81ZncxWXlYaTA1QklhWkVVR1RsdGhxUlpLX0lMVVlISklJaVM0bWszTnk3NXM5VGpobnc4?oc=5",
+    "source": "조선일보",
+    "domain": "기업·주가",
+    "published": 1798080371000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798290029840,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "3d37005f35aa2c094e2de88e409ea3e30e34fce4807afd734a1ae41aed08d5b6"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-16cto3d",
    "domain": "거시",
    "domains": [
@@ -1235,6 +1255,21 @@
      "form": ""
     },
     {
+     "id": "b2d6bac789afaa9927baad8235ab9f3fb35848d9811068cefd612a0276e8d9d6",
+     "title": "백악관 무역고문 “관세는 한중일 보호주의 맞서는 유일한 방어수단”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUMEVfaVRnZHUwS0gxSk1xQlFnRUE1YmstbHlmeGlXQ2dISzRrRGN1SHBNM3AxcmhMVzRJT3RxdG5qNzY1YUgwZzV5M28tNkFTM0cwLU9R?oc=5",
+     "source": "헤럴드경제",
+     "domain": "정치·정책",
+     "published": 1798059435000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798290029840,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "4d1f08d8b8c55e655a7af63993f1b9a83311702410ac463fe94783524530a2d5",
      "title": "백악관 무역고문 관세, 한중일 등 보호주의 맞선 美방어수단",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vSS03OWxiY3R1NWdNb3FWOE5FTmt1cU5INnN0UFNhSEsycjNkYkE3VjdLa3JfUkF0SWpiV2lLb1lMUVhpYzhqRlZURnpTZUdjR292YXVpOGbSAVhBVV95cUxOb0ktNzlsYmN0dTVnTW9xVjhORU5rdXFOSDZzdFBTYUhLMnIzZGJBN1Y3S2tyX1JBdElqYldpS29ZTFFYaWM4akZWVEZ6U2VHY0dvdmF1aThm?oc=5",
@@ -1283,6 +1318,7 @@
    "item_ids": [
     "ad72baf947f5eb77791fa995a0fda4b6383a9ede24cd9bf8bc0a0fa315356f0f",
     "f0026376ef09ba0d8695de4ef8b24fa411085a03b83cc970e522b29cb09ac221",
+    "b2d6bac789afaa9927baad8235ab9f3fb35848d9811068cefd612a0276e8d9d6",
     "4d1f08d8b8c55e655a7af63993f1b9a83311702410ac463fe94783524530a2d5",
     "98259e16d2d94ec6332d1a0410158beed050742b66b273db0ee8c69a43e8e4eb",
     "c75c9533a65ae21a89f5d862d782e2313f6a2af1551a6933308574878d2af91b"
@@ -2437,6 +2473,21 @@
    },
    "related": [
     {
+     "id": "a9fcfe1172c32e216cf7bdcdbb9ac48850ccb3f3a92d0dfa684eb9bcbb2a43a1",
+     "title": "트럼프, 수입 무연탄에 100% 관세 부과…한국은 15% 상한 유지",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMmFMTjFQZ0RlS0xjQmpsU25LZjVsSjZmdkRibDZ1ekxPWjZBVVZwVWFWb1NQbXE2YlVJaXlGYU00Uk9fOHJEM1hOYXZwVHNuZDRjc3lR?oc=5",
+     "source": "헤럴드경제",
+     "domain": "정치·정책",
+     "published": 1797895990000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798290029840,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "09a47460dea4ec186a043950a385da213bbe6b42b1641ffa01b4f5f43404185b",
      "title": "트럼프, 수입 무연탄에 100% 관세…한국엔 '15% 상한' 유지(종합)",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TakNsOUt3aGQxMXpoMmM2bmZYMzFXOUxuTVJZNVZNNllKcGxMaVVGZkNneEJ0UGx3cEowQVVJaVZGUFVYTklZQTZfNUpYd0RRS0Z3MGs3czhvSU3SAWBBVV95cUxPaDNEWGVsX0Y5MU5yckNjTXp6YUd5YTJUR3JTSi1qQ2N5MTJ3UG1Ob1E0YkF5Sm5BZmgzZlNGREEwQW1hX1hLM0p1ZWJnNm1qOXJxQ1RYUzFlRE9FQUlZbzk?oc=5",
@@ -2454,6 +2505,7 @@
    ],
    "item_ids": [
     "7aa8054406880e11c301fecbd2a1d247a0464cc8041c1e7e788b41c9f2c1abbc",
+    "a9fcfe1172c32e216cf7bdcdbb9ac48850ccb3f3a92d0dfa684eb9bcbb2a43a1",
     "09a47460dea4ec186a043950a385da213bbe6b42b1641ffa01b4f5f43404185b"
    ],
    "method": "title_similarity"
@@ -3017,30 +3069,58 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-1hjgjxe",
+   "id": "cluster-6kfytn",
    "domain": "정치·정책",
    "domains": [
     "정치·정책"
    ],
-   "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+   "title": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
    "representative": {
-    "id": "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae",
-    "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVUZKcUxRS2tEWlF5UVJMQ1pyUzZxcFJGUjRFZHdPbUluWmNRTi1sUjN1WXhuOG9xZTQ0eEF0ZDlxT1h6eVp4X2ZzaHhoQzBpckltY2xSNEdJbThjczZ6dnlZczN0T2JsRHlOd1M0NVc?oc=5",
-    "source": "연합인포맥스",
+    "id": "b9a2354ef1f24962b69d7167d5c803dc4f1467970919a89928ba02dd0406cd1d",
+    "title": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13dHhEOUVfYWc4bDBKU1hxZW9tUWFaekYxTlh3T2NhZWVFSDh4SlJWYzNONjVOWXBzVU1CU0haUDVhb3NhamQ4cnI3elNjaGhjM0IwdnE4cnRodjNIa2xNdtIBeEFVX3lxTE1GUnFVdTE5ejR5OXByaUdEU2xMZ1E4LTktcUx3N19yaXRuUjE2Y0xjU015T050WUx4X1VPZjJnMUxuWm84cTdEWjBub3plcVZEOWZFbkpFeS1FaTQ0MkxYN0w0Q21xdnBHYUhZVHJVdnMyeEdBWkpJUQ?oc=5",
+    "source": "뉴시스",
     "domain": "정치·정책",
-    "published": 1797659607000,
+    "published": 1798286848000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1797681891142,
+    "firstSeen": 1798290029840,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "fb9c2eb613d01ddd7be80b838834ddbb7c5f2978eeba2399a6890bba6ce45cae"
+    "b9a2354ef1f24962b69d7167d5c803dc4f1467970919a89928ba02dd0406cd1d"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-3zpr8a",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
+   "representative": {
+    "id": "a06bba346adced31d7aff9c46d8b0322b01c3d67452f8582112c766c2ef7fdf7",
+    "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52TzVzakM5aFhXYUJWWWNGMmd4b182cEhSSFl1Rk56MmVPR3JjdGlTY0ZtVFhNVmVKb0xDQTJBWUZOZjJWTmliN3kwaktEa3h4T2hRWXJoajlFUQ?oc=5",
+    "source": "파이낸셜뉴스",
+    "domain": "정치·정책",
+    "published": 1798267393000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798290029840,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "a06bba346adced31d7aff9c46d8b0322b01c3d67452f8582112c766c2ef7fdf7"
    ],
    "method": "title_similarity"
   },
@@ -3178,9 +3258,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "0a42bca05056fa9bb5d981952345f6e46d501ad3ae1efc5a4e985975e2aa327b",
+     "title": "성탄 휴전 중에도…푸틴, 내년 28만 6천 명 징집령 서명",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEtPSVZjaEpXeHJxeXpxVE1KV1BKN3lCa29WRy1LS29aWW9JUHlHTUJUc296enhCbTdwbkowZktURkU5YTd6dm5ULWUxMFlmUWNNWFJ0bUsybWgzc3dKa0FSMDV1RmNrOUZjaDRpZlZLUXlPSktSeGNmcUJRejNBVnRrbHI0YVAxYzJwdWJBdw?oc=5",
+     "source": "SBS",
+     "domain": "정치·정책",
+     "published": 1798210782000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798290029840,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "86a12abf35f59655c90b17d72f00360c846df958adbfe5b0b47e5db1aa0cb331"
+    "86a12abf35f59655c90b17d72f00360c846df958adbfe5b0b47e5db1aa0cb331",
+    "0a42bca05056fa9bb5d981952345f6e46d501ad3ae1efc5a4e985975e2aa327b"
    ],
    "method": "title_similarity"
   },
@@ -4489,6 +4586,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1sp1wa0",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "\"삼전 1000만원에 배당 54만원\"…주가 하락에 쓰린 속 '작은 위안'",
+   "representative": {
+    "id": "062a514b26464d99d327be646088e29ed70a12c7a565bd2905ba71af54fbe379",
+    "title": "\"삼전 1000만원에 배당 54만원\"…주가 하락에 쓰린 속 '작은 위안'",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wei1Lb1dNNXM4QmNTcHdmNEVlQTZrN2hPVlNoWF9RbkQzQ0N4MEdYVWlKRkg4YnhfRjRoMkM0RWQwZ1hnYmFMLVNwY1dMOHppdDgxWThUeVY4UkRpMXgw?oc=5",
+    "source": "뉴스1",
+    "domain": "기업·주가",
+    "published": 1798059600000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798290029840,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "062a514b26464d99d327be646088e29ed70a12c7a565bd2905ba71af54fbe379"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1t4oe3i",
    "domain": "기업·주가",
    "domains": [
@@ -4743,6 +4868,34 @@
    "related": [],
    "item_ids": [
     "c1484f3ee28edbfdb979683ab19fa7c0f9674af753693714d33810f442afdf36"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-14kjr8u",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "“금리 0.75%P 올리면 서울 아파트 10% 내린다”",
+   "representative": {
+    "id": "9bbc43eaa082994ec257b87e7ff25e11260a06b1e490ce34036dc3c6e9790449",
+    "title": "“금리 0.75%P 올리면 서울 아파트 10% 내린다”",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTNXZKZHczYmNGcWt5U3hXcHNiS2dhQkNzZWlGaWxkaUwtOEw4djFiSlBrZXVGY0dkMlpYT1N0WGhQOFpxU3VWQW9MTTROXzdqWktnclEtcjBPUdIBX0FVX3lxTFBBNkk4aW5oTjhMWU5RNXN4bk4tSlJoUk9JSF9oc3N0SEttSWRKSWpPMUx5aC1wQ1VsRVFOTUlSZDM0MlRfMktsTVZfV2Jsb0RDYTQzbXFFeFNkUUZldDlR?oc=5",
+    "source": "경향신문",
+    "domain": "거시",
+    "published": 1798024860000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798290029840,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "9bbc43eaa082994ec257b87e7ff25e11260a06b1e490ce34036dc3c6e9790449"
    ],
    "method": "title_similarity"
   },
@@ -5586,6 +5739,21 @@
    },
    "related": [
     {
+     "id": "fbda56a821d36aeacb78efb1b516e058bc2dbb0ea9c6220dee2594bcbddfc7f1",
+     "title": "엔비디아 신용등급 강등…주가도 하락",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90dHZwMERnc0hkb3h2Zi1NY1c1eVMwelRlRFkwRy1rVldSRGVmaVlnX2pZMjBKODV5VWFlX2xLSE1yUEVKN1pfTlM2OU93V1JnaExTcEJreXA1OTZKOWVlYUszdGNTOG95MnfSAWZBVV95cUxQU3ItSHhvcmVUY1hIRDFaVzRGMzNLOGF0UXZ5X0g0c1lzR1RWY2R5NkRNbzI4RlUzejlDbkhMQXZtMUtzdVF3UnVlZWVLdUZVaDlsRVI4TUppQXRaWU50Z2VZU0VSTlE?oc=5",
+     "source": "SBS",
+     "domain": "기업·주가",
+     "published": 1797974317000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798290029840,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "4daf8cd962c5388d806b1074110ac0ebe98e174768ff85ba11178e77df4480de",
      "title": "S&P, 엔비디아 신용등급 강등…주가도 '휘청'",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTczJDQ3A0SFRwVC0zUzVjYTF4amVPbF9STWxVVDVfdGxQcHBDc3A1TUEtUzhTbGc5S0pmWW9zdlB1NElvVkY2UF9VWEY0ODQ3SXAwZjNBX19Gd0RTUTYyenBCdWJrSjRVekE?oc=5",
@@ -5633,6 +5801,7 @@
    ],
    "item_ids": [
     "605a3dc20d8423f4595cb322f787b1561e155f0e671129ed406126f0cb6dac05",
+    "fbda56a821d36aeacb78efb1b516e058bc2dbb0ea9c6220dee2594bcbddfc7f1",
     "4daf8cd962c5388d806b1074110ac0ebe98e174768ff85ba11178e77df4480de",
     "1befbf93a035f9adb2da6933e329d086aa6378b9cc0e8444a07a8574416040b1",
     "d39fea17f9b8455b6d4760283ebeb3dced2173e6e4fb51ed73f9456e6063c168"
@@ -5949,6 +6118,34 @@
    "related": [],
    "item_ids": [
     "e86bb281d71cb19f8a54d70ba38a1ec5f931d7e2bf99fc8cd16b431babcb22fb"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-19oua1x",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "현대차 주가 움직인 로봇…“그런데 말입니다” [핫클립]",
+   "representative": {
+    "id": "ce4cfa1c022b314fd8133b0bd2e37483110b8918513164f84ec035720fe80b33",
+    "title": "현대차 주가 움직인 로봇…“그런데 말입니다” [핫클립]",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52ODgweTVJVkZDZXRBbk9QR3lFSklOTmx5VkttcUlQM0pJOTlRd0hjUlpJVV9CbUZjUDFBdUFORG05R3E5TlpBVEUzdnV2aDhXZ21qVXh5cXgyYWc?oc=5",
+    "source": "KBS",
+    "domain": "기업·주가",
+    "published": 1797930900000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798290029840,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ce4cfa1c022b314fd8133b0bd2e37483110b8918513164f84ec035720fe80b33"
    ],
    "method": "title_similarity"
   },
@@ -9223,62 +9420,6 @@
     "898bcb2589d9f85a88abf0c4bad17e9d26f79517be42276631bc03355d1e63e0"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-c840au",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "악의적 비판 vs 참담한 성적표…여야, 한미 정상회담 공방",
-   "representative": {
-    "id": "039f3860c32422af00b67cd6acf3512ae19f265dafdf046f6ce6086617f67f11",
-    "title": "악의적 비판 vs 참담한 성적표…여야, 한미 정상회담 공방",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aem5kcGg4RFFVV3BMQThGWFhObkVqQ0M3Ynh5Uk1GVkVkVWpWck9uYzd6MmNnQTUwMnFIcE4yUGp3VlNoUHVyS2I1M2pkZDMtemZkeXNrdWcyZ9IBWEFVX3lxTE82ZW4xMnY2bkJ6dTR5S0ZRVS1mVGV4YTRCd1dEcDFDUmVLZU5VbGUyM1JKaEF2bVNGcG90RklkY2tHWFFqSlhtbEZDcDBRRDJQaE9sQkh5MFM?oc=5",
-    "source": "아주경제",
-    "domain": "정치·정책",
-    "published": 1797670326000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798206298142,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "039f3860c32422af00b67cd6acf3512ae19f265dafdf046f6ce6086617f67f11"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1yopul6",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
-   "representative": {
-    "id": "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba",
-    "title": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56VXRHRDNYdHlHeWNVcUkxUElCNW9mNmUyc0tOUlVuaXR5OVZQZGRjcDlmWHdTUjFUMGpVb2tyTWZ4TUpxYmRfN0FrbjAwa1o0Ym5WYkZpeUc?oc=5",
-    "source": "세계일보",
-    "domain": "거시",
-    "published": 1797667200000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797681891142,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "da88c84e6677b0287f01ca1022c91b1de306a9ac079fc387c755c4d7ede36dba"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [],
@@ -9335,14 +9476,6 @@
      "source": "서울경제TV",
      "domain": "기업·주가",
      "published": 1798252706000
-    },
-    {
-     "id": "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3",
-     "title": "[TODAY애플]인도산 아이폰 관세 면제 유지 기대…주가 강세",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGJwWWxZSVZPeV8zTWNxa0JMUDlMdk5YQW1IRkNpYWlYZVZPc3JXWVN0M1pmSGluaS1UQ3VrR2FoaVhkY2VubVBSd0VRSVVVSmlGZzdkWDREUDNYdlRiZVBXYmpTTEVDb2U3X3JKY0lKSG1VWHIxeE5pckFQSGtsYQ?oc=5",
-     "source": "이데일리",
-     "domain": "기업·주가",
-     "published": 1798135143000
     }
    ],
    "analysis_kind": "rule",

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T06:03:12.499Z",
-  "evidence_signature": "16opgu2",
-  "mode": "gemini",
+  "generated_at": "2026-12-26T13:12:58.721Z",
+  "evidence_signature": "1j1bvlj",
+  "mode": "mixed",
   "topics": [
     {
       "id": "domestic-demand-slump",
@@ -271,10 +271,10 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 관세는 휴전하고 반도체는 전쟁을 벌이는 미중의 불안한 6개월 휴전을 보도했다.",
+      "today_note": "이데일리는 인도산 아이폰 관세 면제 유지 기대로 주가가 강세를 보였다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
+        "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3"
       ]
     },
     {
@@ -404,13 +404,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "뉴시스는 연말 증시 변동성 확대와 AI 수요가 반도체 향방을 가른다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "6e13b0f64122cf9f0c6c928920d483b2f241e853993249e0a9227f33903f47b0"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "semiconductor-export-rally",
@@ -679,10 +674,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한겨레는 월가가 미 연준 내년 1월 금리 인상을 예상하며 한은에도 압박요인이 될 것이라고 전했다.",
+      "today_note": "이데일리는 미 연준의 금리 인상 가능성을 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "1ec63c0a4db3858a2d2afc39d07787db3cea13ca1e2145dc10f90612820a27c1"
+        "98f2c96889e9c0ba6370707a0d2401b8e33f10eb2b6b952a35bca8b46f097a69"
       ]
     },
     {
@@ -815,10 +810,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "이데일리는 인도산 아이폰 관세 면제 유지 기대로 애플 주가가 강세를 보인다고 전했다.",
+      "today_note": "한국경제는 미·중 무역 관련 소식을 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "67189ce69945335eecddcf212f16cb363f50ebcd65135ac78703ed35b485d1b3"
+        "4c7a6c6d9aaab5113a76237dea4d183f0ebe55ec63d1a3e1615cb76682d07d89"
       ]
     },
     {
@@ -951,7 +946,7 @@
       "scope": "international",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "한국경제는 대규모 무역전쟁 우려하더니 하루 만에 물러선 트럼프라고 보도했다",
+      "today_note": "한국경제는 대규모 무역전쟁 우려하더니 하루 만에 물러선 트럼프라고 전했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "3975c3aff208fd0c808217186b39c0ce7f580ea0785da43b9577234ebb374eb0"
@@ -1087,10 +1082,10 @@
       "scope": "shared",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "뉴시스는 연말 증시 변동성 확대 AI 수요가 반도체 향방 가른다라고 전했다",
+      "today_note": "YTN은 역사책 새로 쓰더니 돈다발 꺼냈다 머스크 승부수에 주가도 급등 지금이뉴스라고 전했다",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "6e13b0f64122cf9f0c6c928920d483b2f241e853993249e0a9227f33903f47b0"
+        "9c04d1318909879634948f959f8eb7f6d30f432ff28e040003d7fd722134ac07"
       ]
     },
     {
@@ -1222,7 +1217,7 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "이데일리는 미국 물가 상승으로 연준의 금리 인상 가능성이 제기되면서 한국은행의 셈법이 복잡해졌다고 전했다.",
+      "today_note": "이데일리는 미국 물가가 올라 연준의 금리 인상 가능성이 제기됐다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "98f2c96889e9c0ba6370707a0d2401b8e33f10eb2b6b952a35bca8b46f097a69"
@@ -1357,7 +1352,7 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 워크아웃 제도가 4년 더 연장되는 기업구조조정 촉진법이 국무회의를 통과했다고 전했다.",
+      "today_note": "연합뉴스는 워크아웃 제도가 4년 더 연장된다고 전했다.",
       "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
         "7cbad27efca3ede0a4c001bc1ae014406fc09303c20d014c78cb969be1dc3495"
@@ -1365,9 +1360,9 @@
     }
   ],
   "coverage": {
-    "from": "2026-12-19T08:00:00.000Z",
-    "to": "2026-12-26T03:55:34.000Z",
-    "news_count": 350,
+    "from": "2026-12-19T16:26:14.000Z",
+    "to": "2026-12-26T12:07:28.000Z",
+    "news_count": 358,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1412,11 +1407,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 10,
+  "accepted_topics": 9,
   "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 10,
+    "returned_topics": 9,
     "failures": []
   }
 }
