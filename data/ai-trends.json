@@ -468,7 +468,7 @@
       }
     ],
     "auto": {
-      "updated_at": "2026-12-27T05:54:13.660Z",
+      "updated_at": "2026-12-27T13:30:26.334Z",
       "published": "2026-12-24"
     }
   },
@@ -527,7 +527,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-27T05:54:13.660Z",
+        "updated_at": "2026-12-27T13:30:26.334Z",
         "published": "2026-12-24"
       }
     },
@@ -571,7 +571,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-27T05:54:13.660Z",
+        "updated_at": "2026-12-27T13:30:26.334Z",
         "published": "2026-12-23"
       }
     },
@@ -615,7 +615,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-27T05:54:13.660Z",
+        "updated_at": "2026-12-27T13:30:26.334Z",
         "published": "2026-11-19"
       }
     },
@@ -659,7 +659,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-27T05:54:13.660Z",
+        "updated_at": "2026-12-27T13:30:26.334Z",
         "published": "2026-12-23"
       }
     },
@@ -708,7 +708,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-27T05:54:13.660Z",
+        "updated_at": "2026-12-27T13:30:26.334Z",
         "published": "2026-12-24"
       }
     },
@@ -787,7 +787,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-27T05:54:13.660Z",
+        "updated_at": "2026-12-27T13:30:26.334Z",
         "published": "2026-12-16"
       }
     },
@@ -926,7 +926,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-27T05:54:13.660Z",
+        "updated_at": "2026-12-27T13:30:26.334Z",
         "published": "2026-12-22"
       }
     },
@@ -1670,59 +1670,51 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-27T05:54:13.664Z",
+    "collected_at": "2026-12-27T13:30:26.338Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
-      "ChatGPT": 222,
-      "Perplexity": 42,
-      "Grok": 60,
-      "Gemini": 167,
-      "GitHub Copilot": 11,
+      "Claude": 1014,
       "Cursor": 63,
-      "Claude Code": 339,
-      "GPT Image": 1,
-      "Claude": 1021,
-      "Meta Muse": 24,
-      "Mistral": 42,
-      "MAI Image": 0,
-      "HeyGen": 0,
-      "Midjourney": 2,
-      "Grok Imagine": 0,
-      "FLUX Video": 0,
-      "Hailuo": 0,
-      "Seedream": 1,
+      "Claude Code": 336,
+      "Grok Imagine": 1,
       "ElevenLabs": 7,
-      "Kimi": 16,
-      "StepFun": 3,
+      "Mistral": 42,
+      "Microsoft Copilot": 2,
+      "GPT Image": 1,
+      "Codex": 221,
       "Fish Audio": 2,
+      "Midjourney": 2,
+      "ChatGPT": 221,
+      "MAI Image": 0,
+      "Kimi": 15,
+      "Gemini": 167,
       "Qwen TTS": 0,
       "Utopai": 1,
-      "Gemini CLI": 3,
-      "Microsoft Copilot": 2,
-      "Codex": 223,
-      "DeepSeek": 88,
+      "Meta Muse": 24,
       "Nano Banana": 11,
+      "Grok": 62,
       "Gemini TTS": 0,
+      "Gemini CLI": 3,
+      "Hailuo": 0,
+      "DeepSeek": 89,
+      "GitHub Copilot": 11,
       "Gemini Omni": 0,
       "Wan 3.0": 0,
-      "Seedance": 3
+      "FLUX Video": 0,
+      "Seedance": 3,
+      "Perplexity": 42,
+      "HeyGen": 0,
+      "Seedream": 1,
+      "StepFun": 3
     },
     "headlines": [
-      {
-        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "discuss": "https://news.ycombinator.com/item?id=51036170",
-        "points": 1281,
-        "comments": 756,
-        "at": "2026-12-24T11:33:09Z"
-      },
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
         "discuss": "https://news.ycombinator.com/item?id=51062875",
-        "points": 915,
-        "comments": 371,
+        "points": 1091,
+        "comments": 428,
         "at": "2026-12-26T16:19:19Z"
       },
       {
@@ -1730,7 +1722,7 @@
         "url": "https://news.ycombinator.com/item?id=51050528",
         "discuss": "https://news.ycombinator.com/item?id=51050528",
         "points": 348,
-        "comments": 240,
+        "comments": 243,
         "at": "2026-12-25T15:34:21Z"
       },
       {
@@ -1745,17 +1737,25 @@
         "title": "US bill would require identity checks to download certain AI models",
         "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
         "discuss": "https://news.ycombinator.com/item?id=51068225",
-        "points": 118,
-        "comments": 59,
+        "points": 128,
+        "comments": 68,
         "at": "2026-12-26T23:38:35Z"
       },
       {
         "title": "Show HN: Open-source Pixel Art games harness",
         "url": "https://pixelart.studio/",
         "discuss": "https://news.ycombinator.com/item?id=51048456",
-        "points": 97,
-        "comments": 58,
+        "points": 98,
+        "comments": 59,
         "at": "2026-12-25T11:34:31Z"
+      },
+      {
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "discuss": "https://news.ycombinator.com/item?id=51070459",
+        "points": 76,
+        "comments": 36,
+        "at": "2026-12-27T04:46:00Z"
       }
     ]
   },
@@ -1969,5 +1969,5 @@
       "country": "미국"
     }
   },
-  "rankings_updated_at": "2026-12-27T05:54:13.660Z"
+  "rankings_updated_at": "2026-12-27T13:30:26.334Z"
 }

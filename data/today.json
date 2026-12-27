@@ -1,66 +1,60 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T05:43:53.366Z",
- "model": "gemini-4-hydrogen",
- "headline": "국내외 주가가 나란히 오르며 시장 분위기가 한결 밝아졌다.",
- "summary": "코스피(한국 대표 주가지수)는 전일 대비 +0.44% 오른 5,246.43을 나타낸다. 한은(한국은행)은 내년 금리 운용방향에서 '추가 인상'을 뺐다는 보도가 나왔다.",
+ "generated_at": "2026-12-27T13:16:57.748Z",
+ "model": "gemini-3.5-flash",
+ "headline": "코스피가 5,246.43으로 올랐고 기술주 소식과 기준금리 결정 방향이 알려졌다.",
+ "summary": "코스피가 5,246.43으로 전일 대비 +0.44% 올랐다. SK하이닉스는 HBM4E 8단 제품 개발을 끝내고 양산(제품을 많이 만들어 냄)을 시작했다.",
  "sources": [
   {
-   "title": "내년 금리 '추가 인상' 명시 안 한 한은… 물가는 상당 기간 2% 웃돌 듯",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZYkkxRHRVY3ZkZDM5ZTdYNnJEYUhMZUYwQnB5T3EtUy00eTRiM0pvSmVsTXBodS1Fc1ZWT091Vllkc0J4dlNTX0RjcURwUXlMeV9laWt4cHhVWkpGSjFCWXo5dnMzNXpvMm1VR3Nn0gFzQVVfeXFMTmZhYlBlellJZGgxLWlXVVJlS3NRaGpvNjNEUExXemZNNldNbE1jLTdiQndib1JVRU13VTNaUjJKZk4xN1B5a3Qzb2tRUTFDM2RYeHhQZnhyOU9CdVNoZ2c3NHU4enVIOHNXZ1ViM0RLTlY4WQ?oc=5",
-   "source": "한국일보",
-   "published": 1798348200000
-  },
-  {
-   "title": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93MUZBM2c0VXJ2ZlFNOWk3a2FWOWlBU01oRTlDdEJLclV1c0hpZk5NUXJVbGM0c0twcDNqNWlGOTVDWm0xTmVBSHpxcUIwYWkzQm1Ga2tRS2tjZHA1VDFlcEdidG8xQUdhS3FLbWt5QngtUHc?oc=5",
-   "source": "이데일리",
-   "published": 1798340405000
+   "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQkE5RmpBRmNVZHQ5MXVUaTVLZWI1OXFEbDZDeGttaklLYUMzaUdFQVk3R0ZEd2dLMXJsaGY0bjdGbU5zQ2RuOTJTWE1YOEtEVnF1SG9pMVU2dw?oc=5",
+   "source": "한국경제",
+   "published": 1798334453000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "국회가 일몰법(정해진 때가 지나면 사라지는 법) 처리를 못 해 해를 넘길까?",
-    "hint": "경제를 돕는 법안들이 제때 통과되지 못할 수 있어 여당과 야당의 다툼이 크다.",
+    "q": "여야가 일몰법안(정해진 기한이 지나면 사라지는 법) 처리를 놓고 맞서는 까닭은 무엇인가?",
+    "hint": "법안 처리를 두고 여당과 야당의 의견이 갈리고 있다.",
     "sources": [
-     {
-      "title": "일몰법 처리도 벅찬 국회…경제 뒷받침할 입법 줄줄이 해 넘기나",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSTJaOUZRZ0FUeE1CRDVuXzluQWtJbGtXVTJoOUJ4emFrdU1tY2xRTmlWWVZrcVNDUkdPS1lUa3dYeXl4anBLS2JqQVZCc0w5eHZZYkVYc3pUQQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": 1798343009000
-     },
      {
       "title": "與 “청년 볼모” 野 “책임전가 비겁”…일몰법안 공방 팽팽",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16YmpfaklGZXN1QWpMNWwxT1NuVjZ0Rl95LTNOZEtGa0h5TElDR2F1TEx0MjR3UU9ncjFOaXlOMFRaOGVrSlBJQVRxUV9oQ1dMRnN3OXh3?oc=5",
       "source": "매일경제",
       "published": 1798266345000
+     },
+     {
+      "title": "일몰법 처리도 벅찬 국회…경제 뒷받침할 입법 줄줄이 해 넘기나",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSTJaOUZRZ0FUeE1CRDVuXzluQWtJbGtXVTJoOUJ4emFrdU1tY2xRTmlWWVZrcVNDUkdPS1lUa3dYeXl4anBLS2JqQVZCc0w5eHZZYkVYc3pUQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": 1798343009000
      }
     ]
    },
    {
-    "q": "여당과 야당은 왜 한미외교(한국과 미국의 외교) 발표문을 두고 다툴까?",
-    "hint": "발표문에 적힌 단어를 두고 여당과 야당의 입장이 크게 엇갈리기 때문이다.",
+    "q": "이 대통령이 신년 정국 구상에 들어간 까닭은 무엇인가?",
+    "hint": "대통령이 지지율과 국정 운용 방향을 고심하고 있다.",
     "sources": [
      {
-      "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52TzVzakM5aFhXYUJWWWNGMmd4b182cEhSSFl1Rk56MmVPR3JjdGlTY0ZtVFhNVmVKb0xDQTJBWUZOZjJWTmliN3kwaktEa3h4T2hRWXJoajlFUQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": 1798267393000
+      "title": "이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rN243enlmeURRNlNTbkEtNjV1aGtEb3N1X21BLW9LNlFtM1RvSVQ4VTdCV1pTY2pvb0Q0RXhzUGJwREs4RGxwVXBFcGZhNmY0UkFmMFZDTTNwQjV6eWpNZtIBYEFVX3lxTE9rN243enlmeURRNlNTbkEtNjV1aGtEb3N1X21BLW9LNlFtM1RvSVQ4VTdCV1pTY2pvb0Q0RXhzUGJwREs4RGxwVXBFcGZhNmY0UkFmMFZDTTNwQjV6eWpNZg?oc=5",
+      "source": "연합뉴스",
+      "published": 1798331158000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "SK하이닉스의 HBM4E(최신 인공지능용 메모리) 양산(대량 생산)이 주식에 어떤 힘을 줄까?",
-    "hint": "세계 최초로 8단 제품을 대량 생산하기 시작했다는 소식이 반도체 주가에 큰 관심거리다.",
+    "q": "SK하이닉스가 HBM4E 8단 양산을 일찍 시작한 까닭은 무엇인가?",
+    "hint": "업계 최초로 양산에 돌입해 기술 우위를 굳히려 한다.",
     "sources": [
      {
-      "title": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldW9pajUxcGdkSnVZVmdZWWFzYXlqS0Rsamh6WDlrcU9uLUY0a09FZkM5OWFZeXpNZHY0Uko5RFV4dFNXckRIaUp0U0JYb0VqaGtfUzRGNjFDLU3SAWBBVV95cUxNOTdKaFo0ZXp1VU8wZktzZUlDNWc1em5VVEN2UkxqRTdJeTVDVWFBT3VxQkZ5aEdwZUhKdFlLclNIckxyNVgyM1lzbE5NZWNjTTlqdy0tSlJ4RktSSlIybHU?oc=5",
-      "source": "연합뉴스",
-      "published": 1798330126000
+      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQkE5RmpBRmNVZHQ5MXVUaTVLZWI1OXFEbDZDeGttaklLYUMzaUdFQVk3R0ZEd2dLMXJsaGY0bjdGbU5zQ2RuOTJTWE1YOEtEVnF1SG9pMVU2dw?oc=5",
+      "source": "한국경제",
+      "published": 1798334453000
      },
      {
       "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
@@ -71,8 +65,8 @@
     ]
    },
    {
-    "q": "애플은 왜 AI(인공지능) 투자를 아꼈는데도 주가가 27%나 올랐을까?",
-    "hint": "무작정 돈을 쓰기보다 주주환원(이익을 주주에게 나눠줌)에 힘써 주가가 올랐다는 분석이다.",
+    "q": "애플 주가가 AI(인공지능) 투자를 줄이고도 상승한 까닭은 무엇인가?",
+    "hint": "투자 절제와 주주 환원 정책이 시장에서 평가를 받았다.",
     "sources": [
      {
       "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
