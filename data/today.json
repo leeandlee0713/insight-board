@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T13:16:57.748Z",
+ "generated_at": "2026-12-27T22:17:33.682Z",
  "model": "gemini-3.5-flash",
- "headline": "코스피가 5,246.43으로 올랐고 기술주 소식과 기준금리 결정 방향이 알려졌다.",
- "summary": "코스피가 5,246.43으로 전일 대비 +0.44% 올랐다. SK하이닉스는 HBM4E 8단 제품 개발을 끝내고 양산(제품을 많이 만들어 냄)을 시작했다.",
+ "headline": "미국 증시와 코스피가 오르며 시장이 움직인다.",
+ "summary": "S&P 500 지수가 7,430.93으로 전일 대비 +0.71% 올랐다. SK하이닉스는 7세대 고대역폭메모리(HBM4E) 개발을 마치고 양산에 들어갔다는 소식이 나왔다.",
  "sources": [
   {
    "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
@@ -15,26 +15,20 @@
  "questions": {
   "정치": [
    {
-    "q": "여야가 일몰법안(정해진 기한이 지나면 사라지는 법) 처리를 놓고 맞서는 까닭은 무엇인가?",
-    "hint": "법안 처리를 두고 여당과 야당의 의견이 갈리고 있다.",
+    "q": "국회가 멈춰서 주요 경제 법안 처리가 늦어질까?",
+    "hint": "탄핵 사태로 국회 일정이 차질을 빚으면서 법안 처리가 해를 넘길 수 있다는 보도가 나왔다.",
     "sources": [
      {
-      "title": "與 “청년 볼모” 野 “책임전가 비겁”…일몰법안 공방 팽팽",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16YmpfaklGZXN1QWpMNWwxT1NuVjZ0Rl95LTNOZEtGa0h5TElDR2F1TEx0MjR3UU9ncjFOaXlOMFRaOGVrSlBJQVRxUV9oQ1dMRnN3OXh3?oc=5",
-      "source": "매일경제",
-      "published": 1798266345000
-     },
-     {
-      "title": "일몰법 처리도 벅찬 국회…경제 뒷받침할 입법 줄줄이 해 넘기나",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSTJaOUZRZ0FUeE1CRDVuXzluQWtJbGtXVTJoOUJ4emFrdU1tY2xRTmlWWVZrcVNDUkdPS1lUa3dYeXl4anBLS2JqQVZCc0w5eHZZYkVYc3pUQQ?oc=5",
+      "title": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HLUl4azE1N1dudktmSGNaZ3FSQVRpQk5EU093bU5WU1NmeUFZZUQ1RkRQeGlhZW05VlNqQ1dNT1gxUnhtTUlOWnVQdTVzVWhsVVQ3MURSZnpXUQ?oc=5",
       "source": "파이낸셜뉴스",
-      "published": 1798343009000
+      "published": 1798362694000
      }
     ]
    },
    {
-    "q": "이 대통령이 신년 정국 구상에 들어간 까닭은 무엇인가?",
-    "hint": "대통령이 지지율과 국정 운용 방향을 고심하고 있다.",
+    "q": "대통령이 새해를 앞두고 어떤 정국 구상을 하고 있을까?",
+    "hint": "이 대통령이 지지율을 올리기 위해 신년 정국 구상을 고민한다는 소식이 전해졌다.",
     "sources": [
      {
       "title": "이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나",
@@ -47,38 +41,14 @@
   ],
   "주식": [
    {
-    "q": "SK하이닉스가 HBM4E 8단 양산을 일찍 시작한 까닭은 무엇인가?",
-    "hint": "업계 최초로 양산에 돌입해 기술 우위를 굳히려 한다.",
+    "q": "내년 1월 증시에서 주가가 오르는 효과가 나올까?",
+    "hint": "새해 시작과 함께 주가가 오르는 1월 효과 기대감이 반도체 실적과 함께 언급되고 있다.",
     "sources": [
      {
-      "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQkE5RmpBRmNVZHQ5MXVUaTVLZWI1OXFEbDZDeGttaklLYUMzaUdFQVk3R0ZEd2dLMXJsaGY0bjdGbU5zQ2RuOTJTWE1YOEtEVnF1SG9pMVU2dw?oc=5",
-      "source": "한국경제",
-      "published": 1798334453000
-     },
-     {
-      "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNU0xQV2MySVlNaHZMQ1VndWV5QS1MVmNnUTl5Y01JS2lmUGc0aVdtcDlVZmxtcEZCdE9Za1RQMXFlQ0pDaFhFam8tUjlKUQ?oc=5",
-      "source": "전자신문",
-      "published": 1798328596000
-     }
-    ]
-   },
-   {
-    "q": "애플 주가가 AI(인공지능) 투자를 줄이고도 상승한 까닭은 무엇인가?",
-    "hint": "투자 절제와 주주 환원 정책이 시장에서 평가를 받았다.",
-    "sources": [
-     {
-      "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUVZtRS1CNUpMOXZ4bnFMM0YwR2wzbkV6T0N6OTV2aTJ4aUp6MlhKWlRJUjZfTGNLUlRVYV9CdV9JLTFPMTNSb3hpQlV6TnFJT3FJSU1oeVU5VDBXT0RYcVU4ZDE?oc=5",
-      "source": "서울경제TV",
-      "published": 1798252706000
-     },
-     {
-      "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
-      "source": "연합뉴스",
-      "published": 1798250545000
+      "title": "'1월 효과' 기대 커지는 증시…반도체 실적·美 금리가 관건",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OSU9BWmZuWHVBUzVocGxpaXMxZmlwbkwzMkdjLTd6aThISkY1VFh4WlVNZThlZlJ2Y3liMzBNV0UyUkhCdTFhZ0EwSHdXV1NSb2MwVk1vS3pnSlJZdWhv?oc=5",
+      "source": "뉴스1",
+      "published": 1798337257000
      }
     ]
    }

@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202612271314",
- "generated_at": "2026-12-27T13:14:56.099Z",
+ "briefing_id": "brf-202612272215",
+ "generated_at": "2026-12-27T22:15:32.184Z",
  "mode": "rule",
- "item_count": 29,
+ "item_count": 31,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -104,20 +104,20 @@
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 49821.11,
-   "changePct": 1.0618468158618999
+   "price": 49786.69,
+   "changePct": 0.9920260357267008
   },
   {
    "symbol": "AUDUSD=X",
    "label": "호주달러/달러",
-   "price": 0.6526,
-   "changePct": 0.35160937556282246
+   "price": 0.6504,
+   "changePct": 0.013310968228719133
   },
   {
    "symbol": "AUDCNY=X",
    "label": "호주달러/위안",
-   "price": 4.3573,
-   "changePct": -0.05477009553175316
+   "price": 4.3451,
+   "changePct": -0.3346066467984743
   },
   {
    "symbol": "005930.KS",
@@ -170,8 +170,8 @@
   {
    "symbol": "^RUT",
    "label": "러셀2000(중소형주)",
-   "price": 2701.3967,
-   "changePct": 0.46923402307565976
+   "price": 2701.397,
+   "changePct": 0.46924518055218023
   },
   {
    "symbol": "^N225",
@@ -182,8 +182,8 @@
   {
    "symbol": "JPY=X",
    "label": "달러/엔",
-   "price": 161.8,
-   "changePct": 0.11819049519097291
+   "price": 161.843,
+   "changePct": 0.02100888176179705
   },
   {
    "symbol": "000001.SS",
@@ -200,8 +200,8 @@
   {
    "symbol": "CNY=X",
    "label": "달러/위안",
-   "price": 6.6808,
-   "changePct": -0.3638995794571276
+   "price": 6.6713,
+   "changePct": -0.5055806586684697
   },
   {
    "symbol": "^TWII",
@@ -212,8 +212,8 @@
   {
    "symbol": "TWD=X",
    "label": "달러/대만달러",
-   "price": 32.983,
-   "changePct": -0.2138928304297849
+   "price": 33.018,
+   "changePct": -0.10800453188400949
   },
   {
    "symbol": "^NSEI",
@@ -248,8 +248,8 @@
   {
    "symbol": "EURUSD=X",
    "label": "유로/달러",
-   "price": 1.0704,
-   "changePct": 0.009612097074462866
+   "price": 1.0699,
+   "changePct": 0.22822736412333455
   },
   {
    "symbol": "^FTSE",
@@ -260,8 +260,8 @@
   {
    "symbol": "GBPUSD=X",
    "label": "파운드/달러",
-   "price": 1.2796,
-   "changePct": 0.3590315101580588
+   "price": 1.2797,
+   "changePct": 0.36687451043235786
   },
   {
    "symbol": "^GSPTSE",
@@ -590,53 +590,61 @@
    "sentiment": "neutral",
    "sources": [
     {
-     "id": "39f685999d5f49a4a4b4361c5a0fb9e0ba6269aaea75253879919936768e23e9",
-     "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
-     "source": "전자신문",
+     "id": "a45b291ecacf4471e496bba44acd40b9e8f2d945d0a2be2c3605aa529af99645",
+     "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+     "source": "머니투데이",
      "domain": "거시",
-     "published": 1798359304000
+     "published": 1798403700000
     },
     {
-     "id": "b80634fa55b425d19499d6883eb3bc8a392ded9be2be2ec31fa84251508a8302",
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90cU5HN0FkMlQ0RFBuYzEzT2ltRWp4TkUyd2FGTUkyaDRzVVlpMWItck94Z2VWeGlrcldTQ1F5b0hJZUdCWTJRakFmRWVWdGhYVGFxZUhIVlo2Z3JXczFmUWdBbWw2enlEbVE?oc=5",
-     "source": "SBS",
+     "id": "bfb942c9455edc6e35ac5e72b7a43d1da56e5b69874bf6f5e165ad8d655f818a",
+     "title": "“한은 기준금리 0.75%P 올려… 자영업자 年이자 5.8조 증가”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuYy1JbUloaVVsMWlHZjdkUnpCWWJVX3FtVVpyME9ZMW5XLUtnY192Wnl1YzdHUVdKZ0Ric3ppSlo3aGVYdHduOGdIRWRlUkJiV2N4MEhROHd3empXOFhTRXk5ZHBmTmIxV0hrN1RtbjRKUGU2UmfSAWZBVV95cUxNUXVNdEllNDZpWkoxT1VkakljSDMteFlUQ0pBWExsMVBMY0hYdGd6MjMxWkw5VnhGcTVGQmZ4MFptMjV0d1A2MXBRT3B6OWZnR2NNYlZIOTNhZ1F0Z1prc1J1aFRELWc?oc=5",
+     "source": "동아일보",
      "domain": "거시",
-     "published": 1798350221000
+     "published": 1798399800000
     }
    ],
    "analysis_kind": "rule"
   },
   {
    "domain": "정치·정책",
-   "summary": "일몰법 처리도 벅찬 국회…경제 뒷받침할 입법 줄줄이 해 넘기나",
+   "summary": "휴전 끝나자 공방 격화…하루 12명 사망",
    "sentiment": "neutral",
    "sources": [
     {
-     "id": "e87e945b290bbcbbc99ca274bb8daa851c43fd9bd49446b72f1a098fdd57bb7e",
-     "title": "일몰법 처리도 벅찬 국회…경제 뒷받침할 입법 줄줄이 해 넘기나",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSTJaOUZRZ0FUeE1CRDVuXzluQWtJbGtXVTJoOUJ4emFrdU1tY2xRTmlWWVZrcVNDUkdPS1lUa3dYeXl4anBLS2JqQVZCc0w5eHZZYkVYc3pUQQ?oc=5",
-     "source": "파이낸셜뉴스",
+     "id": "b8fbecbbf59457e929868665c585155d31b68975a6bcca5b7ae19f24a336d361",
+     "title": "휴전 끝나자 공방 격화…하루 12명 사망",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbTQ5a0g4ZVNoZzUwUlVMNGdWRGtDYVZaX1hxeVhVek9SZzhkY0NHbHgwdm0xZUdnVGRKREdqLWdkRFMydUFQTDlFU2d1WGpIaFdKSTc1bUhVazF1SHlsV0d4cVZNVHdhb0HSAWZBVV95cUxNVldCUjlhX3BlQmxwc1NzaDFkZ185TzBFQjdoWGtkRkRVQ19TVkpYTTBiRzAxREpFLUM0czE0dE1RRjcwbzVRdlRTMENfRXhUNjlIWU1TY09Meld1TU1xMVlWOUlnR2c?oc=5",
+     "source": "SBS",
      "domain": "정치·정책",
-     "published": 1798343009000
+     "published": 1798406854000
     },
     {
-     "id": "3f7aafc3dac98b9628191144b530f0342ac8be358598d0c11559b57840637c19",
-     "title": "한국 '헌법'까지 문제 삼은 미국…보호무역주의, '주권 침해' 새전선",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOMkxDbXJTbXZVb1o0NlBLWHZLVEIyUFp3cVR3YlVTNjRaS1FfM01GVUhabjgyazdacW1HTkkxdDN5ejc4U0ZLZlVPWUx5am1MV3hoeUtZM2l1ZjRtZ0pUOTJObGd5bnNDRTR30gFwQVVfeXFMUEdrWWRkbW55SzJCX3pDa2M5VjJRT3BKZFFsZ09NZzc0RHZxcnZrZGRmOWlLMlRBZTItNVRsR181SlBFTnFKMzRtT1RaSURyYlk1djhpYkYzNWFrQmhGY2tzWlBjejBqNlJSVUg5c2RGcg?oc=5",
-     "source": "머니투데이",
+     "id": "6d88a11aadf876678bfa43767d4ca0d56088f3dd1aca83d1cee82f79520bf09c",
+     "title": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HLUl4azE1N1dudktmSGNaZ3FSQVRpQk5EU093bU5WU1NmeUFZZUQ1RkRQeGlhZW05VlNqQ1dNT1gxUnhtTUlOWnVQdTVzVWhsVVQ3MURSZnpXUQ?oc=5",
+     "source": "파이낸셜뉴스",
      "domain": "정치·정책",
-     "published": 1798319100000
+     "published": 1798362694000
     }
    ],
    "analysis_kind": "rule"
   },
   {
    "domain": "기업·주가",
-   "summary": "\"삼전·하닉 들고만 있을 때 아냐…내년엔 '이 섹터'로 갈아탈 수도\"",
+   "summary": "[아듀 2026] 코스피, 9000 찍고 반토막… 반도체가 뒤흔든 1년",
    "sentiment": "neutral",
    "sources": [
+    {
+     "id": "9ae8b35ff3671207162b3ce1ce9b370f3a296128f9e28d7f9f41bf69d4214998",
+     "title": "[아듀 2026] 코스피, 9000 찍고 반토막… 반도체가 뒤흔든 1년",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaDVkaGpzWG5rM3oxWTU2YlFWVU9pdkF1Q1lnbVl3aFNkQ0ZkWUVGZmFDMFowUjlqTkRkay1FZUJxTmpOUVhlZHRTYUtVWmQwVWpXSzg5bEpTdUJzanlPUEJFWGV1UXBzSE9BeEFMUXLSAXRBVV95cUxQaHp2VDZJZU9oZmJqanlSVnVOaWJ5MV9LaUNZMGliUEhKVENjTk53VVlucGF1eXE3UzVuSlAxVlo5WlNoMlBTRXFSRlJoQmNXTDJidTBZV1c3ZHp1UlI2ekY1MERqMXFlSWFENWJQcnQybWVVdg?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1798407000000
+    },
     {
      "id": "73bbf02d58221d9c8d7f191a94abe255b9912e4f850f948235126a5d74fa84b2",
      "title": "\"삼전·하닉 들고만 있을 때 아냐…내년엔 '이 섹터'로 갈아탈 수도\"",
@@ -644,14 +652,6 @@
      "source": "뉴시스",
      "domain": "기업·주가",
      "published": 1798360020000
-    },
-    {
-     "id": "d687380e8c4f18eb593fb5aa7ca61b2f73879bb3c7efe8e43e39428a7318b229",
-     "title": "AI 투자 다음 승자는…월가, 하이퍼스케일러에 눈길",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWh1QTVxRU1qVG9ueWp5dzlOUVRUUG93S0dGOTdzZUYzZFU3ZkxDcjUwS2dQY1VVdUNMYkg0akpJUmRlSUd6MENIUUJGeDZNdnBUN1dtY3FmUDdrN0tOUmtkZGZPOGprcWZWc2lla0tQSTJxbGtORVRCbUhtR2xYYw?oc=5",
-     "source": "이데일리",
-     "domain": "기업·주가",
-     "published": 1798353421000
     }
    ],
    "analysis_kind": "rule"
@@ -677,28 +677,99 @@
  "policy_issues": [],
  "clustered_signals": [
   {
-   "id": "cluster-1akdwa4",
+   "id": "cluster-1qrc61v",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[아듀 2026] 코스피, 9000 찍고 반토막… 반도체가 뒤흔든 1년",
+   "representative": {
+    "id": "9ae8b35ff3671207162b3ce1ce9b370f3a296128f9e28d7f9f41bf69d4214998",
+    "title": "[아듀 2026] 코스피, 9000 찍고 반토막… 반도체가 뒤흔든 1년",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaDVkaGpzWG5rM3oxWTU2YlFWVU9pdkF1Q1lnbVl3aFNkQ0ZkWUVGZmFDMFowUjlqTkRkay1FZUJxTmpOUVhlZHRTYUtVWmQwVWpXSzg5bEpTdUJzanlPUEJFWGV1UXBzSE9BeEFMUXLSAXRBVV95cUxQaHp2VDZJZU9oZmJqanlSVnVOaWJ5MV9LaUNZMGliUEhKVENjTk53VVlucGF1eXE3UzVuSlAxVlo5WlNoMlBTRXFSRlJoQmNXTDJidTBZV1c3ZHp1UlI2ekY1MERqMXFlSWFENWJQcnQybWVVdg?oc=5",
+    "source": "조선일보",
+    "domain": "기업·주가",
+    "published": 1798407000000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "9ae8b35ff3671207162b3ce1ce9b370f3a296128f9e28d7f9f41bf69d4214998"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1i9jw6",
    "domain": "거시",
    "domains": [
     "거시"
    ],
-   "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
+   "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
    "representative": {
-    "id": "39f685999d5f49a4a4b4361c5a0fb9e0ba6269aaea75253879919936768e23e9",
-    "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
-    "source": "전자신문",
+    "id": "a45b291ecacf4471e496bba44acd40b9e8f2d945d0a2be2c3605aa529af99645",
+    "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+    "source": "머니투데이",
     "domain": "거시",
-    "published": 1798359304000,
+    "published": 1798403700000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1798377296099,
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "a45b291ecacf4471e496bba44acd40b9e8f2d945d0a2be2c3605aa529af99645"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-m9al29",
+   "domain": "거시",
+   "domains": [
+    "거시"
+   ],
+   "title": "“한은 기준금리 0.75%P 올려… 자영업자 年이자 5.8조 증가”",
+   "representative": {
+    "id": "bfb942c9455edc6e35ac5e72b7a43d1da56e5b69874bf6f5e165ad8d655f818a",
+    "title": "“한은 기준금리 0.75%P 올려… 자영업자 年이자 5.8조 증가”",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuYy1JbUloaVVsMWlHZjdkUnpCWWJVX3FtVVpyME9ZMW5XLUtnY192Wnl1YzdHUVdKZ0Ric3ppSlo3aGVYdHduOGdIRWRlUkJiV2N4MEhROHd3empXOFhTRXk5ZHBmTmIxV0hrN1RtbjRKUGU2UmfSAWZBVV95cUxNUXVNdEllNDZpWkoxT1VkakljSDMteFlUQ0pBWExsMVBMY0hYdGd6MjMxWkw5VnhGcTVGQmZ4MFptMjV0d1A2MXBRT3B6OWZnR2NNYlZIOTNhZ1F0Z1prc1J1aFRELWc?oc=5",
+    "source": "동아일보",
+    "domain": "거시",
+    "published": 1798399800000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [
+    {
+     "id": "39f685999d5f49a4a4b4361c5a0fb9e0ba6269aaea75253879919936768e23e9",
+     "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
+     "source": "전자신문",
+     "domain": "거시",
+     "published": 1798359304000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798377296099,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
     {
      "id": "b80634fa55b425d19499d6883eb3bc8a392ded9be2be2ec31fa84251508a8302",
      "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
@@ -776,12 +847,41 @@
     }
    ],
    "item_ids": [
+    "bfb942c9455edc6e35ac5e72b7a43d1da56e5b69874bf6f5e165ad8d655f818a",
     "39f685999d5f49a4a4b4361c5a0fb9e0ba6269aaea75253879919936768e23e9",
     "b80634fa55b425d19499d6883eb3bc8a392ded9be2be2ec31fa84251508a8302",
     "a9a927f5b277bf360d7be9fc771d8ea53c40e3f19247399e18fdcca722e95d52",
     "49dc43834e3559ed6ba127bec734fbc670c7096e2f775739f50ebd2829754ad4",
     "55905214ed85ac200c17428e34dc7d58857d470330b102de99bb8db3f36c0b07",
     "43d2489f3f06ef4d89fc18314180fcfa8854dca9797816bccd2f8211287b9dd1"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1mxbk7s",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "S&P500 실적 '아직까지는'…엔비디아·마이크론에 달렸다",
+   "representative": {
+    "id": "ee2f5a74c7387210188d08f20969d67279f7130bc8fcc089add5b83b8fd06cc8",
+    "title": "S&P500 실적 '아직까지는'…엔비디아·마이크론에 달렸다",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDk1MVpOc1NCTFlPSGctZU9ZN0NhSEk0LXNQWFZ3X2xERVR4VDcwQlJEOEVkRnRqVnotUmpFcnhzM1JTU3E1STFtMUtyYmVDYVo2SkYyS2RZbVl2WnBLUGROc3FGZ3RnTDNtNTkxeWZtSThtUTBuX3AtSjYxUHNtQQ?oc=5",
+    "source": "이데일리",
+    "domain": "기업·주가",
+    "published": 1798359002000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "ee2f5a74c7387210188d08f20969d67279f7130bc8fcc089add5b83b8fd06cc8"
    ],
    "method": "title_similarity"
   },
@@ -1623,6 +1723,34 @@
    "related": [],
    "item_ids": [
     "5a6d74b6ff61cc6de4262caaec3e6a579ae3c8affd1e939d3e4cc7d08f154d0c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-6yawi8",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "백악관 고문 “관세, 한중일 등 보호주의 맞선 미 방어 수단”",
+   "representative": {
+    "id": "8b59eb9991a13a8f3a1fe5c2537fe5704fd675fc3045f399cbb0ea037da2b86b",
+    "title": "백악관 고문 “관세, 한중일 등 보호주의 맞선 미 방어 수단”",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0bXJscjF2RUhiMnpENFpOQXBXQUlDSkJsY2NGMWdsbldibGpCbXl4bTZaT2pYV05sT1cyVnRTX2lCYTd6RE1SeWV4QlM0SGc4c3F6ZGZIek1OU2s?oc=5",
+    "source": "KBS",
+    "domain": "정치·정책",
+    "published": 1798062000000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "8b59eb9991a13a8f3a1fe5c2537fe5704fd675fc3045f399cbb0ea037da2b86b"
    ],
    "method": "title_similarity"
   },
@@ -2654,6 +2782,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1bqhlfe",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "'반토막 코스피' 싸도 안 산다는 외국인…내년 반도체 이익 '의심'",
+   "representative": {
+    "id": "fe952fe0c622e87af8af787e3b65e35f85adf3fdf6de7ea568a5077770bf3f45",
+    "title": "'반토막 코스피' 싸도 안 산다는 외국인…내년 반도체 이익 '의심'",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NdGx1TUs3MjA0Snl1VkJETW5DSVFHUnRpOTNESHU3Qnkwa3JqLUVxeFhsYjV6WDd1OFJTX3lqaWpXa21sMzNnczl4Zzlod1dsMDRWRWxPRzdqLWFVZ0VB?oc=5",
+    "source": "뉴스1",
+    "domain": "기업·주가",
+    "published": 1797928918000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "fe952fe0c622e87af8af787e3b65e35f85adf3fdf6de7ea568a5077770bf3f45"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-szsg7e",
    "domain": "기업·주가",
    "domains": [
@@ -2791,11 +2947,27 @@
      "excerpt": "",
      "content_basis": "title_only",
      "form": ""
+    },
+    {
+     "id": "63f4a9bf13cc7078901ed6798f5e566da67eeed7437fa869edad4f543825df5c",
+     "title": "코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kSTdwVURfN08zaklzRmQydTFZUm9wMExObDhkTXcyUWFKLXNoeGYySGFGVW93M3I3YmQ5YzREYzV1dmdDOWVNeVd0bWpQUWpRSjV2M2ZIYVUzZjjSAWBBVV95cUxQMnYtRnF4UmpxY1lNZ2xDenhUOTZuZUcwSW1fa1ZfZDRyNEdiM2cxamVHX3NINGdsaEZRMG81dkVUdWZGMFR0UDBiTENIYnRxSFV5bG8zYXhzVWZzRFBaV3U?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1797921298000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798409732184,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
     }
    ],
    "item_ids": [
     "7c734a9f37b5b5371066eb632f043a0aab8c0e3d3529cc3cbd22dcb4cebd13ff",
-    "e824a35a5007a2e756e982d9389072074a32a80b2417d9fe9031659259b102f6"
+    "e824a35a5007a2e756e982d9389072074a32a80b2417d9fe9031659259b102f6",
+    "63f4a9bf13cc7078901ed6798f5e566da67eeed7437fa869edad4f543825df5c"
    ],
    "method": "title_similarity"
   },
@@ -2857,6 +3029,34 @@
     "7aa8054406880e11c301fecbd2a1d247a0464cc8041c1e7e788b41c9f2c1abbc",
     "a9fcfe1172c32e216cf7bdcdbb9ac48850ccb3f3a92d0dfa684eb9bcbb2a43a1",
     "09a47460dea4ec186a043950a385da213bbe6b42b1641ffa01b4f5f43404185b"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1jrmnpo",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[2027년 경제정책방향]'AI 인프라'로 성장 견인…반도체·피지컬AI·데이터센터 투자 속도전",
+   "representative": {
+    "id": "331bdbd2d06685dfea806a6eb11cfb08de19d21fa333730f35e0e14b2396ebaf",
+    "title": "[2027년 경제정책방향]'AI 인프라'로 성장 견인…반도체·피지컬AI·데이터센터 투자 속도전",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0RndNM1RCMUdYNThMOHFMblpVeHFBSG5FeUExS0ZMUXBiYld2dWtIV2V3RWw5RFFWQXZ2MzBURGd4bmNfRUw3aXpHWFIydw?oc=5",
+    "source": "전자신문",
+    "domain": "기업·주가",
+    "published": 1797915087000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "331bdbd2d06685dfea806a6eb11cfb08de19d21fa333730f35e0e14b2396ebaf"
    ],
    "method": "title_similarity"
   },
@@ -3307,58 +3507,58 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-l8t76z",
-   "domain": "거시",
+   "id": "cluster-u35syi",
+   "domain": "정치·정책",
    "domains": [
-    "거시"
+    "정치·정책"
    ],
-   "title": "수급 좌우할 앤트로픽 나스닥100 편입 … 산타랠리 운명 쥔 미국 물가",
+   "title": "휴전 끝나자 공방 격화…하루 12명 사망",
    "representative": {
-    "id": "c3a188cca32ab134a7652e21fae302bac8f3a49d5e31da1104f1be1b2058b645",
-    "title": "수급 좌우할 앤트로픽 나스닥100 편입 … 산타랠리 운명 쥔 미국 물가",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41WWJxSFoyTVpqU2w5SVJDb3luTHRjOUxObGpRWnV0ZVd6QjZ2UXJudWtKc09QZGItdDNlSVI1OUFWUFY3cmgwT2hTUVhPZktrZlE?oc=5",
-    "source": "매일경제",
-    "domain": "거시",
-    "published": 1797796800000,
+    "id": "b8fbecbbf59457e929868665c585155d31b68975a6bcca5b7ae19f24a336d361",
+    "title": "휴전 끝나자 공방 격화…하루 12명 사망",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbTQ5a0g4ZVNoZzUwUlVMNGdWRGtDYVZaX1hxeVhVek9SZzhkY0NHbHgwdm0xZUdnVGRKREdqLWdkRFMydUFQTDlFU2d1WGpIaFdKSTc1bUhVazF1SHlsV0d4cVZNVHdhb0HSAWZBVV95cUxNVldCUjlhX3BlQmxwc1NzaDFkZ185TzBFQjdoWGtkRkRVQ19TVkpYTTBiRzAxREpFLUM0czE0dE1RRjcwbzVRdlRTMENfRXhUNjlIWU1TY09Meld1TU1xMVlWOUlnR2c?oc=5",
+    "source": "SBS",
+    "domain": "정치·정책",
+    "published": 1798406854000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1798033630407,
+    "firstSeen": 1798409732184,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "c3a188cca32ab134a7652e21fae302bac8f3a49d5e31da1104f1be1b2058b645"
+    "b8fbecbbf59457e929868665c585155d31b68975a6bcca5b7ae19f24a336d361"
    ],
    "method": "title_similarity"
   },
   {
-   "id": "cluster-wpyylt",
-   "domain": "거시",
+   "id": "cluster-7xgzq1",
+   "domain": "정치·정책",
    "domains": [
-    "거시"
+    "정치·정책"
    ],
-   "title": "“물가잡기 급하다”… 美-유럽-日 ‘긴축의 시대’",
+   "title": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
    "representative": {
-    "id": "787a9ded9d48b004c092bb20a162db82bf0f2df0221f5913176e88823c4a6273",
-    "title": "“물가잡기 급하다”… 美-유럽-日 ‘긴축의 시대’",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zRXRjSjRsNEtjUHl0VU5SUzNHMVVrNmI0WUZYUi1YM3JwOGkzYWNkZ3BnNlBORXo2UnFXelh4N1lhU3JPUWd3b3RFSFppcVNWT2VCV2wtUThSbzlHRVFPc21TenZtaFRkanZjYllpVE10d2paQWfSAWZBVV95cUxQa3hkLUhPUEw0UEJzTXF3LTVzVHZxMFUyaWdBWDhlSkE4cVFpY0tNYWJLekhJTFItR2hENVI5aUc3Z2s2ckotLUdVRm5yMHhXUVE2UXR1R2Q0Ymhpc09aUlVUUU1DNmc?oc=5",
-    "source": "동아일보",
-    "domain": "거시",
-    "published": 1797780600000,
+    "id": "6d88a11aadf876678bfa43767d4ca0d56088f3dd1aca83d1cee82f79520bf09c",
+    "title": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HLUl4azE1N1dudktmSGNaZ3FSQVRpQk5EU093bU5WU1NmeUFZZUQ1RkRQeGlhZW05VlNqQ1dNT1gxUnhtTUlOWnVQdTVzVWhsVVQ3MURSZnpXUQ?oc=5",
+    "source": "파이낸셜뉴스",
+    "domain": "정치·정책",
+    "published": 1798362694000,
     "kind": "news",
     "ticker": "",
     "label": "",
-    "firstSeen": 1797787300952,
+    "firstSeen": 1798409732184,
     "excerpt": "",
     "content_basis": "title_only",
     "form": ""
    },
    "related": [],
    "item_ids": [
-    "787a9ded9d48b004c092bb20a162db82bf0f2df0221f5913176e88823c4a6273"
+    "6d88a11aadf876678bfa43767d4ca0d56088f3dd1aca83d1cee82f79520bf09c"
    ],
    "method": "title_similarity"
   },
@@ -3387,6 +3587,34 @@
    "related": [],
    "item_ids": [
     "73bbf02d58221d9c8d7f191a94abe255b9912e4f850f948235126a5d74fa84b2"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1ref3un",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "조희대의 난부터 탄핵까지…조희대는 어떻게 사법부를 뒤흔들었나 (인물비상구 20261227 조희대 탄핵특집 몰아보기)",
+   "representative": {
+    "id": "68cb6eaf0b99c703a04ee6d735842c6c573e88eebc03208e1075d275acbe3f2d",
+    "title": "조희대의 난부터 탄핵까지…조희대는 어떻게 사법부를 뒤흔들었나 (인물비상구 20261227 조희대 탄핵특집 몰아보기)",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBicWNtVXVPY3FDTm0yRnVvdENfTy02aGFqQUxtMzBwQVNKX2daVDR3TjdOMkVGVjlCTWhCWGFaSTk3b1VkUWItWmRsbXJ6Q0xRVGo1MWR2VWFoSTNpMjR4NTBB?oc=5",
+    "source": "경향신문",
+    "domain": "정치·정책",
+    "published": 1798354809000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "68cb6eaf0b99c703a04ee6d735842c6c573e88eebc03208e1075d275acbe3f2d"
    ],
    "method": "title_similarity"
   },
@@ -3592,6 +3820,34 @@
     "c934c29e9b84bc8fb526b93873b72926213f70510dd5f42706ab1188c81df06e",
     "1e756594323abf2e3563ff6e0cf168a9e21460289621e2bd1d9f0d5db81a23ff",
     "2a86185402c9aec8aad4b4e7cc1e7a37fd53fb030b53c3b1c89814791f89487e"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-lce9zc",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
+   "representative": {
+    "id": "54ac95df349a9fa3c6c30998f0296077496663f401de9a775894008ac6ea5774",
+    "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXeElVMHpIcjhNZ1V5ZzAtR1dxdFRJWWZENUZnVjlmdHRoemRmSTBtQXZsbkhKSUFzTG80bUptU1d5NDItT1ZCNS04ZV8yMzlLU21JQ2w3c3QwNEs2YU1LVzJqNmtHY0RnZlE?oc=5",
+    "source": "비즈워치",
+    "domain": "기업·주가",
+    "published": 1798333802000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "54ac95df349a9fa3c6c30998f0296077496663f401de9a775894008ac6ea5774"
    ],
    "method": "title_similarity"
   },
@@ -5651,6 +5907,21 @@
      "form": ""
     },
     {
+     "id": "c9ba2002d8c9a416be67c39e8cb639af01a86da892eaf3e8b30407b7c378ff21",
+     "title": "한은 “금리 인상, 시차 두고 주택 가격 하락 효과”",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RUJNVDdINDA0WkdKYVc5VnVmeW9iZ1M4Qmt1YndNNlYyS01zay16cHJpZTcyX1FpSUk4WXRoOXpybHRreUN6RGZqUzJwSkhEWElQQjZMc3FSZWM?oc=5",
+     "source": "KBS",
+     "domain": "거시",
+     "published": 1798013460000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798409732184,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
      "id": "ead123a66482a6944dfdee1a5d3b41b5269c76142f2a2f8fb7377a00feb3e893",
      "title": "금리 0.75%p 올리면‥\"서울 집값 11.3% 하락 효과\"",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GWHl6VVFjQmtKU09aQUJLNmJlSzZSdnpveF8wYURoWDY5QU9ITDA1bjFDYldrS0Q0NGczQTlLenpPNTRwMm1DaG9uUDZKOVhRalJIcTc3QWw0dnNwQzNZSGdSSGh0Y1AwdzhLWXllOENCYkJIQXpiTVZn0gF6QVVfeXFMTnZhU0V6QUN5NG5ZVHc1cUgyUFRfd0N3bXhyR0pNVHhock1kLW9NWlhTRGtPLUxYUURqMkJMdXZna2NJNDFYU0p0ZmxSUUtkTGZwRWJ0SXAwODRCb3VZalI5Qlo1bjZlX3BOcFZLWXFEbWFnYnJscjZ3OWc?oc=5",
@@ -5760,6 +6031,7 @@
     "e697fd77092be3aa58885e15ce3a2060aecbbebb854283e425e626f386089784",
     "938b6b3dddeff7b35ac76e6f3f5f1382925e8c20b941260b7bf86df2f523f592",
     "b1e9b0781eeed99e0cbefdc37a2fc9552b82c8c3c3b7efbc836710d31da0be87",
+    "c9ba2002d8c9a416be67c39e8cb639af01a86da892eaf3e8b30407b7c378ff21",
     "ead123a66482a6944dfdee1a5d3b41b5269c76142f2a2f8fb7377a00feb3e893",
     "0d8f15b8bfddebf03091cdbfb850565b31565028e67919633ced03d2b7a9eef1",
     "2a4bba8e22fcc3cbebbacc4ca77d40491157f7869ef4e8409f37c330f78c2caa",
@@ -5939,6 +6211,83 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-160jrfv",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "기업 워크아웃 4년 연장…기촉법, 필리버스터 끝 국회 통과",
+   "representative": {
+    "id": "006f91e0a849fe189113ed1ca7866b353df86305765dc3d789155293b6bcf700",
+    "title": "기업 워크아웃 4년 연장…기촉법, 필리버스터 끝 국회 통과",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DUHItbnBkVDBDcGkyeWVIT1BZUkhCZUU0TGZEUEZCRVpaSmFtTm5PLWVnZ3dJNkZhOGszenNmcFNYaC1Pa3VGRnRNSEVSdw?oc=5",
+    "source": "전자신문",
+    "domain": "정치·정책",
+    "published": 1798011137000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798409732184,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [
+    {
+     "id": "3f7c081e101899e0cc8eeccf9ce512c17df81146ec0cd4253576f12588c68239",
+     "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvY1hLamRsd0ZfdkZEeHowWmw5VzFoTDN5WjFBLUNSSWNiaVBWNmxITm9Wd2hhWEFMYms5REJEUUY2RmZMajBaa3NzcHZrZGt1QUhRVDNZbklaR1NrRER6VnNNc1ZOMnZBaWc?oc=5",
+     "source": "SBS",
+     "domain": "정치·정책",
+     "published": 1798009859000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798350229459,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e",
+     "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
+     "source": "연합뉴스",
+     "domain": "정치·정책",
+     "published": 1798009216000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798033630407,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    },
+    {
+     "id": "5c33c7e2ba224c5a09e23c814ab221eebb83421988483d886ed0e53362d94d98",
+     "title": "[속보]기촉법 국회 통과…기업 워크아웃제 2030년까지 연장",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXBtc2VEaUdpeXplcE5YSVBqNFBaSzYwaG1UbVNhU1Rtc3BrSHFIaXZ0LThjSW1QZzJNUVFBdE5fRUNxTVdxemlfTGtYamotZ1pxbjI0b2NBamZSY3FURW03SEMycEZOMGNRYjdfeWZPdDZYMVAwUGktVUVlR3Zobw?oc=5",
+     "source": "이데일리",
+     "domain": "정치·정책",
+     "published": 1798007385000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798033630407,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
+   "item_ids": [
+    "006f91e0a849fe189113ed1ca7866b353df86305765dc3d789155293b6bcf700",
+    "3f7c081e101899e0cc8eeccf9ce512c17df81146ec0cd4253576f12588c68239",
+    "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e",
+    "5c33c7e2ba224c5a09e23c814ab221eebb83421988483d886ed0e53362d94d98"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-7ixgww",
    "domain": "정치·정책",
    "domains": [
@@ -6056,83 +6405,6 @@
    "method": "title_similarity"
   },
   {
-   "id": "cluster-yv3fgz",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
-   "representative": {
-    "id": "3f7c081e101899e0cc8eeccf9ce512c17df81146ec0cd4253576f12588c68239",
-    "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvY1hLamRsd0ZfdkZEeHowWmw5VzFoTDN5WjFBLUNSSWNiaVBWNmxITm9Wd2hhWEFMYms5REJEUUY2RmZMajBaa3NzcHZrZGt1QUhRVDNZbklaR1NrRER6VnNNc1ZOMnZBaWc?oc=5",
-    "source": "SBS",
-    "domain": "정치·정책",
-    "published": 1798009859000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798350229459,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e",
-     "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
-     "source": "연합뉴스",
-     "domain": "정치·정책",
-     "published": 1798009216000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1798033630407,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "155cf29f8fd4d43930f6241175997eb65290aa587793f6276b4d80cd4c6768e7",
-     "title": "일몰 이틀 앞두고 기촉법 국회 통과…기업 워크아웃 공백 피했다",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QUWczTVFGc3ZldzAzd0Znb21DTkRUeHhWckVCT2FmeUZmU3RYMEJTVEgtNHZBd0VPSmUyVEktLU9wVHMzdTQ2MjlOMjBMMGUyZS1nUQ?oc=5",
-     "source": "이투데이",
-     "domain": "정치·정책",
-     "published": 1798007880000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1798033630407,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    },
-    {
-     "id": "5c33c7e2ba224c5a09e23c814ab221eebb83421988483d886ed0e53362d94d98",
-     "title": "[속보]기촉법 국회 통과…기업 워크아웃제 2030년까지 연장",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXBtc2VEaUdpeXplcE5YSVBqNFBaSzYwaG1UbVNhU1Rtc3BrSHFIaXZ0LThjSW1QZzJNUVFBdE5fRUNxTVdxemlfTGtYamotZ1pxbjI0b2NBamZSY3FURW03SEMycEZOMGNRYjdfeWZPdDZYMVAwUGktVUVlR3Zobw?oc=5",
-     "source": "이데일리",
-     "domain": "정치·정책",
-     "published": 1798007385000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1798033630407,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "3f7c081e101899e0cc8eeccf9ce512c17df81146ec0cd4253576f12588c68239",
-    "d3dff482d2c31764979d5abbb88868c98c6de7e4d99d0caf3d6a2d3bb46ba98e",
-    "155cf29f8fd4d43930f6241175997eb65290aa587793f6276b4d80cd4c6768e7",
-    "5c33c7e2ba224c5a09e23c814ab221eebb83421988483d886ed0e53362d94d98"
-   ],
-   "method": "title_similarity"
-  },
-  {
    "id": "cluster-1csmjld",
    "domain": "정치·정책",
    "domains": [
@@ -6230,6 +6502,34 @@
    "related": [],
    "item_ids": [
     "0011904280fb6eb78efb4efa06fddbcdcfef14652fc27de6b104a64332b93eaa"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-jly7ov",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "일몰 이틀 앞두고 기촉법 국회 통과…기업 워크아웃 공백 피했다",
+   "representative": {
+    "id": "155cf29f8fd4d43930f6241175997eb65290aa587793f6276b4d80cd4c6768e7",
+    "title": "일몰 이틀 앞두고 기촉법 국회 통과…기업 워크아웃 공백 피했다",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QUWczTVFGc3ZldzAzd0Znb21DTkRUeHhWckVCT2FmeUZmU3RYMEJTVEgtNHZBd0VPSmUyVEktLU9wVHMzdTQ2MjlOMjBMMGUyZS1nUQ?oc=5",
+    "source": "이투데이",
+    "domain": "정치·정책",
+    "published": 1798007880000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798033630407,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "155cf29f8fd4d43930f6241175997eb65290aa587793f6276b4d80cd4c6768e7"
    ],
    "method": "title_similarity"
   },
@@ -9595,90 +9895,6 @@
     "c97a203b3a23a92cb536be1bdf382845e24338d4500d9ee0103d19d6b04ba86a"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1me0yqb",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "정치 리스크에 커진 불확실성...정쟁 늪 빠진 국회, 기업 발목 잡혔다",
-   "representative": {
-    "id": "5ce92a38419d16a09fc9f6c4cc4a7a95c7437f14d66d07ec50786438b1f0ef55",
-    "title": "정치 리스크에 커진 불확실성...정쟁 늪 빠진 국회, 기업 발목 잡혔다",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVlpGbkpBQlZCUE5mcnlXeTZwX2lOeHlnR2wtQ2czVGVoUGExUU9JSEkwVmFRSHJqS0VxVlM2VnFGNjlTZ0pYMkRIc2hhMlo2eVF4MU9LX1lIbUJ5ZlVmZnFHUEszMVlkU1ZGUtIBckFVX3lxTFBUaUFKNUNLbkxURTMyVlJyX2dKR1kwTHM3amF3dm9VNjFTX242aWV2TWJteUN1eW1uSTBDU0U2YzJ5NDlmQVgwVVZFNl9uc0tXcVhjWG9XaTRIRGdLODk3dWpnYkw3WjExOWFhYklXM25BUQ?oc=5",
-    "source": "머니투데이",
-    "domain": "정치·정책",
-    "published": 1797804000000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797866261435,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "5ce92a38419d16a09fc9f6c4cc4a7a95c7437f14d66d07ec50786438b1f0ef55"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1lpnfa3",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
-   "representative": {
-    "id": "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1",
-    "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50QzFIUGZZbl9LMDhtLW9iUW85SnBDcHN5dW1LQUtCamQtWGxKQVpZajVWRFZleU5LVDZ3THhSc0w2d2ZsUjQ5RW9zdkFXVktjVVp3ckNIN3cwNUgtaVZSd0VNNHBpUUotdnRB?oc=5",
-    "source": "머니투데이",
-    "domain": "정치·정책",
-    "published": 1797793200000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797802597292,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "f7f86e96cb2cb6a08d478d27916a4db21142334681c279172b8b5c567b20f4e1"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1uavr6",
-   "domain": "거시",
-   "domains": [
-    "거시"
-   ],
-   "title": "'AI 뱅크런' 우려… 유동성 '일중 관리' 절실",
-   "representative": {
-    "id": "8ca5e1e61855a9466558d8375dee31fda4d0a57808f7e6e7bbb3141ec86b6c3f",
-    "title": "'AI 뱅크런' 우려… 유동성 '일중 관리' 절실",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04RE5NMEl0MVl0R09aQTRNMTdTeEpvTTZxREhOY1FRS0oxYkFOWXJkQ203eDRGSV9TWTd2anNaQjRTbHZBOXNGRFB4Umd2SC1rbXBPZjJReU1yYTNwUVpHMXEzQ1BjUkx6MnhB0gFwQVVfeXFMTXhMaldBMWJZMlVoSHI1UndNdHlJNU9IeWxMNFV1bWFrU0FBSF9KdFAwcGVjMGFZbkZBTGowV0x4aUhNT3NKQmRMbFJJNEE1UndZSmpOanFEeGUxajU3SFlDeExtc3FBRU00bXBNOTZsYw?oc=5",
-    "source": "머니투데이",
-    "domain": "거시",
-    "published": 1797789600000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1797866261435,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "8ca5e1e61855a9466558d8375dee31fda4d0a57808f7e6e7bbb3141ec86b6c3f"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [],
@@ -9695,6 +9911,14 @@
      "source": "뉴시스",
      "domain": "기업·주가",
      "published": 1798349880000
+    },
+    {
+     "id": "54ac95df349a9fa3c6c30998f0296077496663f401de9a775894008ac6ea5774",
+     "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXeElVMHpIcjhNZ1V5ZzAtR1dxdFRJWWZENUZnVjlmdHRoemRmSTBtQXZsbkhKSUFzTG80bUptU1d5NDItT1ZCNS04ZV8yMzlLU21JQ2w3c3QwNEs2YU1LVzJqNmtHY0RnZlE?oc=5",
+     "source": "비즈워치",
+     "domain": "기업·주가",
+     "published": 1798333802000
     }
    ],
    "analysis_kind": "rule",
@@ -9744,33 +9968,25 @@
   {
    "symbol": "NVDA",
    "driver_tag": "",
-   "summary": "",
-   "sources": [],
+   "summary": "S&P500 실적 '아직까지는'…엔비디아·마이크론에 달렸다",
+   "sources": [
+    {
+     "id": "ee2f5a74c7387210188d08f20969d67279f7130bc8fcc089add5b83b8fd06cc8",
+     "title": "S&P500 실적 '아직까지는'…엔비디아·마이크론에 달렸다",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDk1MVpOc1NCTFlPSGctZU9ZN0NhSEk0LXNQWFZ3X2xERVR4VDcwQlJEOEVkRnRqVnotUmpFcnhzM1JTU3E1STFtMUtyYmVDYVo2SkYyS2RZbVl2WnBLUGROc3FGZ3RnTDNtNTkxeWZtSThtUTBuX3AtSjYxUHNtQQ?oc=5",
+     "source": "이데일리",
+     "domain": "기업·주가",
+     "published": 1798359002000
+    }
+   ],
    "analysis_kind": "rule",
    "note": ""
   },
   {
    "symbol": "AAPL",
    "driver_tag": "",
-   "summary": "AI 투자 아낀 애플, 주가 27% '껑충'",
-   "sources": [
-    {
-     "id": "6eafcdeb5a9a7732106f9b9e6cdc549360e567933e79fa2948654515be09c2a3",
-     "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUVZtRS1CNUpMOXZ4bnFMM0YwR2wzbkV6T0N6OTV2aTJ4aUp6MlhKWlRJUjZfTGNLUlRVYV9CdV9JLTFPMTNSb3hpQlV6TnFJT3FJSU1oeVU5VDBXT0RYcVU4ZDE?oc=5",
-     "source": "서울경제TV",
-     "domain": "기업·주가",
-     "published": 1798252706000
-    },
-    {
-     "id": "87dee4aea4279750b66a602eab7ced4e111ef944e152cd9ca7b7189cfd6b3b06",
-     "title": "\"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
-     "source": "연합뉴스",
-     "domain": "기업·주가",
-     "published": 1798250545000
-    }
-   ],
+   "summary": "",
+   "sources": [],
    "analysis_kind": "rule",
    "note": ""
   },
