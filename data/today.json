@@ -1,22 +1,46 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T21:49:15.890Z",
- "model": "gemini-3.5-flash",
- "headline": "코스피와 주요 주가 지수가 오르고 미국 금리 움직임에 관심이 모인다.",
- "summary": "코스피 지수는 전일 대비 +0.44% 오른 5,246.43을 기록한다. 미국 연준(중앙은행)이 1월에 금리를 올릴 수 있다는 전망이 나온다.",
+ "generated_at": "2026-12-27T05:43:53.366Z",
+ "model": "gemini-4-hydrogen",
+ "headline": "국내외 주가가 나란히 오르며 시장 분위기가 한결 밝아졌다.",
+ "summary": "코스피(한국 대표 주가지수)는 전일 대비 +0.44% 오른 5,246.43을 나타낸다. 한은(한국은행)은 내년 금리 운용방향에서 '추가 인상'을 뺐다는 보도가 나왔다.",
  "sources": [
   {
-   "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5",
+   "title": "내년 금리 '추가 인상' 명시 안 한 한은… 물가는 상당 기간 2% 웃돌 듯",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZYkkxRHRVY3ZkZDM5ZTdYNnJEYUhMZUYwQnB5T3EtUy00eTRiM0pvSmVsTXBodS1Fc1ZWT091Vllkc0J4dlNTX0RjcURwUXlMeV9laWt4cHhVWkpGSjFCWXo5dnMzNXpvMm1VR3Nn0gFzQVVfeXFMTmZhYlBlellJZGgxLWlXVVJlS3NRaGpvNjNEUExXemZNNldNbE1jLTdiQndib1JVRU13VTNaUjJKZk4xN1B5a3Qzb2tRUTFDM2RYeHhQZnhyOU9CdVNoZ2c3NHU4enVIOHNXZ1ViM0RLTlY4WQ?oc=5",
+   "source": "한국일보",
+   "published": 1798348200000
+  },
+  {
+   "title": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93MUZBM2c0VXJ2ZlFNOWk3a2FWOWlBU01oRTlDdEJLclV1c0hpZk5NUXJVbGM0c0twcDNqNWlGOTVDWm0xTmVBSHpxcUIwYWkzQm1Ga2tRS2tjZHA1VDFlcEdidG8xQUdhS3FLbWt5QngtUHc?oc=5",
    "source": "이데일리",
-   "published": 1798251536000
+   "published": 1798340405000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "여야가 한미외교 발표문 단어를 놓고 왜 싸우고 있을까?",
-    "hint": "발표문에 특정 단어가 빠졌다는 주장이 나와 여야 공방이 생겼다.",
+    "q": "국회가 일몰법(정해진 때가 지나면 사라지는 법) 처리를 못 해 해를 넘길까?",
+    "hint": "경제를 돕는 법안들이 제때 통과되지 못할 수 있어 여당과 야당의 다툼이 크다.",
+    "sources": [
+     {
+      "title": "일몰법 처리도 벅찬 국회…경제 뒷받침할 입법 줄줄이 해 넘기나",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSTJaOUZRZ0FUeE1CRDVuXzluQWtJbGtXVTJoOUJ4emFrdU1tY2xRTmlWWVZrcVNDUkdPS1lUa3dYeXl4anBLS2JqQVZCc0w5eHZZYkVYc3pUQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": 1798343009000
+     },
+     {
+      "title": "與 “청년 볼모” 野 “책임전가 비겁”…일몰법안 공방 팽팽",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16YmpfaklGZXN1QWpMNWwxT1NuVjZ0Rl95LTNOZEtGa0h5TElDR2F1TEx0MjR3UU9ncjFOaXlOMFRaOGVrSlBJQVRxUV9oQ1dMRnN3OXh3?oc=5",
+      "source": "매일경제",
+      "published": 1798266345000
+     }
+    ]
+   },
+   {
+    "q": "여당과 야당은 왜 한미외교(한국과 미국의 외교) 발표문을 두고 다툴까?",
+    "hint": "발표문에 적힌 단어를 두고 여당과 야당의 입장이 크게 엇갈리기 때문이다.",
     "sources": [
      {
       "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
@@ -25,24 +49,30 @@
       "published": 1798267393000
      }
     ]
-   },
-   {
-    "q": "여론 지지 없는 탄핵 추진에 대해 정치권 반응은 어떨까?",
-    "hint": "여당(집권당)의 실수로 탄핵 추진 논란이 커지고 있다는 보도가 나온다.",
-    "sources": [
-     {
-      "title": "여론 지지 없이 탄핵 추진 되겠나…잇단 실언으로 기름붓는 與",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyUFJjNThGWFE2dHEwNDQtVzRBd0VQTTRDbUY4R3o2YXNkbjR1Vnh2dWplaTBqeFRjdFN4dmNYUEJVSUZLYjh0dUtXTWV2aXRNX2fSAVNBVV95cUxPaGczZzcxSkdXbkxidF9wbnQyUWxVTDgwdGVqZ1pfN0NFQkVDOVBaamd1MVpZNjJRNEtJbS1HSnBleDRvZGdyUHpxUkFfSVY0MlZEWQ?oc=5",
-      "source": "서울경제",
-      "published": 1798243204000
-     }
-    ]
    }
   ],
   "주식": [
    {
-    "q": "애플 주가가 27%나 오른 배경은 무엇일까?",
-    "hint": "AI(인공지능) 투자를 아끼고 주주환원에 집중한 영향이 언급된다.",
+    "q": "SK하이닉스의 HBM4E(최신 인공지능용 메모리) 양산(대량 생산)이 주식에 어떤 힘을 줄까?",
+    "hint": "세계 최초로 8단 제품을 대량 생산하기 시작했다는 소식이 반도체 주가에 큰 관심거리다.",
+    "sources": [
+     {
+      "title": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldW9pajUxcGdkSnVZVmdZWWFzYXlqS0Rsamh6WDlrcU9uLUY0a09FZkM5OWFZeXpNZHY0Uko5RFV4dFNXckRIaUp0U0JYb0VqaGtfUzRGNjFDLU3SAWBBVV95cUxNOTdKaFo0ZXp1VU8wZktzZUlDNWc1em5VVEN2UkxqRTdJeTVDVWFBT3VxQkZ5aEdwZUhKdFlLclNIckxyNVgyM1lzbE5NZWNjTTlqdy0tSlJ4RktSSlIybHU?oc=5",
+      "source": "연합뉴스",
+      "published": 1798330126000
+     },
+     {
+      "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNU0xQV2MySVlNaHZMQ1VndWV5QS1MVmNnUTl5Y01JS2lmUGc0aVdtcDlVZmxtcEZCdE9Za1RQMXFlQ0pDaFhFam8tUjlKUQ?oc=5",
+      "source": "전자신문",
+      "published": 1798328596000
+     }
+    ]
+   },
+   {
+    "q": "애플은 왜 AI(인공지능) 투자를 아꼈는데도 주가가 27%나 올랐을까?",
+    "hint": "무작정 돈을 쓰기보다 주주환원(이익을 주주에게 나눠줌)에 힘써 주가가 올랐다는 분석이다.",
     "sources": [
      {
       "title": "AI 투자 아낀 애플, 주가 27% '껑충'",
@@ -55,18 +85,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5",
       "source": "연합뉴스",
       "published": 1798250545000
-     }
-    ]
-   },
-   {
-    "q": "연준이 1월에 금리를 인상하면 시장은 어떻게 움직일까?",
-    "hint": "미국 연준(중앙은행)이 금리를 올리려 해 한국은행의 계산도 복잡해진다.",
-    "sources": [
-     {
-      "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5",
-      "source": "이데일리",
-      "published": 1798251536000
      }
     ]
    }
