@@ -1,66 +1,72 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T06:32:00.123Z",
+ "generated_at": "2026-12-28T22:27:26.235Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 증시는 상승하고 코스피는 하락세를 보였다.",
- "summary": "S&P 500 지수는 7,430.93으로 전일 대비 +0.71% 올랐지만 코스피 지수는 5,137.65로 전일 대비 -2.07% 내렸다. 한국은행은 내년 기준금리를 물가와 성장 그리고 금융안정을 함께 고려해 결정하겠다고 밝혔다.",
+ "headline": "미국 반도체 규제 우려에 코스피가 하락 마감했다.",
+ "summary": "코스피 지수는 전일 대비 1.61% 내린 5,139.09로 마감했다. 미국의 반도체 규제 우려에 따라 주요 종목이 내렸다.",
  "sources": [
   {
-   "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
-   "source": "전자신문",
-   "published": 1798359304000
+   "title": "반도체 규제 강화 우려…코스피 2.05% 하락 마감·코스닥은 강보합",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UmdGQmtRNUd0Wi1HS2RKQVlTY1B3Ql90SW01RHdQbkNRY3JkMlpRbm9YclozQ2ptUEg4TVQyUHY4SGJRcVBrQURqUDB0M29UYTZWRndxMTNSMTg?oc=5",
+   "source": "KBS",
+   "published": 1798444500000
+  },
+  {
+   "title": "코스피, 2.05% 내려 5,139로 마감…코스닥 강보합",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VajFUSWNZS3A3MzRzY0pydENMYTVibk03OGg3Tnc0V3V0WlRhVTR6MXZUWEdpdFRmOG5vTWNoZDdhUFdiU19lbjhDSWZfTDFPZDFFa05zUDdWQ1HSAWBBVV95cUxQWnB2b21lV1l1MzlldHlsYW1rbFpQSWlqSlYtcWxvVXRVWDFrZmFJSnUya3lWT2R5YUF5RnpHQWQ5NnVEcWNjZ0U4RXhMLVFENUotUU9GODRQR2JEdGh4YTA?oc=5",
+   "source": "연합뉴스",
+   "published": 1798439929000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "국회가 멈춰 서서 경제 입법 처리가 미뤄지면 어떻게 될까?",
-    "hint": "탄핵 소추로 국회가 멈추면서 주요 경제 법안 처리가 해를 넘길 수 있다는 소식이 나왔다.",
+    "q": "이 대통령의 SNS 활동을 어떻게 바라봐야 할까?",
+    "hint": "대통령의 글 작성을 둘러싸고 정치권에서 독재 논란이 일어났다.",
     "sources": [
      {
-      "title": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HLUl4azE1N1dudktmSGNaZ3FSQVRpQk5EU093bU5WU1NmeUFZZUQ1RkRQeGlhZW05VlNqQ1dNT1gxUnhtTUlOWnVQdTVzVWhsVVQ3MURSZnpXUQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": 1798362694000
+      "title": "‘독재 공방’으로 번진 李 ‘폭풍 SNS’…세 가지 관전 포인트",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMajRDcjM4OUpyVkN4Q1B4VUxKLTl3c0VwUE1XaEF2YkxJSFY5MFpsdnJtUW5YMFNFSlVNTEpLR2lwY2JYSEg5WnRsQ25GY254MmfSAVNBVV95cUxNc0lFV2N1SldXTmxEYVZwbldOR1J5ZHNKdWdVamdqejBaSVZtSVFYS1ZWZWFEd01rYXNXX0ZOUUV3M3ZPcWZiR0dSbzNka2dpaW9VUQ?oc=5",
+      "source": "서울경제",
+      "published": 1798494000000
      }
     ]
    },
    {
-    "q": "이 대통령은 신년에 어떤 구상으로 상황을 풀어가려 할까?",
-    "hint": "이 대통령이 신년 정국 구상을 고심하며 지지율을 올릴 계기를 찾는다는 소식이 알려졌다.",
+    "q": "트럼프의 정책으로 경제 단절이 퍼질까?",
+    "hint": "무역과 투자를 막아 국가 간 경제 단절이 확산한다는 의견이 나왔다.",
     "sources": [
      {
-      "title": "이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rN243enlmeURRNlNTbkEtNjV1aGtEb3N1X21BLW9LNlFtM1RvSVQ4VTdCV1pTY2pvb0Q0RXhzUGJwREs4RGxwVXBFcGZhNmY0UkFmMFZDTTNwQjV6eWpNZtIBYEFVX3lxTE9rN243enlmeURRNlNTbkEtNjV1aGtEb3N1X21BLW9LNlFtM1RvSVQ4VTdCV1pTY2pvb0Q0RXhzUGJwREs4RGxwVXBFcGZhNmY0UkFmMFZDTTNwQjV6eWpNZg?oc=5",
+      "title": "무역 넘어 투자까지…\"트럼프 탓 국가간 경제단절 확산\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aVFhReTRsMFlpUUhfMndUNHhUVHNhMEtqZVBwUkJxS0toNnFZWWhOSkRHVEtBa0ZwdC1VdWpXdDA3cmxpbE56UjluQUxoTEs5MW0ybXRXVEd5WnPSAWBBVV95cUxPOG51ejk5eG5mX1Y5Tm8tTGczZ2NUX2NFcFZGbUcxcm5mSTBfQU5rbHdwM3lxU1R3ZW14RkY0d1lJTHBlTHpRXzBXXzEya3lkRVFIbE9zb2lRdFcwYUloelc?oc=5",
       "source": "연합뉴스",
-      "published": 1798331158000
+      "published": 1798439782000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "SK하이닉스가 새 반도체를 먼저 만들어 팔면 주가가 오를까?",
-    "hint": "SK하이닉스가 7세대 메모리 HBM4E 8단 제품을 세계 최초로 양산한다.",
+    "q": "삼성전자 주가는 앞으로 상승할 수 있을까?",
+    "hint": "내년 이익 전망이 높아도 2028년이 변수로 언급되었다.",
     "sources": [
      {
-      "title": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldW9pajUxcGdkSnVZVmdZWWFzYXlqS0Rsamh6WDlrcU9uLUY0a09FZkM5OWFZeXpNZHY0Uko5RFV4dFNXckRIaUp0U0JYb0VqaGtfUzRGNjFDLU3SAWBBVV95cUxNOTdKaFo0ZXp1VU8wZktzZUlDNWc1em5VVEN2UkxqRTdJeTVDVWFBT3VxQkZ5aEdwZUhKdFlLclNIckxyNVgyM1lzbE5NZWNjTTlqdy0tSlJ4RktSSlIybHU?oc=5",
-      "source": "연합뉴스",
-      "published": 1798330126000
+      "title": "\"내년 700조 이익 전망에도\"…삼성전자 주가는 2028년이 변수",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CQk9MeWRsSjRNMWFqUWtvUHpYMzFZSTVQci1lTXlZT1p2cFJRcUZTYzB5cDNqTUUxeFBXOGVIWl9XRFI3NFh5X2pLM1lqTmItWnFPNGZWT25XNlJsaURIUUlmY1lZTkxaNU4wLW1iaFp5TXA5TEpGRdIBeEFVX3lxTE5CQk9MeWRsSjRNMWFqUWtvUHpYMzFZSTVQci1lTXlZT1p2cFJRcUZTYzB5cDNqTUUxeFBXOGVIWl9XRFI3NFh5X2pLM1lqTmItWnFPNGZWT25XNlJsaURIUUlmY1lZTkxaNU4wLW1iaFp5TXA5TEpGRQ?oc=5",
+      "source": "뉴시스",
+      "published": 1798463953000
      }
     ]
    },
    {
-    "q": "하이퍼스케일러(대규모 데이터센터 운영 기업)가 증시를 이끌 수 있을까?",
-    "hint": "월가에서 내년 증시를 끌고 갈 새로운 주역으로 하이퍼스케일러를 지목했다.",
+    "q": "SK하이닉스가 만든 새 메모리가 시장을 바꿀까?",
+    "hint": "SK하이닉스가 HBM4E를 세계 최초로 양산한다고 밝혔다.",
     "sources": [
      {
-      "title": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYXNCcmxnLTlTYmY5NDFUNFV3ZkdXcmtnNTh1M18xQzI2ZFg5OGhmM1dueXVGaWVQNXFEaE8taEtrZmg4em05WWFuSW9DTjFYVlFfX2I2dXFVQnZrNmotdtIBeEFVX3lxTFBvTzVPRE9tdmpES0xBSzhaU0FVUWtoWkFmYzFyZWFXRjJGVFdBTHE5UTRkSEl0bnFkcTFESnF3c0Q1SElVN3YwWkltUDJ3WmtjWE1LTGRTTFA5QjRRdlZpQWVLVmFDYjZPc2FoSndjcWxBVWhNazFjOA?oc=5",
-      "source": "뉴시스",
-      "published": 1798345993000
+      "title": "SK하이닉스, HBM4E 세계 최초 양산…삼성 추격에 맞불",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYThwTTBTdDh4a1JtUDhYLWxoekNrbjdCakUzTjZ3M0JnazF4RndTWTFjY0twTUU3UEJ5VjJxMGxaaVBpc2ZXbkV5RjFrNEhJUVZJaTJUQmUxYXYxVm5WWlZIVjVXNloyV3djLQ?oc=5",
+      "source": "비즈워치",
+      "published": 1798414983000
      }
     ]
    }
