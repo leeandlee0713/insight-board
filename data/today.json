@@ -1,22 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T22:17:33.682Z",
+ "generated_at": "2026-12-28T06:32:00.123Z",
  "model": "gemini-3.5-flash",
- "headline": "미국 증시와 코스피가 오르며 시장이 움직인다.",
- "summary": "S&P 500 지수가 7,430.93으로 전일 대비 +0.71% 올랐다. SK하이닉스는 7세대 고대역폭메모리(HBM4E) 개발을 마치고 양산에 들어갔다는 소식이 나왔다.",
+ "headline": "미국 증시는 상승하고 코스피는 하락세를 보였다.",
+ "summary": "S&P 500 지수는 7,430.93으로 전일 대비 +0.71% 올랐지만 코스피 지수는 5,137.65로 전일 대비 -2.07% 내렸다. 한국은행은 내년 기준금리를 물가와 성장 그리고 금융안정을 함께 고려해 결정하겠다고 밝혔다.",
  "sources": [
   {
-   "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQkE5RmpBRmNVZHQ5MXVUaTVLZWI1OXFEbDZDeGttaklLYUMzaUdFQVk3R0ZEd2dLMXJsaGY0bjdGbU5zQ2RuOTJTWE1YOEtEVnF1SG9pMVU2dw?oc=5",
-   "source": "한국경제",
-   "published": 1798334453000
+   "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
+   "source": "전자신문",
+   "published": 1798359304000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "국회가 멈춰서 주요 경제 법안 처리가 늦어질까?",
-    "hint": "탄핵 사태로 국회 일정이 차질을 빚으면서 법안 처리가 해를 넘길 수 있다는 보도가 나왔다.",
+    "q": "국회가 멈춰 서서 경제 입법 처리가 미뤄지면 어떻게 될까?",
+    "hint": "탄핵 소추로 국회가 멈추면서 주요 경제 법안 처리가 해를 넘길 수 있다는 소식이 나왔다.",
     "sources": [
      {
       "title": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
@@ -27,8 +27,8 @@
     ]
    },
    {
-    "q": "대통령이 새해를 앞두고 어떤 정국 구상을 하고 있을까?",
-    "hint": "이 대통령이 지지율을 올리기 위해 신년 정국 구상을 고민한다는 소식이 전해졌다.",
+    "q": "이 대통령은 신년에 어떤 구상으로 상황을 풀어가려 할까?",
+    "hint": "이 대통령이 신년 정국 구상을 고심하며 지지율을 올릴 계기를 찾는다는 소식이 알려졌다.",
     "sources": [
      {
       "title": "이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나",
@@ -41,14 +41,26 @@
   ],
   "주식": [
    {
-    "q": "내년 1월 증시에서 주가가 오르는 효과가 나올까?",
-    "hint": "새해 시작과 함께 주가가 오르는 1월 효과 기대감이 반도체 실적과 함께 언급되고 있다.",
+    "q": "SK하이닉스가 새 반도체를 먼저 만들어 팔면 주가가 오를까?",
+    "hint": "SK하이닉스가 7세대 메모리 HBM4E 8단 제품을 세계 최초로 양산한다.",
     "sources": [
      {
-      "title": "'1월 효과' 기대 커지는 증시…반도체 실적·美 금리가 관건",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OSU9BWmZuWHVBUzVocGxpaXMxZmlwbkwzMkdjLTd6aThISkY1VFh4WlVNZThlZlJ2Y3liMzBNV0UyUkhCdTFhZ0EwSHdXV1NSb2MwVk1vS3pnSlJZdWhv?oc=5",
-      "source": "뉴스1",
-      "published": 1798337257000
+      "title": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldW9pajUxcGdkSnVZVmdZWWFzYXlqS0Rsamh6WDlrcU9uLUY0a09FZkM5OWFZeXpNZHY0Uko5RFV4dFNXckRIaUp0U0JYb0VqaGtfUzRGNjFDLU3SAWBBVV95cUxNOTdKaFo0ZXp1VU8wZktzZUlDNWc1em5VVEN2UkxqRTdJeTVDVWFBT3VxQkZ5aEdwZUhKdFlLclNIckxyNVgyM1lzbE5NZWNjTTlqdy0tSlJ4RktSSlIybHU?oc=5",
+      "source": "연합뉴스",
+      "published": 1798330126000
+     }
+    ]
+   },
+   {
+    "q": "하이퍼스케일러(대규모 데이터센터 운영 기업)가 증시를 이끌 수 있을까?",
+    "hint": "월가에서 내년 증시를 끌고 갈 새로운 주역으로 하이퍼스케일러를 지목했다.",
+    "sources": [
+     {
+      "title": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYXNCcmxnLTlTYmY5NDFUNFV3ZkdXcmtnNTh1M18xQzI2ZFg5OGhmM1dueXVGaWVQNXFEaE8taEtrZmg4em05WWFuSW9DTjFYVlFfX2I2dXFVQnZrNmotdtIBeEFVX3lxTFBvTzVPRE9tdmpES0xBSzhaU0FVUWtoWkFmYzFyZWFXRjJGVFdBTHE5UTRkSEl0bnFkcTFESnF3c0Q1SElVN3YwWkltUDJ3WmtjWE1LTGRTTFA5QjRRdlZpQWVLVmFDYjZPc2FoSndjcWxBVWhNazFjOA?oc=5",
+      "source": "뉴시스",
+      "published": 1798345993000
      }
     ]
    }
