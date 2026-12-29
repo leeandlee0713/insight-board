@@ -132,7 +132,12 @@ try {
   assert.ok(await p.locator('[data-panel="sector-semis"]').isVisible());
   await p.locator(".sector-chips .chip").nth(2).click();
   assert.ok(!(await p.locator('[data-panel="sector-semis"]').isVisible()), "섹터는 하나만");
-  assert.ok((await p.locator("#view-trader .cal li").count()) >= 5, "일정");
+  // 일정 수는 data/events.json의 남은 일정에 따라 달라진다(최대 7개, 없으면 빈 안내)
+  const events = JSON.parse(await readFile(resolve(root, "data/events.json"), "utf8"));
+  const left = (events.events || events).filter((e) => (Date.parse(e.end_date || e.date) || 0) > Date.now() - 864e5).length;
+  const calCount = await p.locator("#view-trader .cal li").count();
+  if (left) assert.equal(calCount, Math.min(7, left), "일정");
+  else assert.ok(await p.locator("#view-trader .empty", { hasText: "예정 일정" }).count(), "일정 없음 안내");
   await visit(p, "student");
   const tabs = p.locator(".field-tabs button");
   assert.equal(await tabs.count(), 5);

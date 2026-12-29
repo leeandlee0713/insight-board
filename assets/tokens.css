@@ -1,58 +1,67 @@
-/* Insight Board 디자인 토큰 — 2026-12-07 전면 재설계 (unslop)
-   방향: 조간신문 지면 + 증권사 시세판. 성격: 단단하고 정확하며 설명은 다정하게.
-   지면은 거의 무채색(종이 쪽으로 아주 살짝 따뜻하게), 강조색은 주홍 하나.
-   색이 풍부한 곳은 두 군데뿐: 오늘 화면의 시세판, 트레이더의 시장 온도 보드.
-   상승 빨강·▲, 하락 파랑·▼ (한국 시장 관례). 색만으로 뜻을 전하지 않는다. 보라·그라데이션 금지. */
+/* Insight Board 디자인 토큰 — 2026-12-29 다크 네이비 리서치 테마
+   방향: 전문 금융 리서치 플랫폼. 블랙에 가까운 미드나이트 네이비 바탕, 명도 차이로만 영역을 나누고,
+   강조색은 샴페인 골드 하나(선택·지금·핵심 버튼에만). 데이터가 화면의 중심이다.
+   상승 빨강·▲, 하락 파랑·▼ (한국 시장 관례). 색만으로 뜻을 전하지 않는다. 보라·그라데이션·발광 금지.
+   인쇄는 아래 @media print에서 밝은 지면 토큰으로 되돌린다. */
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
 @import url("https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css");
 @import url("https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css");
 @import url("https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/600.css");
 
 :root {
-  /* 지면 램프 (신문 종이 쪽으로 아주 살짝 따뜻한 회색) */
-  --paper: #f7f6f2;
-  --surface: #ffffff;
-  --sunk: #efede7;
-  --ink: #1b1a17;
-  --ink-2: #55524b;
-  --ink-3: #6f6b63;
-  --line: rgba(27, 26, 23, 0.1);
-  --line-strong: rgba(27, 26, 23, 0.22);
+  color-scheme: dark;
+  /* 바탕 램프: 메인 → 보조 패널 → 콘텐츠 패널 → 활성 패널 (명도만 조금씩 올린다) */
+  --paper: #07090f;
+  --sunk: #0c1019;
+  --surface: #111522;
+  --hover: #151a29;
+  --raise: #1a2132;
+  --ink: #f1f3f7;
+  --ink-2: #bec7d6;
+  --ink-3: #9299ab;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
 
-  /* 강조색 하나: 신문 교정 주홍. 선택·지금·주요 버튼에만 */
-  --accent: #b4500f;
-  --accent-ink: #8f3f0b;
-  --accent-tint: #fbeadb;
+  /* 강조색 하나: 샴페인 골드. 선택·지금·핵심 버튼에만. 골드로 채운 면에는 어두운 글자(--on-accent) */
+  --accent: #f3c77a;
+  --accent-ink: #f3c77a;
+  --accent-hover: #f7d698;
+  --accent-tint: rgba(243, 199, 122, 0.1);
+  --accent-line: rgba(243, 199, 122, 0.35);
+  --on-accent: #07090f;
+  --blue: #5594ff;
 
   /* 데이터 방향 (한국 관례) */
-  --up: #c22f25;
-  --down: #1d5fc4;
-  --flat: var(--ink-3);
+  --up: #fd616a;
+  --down: #6da8ff;
+  --flat: #9299ab;
 
-  /* 시세판 (어두운 판 하나) */
-  --board: #1c1b19;
-  --board-2: #26251f;
-  --board-ink: #f2efe8;
-  --board-ink-2: #aaa59b;
-  --board-line: rgba(242, 239, 232, 0.12);
-  --board-up: #ff8a7d;
-  --board-down: #84b6ff;
+  /* 시세판·시장 지표 보드 */
+  --board: #0d1220;
+  --board-2: #111522;
+  --board-ink: #f1f3f7;
+  --board-ink-2: #9299ab;
+  --board-line: rgba(255, 255, 255, 0.08);
+  --board-up: #fd616a;
+  --board-down: #6da8ff;
+  --calm-bg: rgba(110, 200, 160, 0.14);
+  --calm-ink: #a8dec4;
 
-  /* 단계(평온 → 위기): 회색에서 주홍, 빨강으로 */
-  --level-1: #cfcac0;
-  --level-2: #e2b65a;
-  --level-3: #d9822b;
-  --level-4: #c22f25;
+  /* 단계(평온 → 위기): 회청색에서 골드, 주황, 빨강으로 */
+  --level-1: #4a5468;
+  --level-2: #c9a35c;
+  --level-3: #e8894a;
+  --level-4: #fd616a;
 
-  /* 여러 계열을 구분해야 하는 도표에만 (Okabe-Ito 계열, 채도를 지면에 맞춤) */
-  --viz-1: #1d5fc4;
-  --viz-2: #e69f00;
-  --viz-3: #009e73;
-  --viz-4: #d55e00;
-  --viz-5: #56b4e9;
-  --viz-6: #cc79a7;
-  --viz-7: #8a8478;
-  --viz-8: #b8a03a;
+  /* 여러 계열을 구분해야 하는 도표에만 (Okabe-Ito 계열을 어두운 바탕에 맞게 밝힘, 보라 제외) */
+  --viz-1: #5594ff;
+  --viz-2: #e6a23c;
+  --viz-3: #3fbf9a;
+  --viz-4: #f07a4a;
+  --viz-5: #7cc6f0;
+  --viz-6: #d68fb4;
+  --viz-7: #8c93a6;
+  --viz-8: #c8b45a;
 
   /* 글자: 본문 Pretendard, 큰 제목만 MaruBuri, 숫자 JetBrains Mono */
   --serif: "MaruBuri", "Noto Serif KR", "AppleMyungjo", serif;
@@ -97,4 +106,40 @@
 
   /* 모바일 아래 탭 막대 높이 (안전 영역 제외) */
   --dock: 60px;
+}
+
+/* 인쇄: 기존의 밝은 지면과 가독성을 유지한다 */
+@media print {
+  :root {
+    color-scheme: light;
+    --paper: #ffffff;
+    --sunk: #efede7;
+    --surface: #ffffff;
+    --hover: #efede7;
+    --raise: #efede7;
+    --ink: #1b1a17;
+    --ink-2: #55524b;
+    --ink-3: #6f6b63;
+    --line: rgba(27, 26, 23, 0.1);
+    --line-strong: rgba(27, 26, 23, 0.22);
+    --accent: #b4500f;
+    --accent-ink: #8f3f0b;
+    --accent-hover: #8f3f0b;
+    --accent-tint: #fbeadb;
+    --accent-line: #b4500f;
+    --on-accent: #ffffff;
+    --up: #c22f25;
+    --down: #1d5fc4;
+    --flat: #6f6b63;
+    --board: #ffffff;
+    --board-2: #ffffff;
+    --board-ink: #1b1a17;
+    --board-ink-2: #55524b;
+    --board-line: rgba(27, 26, 23, 0.1);
+    --board-up: #c22f25;
+    --board-down: #1d5fc4;
+    --calm-bg: #dfe9dc;
+    --calm-ink: #1b1a17;
+    --level-1: #cfcac0;
+  }
 }
