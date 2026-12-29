@@ -45,7 +45,9 @@ test("ten grounded conversation topics preserve facts, dates, source URLs and ex
       (t) => t.think_about.length >= 2 && t.judgment && t.conversation_question,
     ),
   );
-  const fed = d.topics.find((t) => t.id === "fed-hike");
+  // 화두 목록은 매일 자동으로 바뀌므로, 금리 기사를 받은 화두를 찾아 근거로 쓰였는지 본다
+  const fed = d.topics.find((t) => t.sources.some((s) => s.id === "rates"));
+  assert.ok(fed, "금리 기사를 받은 화두");
   assert.ok(fed.facts.some((f) => f.source_id === "rates"));
   assert.ok(!d.topics.some((t) => t.sources.some((s) => s.id === "old")));
 });
