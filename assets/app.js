@@ -485,110 +485,10 @@ function renderAide() {
   </section>`;
 }
 
-/* ── 학생 ─────────────────────────── */
-const FIELD_LABEL = { ai: "AI", semiconductors: "반도체", "climate-tech": "기후테크", finance: "금융업", countries: "국가분석" };
-function renderStudent() {
-  const s = state.data.roles.student || {};
-  const fields = array(s.fields);
-  const tabs = [...fields.map((f) => f.id), "countries"];
-  return `
-  <div class="student-top"><p class="kicker">${X("view-student", "학생 화면")}</p><h2>오늘의 공부 노트</h2><p class="lede">분야를 고르고, 목표 → 개념 → 지금 일어나는 일 → 확인 문제 순서로 읽습니다.</p></div>
-  <div class="seg field-tabs" role="tablist" aria-label="분야">${tabs.map((id, i) => `<button type="button" role="tab" data-field="${esc(id)}" aria-selected="${i === 0}" class="${id === "countries" ? "end" : ""}">${esc(FIELD_LABEL[id] || id)}</button>`).join("")}</div>
-  ${fields.map((f, i) => fieldHTML(f, i)).join("")}
-  <section class="field" data-field-panel="countries" hidden>${countriesHTML(array(s.countries))}</section>`;
-}
-function fieldHTML(f, i) {
-  return `<section class="field" data-field-panel="${esc(f.id)}" ${i ? "hidden" : ""}>
-    <div class="note">
-      <div>
-        <p class="goal">${X("goal", "오늘의 학습 목표")} ${esc(f.goal || "")}</p>
-        <h3>${X("field", "쉽게 말하면")}</h3><p class="lede">${rich(f.plain)}</p>
-        <h3>${X("concepts", "핵심 개념 카드")}</h3>
-        <div class="concepts">${array(f.concepts).map((c) => `<div class="concept"><b>${esc(c.term)}</b><p class="small">${esc(c.plain)}</p></div>`).join("")}</div>
-      </div>
-      <div>
-        <h3>지금 무슨 일이</h3><ul class="rule-list">${array(f.now).map((n) => `<li>${rich(n.text)}${factLinks(n.fact_ids)}</li>`).join("")}</ul>
-        <h3>${X("quiz", "확인 문제")}</h3>
-        <ol class="quiz">${array(f.quiz).map((q) => `<li><details class="excl" data-group="quiz-${esc(f.id)}"><summary>${esc(q.q)}</summary><p class="small">${esc(q.a)}</p></details></li>`).join("")}</ol>
-        <h3>토론해 보기</h3><ol class="debate small">${array(f.debate).map((d) => `<li>${rich(d)}</li>`).join("")}</ol>
-      </div>
-    </div>
-    ${f.id === "finance" ? financeHTML(f) : chainHTML(f)}
-  </section>`;
-}
-function playerRow(p, key) {
-  return `<li><span class="rank">${p.rank ? p.rank : "–"}</span>${X(key, p.name)}<span class="country">${esc(p.real_country || "")}</span></li>`;
-}
-function chainHTML(f) {
-  return `<div class="section">${head(X("chain", "공급망 지도"), `${X("bottleneck", "굵은 윗줄 = 병목")} · ${X("rank", "숫자 = 순위")} · ${X("real_country", "오른쪽 = 실질 국적")}`)}
-    <div class="chain-scroll"><div class="chain">${array(f.chain)
-      .map((s, si) => `<div class="stage ${s.bottleneck ? "bottleneck" : ""}"><h3>${esc(s.name)}</h3><p class="small">${esc(s.plain || "")}</p>${s.bottleneck && s.why ? `<p class="small"><span class="mark">병목</span> ${esc(s.why)}</p>` : ""}<ol class="players">${array(s.players).map((p, pi) => playerRow(p, `pl:${f.id}:${si}:${pi}`)).join("")}</ol></div>`)
-      .join("")}</div></div>
-    <p class="src">순위는 2025년 무렵 널리 쓰이는 점유율·매출 기준을 Gemini가 정리한 참고치입니다. 기업 이름을 누르면 순위 기준과 실질 국적 이유가 나옵니다.</p></div>`;
-}
-const RING = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `var(--viz-${n})`);
-function ringSVG(sectors) {
-  const n = sectors.length || 1, R = 120, r = 70, C = 150;
-  const pt = (a, rad) => [C + rad * Math.sin(a), C - rad * Math.cos(a)];
-  return `<svg class="ring" viewBox="0 0 300 300" role="img" aria-label="금융업 섹터 원형 도표">${sectors
-    .map((s, i) => {
-      const a0 = (i / n) * 2 * Math.PI + 0.01, a1 = ((i + 1) / n) * 2 * Math.PI - 0.01, big = a1 - a0 > Math.PI ? 1 : 0;
-      const [x0, y0] = pt(a0, R), [x1, y1] = pt(a1, R), [x2, y2] = pt(a1, r), [x3, y3] = pt(a0, r);
-      const [lx, ly] = pt((a0 + a1) / 2, (R + r) / 2);
-      return `<g class="slice" data-toggle="fin-${i}" tabindex="0" role="button" aria-label="${esc(s.name)}"><path d="M${x0},${y0} A${R},${R} 0 ${big} 1 ${x1},${y1} L${x2},${y2} A${r},${r} 0 ${big} 0 ${x3},${y3} Z" fill="${RING[i % RING.length]}"/><text x="${lx}" y="${ly}">${i + 1}</text></g>`;
-    })
-    .join("")}<text class="center" x="150" y="146">금융업</text><text class="center small" x="150" y="166">${n}개 섹터</text></svg>`;
-}
-function financeHTML(f) {
-  const sectors = array(f.sectors);
-  return `<div class="section">${head("금융업 지도", "섹터별로 보거나 순위별로 봅니다")}
-    <div class="seg fin-tabs" role="tablist"><button type="button" data-fin="sectors" aria-selected="true">${esc("섹터별로 보기")}</button><button type="button" data-fin="ranking" aria-selected="false">${esc("순위별로 보기")}</button></div>
-    <div data-fin-panel="sectors">
-      <p class="small muted">${X("fin-sectors", "원형 도표 읽는 법")} · 조각이나 이름을 누르면 그 섹터의 기업이 나옵니다.</p>
-      <div class="fin-wrap">${ringSVG(sectors)}<ol class="legend">${sectors.map((s, i) => `<li><button type="button" class="chip" data-toggle="fin-${i}" aria-expanded="false"><i style="background:${RING[i % RING.length]}"></i>${i + 1}. ${esc(s.name)}</button></li>`).join("")}</ol></div>
-      ${sectors.map((s, i) => `<div class="panel" data-panel="fin-${i}" hidden><h3>${esc(s.name)}</h3><p class="small">${esc(s.plain || "")}</p><ol class="players wide">${array(s.players).map((p, pi) => playerRow(p, `fin:${i}:${pi}`)).join("")}</ol></div>`).join("")}
-    </div>
-    <div data-fin-panel="ranking" hidden>
-      <p class="small muted">${X("fin-ranking", "순위 기준")} · S&P Global(2026년 4월) 총자산 기준</p>
-      <ol class="bank-rank">${array(f.ranking).map((b) => `<li><span class="rank">${esc(b.rank)}</span><div><b>${esc(b.name)}</b> <small class="muted">${esc(b.country)}</small><p class="small muted">${esc(b.note || "")}</p></div><span class="num">${esc(b.assets)}</span></li>`).join("")}</ol>
-      ${factLinks(["G23"])}
-    </div></div>`;
-}
-const CONTINENTS = ["아시아", "아메리카", "유럽", "중동·아프리카", "오세아니아"];
-function countriesHTML(list) {
-  const groups = CONTINENTS.map((c) => [c, list.filter((x) => String(x.continent || "").includes(c.split("·")[0]) || (c === "중동·아프리카" && /중동|아프리카/.test(x.continent || "")))]).filter(([, l]) => l.length);
-  return `${head(X("countries", "국가분석"), "나라 이름을 누르면 분석이 열립니다")}
-  <div class="continents">${groups.map(([c, l]) => `<div><h3 class="col-title">${esc(c)}</h3><div class="chips">${l.map((x) => `<button type="button" class="chip" data-toggle="ctry-${esc(x.id)}" aria-expanded="false"><span class="flag">${esc(x.flag || "")}</span>${esc(x.name)}</button>`).join("")}</div></div>`).join("")}</div>
-  ${list.map((x) => `<div class="panel country" data-panel="ctry-${esc(x.id)}" hidden>${countryHTML(x)}</div>`).join("")}`;
-}
-function countryHTML(x) {
-  const ex = array(x.exports);
-  const share = (s) => number(String(s || "").replace(/[^\d.]/g, "")) || 0;
-  return `<div class="country-head"><span class="flag big">${esc(x.flag || "")}</span><div><h3>${esc(x.name)}은(는) 무엇으로 먹고사나</h3><p>${rich(x.summary)}</p></div></div>
-  <div class="cols-2">
-    <div><h4>${X("exports", "주력 수출품")} <small class="muted">${esc(x.year || "")} 대략치</small></h4>
-      <ul class="bars">${ex.map((e, i) => `<li><span>${esc(e.item)}</span><span class="bar"><i style="width:${Math.min(100, share(e.share)) || 8}%;background:${i ? "var(--ink-3)" : "var(--accent)"}"></i></span><span class="num small">${esc(e.share || "")}</span></li>`).join("")}</ul>
-      <h4>${X("achilles", "아킬레스건")}</h4><p>${rich(x.achilles)}</p>
-      ${x.korea_link ? `<h4>${X("korea_link", "한국과의 연결")}</h4><p>${rich(x.korea_link)}</p>` : ""}
-    </div>
-    <div><h4>${X("relations", "관계")}</h4>${array(x.relations).map((r) => `<div class="rel ${r.type === "동맹" ? "ally" : r.type === "견제" ? "rival" : "ambig"}"><p class="kicker">${esc(r.type)}</p><b>${esc(x.name)} ↔ ${esc(r.partner)}</b><p class="small">${rich(r.why)}</p></div>`).join("")}
-      <h4>${X("rivals", "맞수")}</h4>${array(x.rivals).map((r) => `<p><b>${esc(r.title)}</b><br><span class="small">${rich(r.talk)}</span></p>`).join("")}
-    </div>
-  </div>${factLinks(x.fact_ids)}`;
-}
-
-/* ── 사전 ─────────────────────────── */
-function renderGlossary() {
-  const g = state.data.glossary;
-  return `${head(X("view-glossary", "용어 사전"), `${g.length}개 · 화면 곳곳의 점선 밑줄 말과 연결됩니다`)}
-  <div class="search-row"><label class="sr-only" for="q">용어 찾기</label><input id="q" class="search" type="search" placeholder="예: 금리, HBM, 병목" autocomplete="off" aria-describedby="q-count"><kbd class="key" aria-hidden="true">/</kbd><p id="q-count" class="small muted" role="status" aria-live="polite"></p></div>
-  <p class="empty" id="q-empty" hidden>찾는 말이 없습니다. 다른 낱말로 찾아 보세요.</p>
-  <div class="terms" id="terms">${g.map((t) => `<div class="term" data-term="${esc(t.term + " " + t.definition)}"><h3>${X(`term:${t.id}`, t.term)}</h3><p>${esc(t.definition)}</p></div>`).join("")}</div>`;
-}
-
-const VIEWS = ["today", "trader", "aide", "student", "glossary"];
-const RENDER = { today: renderToday, trader: renderTrader, aide: renderAide, student: renderStudent, glossary: renderGlossary };
-const TITLES = { today: "오늘", trader: "트레이더", aide: "비서관", student: "학생", glossary: "사전" };
+// 2026-12-29: '오늘의 학습'으로 통합하며 학생·사전 화면을 없앴다. 학습은 ETC STUDY(#/study)가 맡는다.
+const VIEWS = ["today", "trader", "aide"];
+const RENDER = { today: renderToday, trader: renderTrader, aide: renderAide };
+const TITLES = { today: "오늘", trader: "트레이더", aide: "비서관" };
 
 /* ── 설명 창 (모달이 아닌 옆 창: 다른 곳을 누르면 닫힘) ─────── */
 let opener = null;
@@ -617,23 +517,6 @@ function openExplain(key, from) {
     title = t?.term || id;
     body = sec("쉽게 말하면", t?.definition || "사전에 아직 없는 말입니다. 문맥으로 읽어 주세요.") + sec("왜 중요할까", t?.watch) + sec("예", t?.example);
     extra = t?.sources?.length ? `<p class="src">${t.sources.map((s) => link(s.url, s.label || "출처")).join(" · ")}</p>` : "";
-  } else if (kind === "pl" || kind === "fin") {
-    let p = {};
-    if (kind === "pl") {
-      const [fid, si, pi] = id.split(":");
-      const f = array(roles.student?.fields).find((x) => x.id === fid);
-      const st = array(f?.chain)[si];
-      p = array(st?.players)[pi] || {};
-      extra = `<p class="small muted">공급망 단계 · ${esc(st?.name || "")}</p>`;
-    } else {
-      const [si, pi] = id.split(":");
-      const f = array(roles.student?.fields).find((x) => x.id === "finance");
-      const st = array(f?.sectors)[si];
-      p = array(st?.players)[pi] || {};
-      extra = `<p class="small muted">금융 섹터 · ${esc(st?.name || "")}</p>`;
-    }
-    title = p.name || "";
-    body = sec("하는 일", p.role) + sec("순위", p.rank ? `${p.rank}위 · ${p.basis || "기준 미상"}` : p.basis || "순위 자료가 확실하지 않아 비워 두었습니다.") + sec("실질 국적", [p.real_country, p.why_country].filter(Boolean).join(" — "));
   } else if (kind === "board") {
     const b = array(roles.trader?.boards).find((x) => x.id === id) || {};
     const e = explain.get("boards") || {};
@@ -680,13 +563,26 @@ function togglePanel(name) {
   $$(`[data-toggle="${name}"]`).forEach((t) => t.setAttribute("aria-expanded", String(open)));
 }
 
+/** 위 탭: 브리핑(오늘·트레이더·비서관) / 학습(ETC STUDY). 학습은 같은 출처의 /etc-study/를 처음 열 때 불러온다. */
+const STUDY_SRC = "../etc-study/";
 function route() {
   const view = (location.hash.match(/^#\/(\w+)/) || [])[1] || "today";
-  const v = RENDER[view] ? view : view === "professor" ? "student" : "today";
+  const study = view === "study";
+  const v = study ? "study" : RENDER[view] ? view : "today";
+  if (!study && view !== v && location.hash) history.replaceState(null, "", `#/${v}`); // 없어진 학생·사전 주소는 오늘로
   $$(".view").forEach((s) => (s.hidden = s.id !== `view-${v}`));
   $$(".tabs a").forEach((a) => (a.dataset.view === v ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+  $$(".modes a").forEach((a) => (a.dataset.mode === (study ? "study" : "briefing") ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
   document.body.dataset.view = v;
-  document.title = `${TITLES[v]} | 시장·정책 교차 브리핑`;
+  document.body.dataset.mode = study ? "study" : "briefing";
+  if (!study) $('.modes a[data-mode="briefing"]')?.setAttribute("href", `#/${v}`); // 학습에서 돌아오면 보던 브리핑 화면으로
+  if (study) {
+    const f = $("#study-frame");
+    if (f && !f.getAttribute("src")) f.setAttribute("src", STUDY_SRC);
+    scrollTo(0, 0);
+    if ($("#trend")?.open) $("#trend").close();
+  }
+  document.title = study ? "학습 | 오늘의 학습" : `${TITLES[v]} · 브리핑 | 오늘의 학습`;
 }
 window.addEventListener("hashchange", () => {
   closePanels();
@@ -725,30 +621,13 @@ document.addEventListener("click", (e) => {
     $$("[data-region-panel]").forEach((p) => (p.hidden = !(on && p.dataset.regionPanel === region.dataset.region)));
     return;
   }
-  const field = e.target.closest("[data-field]");
-  if (field) {
-    $$("[data-field]").forEach((b) => b.setAttribute("aria-selected", String(b === field)));
-    $$("[data-field-panel]").forEach((p) => (p.hidden = p.dataset.fieldPanel !== field.dataset.field));
-    return;
-  }
-  const fin = e.target.closest("[data-fin]");
-  if (fin) {
-    $$("[data-fin]").forEach((b) => b.setAttribute("aria-selected", String(b === fin)));
-    $$("[data-fin-panel]").forEach((p) => (p.hidden = p.dataset.finPanel !== fin.dataset.fin));
-  }
 });
 document.addEventListener("keydown", (e) => {
   const typing = e.target.closest?.("input, textarea, select, [contenteditable]");
   if ($("#trend")?.open) return; // 트렌드 창은 자기 키(Escape)만 받는다
   if (!typing && !e.metaKey && !e.ctrlKey && !e.altKey) {
-    if (/^[1-5]$/.test(e.key)) {
+    if (/^[1-3]$/.test(e.key) && document.body.dataset.mode !== "study") {
       location.hash = `#/${VIEWS[Number(e.key) - 1]}`;
-      return;
-    }
-    if (e.key === "/" && !$("#drawer").open) {
-      e.preventDefault();
-      if (location.hash !== "#/glossary") location.hash = "#/glossary";
-      setTimeout(() => $("#q")?.focus(), 60);
       return;
     }
   }
@@ -765,15 +644,6 @@ document.addEventListener("keydown", (e) => {
 $("#drawer").addEventListener("cancel", (e) => {
   e.preventDefault();
   closeExplain();
-});
-document.addEventListener("input", (e) => {
-  if (e.target.id !== "q") return;
-  const q = e.target.value.trim().toLowerCase();
-  const all = $$("#terms .term");
-  all.forEach((t) => (t.hidden = q && !t.dataset.term.toLowerCase().includes(q)));
-  const shown = all.filter((t) => !t.hidden).length;
-  $("#q-count").textContent = q ? `${all.length}개 중 ${shown}개` : "";
-  $("#q-empty").hidden = !q || shown > 0;
 });
 initTrends();
 boot();
