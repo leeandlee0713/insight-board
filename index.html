@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta
       name="description"
-      content="오늘 대화할 화두 10개와 트레이더·비서관·학생의 눈으로 본 시장·정책·산업 브리핑. 모든 숫자와 용어를 눌러 쉽게 설명을 볼 수 있습니다."
+      content="오늘의 학습: 오늘 대화할 화두 10개와 트레이더·비서관의 눈으로 본 시장·정책 브리핑, 그리고 ETC STUDY 학습."
     />
     <meta name="theme-color" content="#07090f" />
-    <title>시장·정책 교차 브리핑 | Insight Board</title>
+    <title>오늘의 학습 | 브리핑 · 학습</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141413'/%3E%3Ccircle cx='27' cy='27' r='14' fill='%239fd3e6' fill-opacity='.25' stroke='%23f3f1ea' stroke-width='5'/%3E%3Cpath d='M37.5 37.5L51 51' stroke='%23f3f1ea' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M20 23a8 8 0 0 1 7-5' fill='none' stroke='%23f3f1ea' stroke-width='2.5' stroke-linecap='round' opacity='.8'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="assets/tokens.css" />
     <link rel="stylesheet" href="assets/site.css" />
@@ -20,10 +20,14 @@
       <div class="brand">
         <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="currentColor"/><circle cx="27" cy="27" r="13" fill="none" stroke="#f7f6f2" stroke-width="5"/><path d="M37 37L50 50" stroke="#f7f6f2" stroke-width="7" stroke-linecap="round"/></svg>
         <div>
-          <p class="wordmark">Insight Board</p>
-          <h1>시장·정책 교차 브리핑</h1>
+          <p class="wordmark">시장·정책 교차 브리핑 × ETC STUDY</p>
+          <h1>오늘의 학습</h1>
         </div>
       </div>
+      <nav class="modes" aria-label="오늘의 학습 구분">
+        <a href="#/today" data-mode="briefing">브리핑</a>
+        <a href="#/study" data-mode="study">학습</a>
+      </nav>
       <p class="edition" id="edition">자료를 불러오는 중입니다.</p>
     </header>
     <nav class="nav" aria-label="화면 선택">
@@ -31,8 +35,6 @@
         <a href="#/today" data-view="today">오늘 <small>대화 준비</small></a>
         <a href="#/trader" data-view="trader">트레이더 <small>시장</small></a>
         <a href="#/aide" data-view="aide">비서관 <small>정책</small></a>
-        <a href="#/student" data-view="student">학생 <small>산업·국가</small></a>
-        <a href="#/glossary" data-view="glossary">사전 <small>용어</small></a>
       </div>
     </nav>
     <main id="main" class="wrap" tabindex="-1">
@@ -40,13 +42,14 @@
       <section id="view-today" class="view" aria-label="오늘 대화 준비"></section>
       <section id="view-trader" class="view" aria-label="트레이더 화면" hidden></section>
       <section id="view-aide" class="view" aria-label="비서관 주간 브리핑" hidden></section>
-      <section id="view-student" class="view" aria-label="학생 공부 노트" hidden></section>
-      <section id="view-glossary" class="view" aria-label="용어 사전" hidden></section>
+      <section id="view-study" class="view study" aria-label="학습 (ETC STUDY)" hidden>
+        <iframe id="study-frame" class="study-frame" title="ETC STUDY 학습" loading="lazy"></iframe>
+      </section>
       <noscript><p class="empty">이 브리핑은 JavaScript가 필요합니다. 원본 자료는 <a href="data/desk.json">desk.json</a>에서 볼 수 있습니다.</p></noscript>
     </main>
     <footer class="wrap footer">
       <span>밑줄 점선이 있는 말은 모두 눌러서 쉬운 설명을 볼 수 있습니다.</span>
-      <span class="keys">단축키 <kbd class="key">1</kbd>–<kbd class="key">5</kbd> 화면 이동 · <kbd class="key">/</kbd> 용어 찾기</span>
+      <span class="keys">단축키 <kbd class="key">1</kbd>–<kbd class="key">3</kbd> 화면 이동</span>
       <span>시세는 지연될 수 있고, 분석은 판단을 돕는 참고 자료입니다. · <a href="https://github.com/leeandlee0713/insight-board" target="_blank" rel="noopener noreferrer">프로젝트 안내</a></span>
     </footer>
     <button type="button" id="trend-fab" class="trend-fab" aria-haspopup="dialog" aria-controls="trend" aria-expanded="false">

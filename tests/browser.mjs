@@ -1,4 +1,4 @@
-// 브라우저 점검: 다섯 화면이 오류 없이 그려지고, 점선 밑줄 요소마다 설명이 열리며, 좁은 화면에서 가로로 넘치지 않는지 본다.
+// 브라우저 점검: 브리핑 세 화면이 오류 없이 그려지고, 학습 탭이 ETC STUDY를 담으며, 점선 밑줄 요소마다 설명이 열리며, 좁은 화면에서 가로로 넘치지 않는지 본다.
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
@@ -31,7 +31,7 @@ const browser = await chromium.launch({
 });
 const errors = [];
 let checks = 0;
-const VIEWS = ["today", "trader", "aide", "student", "glossary"];
+const VIEWS = ["today", "trader", "aide"];
 
 async function open(options) {
   const p = await browser.newPage(options);
@@ -138,55 +138,52 @@ try {
   const calCount = await p.locator("#view-trader .cal li").count();
   if (left) assert.equal(calCount, Math.min(7, left), "일정");
   else assert.ok(await p.locator("#view-trader .empty", { hasText: "예정 일정" }).count(), "일정 없음 안내");
-  await visit(p, "student");
-  const tabs = p.locator(".field-tabs button");
-  assert.equal(await tabs.count(), 5);
-  for (let i = 0; i < 5; i++) {
-    await tabs.nth(i).click();
-    assert.equal(await tabs.nth(i).getAttribute("aria-selected"), "true");
-  }
-  await p.locator('.field-tabs [data-field="countries"]').click();
-  const c = p.locator('[data-field-panel="countries"] [data-toggle^="ctry-"]');
-  assert.ok((await c.count()) >= 20, "나라 20곳 이상");
-  await c.first().click();
-  assert.equal(await p.locator('[data-panel^="ctry-"]:visible').count(), 1);
-  await p.locator('.field-tabs [data-field="finance"]').click();
-  await p.locator('[data-field-panel="finance"] .legend .chip').first().click();
-  assert.equal(await p.locator('[data-panel^="fin-"]:visible').count(), 1);
-  await p.locator('[data-fin="ranking"]').click();
-  assert.equal(await p.locator(".bank-rank li").count(), 20);
-  for (const f of ["ai", "semiconductors", "climate-tech"]) {
-    const counts = await p.locator(`[data-field-panel="${f}"] .stage`).evaluateAll((st) => st.map((x) => x.querySelectorAll("ol.players li").length));
-    assert.ok(counts.length >= 4 && counts.every((n) => n >= 5), `${f} 단계마다 5곳 이상`);
-  }
-  checks++;
-
-  // 5) 사전 검색
-  await visit(p, "glossary");
-  const total = await p.locator(".term").count();
-  await p.fill("#q", "HBM");
-  const shown = await p.locator(".term:visible").count();
-  assert.ok(shown >= 1 && shown < total, "사전 검색");
-  checks++;
-  assert.match(await p.locator("#q-count").innerText(), new RegExp(`${total}개 중 ${shown}개`), "검색 결과 개수");
-  await p.fill("#q", "없는말없는말");
-  assert.ok(await p.locator("#q-empty").isVisible(), "검색 결과 없음 안내");
-  await p.fill("#q", "");
-  assert.ok(!(await p.locator("#q-empty").isVisible()));
-  checks++;
-
-  // 5-1) 오늘 한눈에: 다른 화면 핵심 줄, 숫자 단축키, / 로 용어 찾기
+  // 5) 오늘 한눈에: 다른 화면 핵심 줄, 숫자 단축키(1~3)
   await visit(p, "today");
   const glance = await p.locator("#view-today .glance > div").count();
   assert.ok(glance >= 2 && glance <= 4, "오늘 한눈에 2~4줄");
   await p.locator("body").click({ position: { x: 4, y: 4 } });
   await p.keyboard.press("2");
   await p.locator("#view-trader:not([hidden])").waitFor();
-  await p.keyboard.press("/");
-  await p.locator("#view-glossary:not([hidden])").waitFor();
-  await p.waitForFunction(() => document.activeElement?.id === "q");
-  await p.keyboard.type("3");
-  assert.equal(await p.locator("#view-glossary:not([hidden])").count(), 1, "입력 중에는 숫자 단축키가 동작하지 않음");
+  await p.keyboard.press("3");
+  await p.locator("#view-aide:not([hidden])").waitFor();
+  assert.equal(await p.locator(".tabs a").count(), 3, "브리핑 탭은 오늘·트레이더·비서관 셋");
+  assert.equal(await p.locator('#view-student, #view-glossary, #q, [href="#/student"], [href="#/glossary"]').count(), 0, "학생·사전 화면 없음");
+  checks++;
+
+  // 5-1) 위 탭 브리핑 / 학습: 학습은 같은 출처의 ETC STUDY를 화면 가득 담고, 브리핑으로 돌아오면 보던 화면
+  await p.route(/\/etc-study\/$/, (r) => r.fulfill({ status: 200, contentType: "text/html", body: "<!doctype html><title>ETC STUDY</title><h1 id=etc>ETC STUDY</h1>" }));
+  assert.equal(await p.locator('.modes a[data-mode="briefing"]').getAttribute("aria-current"), "page");
+  await p.locator('.modes a[data-mode="study"]').click();
+  await p.locator("#view-study:not([hidden])").waitFor();
+  assert.equal(await p.locator('.modes a[data-mode="study"]').getAttribute("aria-current"), "page");
+  assert.equal(await p.locator("#study-frame").getAttribute("src"), "../etc-study/");
+  assert.equal(await p.frameLocator("#study-frame").locator("#etc").innerText(), "ETC STUDY", "학습 화면 불러옴");
+  assert.ok(!(await p.locator(".nav").isVisible()) && !(await p.locator(".footer").isVisible()) && !(await p.locator("#trend-fab").isVisible()), "학습에서는 브리핑 탭·꼬리·트렌드 숨김");
+  await p.locator("#view-study").evaluate((e) => Promise.all(e.getAnimations().map((a) => a.finished)));
+  const fr = await p.locator("#study-frame").boundingBox();
+  assert.ok(Math.abs(fr.y + fr.height - 960) <= 2 && fr.width >= 1279, "학습 화면이 남은 높이를 모두 씀");
+  assert.ok(await p.evaluate(() => document.documentElement.scrollHeight <= innerHeight + 1), "학습에서 바깥 스크롤 없음");
+  assert.match(await p.title(), /^학습 \| 오늘의 학습/);
+  await p.keyboard.press("1");
+  assert.equal(await p.locator("#view-study:not([hidden])").count(), 1, "학습에서는 숫자 단축키가 브리핑으로 넘기지 않음");
+  await p.locator('.modes a[data-mode="briefing"]').click();
+  await p.locator("#view-aide:not([hidden])").waitFor();
+  assert.ok(await p.locator(".nav").isVisible());
+  for (const old of ["student", "glossary", "professor"]) {
+    await p.goto(`${base}/#/${old}`);
+    await p.locator("#view-today:not([hidden])").waitFor();
+    assert.equal(new URL(p.url()).hash, "#/today", `없어진 #/${old} 주소는 오늘로`);
+  }
+  await p.setViewportSize({ width: 390, height: 820 });
+  await p.goto(`${base}/#/study`);
+  await p.locator("#view-study:not([hidden])").waitFor();
+  await p.locator("#view-study").evaluate((e) => Promise.all(e.getAnimations().map((a) => a.finished)));
+  const fm = await p.locator("#study-frame").boundingBox();
+  assert.ok(Math.abs(fm.y + fm.height - 820) <= 2 && fm.width >= 389, "휴대폰에서도 학습 화면이 아래 끝까지");
+  await noOverflow(p, "study @390");
+  if (shots) await p.screenshot({ path: `${shots}/study-390.png` });
+  await p.setViewportSize({ width: 1280, height: 960 });
   checks++;
 
   // 6) 키보드: 탭 링크 이동과 설명 창 포커스 복귀
