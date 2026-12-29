@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "reviewed_at": "2026-12-28",
+ "reviewed_at": "2026-12-30",
  "model": "gemini-4-hydrogen",
  "domestic": [
   {
@@ -72,33 +72,49 @@
    "added_on": "2026-12-22"
   },
   {
-   "id": "lee_approval_rating_drop",
-   "title": "이 대통령 지지율 20%대 최저 하락",
-   "what": "이 대통령 지지율이 4주 연속 내려가 29.3%를 기록했다는 보도가 나왔다. 취임 뒤 처음으로 20%대로 떨어져 최저치를 기록했다는 여론조사 소식이 전해졌다.",
+   "id": "lee_approval_rebound_sns",
+   "title": "이 대통령 지지율 31.6% 반등과 SNS 공방",
+   "what": "이 대통령 지지율이 5주 만에 반등해 31.6%를 기록했다는 보도가 나왔다. 지방 이전 정책과 연이은 SNS 글이 영향을 미쳤다는 분석이 나온다.",
    "sides": [
     {
-     "who": "여론조사 보도",
-     "says": "주간 집계와 정기 여론조사에서 이 대통령 지지율이 취임 후 처음으로 20%대 최저를 기록했다고 전했다."
-    }
-   ],
-   "why": "이 대통령 지지율이 4주 연속 하락하며 취임 후 최저 수준으로 내려갔다는 보도가 이어졌다.",
-   "next": "탄핵 정국과 여야 대치 속에서 향후 지지율 추이가 어떻게 변할지 지켜봐야 하는 상황이다.",
-   "heat": 2,
-   "sources": [
-    {
-     "title": "李대통령 지지율 또 20%대…취임 후 최저 [KSOI 정기여론조사]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZHd2TTl6d08zQkJUZWFuUHVWU003N2tqaDZDZnZIZ3Q0c1ZKaTZjTlRXYTN2bDBUQVFQSFdXZ01nczRoaWNPTnlvc0Jxc05pNlNFbGRR?oc=5",
-     "source": "헤럴드경제",
-     "published": 1797991574000
+     "who": "지지 측",
+     "says": "지방 이전과 활발한 SNS 소통으로 부정 여론을 정면 돌파하려 한다는 보도가 나왔다."
     },
     {
-     "title": "李 지지율 4주 연속 하락, 29.3%… 주간 집계 기준 취임 후 첫 20%대",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84RFpvcUdPWTZjdzBqSXVQYmlGZ1F1VDcyODA0ZXVEZjhBMjRJZHVGbDJOSW93SldyNllRUzNoNkZ0aFlmdHkxWUxOb1NOYWQyOF9Ia0tWT2lnVXcwdHlUUlJHYmI4WGRidDBtd2530gFzQVVfeXFMTXR3anVfcXh6SU9xQ2dPMkVib1RMUGR2S2hBOFdkZC1ZQTdFYnphdjNjZTZVRHl5eGZvemt5QTJ3cFd6ZWZORFg3YkJLRmlQLVgxOS1wVGJMbl9NSmhsalh0T2ZhVjJGVnlCVnRRbmNrWU1mNA?oc=5",
-     "source": "한국일보",
-     "published": 1797811140000
+     "who": "비판 측",
+     "says": "이 대통령의 거센 SNS 글을 두고 독재 공방이 벌어지고 있다는 소식이 전해졌다."
     }
    ],
-   "added_on": "2026-12-24"
+   "why": "이 대통령이 신년 정국 구상을 고심하며 지지율 돌파구를 찾고 있다고 전해졌다. 지지율 반등이 앞으로의 국정 동력에 영향을 줄 수 있다.",
+   "next": "이 대통령이 논란 속에서 한준호와 손을 잡는 등 정면 돌파에 나섰다는 보도가 나왔다. 신년 정국에서 여론이 어떻게 바뀔지 지켜봐야 한다.",
+   "heat": 3,
+   "sources": [
+    {
+     "title": "‘지방 이전’ 통했나…대통령 지지율 5주 만에 반등해 31.6%",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hbmV4bEVhT3VmbUFZZ0RMbnlOUG9YMkdYUGNzeVF2ZThsRVVTOWs0b3h1T1AyajEzTzZvVG9leHNqcVgxc2ZLZVRaUjNqLUY0MHRGag?oc=5",
+     "source": "JTBC",
+     "published": 1798454040000
+    },
+    {
+     "title": "‘독재 공방’으로 번진 李 ‘폭풍 SNS’…세 가지 관전 포인트",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMajRDcjM4OUpyVkN4Q1B4VUxKLTl3c0VwUE1XaEF2YkxJSFY5MFpsdnJtUW5YMFNFSlVNTEpLR2lwY2JYSEg5WnRsQ25GY254MmfSAVNBVV95cUxNc0lFV2N1SldXTmxEYVZwbldOR1J5ZHNKdWdVamdqejBaSVZtSVFYS1ZWZWFEd01rYXNXX0ZOUUV3M3ZPcWZiR0dSbzNka2dpaW9VUQ?oc=5",
+     "source": "서울경제",
+     "published": 1798494000000
+    },
+    {
+     "title": "李대통령, 부정 여론 정면 돌파… 논란 한복판서 한준호 손잡았다",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qa1BQajdPS3hwYmJqSzYwNzhwNHNaSE9uMHNLMHhUMVhCUUR6QWNJOWdlVXJpX2JPNUtHSmloZkJxc2tNLTg1djhLMzJNX0F0b2ppbDFRdWRwQ0ZKRU9tb2dXLVJkMERLM0IyN3BqaW8?oc=5",
+     "source": "서울신문",
+     "published": 1798473086000
+    },
+    {
+     "title": "이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rN243enlmeURRNlNTbkEtNjV1aGtEb3N1X21BLW9LNlFtM1RvSVQ4VTdCV1pTY2pvb0Q0RXhzUGJwREs4RGxwVXBFcGZhNmY0UkFmMFZDTTNwQjV6eWpNZtIBYEFVX3lxTE9rN243enlmeURRNlNTbkEtNjV1aGtEb3N1X21BLW9LNlFtM1RvSVQ4VTdCV1pTY2pvb0Q0RXhzUGJwREs4RGxwVXBFcGZhNmY0UkFmMFZDTTNwQjV6eWpNZg?oc=5",
+     "source": "연합뉴스",
+     "published": 1798331158000
+    }
+   ],
+   "added_on": "2026-12-30"
   },
   {
    "id": "trump_tariff_threat",
@@ -691,23 +707,14 @@
    "added_on": "2026-12-23"
   }
  ],
- "changes": [],
- "history": [
+ "changes": [
   {
-   "date": "2026-12-14",
-   "changes": [
-    {
-     "side": "domestic",
-     "removed": "2027년 예산안 및 세법 개정",
-     "added": "한국 주식시장에 대한 이 대통령 발언"
-    },
-    {
-     "side": "international",
-     "removed": "미중 반도체 규제와 대화 타진",
-     "added": "트럼프와 이스라엘 새 총리 회동 추진"
-    }
-   ]
-  },
+   "side": "domestic",
+   "removed": "이 대통령 지지율 20%대 최저 하락",
+   "added": "이 대통령 지지율 31.6% 반등과 SNS 공방"
+  }
+ ],
+ "history": [
   {
    "date": "2026-12-16",
    "changes": [
@@ -873,6 +880,16 @@
   {
    "date": "2026-12-28",
    "changes": []
+  },
+  {
+   "date": "2026-12-30",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "이 대통령 지지율 20%대 최저 하락",
+     "added": "이 대통령 지지율 31.6% 반등과 SNS 공방"
+    }
+   ]
   }
  ]
 }
