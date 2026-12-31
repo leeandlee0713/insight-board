@@ -1,66 +1,72 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T19:32:34.915Z",
+ "generated_at": "2026-12-31T06:21:43.483Z",
  "model": "gemini-3.5-flash",
- "headline": "코스피가 5,177.8로 오르고 글로벌 증시는 혼조세를 보였다.",
- "summary": "코스피는 전일 대비 +0.75% 오른 5,177.8로 장을 마감했다. 연간 기준 상승률은 22.9%를 기록했다.",
+ "headline": "코스피가 하락하며 올해 거래를 마쳤다.",
+ "summary": "코스피 5,177.8로 전일 대비 -1.16% 내려 올해 거래를 마감했다. SK하이닉스는 ASML에서 9.3조 규모 노광장비(반도체 판을 만드는 장비)를 확보했다고 발표했다.",
  "sources": [
   {
-   "title": "코스피, 올해 5177로 마감‥연간 상승률 22.9%",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eWt5QndNZURha2dVRl9zRVVlUzJDVHRmV3R2cmRFa3VlTnlKazZDSXJneFdfSzl0Y1hGb1BmQjFEeHA4NzV2b2QtUElUS1FZMHdaTW9oWEhObEFKOXlPeUJNNVBIVmN3UXIzUGkxRWs0SE1zU3fSAXZBVV95cUxOVzh5LThod24wTG5UMWw5Nkt1Z2MzcjhXTjNDa1RtQ2xhdDJNS25xdDhBMVRkMXg5UVl4M2VqRHhHS2h0SHRLMk5ZUGp6bVc3ckhQdUFwOFdjVGdMQ2NHa3RONEtyb3pWNG9wZ2wwTHRzQWtSVDB3?oc=5",
-   "source": "MBC",
-   "published": 1798615359000
+   "title": "코스피, 1.16% 내려 5,177로 올해 마감",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPWW5FRDA5S1JBWVVfYW1XZ3lOaHZJOGRmQ1BwcjdYUS05MnFUemVmWm5taGQ4bEVqZ0JjTDBSSTRYSTdnTmplSEhmNUlwcWYwRVZHNC10OVdGOU3SAWBBVV95cUxQQzFCYW00QUlBa0lzS2k5OXMtUTBGRG0yRjJickw4bk5zS2dEenFseFRrN256TlVZYWxHV1lKUHdQa0lqU0JEOWpjY0pLQkktbExFNTJlZm1jRGFHbVNXS3o?oc=5",
+   "source": "연합뉴스",
+   "published": 1798623444000
+  },
+  {
+   "title": "SK하이닉스, ASML서 9.3조 규모 노광장비 확보",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CaUdsTl9Xdk8tazhFcGRzMkx3MHhSYlBITTh0VlFOcUVNWk9ONEFrcG84bFNHOS1lN0ZaTEhFczc3WGY1MWhfcTllVE02T1FBcDhidG1kbmhINGdf?oc=5",
+   "source": "뉴스핌",
+   "published": 1798618320000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "부산시의회에서 여야가 맞징계 공방을 벌이는 이유가 무엇인지 알아?",
-    "hint": "부산시의회 여야가 이준호 의원의 발언을 두고 서로 징계를 요구하며 대립했다.",
+    "q": "내년 재정지출이 100조 늘어나는 정책에 대해 어떻게 생각해?",
+    "hint": "내년 나라 살림 돈(재정지출)을 100조 원 더 많이 써서 내수(국내 소비)를 살리겠다고 발표했다.",
     "sources": [
      {
-      "title": "부산시의회 여야, 이준호 의원 발언 놓고 맞징계 공방…정치 공세 격화",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wV0RtOWJrc3FLcG96SS1pVjBYR1ZVNHRrVThpU2VMaTlQNVByZTFTeDNlZ1h0V2tUZ0tlT0lNZ3NIOTFwM2Ffb0hvV2J1Ymt4Rk9pbXpfLW1xOTJl?oc=5",
-      "source": "뉴스핌",
-      "published": 1798621440000
+      "title": "李대통령 \"내년 재정지출 100조 늘어…과감한 내수 활성화 대책 신속 추진\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVUotdHhFTjRJazNGSDZpb1dMWXRaZ2NhMUpfUHh0d1hIV1NEbk5WeHRJd09HU3hhbE8wOFhSNjRvS19yUERwNkw3SUZyVDBQa2xoSnNuVk5TdzFjN19udW16cDdLaHl1WUpHZVgyaWE?oc=5",
+      "source": "연합인포맥스",
+      "published": 1798695060000
      }
     ]
    },
    {
-    "q": "의왕시 여야가 무민공원 로열티 예산을 두고 왜 다투는지 알아?",
-    "hint": "건진법사 이슈가 불거지면서 의왕시 여야가 로열티 1억 원 삭감을 놓고 공방을 벌였다.",
+    "q": "금융기관 노조가 지방 이전을 반대하며 집회를 열었다는 사실을 알고 있니?",
+    "hint": "한은과 예보 등 6개 기관 노조가 지방이전에 반대하는 집회를 열었다고 전했다.",
     "sources": [
      {
-      "title": "건진법사 불똥 튄 '무민공원'…의왕시 여야, 로열티 1억 삭감 공방",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHcUVDd1g3VlBCcXZ2UE9nMUpGeE1MNWVuNi03cG1Fd256N0dBVnM1R0EzbkZITFlNaUJSR1I3enVvMzBhUVk2dHo3WV8zNno2SHVLSTlPYTJobW5QSUhqN3dwYThUT3EybUHSAW9BVV95cUxQZlMxU3FqYkRrUWVyV29GMV96THExejVNVHBVOWZ6VHhpWWFFMW81Y0U0bS05RnhkWHBwLTJ6TTRfd3M3TmxBUERWSlRCamlmWW9zMEU0ZmY4ekduU0djZk9lQ1V2X1JobTBiZTFYc3M?oc=5",
-      "source": "머니투데이",
-      "published": 1798599163000
+      "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회…법 개정 놓고 공방 확산",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tb0tLZHdHNmNhV19Ub2w2aEo5cEpwTlA4d3VuTU1CdU1tNXgxd0hBdHVPUnNBaHI0dnRSNkI5aFA4UFotcjhlTXd4ejRpWTdoRmR3TnJpM0JPRlVnOVhPSkJ5NE50dHllSlFuX21kMllTcFF4UE50bNIBeEFVX3lxTE4tb0tLZHdHNmNhV19Ub2w2aEo5cEpwTlA4d3VuTU1CdU1tNXgxd0hBdHVPUnNBaHI0dnRSNkI5aFA4UFotcjhlTXd4ejRpWTdoRmR3TnJpM0JPRlVnOVhPSkJ5NE50dHllSlFuX21kMllTcFF4UE50bA?oc=5",
+      "source": "뉴시스",
+      "published": 1798664400000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "SK하이닉스가 노광장비(반도체 회로를 그리는 장비)에 얼마나 투자했는지 알아?",
-    "hint": "SK하이닉스가 ASML로부터 9.3조 원 규모의 노광장비를 확보했다.",
+    "q": "테슬라 주가가 4년 만에 연간 하락세를 보일 것이라는 소식을 아니?",
+    "hint": "테슬라 올해 주가가 14% 하락해서 4년 만에 안 좋아질 것이라는 전망이 나왔다.",
     "sources": [
      {
-      "title": "SK하이닉스, ASML서 9.3조 규모 노광장비 확보",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CaUdsTl9Xdk8tazhFcGRzMkx3MHhSYlBITTh0VlFOcUVNWk9ONEFrcG84bFNHOS1lN0ZaTEhFczc3WGY1MWhfcTllVE02T1FBcDhidG1kbmhINGdf?oc=5",
-      "source": "뉴스핌",
-      "published": 1798618320000
+      "title": "테슬라 올해 주가 14% 하락…4년 만에 연간 약세 전망",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nZkVUQkkxTDlNZzgtX3B0SVRlWW1hZURTb21vYmJuSG5kWEdIRUxqUGwyaWU2MzE3Z2Q3RXh5ZHB6bUFTazdYRkxkcHZELUItVmlJVF8za1ZLd1NJREdsMHo0T2M?oc=5",
+      "source": "서울경제TV",
+      "published": 1798675964000
      }
     ]
    },
    {
-    "q": "엔비디아 고객사들이 구글과 AMD 칩을 검토하는 이유를 들어봤어?",
-    "hint": "경쟁 구도가 바뀌면서 엔비디아 주가가 내리고 고객사들이 다른 칩을 살펴보고 있다.",
+    "q": "SK하이닉스가 ASML과 9.3조 규모의 장비 계약을 맺은 이유가 뭘까?",
+    "hint": "SK하이닉스는 ASML에서 9.3조 규모 노광장비를 들여오기로 계약했다고 전했다.",
     "sources": [
      {
-      "title": "엔비디아, 경쟁 구도 변화 속 주가 하락…고객사들, 구글·AMD 칩 검토 확대",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vdXppOTNJTG4tbkJ5c2dxakhFTDIxYmxoRThxc3NWOXVaNUR4OU1oZWtibjJvV2poZlh3d1pkaVZIQl9ydEJOUW9BdlJxUV94cVF6em4tblp5WGtydXBKLUhCUnFCZkk1LVd2bFpWNnRYLTQ?oc=5",
-      "source": "이데일리",
-      "published": 1798580075000
+      "title": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3RpMXRxNzA4Vm4wMU9SWDR1dFpISkFVRi1rdU5DYUFzSEF6WVZXSzBHNm11WVBNZEJXWHlzV0J5YUVPNVNuYTUzam1uVGhEb2RVXzFuUEd1LXPSAWBBVV95cUxOQzhlR3pJMFF3enQ5NzViYjNjd1lGNEpkS1VlWmpTMldjOGdaWjZ3N29LRTNpUnN0UExBZjIyb2sxMVlFclpTSHNhZnZsMHpPX0NOdlJ5bHNlYTBmaGpsY3c?oc=5",
+      "source": "연합뉴스",
+      "published": 1798618221000
      }
     ]
    }
