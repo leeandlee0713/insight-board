@@ -1,34 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T19:50:46.975Z",
- "model": "gemini-4-hydrogen",
- "headline": "미국과 한국 주가가 함께 내리고 유가와 공포지수(불안 지표)가 올랐다.",
- "summary": "코스피는 전일 대비 -1.16%인 5,177.8, S&P 500은 -1.21%인 7,242.49를 기록했다. 미국 연준(중앙은행)이 새해에도 기준금리(기준 이자율) 인상을 내비쳤다는 보도가 나왔다.",
+ "generated_at": "2027-01-01T06:55:31.887Z",
+ "model": "gemini-3.5-flash",
+ "headline": "주요 증시 지수가 내리고 원/달러 환율이 떨어졌다.",
+ "summary": "코스피 지수는 5,177.8로 1.16% 내렸다. 증권가는 삼성전자 실적 발표와 CES(세계 가전 전시회) 행사 결과에 기대를 건다.",
  "sources": [
   {
-   "title": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVnhnQ2lPdjRGeHo5d1ZERU5HSGtOTFdSZHZDc2M1bERkUE9LZGZWWlpwQjNQSTRTa1NLWS1qSjVrbTk0RmIxY1BSOTVrWFg5akRhWFRvUU5aTm5TU05FdDJZTm9EQy1FZUNoN01IbVB4UmNuQ2c?oc=5",
-   "source": "YTN",
-   "published": 1798686780000
+   "title": "대신證 \"새해 코스피 반등 기대…삼성전자 실적·CES 주목\"",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubkx3UlNtOUEyd1k5WDlYRlpfQWxrVjZUbFZGSmlmLVVRWjBvcVNpSDBQUk04RjJVa1pyaDhxSGpKVVlHNHEwZTJnMFpzMmhjYWs2aWkwR3RCQQ?oc=5",
+   "source": "아주경제",
+   "published": 1798678353000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "대통령이 재정지출(나라가 쓰는 돈)을 100조 늘린다고 했는데, 내수(국내 소비)가 살아날까?",
-    "hint": "정부가 과감한 내수 활성화 대책을 빨리 추진한다고 밝혔다는 보도여서 이야기할 만하다.",
+    "q": "트럼프 미국 대통령 당선인이 캐나다 자동차 관세를 35%로 올린다고 발표한 이유는 무엇인가?",
+    "hint": "한국 자동차 기업에도 관세 부담이 커질 수 있다는 걱정이 나온다.",
     "sources": [
      {
-      "title": "李대통령 \"내년 재정지출 100조 늘어…과감한 내수 활성화 대책 신속 추진\"",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVUotdHhFTjRJazNGSDZpb1dMWXRaZ2NhMUpfUHh0d1hIV1NEbk5WeHRJd09HU3hhbE8wOFhSNjRvS19yUERwNkw3SUZyVDBQa2xoSnNuVk5TdzFjN19udW16cDdLaHl1WUpHZVgyaWE?oc=5",
-      "source": "연합인포맥스",
-      "published": 1798695060000
+      "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
+      "source": "이데일리",
+      "published": 1798763544000
      }
     ]
    },
    {
-    "q": "로비규제법(청탁 막는 법)이 추진되면 공장을 늘리려는 기업들이 정말 어려워질까?",
-    "hint": "공장을 늘리려 시청에 가도 로비스트(청탁하는 사람)가 되냐는 재계 고민이 보도됐다.",
+    "q": "정부가 추진하는 로비규제법(로비 활동을 제한하는 법)에 기업들이 난감해하는 이유는 무엇인가?",
+    "hint": "시청 방문 같은 기업 활동도 제약받을 수 있다는 의견이 나온다.",
     "sources": [
      {
       "title": "\"공장 증설하려 시청 가도 로비스트?\"… 로비규제법 추진에 난감한 재계",
@@ -41,26 +41,8 @@
   ],
   "주식": [
    {
-    "q": "5200선 밑돈 코스피가 삼성전자 실적과 CES(기술 전시회)를 계기로 반등할까?",
-    "hint": "증권사가 새해 첫 시험대로 반도체 실적과 CES를 꼽았다는 보도가 나와 살펴볼 만하다.",
-    "sources": [
-     {
-      "title": "대신證 \"새해 코스피 반등 기대…삼성전자 실적·CES 주목\"",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubkx3UlNtOUEyd1k5WDlYRlpfQWxrVjZUbFZGSmlmLVVRWjBvcVNpSDBQUk04RjJVa1pyaDhxSGpKVVlHNHEwZTJnMFpzMmhjYWs2aWkwR3RCQQ?oc=5",
-      "source": "아주경제",
-      "published": 1798678353000
-     },
-     {
-      "title": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\"",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OMVRBUldUaXdRUmlXdHFmdDg2UUMxU2hHNUwtS3hPNkttNmJ0bUFzd1pCU3NoaS1xNWdYN0x5UEtueXpveHBQQmVBRTZvX3p3c1RwUUdwWFE2NmZDRVh3?oc=5",
-      "source": "뉴스1",
-      "published": 1798675437000
-     }
-    ]
-   },
-   {
-    "q": "올해 14% 떨어진 테슬라 주가가 4년 만의 하락세를 깨고 다시 오를 수 있을까?",
-    "hint": "테슬라의 성장 이야기가 예전만 못하다는 보도가 나와 앞으로의 흐름을 이야기하기 좋다.",
+    "q": "올해 주가가 14% 떨어진 테슬라의 주가가 반등할 수 있을까?",
+    "hint": "4년 만에 주가가 연간 하락을 기록하면서 전기차 성장세 논란이 벌어졌다.",
     "sources": [
      {
       "title": "“괜히 샀나봐요”...테슬라, 올해 주가 14% ‘뚝’",
@@ -73,6 +55,18 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkZuSklBU1RvaGViSVdPcTVMUVJpekNWeHBsNXctZXBuYWxCQ1dWR1JwOTVXNjRXVkVaR0R4aWlzSVpVcHdLX1VTdk1lNkdOWUZndzlFcHJvdWhraEZUVk9TbHdXa0pGMG9vZkR1Tkg5b1lyQXB0WVNVYWUxVVpBeg?oc=5",
       "source": "이데일리",
       "published": 1798680542000
+     }
+    ]
+   },
+   {
+    "q": "월가 전문가들이 엔비디아 주가에 긍정적인 전망을 유지하는 이유는 무엇인가?",
+    "hint": "자사주(자기 회사 주식) 매입 확대 등 주가 반전 조치가 기대된다는 평가다.",
+    "sources": [
+     {
+      "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
+      "source": "연합뉴스",
+      "published": 1798767894000
      }
     ]
    }

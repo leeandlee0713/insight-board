@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:00:56.678Z",
-  "evidence_signature": "13rl6a0",
-  "mode": "gemini",
+  "generated_at": "2027-01-01T06:56:15.221Z",
+  "evidence_signature": "17lrv82",
+  "mode": "mixed",
   "topics": [
     {
       "id": "fed-rate-hike-pressure",
@@ -26,6 +26,21 @@
       "term_plain": "중앙은행이 정하는 모든 금리의 기준이 되는 꼭대기 금리다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e",
+          "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1798750862000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "d063e6ecbd906856a26766c1597530108a5db5086858231f9ab05a6c207aa14d",
           "title": "달러-원 환율, 1,327.40원으로 야간거래 마감",
@@ -85,21 +100,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "a8a1aceed1ff858923e1cbf94b13bc7b050df236175e6ef99506f28a38c90748",
-          "title": "정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdlROTFp3N1I4VGh3aTJFRzZ2R3c3d0d3aVdQMGtmOG9nb3VFNXJqejJRYWt5NVplYUt3U20xbTZVNkZDYWMwaGZzREVfUDdIbVloUERn?oc=5",
-          "source": "중앙일보",
-          "domain": "거시",
-          "published": 1798699270000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-27",
@@ -107,14 +107,14 @@
       "refreshed_on": "2027-01-01",
       "facts": [
         {
+          "text": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "type": "보도 제목",
+          "source_id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e"
+        },
+        {
           "text": "달러-원 환율, 1,327.40원으로 야간거래 마감",
           "type": "보도 제목",
           "source_id": "d063e6ecbd906856a26766c1597530108a5db5086858231f9ab05a6c207aa14d"
-        },
-        {
-          "text": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
-          "type": "보도 제목",
-          "source_id": "33ed228365567931f542127420729d7a403816f7dcab760c77921bfa4d20e619"
         }
       ],
       "why_sources": [
@@ -132,13 +132,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "한국경제는 한은 긴축기조 유지…금리 1~2회 올릴 듯이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "3e7beeee6f48174bed20490909dac9b5216bd59a8e5615b1715ff585be36ced0"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-cuba-airstrike-exchange-rate",
@@ -163,6 +158,36 @@
       "term_plain": "우리나라 돈과 다른 나라 돈을 바꾸는 비율이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e",
+          "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1798750862000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607",
+          "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTDhGc0xGd1U2UXItS2hKUU81NnJBSFA3dkdzSVl2cmxSeGp5VGRydGo4dzM0MXlWWEFVTXZGb25xSDBkV2dHSmNFMU5aZUJIWkpTUHRXTUliczZk?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "기업·주가",
+          "published": 1798750800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "d063e6ecbd906856a26766c1597530108a5db5086858231f9ab05a6c207aa14d",
           "title": "달러-원 환율, 1,327.40원으로 야간거래 마감",
@@ -207,36 +232,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "c390533e3471a8b9cc4f97b24aba5c21fef532b1f34263c2f4da3403549afff3",
-          "title": "한동훈 \"'롤러코스피'·부동산 패닉…이재명 정부 폭주, 대안으로 저지\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HbDVsaUZ0Nm5ibFZyQ0o0ZHNJYmJ2MEIySGRNUGdDQy1aU09EU2N6WVprVTdaV05JQTlYUU5RQkJmcC1PVDAtOTdiV3U0SDFBYXM0QTA4cGtRZw?oc=5",
-          "source": "뉴스1",
-          "domain": "정치·정책",
-          "published": 1798693900000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "212086345c0bbbebeb4873599e9963cce5b48f819bc90719f908d799de5b07ca",
-          "title": "대신증권 반도체 실적·미중 갈등, 연초 코스피 좌우",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KOFFESENyU1BzWUdHd0JlNENyUDN4S0YxenU2ZWVoT19Wck5HZFRWd29wYmdxaUNNNm9ZQTZSc3lYQnJqWndjUnJiRVBOWHBsVWVF0gFYQVVfeXFMT1FYZmFoaS1SV2xKZEQ1SlBXeUFmMWtTTVFyc2RGaUxldEplZVdJS0hQbnA1S0dQMXhOYmtoYzZSYU1fSzFQSFFLRmU4ako0b1F6ZklaYXUtSg?oc=5",
-          "source": "SBS Biz",
-          "domain": "기업·주가",
-          "published": 1798679899000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-30",
@@ -244,14 +239,14 @@
       "refreshed_on": "2026-12-31",
       "facts": [
         {
-          "text": "달러-원 환율, 1,327.40원으로 야간거래 마감",
+          "text": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
           "type": "보도 제목",
-          "source_id": "d063e6ecbd906856a26766c1597530108a5db5086858231f9ab05a6c207aa14d"
+          "source_id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e"
         },
         {
-          "text": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
+          "text": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
           "type": "보도 제목",
-          "source_id": "33ed228365567931f542127420729d7a403816f7dcab760c77921bfa4d20e619"
+          "source_id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607"
         }
       ],
       "why_sources": [
@@ -269,13 +264,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "KBS는 2026년 마지막날 원·달러 환율 1,325.9원 마감이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "33ed228365567931f542127420729d7a403816f7dcab760c77921bfa4d20e619"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "sk-hynix-ai-investment",
@@ -299,6 +289,51 @@
       "term_plain": "사업이나 펀드에 자금을 대는 일이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "ddd9b16f701daea1fdc15e6df1b3cc0d7a6a5691771f6b12582d5b815c53b58e",
+          "title": "[신년사] 일진그룹 회장 \"AI 역량 강화·신사업 확장\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQdWdoTUlKQkF1UFkwWFZKRFhUUUswRmhFcnlaNTNFMEgtX3JLODNMRklIQm5TYm5YV1ZnUmZwSWtzWDdrMHFtYWlCMFJIU2poN2NncTNTRURJLUnSAWBBVV95cUxNUUR2aFpHQ1lSZTQwVTA3TWlabjRBNF9XLTFlMEF4cTlZSnlZMS1NS2hmSFM5S1o4Q2R1ZElyZU54QkFNXzJYUm55dTd3MjJ6WjRybkpBQU9XTmZfWE9ldUI?oc=5",
+          "source": "연합뉴스",
+          "domain": "정치·정책",
+          "published": 1798758300000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06",
+          "title": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1pOXZfVnFSTWotV0prVGRkUW1zS2NzcFp0bG9CbUM5WTZmMWlxSVRibUM2R25BYlJrMUcwclduRkpmVVNSNGhWOWh0S1dyX1gyUnotRXlJZGlzeTVwUHdFOWdiTFBnYmJESXpnR2dfMXNqeEHSAWZBVV95cUxQVmhkVFl1ZEtlekxaR2hqMTRwX1JtQldDdGZHWmxLVVNLWkltODFCTm9vX1h1SERmdEhjY2ZnV2ZxNUo0OFdyMS1vX1lRQTZOOWo2SjYzeGNLenJ6eHBKSl9NVFdhaVE?oc=5",
+          "source": "동아일보",
+          "domain": "기업·주가",
+          "published": 1798755993000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "0396b5d47a8ce73f2bdb94fb6229c878e31c994fd9558048092be808717e9815",
+          "title": "전력거래소, 삼전 반도체공장 친환경 전력 사용실적 인증한다",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00blJ0SG1CaGlVR3RKaDhCNXk3QXFpRzdIZ2pmX1R4OHJyeEl0akRtUzN4eGxYOTNUV0g3MHlRNGpRdndCTWE2dV95YXd4X09Jamc?oc=5",
+          "source": "매일경제",
+          "domain": "기업·주가",
+          "published": 1798744295000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c",
           "title": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
@@ -328,51 +363,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "a6a52a150478cdd2eaa986cc6d74981b1859fd211452f56e4354ad272de63724",
-          "title": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
-          "source": "조선비즈",
-          "domain": "기업·주가",
-          "published": 1798705200000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "e2b3c96b56b54d050ba9f3d050f4477a2901025eb8e25a28ad86364b4856fc15",
-          "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTklFSTV3Y3pfM3JTLTZrcy1xd3lnZXZXUFJra3BZamVTWDVZQ1pKRFdOR0tjQUpMTGhWZl9QZnRENF9kTlk1Q1ZxckFZMWlWN2cyaUQ4SGN4U2RXSVdOU3VtcE5TWkZGaEFKUWxHN1lPemlzWnk5dHkxTjFrU0FQQmYtVlNLQQ?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1798703064000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "c2c92254d0c71191cb7b98b40c4a8678f26217e219a302ed806de134ee791d88",
-          "title": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpUFo2ZlRtTDhZZW92d21PQWVwU1kyWnhFUEtXdFBkM2V3VDJKbERXWUpJNi1tRjFuV0NUU0dOb2JKWGYyclUtWDRmQUJrUllLZzJSUU5YZ3lhbjdRYzRfbmg1d2NfRFFBcDRZcjZn0gFzQVVfeXFMTlBUc2ZzLVExVlZEWTVJaHJYazFmS1NiSDhKTkVpTW1DRjN1RWU1M203YzRtQTg2TW1YU2NKekRWVVZmbzRib2NuNEJreWZ5NlBRMjctQjhncHhmcWJrbmVYVUpWYVJTZ0Z4R3JuU0VBbHByZw?oc=5",
-          "source": "한국일보",
-          "domain": "거시",
-          "published": 1798698900000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-26",
@@ -380,14 +370,14 @@
       "refreshed_on": "2027-01-01",
       "facts": [
         {
-          "text": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
+          "text": "[신년사] 일진그룹 회장 \"AI 역량 강화·신사업 확장\"",
           "type": "보도 제목",
-          "source_id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c"
+          "source_id": "ddd9b16f701daea1fdc15e6df1b3cc0d7a6a5691771f6b12582d5b815c53b58e"
         },
         {
-          "text": "[신년사] 허진규 일진그룹 회장 \"전기·철강 다시 앞서야…각고면려로 AI 역량 강화·신사업 확장\"",
+          "text": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
           "type": "보도 제목",
-          "source_id": "b94895fd71eee686e1682537aec2482a525d54c6da0c39ff954a20dd93053797"
+          "source_id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06"
         }
       ],
       "why_sources": [
@@ -404,14 +394,9 @@
           "published": 1798618320000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "뉴시스는 허진규 일진그룹 회장이 전기와 철강에서 다시 앞서야 한다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "b94895fd71eee686e1682537aec2482a525d54c6da0c39ff954a20dd93053797"
-      ]
+      "scope": "shared",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "semiconductor-export-rally",
@@ -435,6 +420,51 @@
       "term_plain": "한국 증시에 상장된 주들의 전체 움직임을 나타내는 대표적인 주가지수",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06",
+          "title": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1pOXZfVnFSTWotV0prVGRkUW1zS2NzcFp0bG9CbUM5WTZmMWlxSVRibUM2R25BYlJrMUcwclduRkpmVVNSNGhWOWh0S1dyX1gyUnotRXlJZGlzeTVwUHdFOWdiTFBnYmJESXpnR2dfMXNqeEHSAWZBVV95cUxQVmhkVFl1ZEtlekxaR2hqMTRwX1JtQldDdGZHWmxLVVNLWkltODFCTm9vX1h1SERmdEhjY2ZnV2ZxNUo0OFdyMS1vX1lRQTZOOWo2SjYzeGNLenJ6eHBKSl9NVFdhaVE?oc=5",
+          "source": "동아일보",
+          "domain": "기업·주가",
+          "published": 1798755993000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607",
+          "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTDhGc0xGd1U2UXItS2hKUU81NnJBSFA3dkdzSVl2cmxSeGp5VGRydGo4dzM0MXlWWEFVTXZGb25xSDBkV2dHSmNFMU5aZUJIWkpTUHRXTUliczZk?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "기업·주가",
+          "published": 1798750800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "0396b5d47a8ce73f2bdb94fb6229c878e31c994fd9558048092be808717e9815",
+          "title": "전력거래소, 삼전 반도체공장 친환경 전력 사용실적 인증한다",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00blJ0SG1CaGlVR3RKaDhCNXk3QXFpRzdIZ2pmX1R4OHJyeEl0akRtUzN4eGxYOTNUV0g3MHlRNGpRdndCTWE2dV95YXd4X09Jamc?oc=5",
+          "source": "매일경제",
+          "domain": "기업·주가",
+          "published": 1798744295000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c",
           "title": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
@@ -464,51 +494,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "a6a52a150478cdd2eaa986cc6d74981b1859fd211452f56e4354ad272de63724",
-          "title": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
-          "source": "조선비즈",
-          "domain": "기업·주가",
-          "published": 1798705200000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "e2b3c96b56b54d050ba9f3d050f4477a2901025eb8e25a28ad86364b4856fc15",
-          "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTklFSTV3Y3pfM3JTLTZrcy1xd3lnZXZXUFJra3BZamVTWDVZQ1pKRFdOR0tjQUpMTGhWZl9QZnRENF9kTlk1Q1ZxckFZMWlWN2cyaUQ4SGN4U2RXSVdOU3VtcE5TWkZGaEFKUWxHN1lPemlzWnk5dHkxTjFrU0FQQmYtVlNLQQ?oc=5",
-          "source": "연합뉴스",
-          "domain": "기업·주가",
-          "published": 1798703064000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "d29e5ecfaea66e9c8e53612a59dcae0cf6540cd25bd02acf8c29378d7703dedd",
-          "title": "삼성전자·하이닉스 中 공장 속탄다... 美 반입 허가 승인 안 나와",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlB4OGNUQVhIWTJrSHhNeDdBOTBFY3UzNXlFc2NLZXhZMUVrUnpZUUFVMWNXdHpuU1YyXzBvczhLVU5tVDZtTjl4aVZZU2xHb1R5bjlhcG1hREJheEcta0xmRmswUlVsSHhJbHF3U3BxWmFGMGd2Q29ORVZLNzZhS0pWSQ?oc=5",
-          "source": "조선일보",
-          "domain": "기업·주가",
-          "published": 1798694605000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-22",
@@ -516,14 +501,14 @@
       "refreshed_on": "2027-01-01",
       "facts": [
         {
-          "text": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
+          "text": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
           "type": "보도 제목",
-          "source_id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c"
+          "source_id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06"
         },
         {
-          "text": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시 예보]",
+          "text": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
           "type": "보도 제목",
-          "source_id": "16789909a92b203142fd374f43c53a0e49768ae16ba75d455f4c8ed4f05864eb"
+          "source_id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607"
         }
       ],
       "why_sources": [
@@ -540,14 +525,9 @@
           "published": 1798675437000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "헤럴드경제는 새해 첫 주 증시에서 삼성전자 실적부터 CES까지 챙겨야 한다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "16789909a92b203142fd374f43c53a0e49768ae16ba75d455f4c8ed4f05864eb"
-      ]
+      "scope": "domestic",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "consumer-sentiment-slump",
@@ -572,6 +552,21 @@
       "term_plain": "소비자들이 앞으로 살림살이가 좋아질지 나빠질지 느끼는 마음이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e",
+          "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1798750862000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "e298b9ed99169c47b36a09b82aee003e795441997272d80f998eca7d1774cded",
           "title": "물가 3%·실업률 4%에도 베팅…월가, 경제전망도 사고판다",
@@ -631,21 +626,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "4f88af4b0dcb97459a7ec50f9212dd595fcb887623bc43e53d7319d69312bfe8",
-          "title": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVnhnQ2lPdjRGeHo5d1ZERU5HSGtOTFdSZHZDc2M1bERkUE9LZGZWWlpwQjNQSTRTa1NLWS1qSjVrbTk0RmIxY1BSOTVrWFg5akRhWFRvUU5aTm5TU05FdDJZTm9EQy1FZUNoN01IbVB4UmNuQ2c?oc=5",
-          "source": "YTN",
-          "domain": "거시",
-          "published": 1798686780000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-25",
@@ -653,14 +633,14 @@
       "refreshed_on": "2027-01-01",
       "facts": [
         {
+          "text": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "type": "보도 제목",
+          "source_id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e"
+        },
+        {
           "text": "물가 3%·실업률 4%에도 베팅…월가, 경제전망도 사고판다",
           "type": "보도 제목",
           "source_id": "e298b9ed99169c47b36a09b82aee003e795441997272d80f998eca7d1774cded"
-        },
-        {
-          "text": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
-          "type": "보도 제목",
-          "source_id": "3e7beeee6f48174bed20490909dac9b5216bd59a8e5615b1715ff585be36ced0"
         }
       ],
       "why_sources": [
@@ -678,13 +658,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "이데일리는 물가 3%·실업률 4%에도 베팅…월가, 경제전망도 사고판다라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "e298b9ed99169c47b36a09b82aee003e795441997272d80f998eca7d1774cded"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "andy-kim-tariff",
@@ -708,6 +683,36 @@
       "term_plain": "다른 나라에서 들어오는 수입품에 부과하는 세금이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75",
+          "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
+          "source": "조선일보",
+          "domain": "기업·주가",
+          "published": 1798783213000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3",
+          "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
+          "source": "이데일리",
+          "domain": "정치·정책",
+          "published": 1798763544000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "221e4ea798b773433d0db87e36ccd81719215d5791ef6b0f8d6853f855d06da4",
           "title": "관세 벽에 불투명한 세액공제까지…대미투자 셈법 더 복잡해진 K기업 [리빌딩 코리아 산업지도 대전환 (상)]",
@@ -752,36 +757,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "4f88af4b0dcb97459a7ec50f9212dd595fcb887623bc43e53d7319d69312bfe8",
-          "title": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVnhnQ2lPdjRGeHo5d1ZERU5HSGtOTFdSZHZDc2M1bERkUE9LZGZWWlpwQjNQSTRTa1NLWS1qSjVrbTk0RmIxY1BSOTVrWFg5akRhWFRvUU5aTm5TU05FdDJZTm9EQy1FZUNoN01IbVB4UmNuQ2c?oc=5",
-          "source": "YTN",
-          "domain": "거시",
-          "published": 1798686780000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "1452502dbfd630ed04329259d6ae62bc43d6f0440a3ed51a513bcc023957400f",
-          "title": "[미국 특징주] 테슬라 주가 4년 만에 연간 하락 전망...인도량은 반등 예상",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14THlBNU1YUWtUOGw5M0NZTkF2cVU3UnBkOG1MWjNZMUVZbUJZY01CbThxcVZxbkdCWWtpTWdJSE5qTW9uNmRBMk1pVXFQN2cyRDh5OEJnY0l4eXk5?oc=5",
-          "source": "뉴스핌",
-          "domain": "기업·주가",
-          "published": 1798676520000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-10",
@@ -789,14 +764,14 @@
       "refreshed_on": "2026-12-27",
       "facts": [
         {
-          "text": "관세 벽에 불투명한 세액공제까지…대미투자 셈법 더 복잡해진 K기업 [리빌딩 코리아 산업지도 대전환 (상)]",
+          "text": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
           "type": "보도 제목",
-          "source_id": "221e4ea798b773433d0db87e36ccd81719215d5791ef6b0f8d6853f855d06da4"
+          "source_id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75"
         },
         {
-          "text": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
+          "text": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
           "type": "보도 제목",
-          "source_id": "e2b3c96b56b54d050ba9f3d050f4477a2901025eb8e25a28ad86364b4856fc15"
+          "source_id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3"
         }
       ],
       "why_sources": [
@@ -807,14 +782,9 @@
           "published": 1798189057000
         }
       ],
-      "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "파이낸셜뉴스는 관세 벽에 불투명한 세액공제까지…대미투자 셈법 더 복잡해진 K기업 [리빌딩 코리아 산업지도 대전환 (상)]라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "221e4ea798b773433d0db87e36ccd81719215d5791ef6b0f8d6853f855d06da4"
-      ]
+      "scope": "both",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "russia-ukraine-ceasefire-clash",
@@ -838,6 +808,21 @@
       "term_plain": "전쟁 중인 나라들이 싸움을 잠시 멈추기로 약속하는 것이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3",
+          "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
+          "source": "이데일리",
+          "domain": "정치·정책",
+          "published": 1798763544000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "adb4fb3aaca108725f0681e8e398e79a30bcc94c2ca19342dfe44ae8d5aa39f2",
           "title": "트럼프·푸틴, 우크라 협상 재개키로…대규모 포로 교환도",
@@ -897,21 +882,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "9ec71dfbe6f5c64e87824799c6b1a6caa6078cea76fccae8064f86ec43915583",
-          "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmVPQ1hJN3VNY3N1blQxYWg5bnV4cTVuRWUzbkhEVlFVYS1xdm1qMHk1TkJTN01Jc0JORW9vVmVMMG5vRGxXelBPbml2dTJmcEpYeVNvSDBSNnExd2tHV0s4UlU2b1JaSFo5U0VvM1ZuWHU1Q1JOMU1mb2hsa3hxT3J0ZGpZclk?oc=5",
-          "source": "SBS",
-          "domain": "정치·정책",
-          "published": 1798662628000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-30",
@@ -919,14 +889,14 @@
       "refreshed_on": "2026-12-31",
       "facts": [
         {
+          "text": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
+          "type": "보도 제목",
+          "source_id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3"
+        },
+        {
           "text": "트럼프·푸틴, 우크라 협상 재개키로…대규모 포로 교환도",
           "type": "보도 제목",
           "source_id": "adb4fb3aaca108725f0681e8e398e79a30bcc94c2ca19342dfe44ae8d5aa39f2"
-        },
-        {
-          "text": "휴전 직전 대규모 공방…\"1월 평화협상 재개\"",
-          "type": "보도 제목",
-          "source_id": "10900c6074596cbd8a82764f8765e95c3f1e3e2a9e5bfd45fdf4b59f9a35ac6e"
         }
       ],
       "why_sources": [
@@ -943,11 +913,11 @@
           "published": 1798558942000
         }
       ],
-      "scope": "international",
+      "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스TV는 트럼프와 푸틴이 우크라이나 협상을 재개하기로 하고 대규모 포로를 교환했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "연합뉴스TV는 트럼프와 푸틴이 우크라 협상을 재개하기로 하고 대규모 포로 교환도 있다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "adb4fb3aaca108725f0681e8e398e79a30bcc94c2ca19342dfe44ae8d5aa39f2"
       ]
@@ -974,6 +944,21 @@
       "term_plain": "기업이 벌어들인 돈을 배당이나 자사주 매입으로 주주에게 돌려주는 것이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75",
+          "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
+          "source": "조선일보",
+          "domain": "기업·주가",
+          "published": 1798783213000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "e819b2a0d6f1b63b86031bd830ce09334580972421a1cabe9a41f5e89951d793",
           "title": "[美특징주]엑셀 에너지, 80억달러 데이터센터 전력 공급 계약...주가↑",
@@ -1033,21 +1018,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "fc60a878b5c54779d69ea88e1bd6112d7f0421c2fedfb55414f043eadc967ffe",
-          "title": "테슬라 성장스토리 안 먹히나…4년 만에 주가 연간 하락",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkZuSklBU1RvaGViSVdPcTVMUVJpekNWeHBsNXctZXBuYWxCQ1dWR1JwOTVXNjRXVkVaR0R4aWlzSVpVcHdLX1VTdk1lNkdOWUZndzlFcHJvdWhraEZUVk9TbHdXa0pGMG9vZkR1Tkg5b1lyQXB0WVNVYWUxVVpBeg?oc=5",
-          "source": "이데일리",
-          "domain": "기업·주가",
-          "published": 1798680542000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-27",
@@ -1055,14 +1025,14 @@
       "refreshed_on": "2026-12-29",
       "facts": [
         {
+          "text": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
+          "type": "보도 제목",
+          "source_id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75"
+        },
+        {
           "text": "[美특징주]엑셀 에너지, 80억달러 데이터센터 전력 공급 계약...주가↑",
           "type": "보도 제목",
           "source_id": "e819b2a0d6f1b63b86031bd830ce09334580972421a1cabe9a41f5e89951d793"
-        },
-        {
-          "text": "관세 벽에 불투명한 세액공제까지…대미투자 셈법 더 복잡해진 K기업 [리빌딩 코리아 산업지도 대전환 (상)]",
-          "type": "보도 제목",
-          "source_id": "221e4ea798b773433d0db87e36ccd81719215d5791ef6b0f8d6853f855d06da4"
         }
       ],
       "why_sources": [
@@ -1080,13 +1050,8 @@
         }
       ],
       "scope": "international",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "이데일리는 엑셀 에너지가 80억달러 데이터센터 전력 공급 계약을 맺어 주가가 올랐다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "e819b2a0d6f1b63b86031bd830ce09334580972421a1cabe9a41f5e89951d793"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "bok-rate-housing-impact",
@@ -1109,6 +1074,21 @@
       "term_plain": "중앙은행이 정책으로 정하는 기본 금리를 뜻한다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e",
+          "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
+          "source": "연합뉴스",
+          "domain": "거시",
+          "published": 1798750862000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "3e7beeee6f48174bed20490909dac9b5216bd59a8e5615b1715ff585be36ced0",
           "title": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
@@ -1168,21 +1148,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "fc60a878b5c54779d69ea88e1bd6112d7f0421c2fedfb55414f043eadc967ffe",
-          "title": "테슬라 성장스토리 안 먹히나…4년 만에 주가 연간 하락",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkZuSklBU1RvaGViSVdPcTVMUVJpekNWeHBsNXctZXBuYWxCQ1dWR1JwOTVXNjRXVkVaR0R4aWlzSVpVcHdLX1VTdk1lNkdOWUZndzlFcHJvdWhraEZUVk9TbHdXa0pGMG9vZkR1Tkg5b1lyQXB0WVNVYWUxVVpBeg?oc=5",
-          "source": "이데일리",
-          "domain": "기업·주가",
-          "published": 1798680542000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-24",
@@ -1190,14 +1155,14 @@
       "refreshed_on": "2027-01-01",
       "facts": [
         {
+          "text": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
+          "type": "보도 제목",
+          "source_id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e"
+        },
+        {
           "text": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
           "type": "보도 제목",
           "source_id": "3e7beeee6f48174bed20490909dac9b5216bd59a8e5615b1715ff585be36ced0"
-        },
-        {
-          "text": "정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은",
-          "type": "보도 제목",
-          "source_id": "a8a1aceed1ff858923e1cbf94b13bc7b050df236175e6ef99506f28a38c90748"
         }
       ],
       "why_sources": [
@@ -1215,13 +1180,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "중앙일보는 내년 1월에도 물가가 3% 오른다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "a8a1aceed1ff858923e1cbf94b13bc7b050df236175e6ef99506f28a38c90748"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-semiconductor-regulation-kospi",
@@ -1244,6 +1204,51 @@
       "term_plain": "주식을 갖고 있어도 배당금을 받을 권리가 사라지는 날이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06",
+          "title": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1pOXZfVnFSTWotV0prVGRkUW1zS2NzcFp0bG9CbUM5WTZmMWlxSVRibUM2R25BYlJrMUcwclduRkpmVVNSNGhWOWh0S1dyX1gyUnotRXlJZGlzeTVwUHdFOWdiTFBnYmJESXpnR2dfMXNqeEHSAWZBVV95cUxQVmhkVFl1ZEtlekxaR2hqMTRwX1JtQldDdGZHWmxLVVNLWkltODFCTm9vX1h1SERmdEhjY2ZnV2ZxNUo0OFdyMS1vX1lRQTZOOWo2SjYzeGNLenJ6eHBKSl9NVFdhaVE?oc=5",
+          "source": "동아일보",
+          "domain": "기업·주가",
+          "published": 1798755993000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607",
+          "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTDhGc0xGd1U2UXItS2hKUU81NnJBSFA3dkdzSVl2cmxSeGp5VGRydGo4dzM0MXlWWEFVTXZGb25xSDBkV2dHSmNFMU5aZUJIWkpTUHRXTUliczZk?oc=5",
+          "source": "파이낸셜뉴스",
+          "domain": "기업·주가",
+          "published": 1798750800000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "0396b5d47a8ce73f2bdb94fb6229c878e31c994fd9558048092be808717e9815",
+          "title": "전력거래소, 삼전 반도체공장 친환경 전력 사용실적 인증한다",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00blJ0SG1CaGlVR3RKaDhCNXk3QXFpRzdIZ2pmX1R4OHJyeEl0akRtUzN4eGxYOTNUV0g3MHlRNGpRdndCTWE2dV95YXd4X09Jamc?oc=5",
+          "source": "매일경제",
+          "domain": "기업·주가",
+          "published": 1798744295000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798786410706,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c",
           "title": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
@@ -1273,51 +1278,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "a6a52a150478cdd2eaa986cc6d74981b1859fd211452f56e4354ad272de63724",
-          "title": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
-          "source": "조선비즈",
-          "domain": "기업·주가",
-          "published": 1798705200000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "e2c7fe570b74afafceff5c69f92084ec7208789d0a68e204b68a02b60a6dd196",
-          "title": "\"공장 증설하려 시청 가도 로비스트?\"… 로비규제법 추진에 난감한 재계",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNUMxRDRNNWc3bkphUDFTUG5QeUVHM094N1o3SEdIMWdwdzNIMnpfVzhyYXh0ZG9lZ2JDNFlIbWFuNHJNSWVyWlFMYVUxYTNLYWJEMUJfb25qUXQyclBXMkEtcFEzem9GNF9RMF9R0gFzQVVfeXFMTWRtNVlFVEdQei1uMlhRZkp3VE1DVlNwSVFZSUVvVEtkMFNWT1ExWno3Zk9XMnQ4Vm0taUF1QmVjQ2llWGpZcVprX2V3S0ZpT2NyUERieDN1WURDQXNEYkkwOFR2MVVDR3NveWVnNHpRODNTNA?oc=5",
-          "source": "한국일보",
-          "domain": "정치·정책",
-          "published": 1798700280000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "d29e5ecfaea66e9c8e53612a59dcae0cf6540cd25bd02acf8c29378d7703dedd",
-          "title": "삼성전자·하이닉스 中 공장 속탄다... 美 반입 허가 승인 안 나와",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlB4OGNUQVhIWTJrSHhNeDdBOTBFY3UzNXlFc2NLZXhZMUVrUnpZUUFVMWNXdHpuU1YyXzBvczhLVU5tVDZtTjl4aVZZU2xHb1R5bjlhcG1hREJheEcta0xmRmswUlVsSHhJbHF3U3BxWmFGMGd2Q29ORVZLNzZhS0pWSQ?oc=5",
-          "source": "조선일보",
-          "domain": "기업·주가",
-          "published": 1798694605000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-30",
@@ -1325,14 +1285,14 @@
       "refreshed_on": "2027-01-01",
       "facts": [
         {
-          "text": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
+          "text": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
           "type": "보도 제목",
-          "source_id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c"
+          "source_id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06"
         },
         {
-          "text": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시 예보]",
+          "text": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
           "type": "보도 제목",
-          "source_id": "16789909a92b203142fd374f43c53a0e49768ae16ba75d455f4c8ed4f05864eb"
+          "source_id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607"
         }
       ],
       "why_sources": [
@@ -1349,20 +1309,15 @@
           "published": 1798679899000
         }
       ],
-      "scope": "shared",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "조선비즈는 삼성전자와 SK하이닉스의 중국 공장 장비 반입 미국 승인이 해를 넘길 것 같다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "a6a52a150478cdd2eaa986cc6d74981b1859fd211452f56e4354ad272de63724"
-      ]
+      "scope": "domestic",
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     }
   ],
   "coverage": {
-    "from": "2026-12-24T21:00:00.000Z",
-    "to": "2026-12-31T17:27:06.000Z",
-    "news_count": 302,
+    "from": "2026-12-25T08:57:37.000Z",
+    "to": "2027-01-01T06:00:13.000Z",
+    "news_count": 320,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1407,11 +1362,40 @@
       "complete": true
     }
   ],
-  "accepted_topics": 10,
-  "model": "gemini-3.5-flash-lite",
+  "accepted_topics": 1,
+  "model": "gemini-4-hydrogen",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 10,
-    "failures": []
+    "returned_topics": 1,
+    "failures": [
+      {
+        "topics": [
+          "sk-hynix-ai-investment",
+          "semiconductor-export-rally"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "fed-rate-hike-pressure",
+          "us-cuba-airstrike-exchange-rate"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "consumer-sentiment-slump",
+          "andy-kim-tariff"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "bok-rate-housing-impact",
+          "us-semiconductor-regulation-kospi"
+        ],
+        "reason": "Unexpected end of JSON input"
+      }
+    ]
   }
 }

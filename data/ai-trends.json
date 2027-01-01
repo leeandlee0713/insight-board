@@ -468,7 +468,7 @@
       }
     ],
     "auto": {
-      "updated_at": "2026-12-31T20:01:13.989Z",
+      "updated_at": "2027-01-01T06:56:42.107Z",
       "published": "2026-12-28"
     }
   },
@@ -527,7 +527,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-31T20:01:13.989Z",
+        "updated_at": "2027-01-01T06:56:42.107Z",
         "published": "2026-12-28"
       }
     },
@@ -571,7 +571,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-31T20:01:13.989Z",
+        "updated_at": "2027-01-01T06:56:42.107Z",
         "published": "2026-12-29"
       }
     },
@@ -615,7 +615,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-31T20:01:13.989Z",
+        "updated_at": "2027-01-01T06:56:42.107Z",
         "published": "2026-11-19"
       }
     },
@@ -659,7 +659,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-31T20:01:13.989Z",
+        "updated_at": "2027-01-01T06:56:42.107Z",
         "published": "2026-12-28"
       }
     },
@@ -708,7 +708,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-31T20:01:13.989Z",
+        "updated_at": "2027-01-01T06:56:42.107Z",
         "published": "2026-12-28"
       }
     },
@@ -787,7 +787,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-31T20:01:13.989Z",
+        "updated_at": "2027-01-01T06:56:42.107Z",
         "published": "2026-12-29"
       }
     },
@@ -926,7 +926,7 @@
         }
       ],
       "auto": {
-        "updated_at": "2026-12-31T20:01:13.989Z",
+        "updated_at": "2027-01-01T06:56:42.107Z",
         "published": "2026-12-22"
       }
     },
@@ -1670,50 +1670,58 @@
     }
   ],
   "live": {
-    "collected_at": "2026-12-31T20:01:13.992Z",
+    "collected_at": "2027-01-01T06:56:42.110Z",
     "source": "S16",
     "window_days": 30,
     "buzz": {
+      "Nano Banana": 12,
+      "Grok Imagine": 1,
       "Microsoft Copilot": 2,
-      "Perplexity": 38,
-      "GitHub Copilot": 9,
-      "Seedream": 1,
-      "Claude": 1049,
-      "Meta Muse": 16,
-      "Utopai": 1,
+      "Cursor": 63,
+      "Gemini TTS": 0,
+      "DeepSeek": 90,
+      "Qwen TTS": 0,
+      "Grok": 64,
+      "GitHub Copilot": 8,
+      "Gemini": 166,
       "Mistral": 49,
-      "FLUX Video": 0,
-      "ChatGPT": 222,
-      "Fish Audio": 2,
+      "Claude": 1052,
       "Gemini CLI": 3,
+      "StepFun": 1,
+      "GPT Image": 1,
+      "FLUX Video": 0,
+      "Seedream": 1,
+      "Seedance": 4,
+      "Claude Code": 327,
+      "Perplexity": 35,
+      "Hailuo": 0,
+      "Utopai": 1,
       "HeyGen": 0,
-      "MAI Image": 0,
+      "Fish Audio": 2,
       "Midjourney": 3,
       "Gemini Omni": 0,
-      "StepFun": 2,
-      "DeepSeek": 88,
-      "ElevenLabs": 8,
-      "Seedance": 4,
-      "Nano Banana": 12,
-      "Grok": 59,
-      "Gemini": 167,
-      "Gemini TTS": 0,
-      "Kimi": 16,
+      "ElevenLabs": 9,
+      "Codex": 231,
+      "MAI Image": 0,
+      "Meta Muse": 16,
       "Wan 3.0": 1,
-      "Qwen TTS": 0,
-      "Cursor": 63,
-      "Hailuo": 0,
-      "Codex": 234,
-      "Grok Imagine": 1,
-      "GPT Image": 1,
-      "Claude Code": 330
+      "Kimi": 16,
+      "ChatGPT": 224
     },
     "headlines": [
+      {
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "discuss": "https://news.ycombinator.com/item?id=51136885",
+        "points": 774,
+        "comments": 186,
+        "at": "2026-12-31T18:35:42Z"
+      },
       {
         "title": "Anthropic removes Claude feature that silently scanned your devices",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
         "discuss": "https://news.ycombinator.com/item?id=51101985",
-        "points": 665,
+        "points": 666,
         "comments": 265,
         "at": "2026-12-29T11:12:53Z"
       },
@@ -1721,25 +1729,17 @@
         "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
         "url": "https://github.com/colombo-77/trapman",
         "discuss": "https://news.ycombinator.com/item?id=51102137",
-        "points": 199,
+        "points": 202,
         "comments": 60,
         "at": "2026-12-29T11:30:35Z"
       },
       {
-        "title": "River-1-Base: 2.66T-parameter open-weight model",
-        "url": "https://river.ai/river-1-base",
-        "discuss": "https://news.ycombinator.com/item?id=51136885",
-        "points": 84,
-        "comments": 14,
-        "at": "2026-12-31T18:35:42Z"
-      },
-      {
-        "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
-        "url": "https://buildwithchorus.com/review",
-        "discuss": "https://news.ycombinator.com/item?id=51098368",
-        "points": 80,
-        "comments": 1,
-        "at": "2026-12-29T03:15:26Z"
+        "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+        "url": "https://news.ycombinator.com/item?id=51140488",
+        "discuss": "https://news.ycombinator.com/item?id=51140488",
+        "points": 120,
+        "comments": 125,
+        "at": "2026-12-31T23:58:38Z"
       },
       {
         "title": "Ask HN: What is the end game of AI?",
@@ -1753,8 +1753,8 @@
         "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
         "url": "https://news.ycombinator.com/item?id=51130664",
         "discuss": "https://news.ycombinator.com/item?id=51130664",
-        "points": 67,
-        "comments": 25,
+        "points": 70,
+        "comments": 26,
         "at": "2026-12-31T09:58:59Z"
       }
     ]
@@ -1969,5 +1969,5 @@
       "country": "미국"
     }
   },
-  "rankings_updated_at": "2026-12-31T20:01:13.989Z"
+  "rankings_updated_at": "2027-01-01T06:56:42.107Z"
 }
