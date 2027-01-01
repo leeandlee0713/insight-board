@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "reviewed_at": "2027-01-01",
- "model": "gemini-4-hydrogen",
+ "reviewed_at": "2027-01-02",
+ "model": "gemini-3.5-flash",
  "domestic": [
   {
    "id": "choe_impeachment",
@@ -273,61 +273,31 @@
    "added_on": "2027-01-01"
   },
   {
-   "id": "corporate_restructuring_act_passage",
-   "title": "기촉법 국회 통과와 필리버스터 대치",
-   "what": "기업 워크아웃제를 4년 연장하는 기업구조조정촉진법이 여당 주도로 국회 본회의를 통과했다는 보도가 나왔다. 국민의힘은 조희대 탄핵에 반대하며 필리버스터에 나섰다고 전해졌다.",
+   "id": "trump_canada_korea_auto_tariff",
+   "title": "트럼프의 캐나다 자동차 관세 35% 인상과 한국 경고",
+   "what": "트럼프가 캐나다산 자동차 관세를 35%로 올렸다. 한국도 함께 지목했다는 보도가 나왔다.",
    "sides": [
     {
-     "who": "여당",
-     "says": "일몰을 앞두고 기업 워크아웃 공백을 피하기 위해 법안을 본회의에서 처리했다는 보도가 나왔다."
+     "who": "트럼프",
+     "says": "캐나다산 자동차 관세를 35%로 올리고 한국도 타깃으로 삼는다."
     },
     {
-     "who": "국민의힘",
-     "says": "조희대 탄핵에 반대하며 필리버스터에 들어갔고 나머지 8개 법안도 필리버스터를 예고했다는 소식이 전해졌다."
+     "who": "한국 수출 기업",
+     "says": "미국의 관세 인상 조치와 대미 투자 부담을 우려한다."
     }
    ],
-   "why": "법안 일몰 이틀을 앞두고 통과되면서 기업 구조조정 공백은 피했지만 연말 국회 여야 대치는 계속되고 있다는 보도가 나왔다.",
-   "next": "국민의힘이 나머지 8개 법안에 대해서도 필리버스터를 예고해 국회 대치가 이어질 수 있다는 전망이 나왔다.",
+   "why": "북미 무역 갈등이 심해지고 한국 자동차 수출에 악영향을 줄 수 있기 때문이다.",
+   "next": "미국의 관세 부과 동향과 정부의 통상 대응을 살펴봐야 한다.",
    "heat": 3,
    "sources": [
     {
-     "title": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1loZHFRWmxjVkxTbnZmNDJQRDZtdFlHZVpzcG9oT0I0QzBObUJWTlhQZDJfWkFtTzdxcnRhem8zZEwtYWtaRks4SE8wZlNzVEtid1hyVll5LU1aOWlKRGotYWNpaFUzMDBxXy1iT21sYUFORUhrTUNiMUstTU9wNVk3MnBNUWE2dUNNUE1n?oc=5",
-     "source": "조선일보",
-     "published": 1798011385000
-    },
-    {
-     "title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRtIBYEFVX3lxTE1hSGpDN1BZODZZN1JMN1cyQlZaOHNNaXRjeng5NllJNUt0dmZ4S3Q2M09OaWd6eHRNWkxNdGYtMFNINmVIeUE0X0JiYXhpNDVjd0pRRDBnZ0Uwa0d6SEYtRg?oc=5",
-     "source": "연합뉴스",
-     "published": 1798009216000
-    },
-    {
-     "title": "기업구조조정 촉진법, 與 주도 국회 본회의 통과",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aN2RmWk0yX3BHUXpNUVRoamg3U0pwMFhjR0g1dkxaMEVTazFKTGtmWThXTFUwQkNSVVlTdjFTZ0p6VFNjUHpua1p1QQ?oc=5",
-     "source": "뉴스1",
-     "published": 1798008064000
-    },
-    {
-     "title": "기촉법 국회 본회의 통과…국민의힘, 나머지 8개 법안도 필리버스터 예고",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04d0dfVXVlMlI3d0ZPTEZYWnpHdHh4ZVdzclViUGJJZHRrMUVhYzJ3VHJyZUdiMUh0eWRESWthcGo5TVlZSVFnOGVWMkdLREVqdzdNbk1IZ2taMmk2?oc=5",
-     "source": "뉴스핌",
-     "published": 1798008060000
-    },
-    {
-     "title": "일몰 이틀 앞두고 기촉법 국회 통과…기업 워크아웃 공백 피했다",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QUWczTVFGc3ZldzAzd0Znb21DTkRUeHhWckVCT2FmeUZmU3RYMEJTVEgtNHZBd0VPSmUyVEktLU9wVHMzdTQ2MjlOMjBMMGUyZS1nUQ?oc=5",
-     "source": "이투데이",
-     "published": 1798007880000
-    },
-    {
-     "title": "기업 워크아웃제 연장법, 본회의 상정…국힘 '曺탄핵 반대' 필버(종합)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9INE9FVXhsZnR2NVhtR28wV2NZRFBnN1FUeFdEQlhsYV9SM2prR0hOQldaRE5vNU05Q05ZSkZOczZaZzZ5WTNYYjFJWHg4VUZaSmNRYThTdGdHZ1nSAWBBVV95cUxPeVFCeGxDRW1ZaEFrekI3RXdrVUJwbE5fMXhndFBzOGprSmk3Sk9wNllUVFJOMjdUMVpzUVAwaVBuZ2N4Q3lXLWJhOW8yVGF3d0g4cm1VdzlhYXdvVW5xT0E?oc=5",
-     "source": "연합뉴스",
-     "published": 1797922901000
+     "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
+     "source": "이데일리",
+     "published": 1798763544000
     }
    ],
-   "added_on": "2026-12-24"
+   "added_on": "2027-01-02"
   },
   {
    "id": "bok_relocation_conflict",
@@ -704,26 +674,11 @@
  "changes": [
   {
    "side": "domestic",
-   "removed": "윤석열 명태균 여론조사 무상수수 무죄 확정",
-   "added": "이정현 검찰총장 후보 지명과 공소취소 공방"
+   "removed": "기촉법 국회 통과와 필리버스터 대치",
+   "added": "트럼프의 캐나다 자동차 관세 35% 인상과 한국 경고"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-18",
-   "changes": [
-    {
-     "side": "domestic",
-     "removed": "연말 국회 파행과 민생법안 표류",
-     "added": "트럼프 경제 책사의 한국 반도체 흑자 발언"
-    },
-    {
-     "side": "international",
-     "removed": "트럼프·시진핑 통화와 미중 무역 휴전 연장",
-     "added": "중국의 미중 무역전쟁 휴전 추가 연장 합의 발표"
-    }
-   ]
-  },
   {
    "date": "2026-12-19",
    "changes": [
@@ -862,6 +817,16 @@
      "side": "domestic",
      "removed": "윤석열 명태균 여론조사 무상수수 무죄 확정",
      "added": "이정현 검찰총장 후보 지명과 공소취소 공방"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "changes": [
+    {
+     "side": "domestic",
+     "removed": "기촉법 국회 통과와 필리버스터 대치",
+     "added": "트럼프의 캐나다 자동차 관세 35% 인상과 한국 경고"
     }
    ]
   }
