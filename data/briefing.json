@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "briefing_id": "brf-202701020611",
- "generated_at": "2027-01-02T06:11:24.316Z",
+ "briefing_id": "brf-202701021343",
+ "generated_at": "2027-01-02T13:43:13.816Z",
  "mode": "gemini",
- "item_count": 33,
+ "item_count": 28,
  "market_snapshot": [
   {
    "symbol": "^GSPC",
@@ -104,8 +104,8 @@
   {
    "symbol": "BTC-USD",
    "label": "비트코인",
-   "price": 46950,
-   "changePct": -4.811504730913829
+   "price": 47052.21,
+   "changePct": -0.6201972734376393
   },
   {
    "symbol": "AUDUSD=X",
@@ -279,7 +279,7 @@
    "symbol": "BRL=X",
    "label": "달러/헤알",
    "price": 5.7054,
-   "changePct": 0.5693537108632407
+   "changePct": -0.195919626504526
   },
   {
    "symbol": "^AXJO",
@@ -572,9 +572,17 @@
  ],
  "market_regime": {
   "state": "risk_off",
-  "label": "금리·유가 급등과 관세 리스크에 따른 위험자산 회피",
-  "summary": "미 국채 10년물 금리와 국제유가가 급등하고 미 행정부의 자동차·원자재 관세 확대 경고가 이어지며 코스피와 주요 빅테크 종목 전반이 약세를 보이고 있습니다.",
+  "label": "글로벌 지정학 불안과 통상 압박 속 위험회피",
+  "summary": "미국 국채 10년물 금리와 유가, VIX가 상승세를 보이는 가운데 S&P 500과 코스피 등 주요국 증시 및 기술주 전반이 하락세를 나타내고 있습니다.",
   "sources": [
+   {
+    "id": "757b7a91cd3cc9c267400a5036d3e1e1696b2853d8b7016589b8321469eed098",
+    "title": "[아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요하다",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80MnZ3UjROMmQyMHV1NG8wNDhCcy1xWlRUZFA5dnY1NUwxQm9RNWRCc0FtaThPX3ZTM0lNSkJ4T2NvcEZrblNoTFJNcGZsTUJtdkRwZ25meXhJdw?oc=5",
+    "source": "아주경제",
+    "domain": "정치·정책",
+    "published": 1798874694000
+   },
    {
     "id": "de48d5825d5156fd8278ecce39a93dd3aba78637d6e0ec7e08880f4db57b6883",
     "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
@@ -590,141 +598,43 @@
     "source": "BBC",
     "domain": "정치·정책",
     "published": 1798791915000
-   },
-   {
-    "id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3",
-    "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
-    "source": "이데일리",
-    "domain": "정치·정책",
-    "published": 1798763544000
    }
   ],
   "quote_symbols": [
-   "^KS11",
    "^GSPC",
-   "^IXIC",
+   "^KS11",
    "^TNX",
    "CL=F",
-   "^VIX"
+   "^VIX",
+   "005930.KS",
+   "NVDA"
   ],
   "analysis_kind": "gemini"
  },
  "synthesis_kind": "gemini",
  "synthesis_conclusion": [
   {
-   "text": "코스피와 미국 주요 지수가 국채 금리 급등과 유가 상승 압력에 동반 하락하며 글로벌 위험자산 투자심리가 위축되었습니다.",
-   "sources": [],
+   "text": "미 국채 10년물 금리와 WTI 유가가 상승하고 코스피(-1.16%)와 S&P 500(-0.90%)이 동반 하락하며 안전자산 선호 심리가 강화되었습니다.",
+   "sources": [
+    {
+     "id": "757b7a91cd3cc9c267400a5036d3e1e1696b2853d8b7016589b8321469eed098",
+     "title": "[아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요하다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80MnZ3UjROMmQyMHV1NG8wNDhCcy1xWlRUZFA5dnY1NUwxQm9RNWRCc0FtaThPX3ZTM0lNSkJ4T2NvcEZrblNoTFJNcGZsTUJtdkRwZ25meXhJdw?oc=5",
+     "source": "아주경제",
+     "domain": "정치·정책",
+     "published": 1798874694000
+    }
+   ],
    "quote_symbols": [
-    "^KS11",
-    "^GSPC",
     "^TNX",
-    "CL=F"
+    "CL=F",
+    "^KS11",
+    "^GSPC"
    ]
   },
   {
-   "text": "트럼프 전 대통령의 캐나다산 자동차 35% 관세 인상 및 한국 자동차 겨냥 발언은 현대차 등 수출 제조업종의 하방 압력을 키우고 있습니다.",
+   "text": "미국의 관세 부과 기조와 북미 무역 갈등이 부각되면서 대형 수출 제조업 및 반도체 섹터의 변동성이 확대되고 있습니다.",
    "sources": [
-    {
-     "id": "ba8df6caefd274431ad76e7b139d59b89776439cdce530f5530f75c617cf5af0",
-     "title": "트럼프, 캐나다산 자동차 관세 인상...북미 무역 갈등 격화",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44X0ctWUVOZndEaGFiTU1iR19QeWF0LUsyS0FSTVdDbzZadENDS09NVElGOXB3a01BNFdCbWpYLUdVTUYwcW55ZHNFd3BBcnlheDBfNFBUNk9jZjVBNlHSAWNBVV95cUxQUXhudnl5OERsd2FZM3p5SmZWUlBMNEFxdE5fV01mZnVsVXR3X1pYSGNyNldMSlFUclhFdThKbzhXMTZGOEFMWDJTdWNuS3RfWEJCU3Z1dkdSUlhvQzBSZ2ZDVVE?oc=5",
-     "source": "BBC",
-     "domain": "정치·정책",
-     "published": 1798791915000
-    },
-    {
-     "id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3",
-     "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
-     "source": "이데일리",
-     "domain": "정치·정책",
-     "published": 1798763544000
-    }
-   ],
-   "quote_symbols": [
-    "005380.KS"
-   ]
-  },
-  {
-   "text": "엔비디아의 CEO 복귀 합의 및 대규모 주가 조정 속에서 월가의 매수 의견과 우주 데이터센터 등 신규 투자 모멘텀이 맞서고 있습니다.",
-   "sources": [
-    {
-     "id": "83da4b312796f55feec26864773fd443cf375427ba9e204f8bae1b51b4cc6379",
-     "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX0lBazZqSUxqdE1rVExiSkc5MGFaRURiWjdmOTNCd3pPN1RKV3JUTm1lcVF4QVhhUllQVEpmZ1h4Wk1vblRyUjB2ejY2Zw?oc=5",
-     "source": "전자신문",
-     "domain": "기업·주가",
-     "published": 1798857600000
-    },
-    {
-     "id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75",
-     "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
-     "source": "조선일보",
-     "domain": "기업·주가",
-     "published": 1798783213000
-    },
-    {
-     "id": "e0ccdae0bf85d43efbbdd59056f731b2d107137f991d491fb8d36c849536ac11",
-     "title": "주가 44% 빠진 엔비디아에 무슨 배짱…월가가 찍은 목표가 '223달러'",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbklRdHVJRm1MZnlic2xWOEFKT1c0bGIwTkNkV2ZOWWVteVpHY2xKRjdfcmEtRzJVMEw0Wm1mdzNVUXJkNEpzMmVlTEFjVXl6TUZxQ0xING1SWlV5cUNMag?oc=5",
-     "source": "아시아경제",
-     "domain": "기업·주가",
-     "published": 1798770797000
-    },
-    {
-     "id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
-     "title": "엔비디아 수시공시 (8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-     "source": "SEC EDGAR",
-     "domain": "기업·주가",
-     "published": 1796774400000
-    }
-   ],
-   "quote_symbols": [
-    "NVDA"
-   ]
-  }
- ],
- "domain_summaries": [
-  {
-   "domain": "거시",
-   "summary": "미국 10년물 국채 금리가 5.2%대로 치솟고 WTI 유가가 5% 이상 급등하며 양대 주가지수 평균 등락률이 -1% 이하로 위축되었습니다.",
-   "sentiment": "negative",
-   "sources": [
-    {
-     "id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e",
-     "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
-     "source": "연합뉴스",
-     "domain": "거시",
-     "published": 1798750862000
-    }
-   ],
-   "analysis_kind": "gemini"
-  },
-  {
-   "domain": "정치·정책",
-   "summary": "트럼프 전 대통령의 무역관세 인상 압박과 국내 정치권의 양극화 극복·경제정책 공방이 맞물리며 정책 불확실성이 지속되고 있습니다.",
-   "sentiment": "negative",
-   "sources": [
-    {
-     "id": "80d468d99407928a8ac94f3e9289a41cf3a019a3a13afca899bb464f93fd70fb",
-     "title": "유승민 “지난해 실패했는데…李정부, 경제정책 수정 생각 없다”",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03UFRGNFJIOTZsWVJXNUpGQXdIRDRpamt3U28yRUhwWkNzSll0aC1wbmdwc0t3aGJDLWJpd1dDcDRrVlRuWERQbWFBWWEyLUJG?oc=5",
-     "source": "문화일보",
-     "domain": "정치·정책",
-     "published": 1798857959000
-    },
-    {
-     "id": "590445e5929957fdcf03ecc6e4b7537dd41830f17662a3f25f41c64ee49a7403",
-     "title": "[토요와이드] 李 \"양극화 극복\"…새해에도 曺 탄핵공방 여야 대치",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnZ3E0TjFYQWlBQl9jYXlKZUtQa0dlMWU0SEZtWW1fRElOeHItRmxSR2VfelY4d201OThXeTRyNkhwbUVMVUxtOEIzWlJJem1PeFJfamg0Um1GX3loZ3Y0d01QQThIWms?oc=5",
-     "source": "연합뉴스TV",
-     "domain": "정치·정책",
-     "published": 1798850340000
-    },
     {
      "id": "de48d5825d5156fd8278ecce39a93dd3aba78637d6e0ec7e08880f4db57b6883",
      "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
@@ -740,22 +650,16 @@
      "source": "BBC",
      "domain": "정치·정책",
      "published": 1798791915000
-    },
-    {
-     "id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3",
-     "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
-     "source": "이데일리",
-     "domain": "정치·정책",
-     "published": 1798763544000
     }
    ],
-   "analysis_kind": "gemini"
+   "quote_symbols": [
+    "005930.KS",
+    "005380.KS",
+    "SOXX"
+   ]
   },
   {
-   "domain": "기업·주가",
-   "summary": "엔비디아의 경영진 보상 개편 공시와 주가 급락 후 반등 시도가 나타나는 가운데 삼성전자와 반도체 대형주 중심의 실적 경계감이 유지되고 있습니다.",
-   "sentiment": "mixed",
+   "text": "엔비디아(-1.33%)를 비롯한 주요 빅테크 종목이 조정을 받는 가운데 월가의 평가와 성장성 전망은 엇갈리는 모습을 보이고 있습니다.",
    "sources": [
     {
      "id": "83da4b312796f55feec26864773fd443cf375427ba9e204f8bae1b51b4cc6379",
@@ -766,12 +670,12 @@
      "published": 1798857600000
     },
     {
-     "id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d",
-     "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",
-     "source": "이투데이",
+     "id": "e0ccdae0bf85d43efbbdd59056f731b2d107137f991d491fb8d36c849536ac11",
+     "title": "주가 44% 빠진 엔비디아에 무슨 배짱…월가가 찍은 목표가 '223달러'",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbklRdHVJRm1MZnlic2xWOEFKT1c0bGIwTkNkV2ZOWWVteVpHY2xKRjdfcmEtRzJVMEw0Wm1mdzNVUXJkNEpzMmVlTEFjVXl6TUZxQ0xING1SWlV5cUNMag?oc=5",
+     "source": "아시아경제",
      "domain": "기업·주가",
-     "published": 1798837200000
+     "published": 1798770797000
     },
     {
      "id": "807c6f7db4a2a151c9604aa7834fc9e0c626408f5ebcc5427ae89d0252e7a094",
@@ -788,21 +692,213 @@
      "source": "연합뉴스",
      "domain": "기업·주가",
      "published": 1798767894000
+    }
+   ],
+   "quote_symbols": [
+    "NVDA",
+    "MSFT",
+    "AAPL"
+   ]
+  }
+ ],
+ "domain_summaries": [
+  {
+   "domain": "거시",
+   "summary": "코스피와 S&P 500 평균 전일 대비 등락률이 -1% 이하를 기록하고 유가와 금리가 급등하며 긴축 및 비용 부담이 증가했습니다.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "id": "195024023597752e5ba68f607f9f75aae9ebdc3b973cb864f98cbd208b67419e",
+     "title": "\"1월 증시, 마지막 고비 온다\"…내년 봄 유동성 반전 가능할까",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IVjlzUjFFRG9lLUJMWENUdllsaWx1dmZGblFITUN5cjdVN3BwOVRRZ3VFczF2Z21tbUxZZHBlcDVCQUFoYVRGSzEzZU1kMW9sQ2ZUYW1GQ2wyWm52MzY5b9IBeEFVX3lxTE85VEt5SlFEcXlhSFdWbEpCajFZRnpoQ3ZnYnBkWTRtVkJLZ3Z5Tmw5LW1GWmxzZmwyV2stTVdtY1BscXJNYnhpTzlPM09ZSjk4eTRsRzVuM3JrT3ZtbUhwUXZaVFJzeTBlN0JRNVRmV3JUY3BHWkgtZw?oc=5",
+     "source": "뉴시스",
+     "domain": "거시",
+     "published": 1798815600000
     },
     {
-     "id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
-     "title": "엔비디아 수시공시 (8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-     "source": "SEC EDGAR",
+     "id": "74f21a1b9dd4753c6d770fbe9b2e66ed738e804e8eaca2563d34b89b38ad0431",
+     "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
+     "source": "동아일보",
+     "domain": "거시",
+     "published": 1798780560000
+    }
+   ],
+   "analysis_kind": "gemini"
+  },
+  {
+   "domain": "정치·정책",
+   "summary": "트럼프 행정부의 자동차 및 원자재 관세 조치와 국내 정치권의 경제정책 재검토 공방이 이어지고 있습니다.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "id": "84ed3056d109f556e09ad63246148e71be256b80d65618c615b92e4db610bdfb",
+     "title": "유승민 \"李정부, 경제정책 원점서 재검토해야…돈만 더 퍼부어\"",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KclJsSW9SWC15b0hKaGJDMHgwdDVlRXRKNktmdi1ad2d5S2lwaUpnSnRYd1dZV0hGNGZWaW1IeEtwNzJUeEJxX0l5RUMtR19MNy1qYTM0bi1Mdlg4V2FON9IBeEFVX3lxTE5Vc0JHNkFORy00alNiY3RtZjZFT2ZqOTRxWUtrS2RULTFZT3ZOeEZzd2ZJS2NsUXlrOHItaGVFbkY4dUxzbnBXcVllMXA3Zk1kWkxnaElEX0RUMkpFUWE0SDhGMGpEZjN4blVpdm1aUUxtZU5PTVQ0TA?oc=5",
+     "source": "뉴시스",
+     "domain": "정치·정책",
+     "published": 1798875600000
+    },
+    {
+     "id": "80d468d99407928a8ac94f3e9289a41cf3a019a3a13afca899bb464f93fd70fb",
+     "title": "유승민 “지난해 실패했는데…李정부, 경제정책 수정 생각 없다”",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03UFRGNFJIOTZsWVJXNUpGQXdIRDRpamt3U28yRUhwWkNzSll0aC1wbmdwc0t3aGJDLWJpd1dDcDRrVlRuWERQbWFBWWEyLUJG?oc=5",
+     "source": "문화일보",
+     "domain": "정치·정책",
+     "published": 1798857959000
+    },
+    {
+     "id": "de48d5825d5156fd8278ecce39a93dd3aba78637d6e0ec7e08880f4db57b6883",
+     "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZzJYM0pZVTNrLUhpS0Q1ZGRvVV9Ia29TNmV0enVzLV9vTlltV0dVSmFXc2xMRTJDNXA0ejVsOVlhdlhWcHdxMzdOWGFrVUpyOGlreGotV1NYUQ?oc=5",
+     "source": "한국경제",
+     "domain": "정치·정책",
+     "published": 1798837202000
+    },
+    {
+     "id": "ba8df6caefd274431ad76e7b139d59b89776439cdce530f5530f75c617cf5af0",
+     "title": "트럼프, 캐나다산 자동차 관세 인상...북미 무역 갈등 격화",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44X0ctWUVOZndEaGFiTU1iR19QeWF0LUsyS0FSTVdDbzZadENDS09NVElGOXB3a01BNFdCbWpYLUdVTUYwcW55ZHNFd3BBcnlheDBfNFBUNk9jZjVBNlHSAWNBVV95cUxQUXhudnl5OERsd2FZM3p5SmZWUlBMNEFxdE5fV01mZnVsVXR3X1pYSGNyNldMSlFUclhFdThKbzhXMTZGOEFMWDJTdWNuS3RfWEJCU3Z1dkdSUlhvQzBSZ2ZDVVE?oc=5",
+     "source": "BBC",
+     "domain": "정치·정책",
+     "published": 1798791915000
+    }
+   ],
+   "analysis_kind": "gemini"
+  },
+  {
+   "domain": "기업·주가",
+   "summary": "엔비디아 등 반도체 핵심 종목의 하락세가 이어진 가운데 우주 데이터센터 등 신규 투자와 월가 목표주가 논쟁이 공존하고 있습니다.",
+   "sentiment": "mixed",
+   "sources": [
+    {
+     "id": "83da4b312796f55feec26864773fd443cf375427ba9e204f8bae1b51b4cc6379",
+     "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX0lBazZqSUxqdE1rVExiSkc5MGFaRURiWjdmOTNCd3pPN1RKV3JUTm1lcVF4QVhhUllQVEpmZ1h4Wk1vblRyUjB2ejY2Zw?oc=5",
+     "source": "전자신문",
      "domain": "기업·주가",
-     "published": 1796774400000
+     "published": 1798857600000
+    },
+    {
+     "id": "8fe6da76a448d3c5f32ead64732cd978593a1a0579b3a16bfba4491d7efa6f5c",
+     "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lbTh4NWYtbEFVZWR5cTRfeFdwSktpcmYyMEszczh6YWRjZkFjRVAxNTd6aUdLN1VYZlFCVW1QRVVFRWpPVEhSWTNYTDhpM3c4S1E?oc=5",
+     "source": "매일경제",
+     "domain": "기업·주가",
+     "published": 1798837461000
+    },
+    {
+     "id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75",
+     "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1798783213000
+    },
+    {
+     "id": "98ced5ba8d337970ebad8d3794e3f7931c202b54f7df9e01f43506fa81160b19",
+     "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1798767894000
     }
    ],
    "analysis_kind": "gemini"
   }
  ],
- "cross_insights": [],
- "top_insights": [],
+ "cross_insights": [
+  {
+   "id": "cross-dgtpz7",
+   "title": "원자재 관세 조치와 빅테크 하드웨어 투자 경로",
+   "domains": [
+    "정치·정책",
+    "기업·주가"
+   ],
+   "trigger": "철강과 자동차에 이은 구리 관세 조치 보도 및 구리 시세 급등",
+   "channel": "전력기기 및 데이터센터 물리적 인프라 구축 단가 상승 경로",
+   "impact": "빅테크 기업의 인프라 투자 비용 부담 증가 및 설비 확충 속도 조절 가능성",
+   "summary": "구리 가격 급등 및 원자재 관세 조치 확대로 인해 빅테크의 차세대 데이터센터 설비투자 비용이 가중될 가능성이 있습니다.",
+   "affected_tickers": [
+    "NVDA",
+    "MSFT"
+   ],
+   "sentiment": "negative",
+   "sources": [
+    {
+     "id": "de48d5825d5156fd8278ecce39a93dd3aba78637d6e0ec7e08880f4db57b6883",
+     "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZzJYM0pZVTNrLUhpS0Q1ZGRvVV9Ia29TNmV0enVzLV9vTlltV0dVSmFXc2xMRTJDNXA0ejVsOVlhdlhWcHdxMzdOWGFrVUpyOGlreGotV1NYUQ?oc=5",
+     "source": "한국경제",
+     "domain": "정치·정책",
+     "published": 1798837202000
+    },
+    {
+     "id": "98daf67a263c8a96efe2b4a4649a37f95337dc364164d50011e9ab0fffd33c5d",
+     "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TjlFUGFPYXJGY1RIbFc1QUF3eGRrdmZJVFoxMS0wOGVEa182VmpIX2VyUEVVS0VmQ1pvWWV0R25wZXVGS0VMQzRGc1RmNEl2N2xjUjlQcFBsUQ?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가",
+     "published": 1798793877000
+    },
+    {
+     "id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75",
+     "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1798783213000
+    }
+   ],
+   "analysis_kind": "gemini"
+  }
+ ],
+ "top_insights": [
+  {
+   "id": "cross-dgtpz7",
+   "title": "원자재 관세 조치와 빅테크 하드웨어 투자 경로",
+   "domains": [
+    "정치·정책",
+    "기업·주가"
+   ],
+   "trigger": "철강과 자동차에 이은 구리 관세 조치 보도 및 구리 시세 급등",
+   "channel": "전력기기 및 데이터센터 물리적 인프라 구축 단가 상승 경로",
+   "impact": "빅테크 기업의 인프라 투자 비용 부담 증가 및 설비 확충 속도 조절 가능성",
+   "summary": "구리 가격 급등 및 원자재 관세 조치 확대로 인해 빅테크의 차세대 데이터센터 설비투자 비용이 가중될 가능성이 있습니다.",
+   "affected_tickers": [
+    "NVDA",
+    "MSFT"
+   ],
+   "sentiment": "negative",
+   "sources": [
+    {
+     "id": "de48d5825d5156fd8278ecce39a93dd3aba78637d6e0ec7e08880f4db57b6883",
+     "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZzJYM0pZVTNrLUhpS0Q1ZGRvVV9Ia29TNmV0enVzLV9vTlltV0dVSmFXc2xMRTJDNXA0ejVsOVlhdlhWcHdxMzdOWGFrVUpyOGlreGotV1NYUQ?oc=5",
+     "source": "한국경제",
+     "domain": "정치·정책",
+     "published": 1798837202000
+    },
+    {
+     "id": "98daf67a263c8a96efe2b4a4649a37f95337dc364164d50011e9ab0fffd33c5d",
+     "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TjlFUGFPYXJGY1RIbFc1QUF3eGRrdmZJVFoxMS0wOGVEa182VmpIX2VyUEVVS0VmQ1pvWWV0R25wZXVGS0VMQzRGc1RmNEl2N2xjUjlQcFBsUQ?oc=5",
+     "source": "한국경제",
+     "domain": "기업·주가",
+     "published": 1798793877000
+    },
+    {
+     "id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75",
+     "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVDVkZDVOd0E3MXNsU21VWjhCQnpvckNvb0dkWTBIQUEwVml3WkUwbDV6dTRlOGNrdGhVZXFUczRGOW9TTUpURTdLRjZ0UHVCeC1zVzJjY29melFmSENsaGpSX2VYcUNqaU1ReHp4bDjSAXRBVV95cUxPUElNOWdZcC1DSV9nbXBmSUJSY2R4NFJJVWp4cUpJNzlDMWExLW1lSVptRnVUdHVabTQta09PRlgtdHpwUENYQjloTnRpN1Y4aHBQYnl4ZlNpZHNVaTdITWExUy1sak5WVEo5ajhBX2tSaWhCbg?oc=5",
+     "source": "조선일보",
+     "domain": "기업·주가",
+     "published": 1798783213000
+    }
+   ],
+   "analysis_kind": "gemini"
+  }
+ ],
  "upcoming_events": [
   {
    "id": "us-jobs-2026-12",
@@ -820,15 +916,36 @@
  ],
  "policy_issues": [
   {
-   "id": "policy-4wwnya",
-   "label": "미국 무역확장법 기반 자동차 및 원자재 관세 부과",
-   "stage": "statement",
-   "summary": "트럼프 전 대통령이 캐나다산 자동차에 35% 관세를 부과한 데 이어 한국 자동차와 구리 등 원자재 품목까지 관세 압박 수위를 높이고 있습니다.",
+   "id": "policy-140y25v",
+   "label": "캐나다산 자동차 관세 인상",
+   "stage": "implemented",
+   "summary": "미국 정부가 북미 무역 갈등 상황에서 캐나다산 자동차에 대한 관세 인상을 단행했습니다.",
    "beneficiaries": [],
    "adversely_affected": [
-    "자동차",
-    "철강",
-    "비철금속"
+    "자동차"
+   ],
+   "sources": [
+    {
+     "id": "ba8df6caefd274431ad76e7b139d59b89776439cdce530f5530f75c617cf5af0",
+     "title": "트럼프, 캐나다산 자동차 관세 인상...북미 무역 갈등 격화",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44X0ctWUVOZndEaGFiTU1iR19QeWF0LUsyS0FSTVdDbzZadENDS09NVElGOXB3a01BNFdCbWpYLUdVTUYwcW55ZHNFd3BBcnlheDBfNFBUNk9jZjVBNlHSAWNBVV95cUxQUXhudnl5OERsd2FZM3p5SmZWUlBMNEFxdE5fV01mZnVsVXR3X1pYSGNyNldMSlFUclhFdThKbzhXMTZGOEFMWDJTdWNuS3RfWEJCU3Z1dkdSUlhvQzBSZ2ZDVVE?oc=5",
+     "source": "BBC",
+     "domain": "정치·정책",
+     "published": 1798791915000
+    }
+   ],
+   "analysis_kind": "gemini",
+   "note": ""
+  },
+  {
+   "id": "policy-1r9nstg",
+   "label": "구리 및 주요 원자재 관세 조치",
+   "stage": "statement",
+   "summary": "철강과 자동차에 이어 구리 등 핵심 원자재에 대한 무역 제재 수단 적용 가능성이 보도되었습니다.",
+   "beneficiaries": [],
+   "adversely_affected": [
+    "원자재가공",
+    "전력인프라"
    ],
    "sources": [
     {
@@ -838,44 +955,6 @@
      "source": "한국경제",
      "domain": "정치·정책",
      "published": 1798837202000
-    },
-    {
-     "id": "ba8df6caefd274431ad76e7b139d59b89776439cdce530f5530f75c617cf5af0",
-     "title": "트럼프, 캐나다산 자동차 관세 인상...북미 무역 갈등 격화",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44X0ctWUVOZndEaGFiTU1iR19QeWF0LUsyS0FSTVdDbzZadENDS09NVElGOXB3a01BNFdCbWpYLUdVTUYwcW55ZHNFd3BBcnlheDBfNFBUNk9jZjVBNlHSAWNBVV95cUxQUXhudnl5OERsd2FZM3p5SmZWUlBMNEFxdE5fV01mZnVsVXR3X1pYSGNyNldMSlFUclhFdThKbzhXMTZGOEFMWDJTdWNuS3RfWEJCU3Z1dkdSUlhvQzBSZ2ZDVVE?oc=5",
-     "source": "BBC",
-     "domain": "정치·정책",
-     "published": 1798791915000
-    },
-    {
-     "id": "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3",
-     "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5",
-     "source": "이데일리",
-     "domain": "정치·정책",
-     "published": 1798763544000
-    }
-   ],
-   "analysis_kind": "gemini",
-   "note": ""
-  },
-  {
-   "id": "policy-1ejvt03",
-   "label": "정부 서민 저금리 대출 프로그램 도입",
-   "stage": "implemented",
-   "summary": "정부가 연 4.5% 금리로 최대 3천만원까지 지원하고 월 1만원대 상환이 가능한 신규 정책 대출 상품을 발표했습니다.",
-   "beneficiaries": [
-    "금융"
-   ],
-   "adversely_affected": [],
-   "sources": [
-    {
-     "id": "eea6ee471c3487815f9f2dc16995651a4892dec878eed6928a54f829c3540060",
-     "title": "연 4.5%에 빌려주고 월 1만원대 상환… ‘최대 3천만원’ 정부 새 대출 나온다",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rRXNLeDRTNVZmb1ZSMXJ0aWgtRmtqQlZfRzdQNWxhc1NXNy1tWDA5akRianNOSG11U2V4bUxzSHRJMUN1QnA4VGlxTlpLUWpMb2FpSEY5d2VJLUhGR3NBaEpFby1XZTJp?oc=5",
-     "source": "JTBC",
-     "domain": "정치·정책",
-     "published": 1798755287000
     }
    ],
    "analysis_kind": "gemini",
@@ -1229,6 +1308,34 @@
    "related": [],
    "item_ids": [
     "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1uhc77j",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다",
+   "representative": {
+    "id": "2c5ab192a51f687dd17c4e49724cc328e35ecc3559dfb71eaa4f78d2a0e636e8",
+    "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mbkxqdmRMREJhWERDaURXZWNzV2toQTdZWVZ1Q25TOTllaWRxbURyOXBRbFUxZWFlZV9ad1ZaaVlhM2o3eU1NZmt6dGZqNmZCWlBTSWJsb3gyZw?oc=5",
+    "source": "한국경제",
+    "domain": "정치·정책",
+    "published": 1798729205000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "2c5ab192a51f687dd17c4e49724cc328e35ecc3559dfb71eaa4f78d2a0e636e8"
    ],
    "method": "title_similarity"
   },
@@ -3434,6 +3541,90 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-p3zqlb",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "유승민 \"李정부, 경제정책 원점서 재검토해야…돈만 더 퍼부어\"",
+   "representative": {
+    "id": "84ed3056d109f556e09ad63246148e71be256b80d65618c615b92e4db610bdfb",
+    "title": "유승민 \"李정부, 경제정책 원점서 재검토해야…돈만 더 퍼부어\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KclJsSW9SWC15b0hKaGJDMHgwdDVlRXRKNktmdi1ad2d5S2lwaUpnSnRYd1dZV0hGNGZWaW1IeEtwNzJUeEJxX0l5RUMtR19MNy1qYTM0bi1Mdlg4V2FON9IBeEFVX3lxTE5Vc0JHNkFORy00alNiY3RtZjZFT2ZqOTRxWUtrS2RULTFZT3ZOeEZzd2ZJS2NsUXlrOHItaGVFbkY4dUxzbnBXcVllMXA3Zk1kWkxnaElEX0RUMkpFUWE0SDhGMGpEZjN4blVpdm1aUUxtZU5PTVQ0TA?oc=5",
+    "source": "뉴시스",
+    "domain": "정치·정책",
+    "published": 1798875600000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "84ed3056d109f556e09ad63246148e71be256b80d65618c615b92e4db610bdfb"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1s7mas9",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요하다",
+   "representative": {
+    "id": "757b7a91cd3cc9c267400a5036d3e1e1696b2853d8b7016589b8321469eed098",
+    "title": "[아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요하다",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80MnZ3UjROMmQyMHV1NG8wNDhCcy1xWlRUZFA5dnY1NUwxQm9RNWRCc0FtaThPX3ZTM0lNSkJ4T2NvcEZrblNoTFJNcGZsTUJtdkRwZ25meXhJdw?oc=5",
+    "source": "아주경제",
+    "domain": "정치·정책",
+    "published": 1798874694000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "757b7a91cd3cc9c267400a5036d3e1e1696b2853d8b7016589b8321469eed098"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-riq1t3",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "尹탄핵·낙태·간통‥시대 상황 반영 헌재, 曺 탄핵사건은 어떤 판단",
+   "representative": {
+    "id": "54e73655e2787fe3118cd96cf1dfe1821195dea896f35f05e780f3ef541c5ee9",
+    "title": "尹탄핵·낙태·간통‥시대 상황 반영 헌재, 曺 탄핵사건은 어떤 판단",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwSndVYXVJdUtWSEhnSnJzb2pnMTltckliWmkxeEkyLWNmVmlfLTlXZEV3WHdFME5yQkQ2V19NZGU3OXR6Z1E5M2IxYmtOdFFqU0HSAVNBVV95cUxORVptZjN0SnNwMWRURm9KYWV6MTg4Y3RfWG5jZVpwaEY5SEc2SzhWTmVjYTlrODFlSHh0aUp1bnEtRE9BWlJsUUxraHluN2RkUTRkRQ?oc=5",
+    "source": "서울경제",
+    "domain": "정치·정책",
+    "published": 1798869807000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "54e73655e2787fe3118cd96cf1dfe1821195dea896f35f05e780f3ef541c5ee9"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-11fy33d",
    "domain": "정치·정책",
    "domains": [
@@ -3514,6 +3705,34 @@
    "related": [],
    "item_ids": [
     "83da4b312796f55feec26864773fd443cf375427ba9e204f8bae1b51b4cc6379"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-11sye00",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "경제가 끌어올리고 정치가 깎아먹었다…이재명 정부 2026년 성적표 [데이터로 본 정치민심]",
+   "representative": {
+    "id": "a2da6b4970f2a9b7e6c829e292ec612a97c7a3f97905f12b24ac624845670239",
+    "title": "경제가 끌어올리고 정치가 깎아먹었다…이재명 정부 2026년 성적표 [데이터로 본 정치민심]",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aUmZHYlR3M01QdVZPSVZrZElJbGZCMFJmY2hTazd3Mk1jY2gwWU5NMzdPOTcyeDRLcF9RV2VLY1B4SW9hUWRtMmdMQnphTjFrUkHSAVNBVV95cUxQZTJrNzY1LS1ncURPazBXQ2hpMm1kV29DZ2Z0N2R6ZHVVY2RLUDdLN1BoZ21GNWVSemtmc0dCVk1VZ2o3d1RhSDJzVW5IVF9SdXBHOA?oc=5",
+    "source": "서울경제",
+    "domain": "정치·정책",
+    "published": 1798851605000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "a2da6b4970f2a9b7e6c829e292ec612a97c7a3f97905f12b24ac624845670239"
    ],
    "method": "title_similarity"
   },
@@ -3738,6 +3957,34 @@
    "related": [],
    "item_ids": [
     "ecad951650489ce5b04cd5ca48ea4840a4dbcb6ec968ccc36a001a9c20eea0ef"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-ypc5k",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+   "representative": {
+    "id": "98daf67a263c8a96efe2b4a4649a37f95337dc364164d50011e9ab0fffd33c5d",
+    "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TjlFUGFPYXJGY1RIbFc1QUF3eGRrdmZJVFoxMS0wOGVEa182VmpIX2VyUEVVS0VmQ1pvWWV0R25wZXVGS0VMQzRGc1RmNEl2N2xjUjlQcFBsUQ?oc=5",
+    "source": "한국경제",
+    "domain": "기업·주가",
+    "published": 1798793877000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "98daf67a263c8a96efe2b4a4649a37f95337dc364164d50011e9ab0fffd33c5d"
    ],
    "method": "title_similarity"
   },
@@ -4487,6 +4734,34 @@
    "related": [],
    "item_ids": [
     "1271c2b675554fc6d6327230a954e34ad0dd2adcfdd6109bb5822c2d6e740feb"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1x67u0r",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[머니플로우] 서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
+   "representative": {
+    "id": "85618c191944063893f107683323cae912e37631714115d4154caba8aa166bfb",
+    "title": "[머니플로우] 서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZlRKOVZYNXo3MHhsaDZha0FxdkVyZEJlU2RsYnczUHYxVDZyMFZ1Wl9UUklmZEJhQl9VR1FBUHlhcDByeklGWmt5cm5rUng4WXpIQlFHOXNKRmvSAWBBVV95cUxOOGpBYmRFT3Nvel9XdWFLbThjZmZtNDE4U0U2ZGJOMlBxUGF5aWN2d0JRdm5NNnZyVVlwRTR2Rk12N2Q2NER3UkU5Q0QwMm1YUVdRWkdsVlNRVjRzc1F1MkI?oc=5",
+    "source": "연합뉴스",
+    "domain": "기업·주가",
+    "published": 1798696380000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "85618c191944063893f107683323cae912e37631714115d4154caba8aa166bfb"
    ],
    "method": "title_similarity"
   },
@@ -5995,9 +6270,26 @@
     "content_basis": "title_only",
     "form": ""
    },
-   "related": [],
+   "related": [
+    {
+     "id": "2f62307cfc99edff18f24e58e9651eff92452de714d2e56c7ec1a89a6a0fde02",
+     "title": "현대차·기아, 미 50개주·워싱턴DC와 '엔진결함' 1천억원 합의",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53aHdYSUVNN3hCODBHWkJoTWxqaDc1clgwbUs0OXpCUjFlRmE0WmNmUDVJeXhhQmF3MUhHbkJqMGFtdWE2UWppYmNHdngzdWdleWl5T2trYnROdWPSAWBBVV95cUxPMjg1UURUSmRUSjVsRzkwOW9XRXpmbEkwQ1hUOTZFdEwwNXV1dDJXckJZWUlid3NvSVl4UDlweXhyZ3pLTklmTmVCdWRSZHhmRTdmV1hvS2lBNWNyYzkwX3g?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1798586121000,
+     "kind": "news",
+     "ticker": "",
+     "label": "",
+     "firstSeen": 1798897393816,
+     "excerpt": "",
+     "content_basis": "title_only",
+     "form": ""
+    }
+   ],
    "item_ids": [
-    "4b1d1d742f2179166e13f1318d682a31cd6eb5018eb49645162863d98a133365"
+    "4b1d1d742f2179166e13f1318d682a31cd6eb5018eb49645162863d98a133365",
+    "2f62307cfc99edff18f24e58e9651eff92452de714d2e56c7ec1a89a6a0fde02"
    ],
    "method": "title_similarity"
   },
@@ -6468,6 +6760,34 @@
    "related": [],
    "item_ids": [
     "31185e9824549d1e1e69c4476a91e718c66d0e44706261bd2f373f52ab172fae"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-1dixgoz",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "[2026년 해외 10대뉴스]젠슨 황에 울고 웃다..롤러코스터 탄 엔비디아",
+   "representative": {
+    "id": "2630ab1f0117fde3e24cb9e96acbbc3e98e4afdf246968cef5cb1f175c8807c5",
+    "title": "[2026년 해외 10대뉴스]젠슨 황에 울고 웃다..롤러코스터 탄 엔비디아",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DRkJzUVppendUT1JkbDdSQzlaZ0htNmdVdUttWUgtT2Q5dDlldTY5VWQxWFpncy1qMW5oRlY0MXlDQU0xNTVzbGRTdHJMdw?oc=5",
+    "source": "전자신문",
+    "domain": "기업·주가",
+    "published": 1798531200000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "2630ab1f0117fde3e24cb9e96acbbc3e98e4afdf246968cef5cb1f175c8807c5"
    ],
    "method": "title_similarity"
   },
@@ -7926,6 +8246,34 @@
    "method": "title_similarity"
   },
   {
+   "id": "cluster-1y0v2d4",
+   "domain": "기업·주가",
+   "domains": [
+    "기업·주가"
+   ],
+   "title": "삼성전자 결산배당 받으려면 오늘까지…SK하이닉스는 내년에 정한다",
+   "representative": {
+    "id": "c972b47e594d41570ec642724774b7814067ae08c6f939fdf29de9469d65f345",
+    "title": "삼성전자 결산배당 받으려면 오늘까지…SK하이닉스는 내년에 정한다",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UNS1hQWprX21TSjRINW9SUFdIUnFBZWM4NFh5MVN5cHVqWjJHTjh1VGd1TjNpNkhxNTBkbWpUQkJGMGhLcEZPeGREQ21lQQ?oc=5",
+    "source": "전자신문",
+    "domain": "기업·주가",
+    "published": 1798423794000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "c972b47e594d41570ec642724774b7814067ae08c6f939fdf29de9469d65f345"
+   ],
+   "method": "title_similarity"
+  },
+  {
    "id": "cluster-1j0wr1k",
    "domain": "기업·주가",
    "domains": [
@@ -8224,6 +8572,34 @@
    "related": [],
    "item_ids": [
     "760efee933a57cb4584cb2b65ca577e7d8e98ad2daa89e917af3a84505104f12"
+   ],
+   "method": "title_similarity"
+  },
+  {
+   "id": "cluster-ek66vx",
+   "domain": "정치·정책",
+   "domains": [
+    "정치·정책"
+   ],
+   "title": "[미리 보는 2027]원화 스테이블코인, 내년에도 '발행'은 없다",
+   "representative": {
+    "id": "6f965df1291c50d26a86bd9f95d484a0449ccb316d1a768cb2ab3069aeb647ba",
+    "title": "[미리 보는 2027]원화 스테이블코인, 내년에도 '발행'은 없다",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xcFMxS3pnTXZKUGZ6aUF5UXB1UDVPdnFYc2VkdmZwSHN6em9vVUxWQzBzRHFUZExQMTRNSkN6eHFCaGhjemxfM0JJV1NzQ2E2NURJNGU5Y3l0X2hVUjVyNDRzZVpFVmRzMG0w?oc=5",
+    "source": "비즈워치",
+    "domain": "정치·정책",
+    "published": 1798412402000,
+    "kind": "news",
+    "ticker": "",
+    "label": "",
+    "firstSeen": 1798897393816,
+    "excerpt": "",
+    "content_basis": "title_only",
+    "form": ""
+   },
+   "related": [],
+   "item_ids": [
+    "6f965df1291c50d26a86bd9f95d484a0449ccb316d1a768cb2ab3069aeb647ba"
    ],
    "method": "title_similarity"
   },
@@ -9128,191 +9504,6 @@
     "fdec434101b8a6e782de74010577ba684bdeff0c79a7747becb3d54db105e4d9"
    ],
    "method": "title_similarity"
-  },
-  {
-   "id": "cluster-sa3ffl",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "[아주칼럼] 세계는 보호주의로, 인도는 전략적 개방으로",
-   "representative": {
-    "id": "1b045ccc4cce0fa021261f9005efda81bac66209bc7c4377bad1e5d503d8f96d",
-    "title": "[아주칼럼] 세계는 보호주의로, 인도는 전략적 개방으로",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFTVNhNV9pYWI4VmdYaHR3MXNzRG81NG9EcmtlYWlLbHhsQjlic21kZ0hhNGtXaWdIcGNkNHAzc1pSMXFqeFZBMmMwaXpCcEVBVzFpc3JhUHZjUQ?oc=5",
-    "source": "아주경제",
-    "domain": "정치·정책",
-    "published": 1798288640000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798527902626,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "1b045ccc4cce0fa021261f9005efda81bac66209bc7c4377bad1e5d503d8f96d"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-6kfytn",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
-   "representative": {
-    "id": "b9a2354ef1f24962b69d7167d5c803dc4f1467970919a89928ba02dd0406cd1d",
-    "title": "이란 외무장관 \"美와 휴전 협상 진전 없어…경제 제재도 실패할 것\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13dHhEOUVfYWc4bDBKU1hxZW9tUWFaekYxTlh3T2NhZWVFSDh4SlJWYzNONjVOWXBzVU1CU0haUDVhb3NhamQ4cnI3elNjaGhjM0IwdnE4cnRodjNIa2xNdtIBeEFVX3lxTE1GUnFVdTE5ejR5OXByaUdEU2xMZ1E4LTktcUx3N19yaXRuUjE2Y0xjU015T050WUx4X1VPZjJnMUxuWm84cTdEWjBub3plcVZEOWZFbkpFeS1FaTQ0MkxYN0w0Q21xdnBHYUhZVHJVdnMyeEdBWkpJUQ?oc=5",
-    "source": "뉴시스",
-    "domain": "정치·정책",
-    "published": 1798286848000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798290029840,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "b9a2354ef1f24962b69d7167d5c803dc4f1467970919a89928ba02dd0406cd1d"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-123hgno",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "빅테크 2000억弗·애플 20억弗…WSJ \"애플 주가 버팀목은 '절제'\"",
-   "representative": {
-    "id": "a6842f67d035d458e2655453042e99e31cc44200a11e52e273b08daae17a61f7",
-    "title": "빅테크 2000억弗·애플 20억弗…WSJ \"애플 주가 버팀목은 '절제'\"",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OUEpDXzZGazNreVVobFFmeTloTmxHd1hUN1F3dGY3Yk5UY3RDNGo0NFNoZlB3YW5sdmJBamFndFM4WXJzdHl0ejA0LU5FN0d3MElxOEZpbkg?oc=5",
-    "source": "뉴스1",
-    "domain": "기업·주가",
-    "published": 1798283192000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798697982372,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "a6842f67d035d458e2655453042e99e31cc44200a11e52e273b08daae17a61f7"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-o1zdpn",
-   "domain": "기업·주가",
-   "domains": [
-    "기업·주가"
-   ],
-   "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
-   "representative": {
-    "id": "7c1baeacfed31e6ad985ce578166438ed1d6b3376ff96e3c914b5f276a5e5e4c",
-    "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBra0hfRy1TQVpDQXZWYkFiZHZjTjhyWTdLOUpucl9ORlA5eHdCa3ItVnd1M1gtZ1JUcjNCNFJvZnVsN3dPR09ZLUpjQjJtaDUyTnZGaWJYVmtoZw?oc=5",
-    "source": "한국경제",
-    "domain": "기업·주가",
-    "published": 1798272002000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798870284316,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "7c1baeacfed31e6ad985ce578166438ed1d6b3376ff96e3c914b5f276a5e5e4c"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-3zpr8a",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
-   "representative": {
-    "id": "a06bba346adced31d7aff9c46d8b0322b01c3d67452f8582112c766c2ef7fdf7",
-    "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52TzVzakM5aFhXYUJWWWNGMmd4b182cEhSSFl1Rk56MmVPR3JjdGlTY0ZtVFhNVmVKb0xDQTJBWUZOZjJWTmliN3kwaktEa3h4T2hRWXJoajlFUQ?oc=5",
-    "source": "파이낸셜뉴스",
-    "domain": "정치·정책",
-    "published": 1798267393000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798290029840,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [
-    {
-     "id": "0f614b2b9bb6201c3d7a3a36ece8f2bba9544f5b7ce5f01f94f5cf385d67912e",
-     "title": "여야, 한미외교 발표문 놓고 공방…\"단어로 트집\" \"JFS·핵잠 없어\"",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JX3lLS1lhamxKa0lqV3hvQzBJQ3VOZmlvdkM1M2h4SGszWnphSDl1M0s0dWZqSmV0Nm9QYUtyeVJSazFFZzJmWENCVXk4LWl3ZUFkTGE1aWl0UQ?oc=5",
-     "source": "뉴스1",
-     "domain": "정치·정책",
-     "published": 1798267365000,
-     "kind": "news",
-     "ticker": "",
-     "label": "",
-     "firstSeen": 1798611823376,
-     "excerpt": "",
-     "content_basis": "title_only",
-     "form": ""
-    }
-   ],
-   "item_ids": [
-    "a06bba346adced31d7aff9c46d8b0322b01c3d67452f8582112c766c2ef7fdf7",
-    "0f614b2b9bb6201c3d7a3a36ece8f2bba9544f5b7ce5f01f94f5cf385d67912e"
-   ],
-   "method": "title_similarity"
-  },
-  {
-   "id": "cluster-1a4nob6",
-   "domain": "정치·정책",
-   "domains": [
-    "정치·정책"
-   ],
-   "title": "與 “청년 볼모” 野 “책임전가 비겁”…일몰법안 공방 팽팽",
-   "representative": {
-    "id": "774e95498400bc9d12d80d27e90b06340fc1c7b60dab81aa4a10a0f360465cfd",
-    "title": "與 “청년 볼모” 野 “책임전가 비겁”…일몰법안 공방 팽팽",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16YmpfaklGZXN1QWpMNWwxT1NuVjZ0Rl95LTNOZEtGa0h5TElDR2F1TEx0MjR3UU9ncjFOaXlOMFRaOGVrSlBJQVRxUV9oQ1dMRnN3OXh3?oc=5",
-    "source": "매일경제",
-    "domain": "정치·정책",
-    "published": 1798266345000,
-    "kind": "news",
-    "ticker": "",
-    "label": "",
-    "firstSeen": 1798350229459,
-    "excerpt": "",
-    "content_basis": "title_only",
-    "form": ""
-   },
-   "related": [],
-   "item_ids": [
-    "774e95498400bc9d12d80d27e90b06340fc1c7b60dab81aa4a10a0f360465cfd"
-   ],
-   "method": "title_similarity"
   }
  ],
  "statements": [],
@@ -9329,14 +9520,6 @@
      "source": "이투데이",
      "domain": "기업·주가",
      "published": 1798837200000
-    },
-    {
-     "id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607",
-     "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTDhGc0xGd1U2UXItS2hKUU81NnJBSFA3dkdzSVl2cmxSeGp5VGRydGo4dzM0MXlWWEFVTXZGb25xSDBkV2dHSmNFMU5aZUJIWkpTUHRXTUliczZk?oc=5",
-     "source": "파이낸셜뉴스",
-     "domain": "기업·주가",
-     "published": 1798750800000
     }
    ],
    "analysis_kind": "rule",
@@ -9377,8 +9560,8 @@
   },
   {
    "symbol": "NVDA",
-   "driver_tag": "CEO연봉1달러",
-   "summary": "젠슨 황 CEO 복귀와 함께 2028 회계연도까지 기본급 1달러 및 인센티브 배제가 공시된 가운데, 최근 주가 급락 이후 월가의 목표가 상향 분석이 이어졌습니다.",
+   "driver_tag": "목표가낙관·CEO보",
+   "summary": "주가 급락 이후 월가의 223달러 목표가 제시와 젠슨 황 CEO의 1달러 기본급 조정 및 리더십 유지 공시가 동시에 확인되었습니다.",
    "sources": [
     {
      "id": "83da4b312796f55feec26864773fd443cf375427ba9e204f8bae1b51b4cc6379",
@@ -9395,6 +9578,14 @@
      "source": "아시아경제",
      "domain": "기업·주가",
      "published": 1798770797000
+    },
+    {
+     "id": "98ced5ba8d337970ebad8d3794e3f7931c202b54f7df9e01f43506fa81160b19",
+     "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
+     "source": "연합뉴스",
+     "domain": "기업·주가",
+     "published": 1798767894000
     },
     {
      "id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
@@ -9418,8 +9609,8 @@
   },
   {
    "symbol": "MSFT",
-   "driver_tag": "주총안건가결",
-   "summary": "정기 주주총회에서 이사진 선임 및 임원 보수 안건이 가결된 반면 기후공시와 이사회 의장 분리 요구 등 주주제안은 모두 부결되었습니다.",
+   "driver_tag": "정기주총안건가결",
+   "summary": "정기 주주총회에서 이사 선임 및 임원 보수 안건이 승인되었으며 기후 공시 및 이사회 의장 분리 제안은 부결되었습니다.",
    "sources": [
     {
      "id": "78f85957c8a3218cf1438fe396eca16b4a851332e3f0d1e5bad8c21c30d88529",
@@ -9435,8 +9626,8 @@
   },
   {
    "symbol": "TSLA",
-   "driver_tag": "스페이스X합병무산",
-   "summary": "스페이스X와의 합병 협상이 가치평가 이견으로 최종 결렬되어 관련 특별위원회가 공식 해산되었습니다.",
+   "driver_tag": "SpaceX합병무산",
+   "summary": "SpaceX와의 잠재적 기업결합 논의를 위한 특별위원회를 해산하고 협상을 최종 종료했다고 공시했습니다.",
    "sources": [
     {
      "id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
@@ -9455,7 +9646,7 @@
   {
    "item_id": "2473528e97407eecaf3616eb1fc0baffd1f673340baf3317b0a384bd0793c09f",
    "ticker": "NVDA",
-   "summary": "엔비디아의 2026년 3분기 분기보고서로 연구개발비, 일반관리비 및 공정가치 자산 평가 내역 등이 수록되어 있습니다.",
+   "summary": "엔비디아의 2026 회계연도 3분기 분기보고서로 XBRL 재무제표 및 주식보상 내역이 포함되어 있습니다.",
    "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -9473,8 +9664,8 @@
   {
    "item_id": "9f571698e400b5670410e8c48a5f49aa1b33914a52df9b59af555749ac619f77",
    "ticker": "NVDA",
-   "summary": "엔비디아 이사회가 젠슨 황 CEO를 재선임하며 2028 회계연도까지 기본급을 1달러로 제한하고 주요 임원진에게 1500만 달러 규모의 근속 RSU를 지급하기로 결정했습니다.",
-   "sentiment": "mixed",
+   "summary": "젠슨 황 CEO 복귀에 따른 연간 기본급 1달러 조정과 주요 임원진 대상 유지 보상 RSU 지급을 공시했습니다.",
+   "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
    "sources": [
@@ -9491,7 +9682,7 @@
   {
    "item_id": "78f85957c8a3218cf1438fe396eca16b4a851332e3f0d1e5bad8c21c30d88529",
    "ticker": "MSFT",
-   "summary": "마이크로소프트 정기 주주총회에서 사내외 이사 11인의 재선임과 임원 보수 승인안이 통과되고 의장-CEO 분리 등 주주제안은 부결되었습니다.",
+   "summary": "마이크로소프트의 2026년 정기 주주총회 결과 이사 선임 및 임원 보수가 승인되고 주주 제안 4건은 부결되었습니다.",
    "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -9509,8 +9700,8 @@
   {
    "item_id": "3ed0deb49fc639eac74f71a9f40cb3dd7f35ac760c88f8adcd4242105c21e152",
    "ticker": "TSLA",
-   "summary": "테슬라가 스페이스X와의 사업 결합 협상에서 기업가치 이견을 좁히지 못해 합병 논의를 최종 종료하고 특별위원회를 해산했습니다.",
-   "sentiment": "negative",
+   "summary": "테슬라가 SpaceX와의 잠재적 기업결합 관련 협상을 기업가치 이견 등으로 공식 종료하고 특별위원회를 해산했습니다.",
+   "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
    "sources": [
@@ -9527,7 +9718,7 @@
   {
    "item_id": "3d224f416c7f694f2d92a5cc9584cb4ef5c4bd7bc6d03405b423b36a2601558e",
    "ticker": "TSLA",
-   "summary": "테슬라 연례 주주총회에서 일론 머스크를 포함한 이사진 선임과 임원 보수 승인 안건이 가결되었습니다.",
+   "summary": "테슬라의 2026년 정기 주주총회에서 일론 머스크 등 이사 재선임과 임원 보수 및 감사인 선임 안건이 가결되었습니다.",
    "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
@@ -9545,8 +9736,8 @@
   {
    "item_id": "7cfc5e2b5482ada1c30c6267ca122bca70242dd95c4d5ffbcfcfdff539e5a4cd",
    "ticker": "NVDA",
-   "summary": "엔비디아 이사회 결의에 따라 젠슨 황이 사장 겸 최고경영자이자 이사회 멤버로 즉시 복귀했습니다.",
-   "sentiment": "positive",
+   "summary": "엔비디아 이사회가 젠슨 황을 사장, CEO 및 이사회 구성원으로 즉각 복귀시켰음을 공시했습니다.",
+   "sentiment": "neutral",
    "content_basis": "excerpt",
    "analysis_kind": "gemini",
    "sources": [
@@ -9562,7 +9753,7 @@
   }
  ],
  "analysis_status": {
-  "accepted_sections": 10,
+  "accepted_sections": 11,
   "reason": "validated"
  },
  "content_policy_version": 3

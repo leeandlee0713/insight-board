@@ -1,60 +1,48 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T06:12:02.591Z",
- "model": "gemini-4-hydrogen",
- "headline": "미국과 한국 주가는 내리고 유가와 구리 값은 크게 올랐다.",
- "summary": "코스피는 전일 대비 -1.16%인 5,177.8이 되었고 구리는 +10.92%인 6.03이 됐다. 한편 증권가(주식을 사고파는 곳)에서는 새해 코스피 전망이 엇갈린다고 전했다.",
+ "generated_at": "2027-01-02T13:43:32.401Z",
+ "model": "gemini-3.5-flash-lite",
+ "headline": "코스피가 5,177.8을 기록하며 내린 하루",
+ "summary": "코스피가 5,177.8로 전일 대비 -1.16% 내렸고 새해 첫 증시 전망에 대한 보도가 이어졌다.",
  "sources": [
   {
-   "title": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1pOXZfVnFSTWotV0prVGRkUW1zS2NzcFp0bG9CbUM5WTZmMWlxSVRibUM2R25BYlJrMUcwclduRkpmVVNSNGhWOWh0S1dyX1gyUnotRXlJZGlzeTVwUHdFOWdiTFBnYmJESXpnR2dfMXNqeEHSAWZBVV95cUxQVmhkVFl1ZEtlekxaR2hqMTRwX1JtQldDdGZHWmxLVVNLWkltODFCTm9vX1h1SERmdEhjY2ZnV2ZxNUo0OFdyMS1vX1lRQTZOOWo2SjYzeGNLenJ6eHBKSl9NVFdhaVE?oc=5",
-   "source": "동아일보",
-   "published": 1798755993000
+   "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",
+   "source": "이투데이",
+   "published": 1798837200000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "이재명 정부가 강조한 양극화(빈부 차이) 극복을 위해 무엇부터 해야 할까?",
-    "hint": "새해 신년사에서 양극화 해결을 강조했다는 보도가 나와 이야기거리가 된다.",
+    "q": "야당에서는 정부의 경제 정책을 원점에서 다시 살펴봐야 한다고 주장하는가",
+    "hint": "유승민 전 의원이 이재명 정부의 경제 정책을 비판한 내용과 관련이 있다.",
+    "sources": [
+     {
+      "title": "유승민 \"李정부, 경제정책 원점서 재검토해야…돈만 더 퍼부어\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KclJsSW9SWC15b0hKaGJDMHgwdDVlRXRKNktmdi1ad2d5S2lwaUpnSnRYd1dZV0hGNGZWaW1IeEtwNzJUeEJxX0l5RUMtR19MNy1qYTM0bi1Mdlg4V2FON9IBeEFVX3lxTE5Vc0JHNkFORy00alNiY3RtZjZFT2ZqOTRxWUtrS2RULTFZT3ZOeEZzd2ZJS2NsUXlrOHItaGVFbkY4dUxzbnBXcVllMXA3Zk1kWkxnaElEX0RUMkpFUWE0SDhGMGpEZjN4blVpdm1aUUxtZU5PTVQ0TA?oc=5",
+      "source": "뉴시스",
+      "published": 1798875600000
+     }
+    ]
+   },
+   {
+    "q": "새해를 맞아 여야는 어떤 정치적 공방을 이어가고 있는가",
+    "hint": "양극화 극복과 탄핵 공방에 대한 여야의 대립을 다룬 보도와 이어진다.",
     "sources": [
      {
       "title": "[토요와이드] 李 \"양극화 극복\"…새해에도 曺 탄핵공방 여야 대치",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnZ3E0TjFYQWlBQl9jYXlKZUtQa0dlMWU0SEZtWW1fRElOeHItRmxSR2VfelY4d201OThXeTRyNkhwbUVMVUxtOEIzWlJJem1PeFJfamg0Um1GX3loZ3Y0d01QQThIWms?oc=5",
       "source": "연합뉴스TV",
       "published": 1798850340000
-     },
-     {
-      "title": "[뉴스와이드] 李신년사 '양극화 극복' 강조…지지율 만회 전략?",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMllrUVdpbkd5eGlyOVJQa1BsdmY2NWhhSXl3bVFlcC1Oc21vWWJ1VzltQTM1dEdMRzZZNG9oeDRVb3BzeHVkUTRENTU4aG41VUFUQXI3WFZLdWM3OC1RMtIBYEFVX3lxTE1GMllrUVdpbkd5eGlyOVJQa1BsdmY2NWhhSXl3bVFlcC1Oc21vWWJ1VzltQTM1dEdMRzZZNG9oeDRVb3BzeHVkUTRENTU4aG41VUFUQXI3WFZLdWM3OC1RMg?oc=5",
-      "source": "연합뉴스",
-      "published": 1798777297000
-     }
-    ]
-   },
-   {
-    "q": "경제정책(나라 살림 계획)을 그대로 밀고 나가는 것과 고치는 것 중 무엇이 나을까?",
-    "hint": "유승민이 현 정부의 경제정책을 처음부터 다시 생각해야 한다고 주장했다.",
-    "sources": [
-     {
-      "title": "유승민 “이재명 정부, 경제정책 원점 재검토해야…안보도 위기”",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFFieDFBdnV6S05yYUNlTmpSemN4NnJyWFp5dnhMajFqRkN1SEFYX1JQcXB3YVNVdWRLamMyYTQ1Xy1SRHhlQ04ya1IzWTZjcG1kNTZWSTktUnlONzYwUE9kUUJaRjQyNUR6Qk5COHVMR1NhelhtZmk1Qlh2SVJrWg?oc=5",
-      "source": "이데일리",
-      "published": 1798792813000
-     },
-     {
-      "title": "유승민 “지난해 실패했는데…李정부, 경제정책 수정 생각 없다”",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03UFRGNFJIOTZsWVJXNUpGQXdIRDRpamt3U28yRUhwWkNzSll0aC1wbmdwc0t3aGJDLWJpd1dDcDRrVlRuWERQbWFBWWEyLUJG?oc=5",
-      "source": "문화일보",
-      "published": 1798857959000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "엔비디아 주가가 44% 내렸는데 지금 사라는 말을 어떻게 받아들여야 할까?",
-    "hint": "월가(미국 금융 중심지)에서 엔비디아 목표가(기대 주가)를 223달러로 봤다는 보도가 나왔다.",
+    "q": "주가가 내린 엔비디아에 대해 월가에서는 여전히 긍정적인 전망을 내놓는가",
+    "hint": "엔비디아 주가 하락에도 목표가를 높인 월가의 분위기를 다룬 기사에서 비롯됐다.",
     "sources": [
      {
       "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
@@ -65,15 +53,9 @@
     ]
    },
    {
-    "q": "코스피가 다시 오르려면 삼성전자 실적(장사 성적)이 왜 중요할까?",
-    "hint": "삼성전자 실적이 새해 코스피 반등(다시 오름)의 열쇠라는 분석이 나왔다.",
+    "q": "새해 첫 주식 시장은 어떤 일정을 앞두고 있는가",
+    "hint": "삼성전자 실적과 씨에스(CES)에 눈이 쏠린 주간 증시 전망 기사와 관련이 있다.",
     "sources": [
-     {
-      "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTDhGc0xGd1U2UXItS2hKUU81NnJBSFA3dkdzSVl2cmxSeGp5VGRydGo4dzM0MXlWWEFVTXZGb25xSDBkV2dHSmNFMU5aZUJIWkpTUHRXTUliczZk?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": 1798750800000
-     },
      {
       "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",

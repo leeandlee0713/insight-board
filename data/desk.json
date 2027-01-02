@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T06:27:12.180Z",
-  "evidence_signature": "u9riav",
+  "generated_at": "2027-01-02T13:50:25.526Z",
+  "evidence_signature": "kwibpb",
   "mode": "mixed",
   "topics": [
     {
@@ -132,13 +132,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 금리가 한두 차례 더 오를 수 있다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-cuba-airstrike-exchange-rate",
@@ -163,6 +158,21 @@
       "term_plain": "우리나라 돈과 다른 나라 돈을 바꾸는 비율이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "757b7a91cd3cc9c267400a5036d3e1e1696b2853d8b7016589b8321469eed098",
+          "title": "[아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요하다",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80MnZ3UjROMmQyMHV1NG8wNDhCcy1xWlRUZFA5dnY1NUwxQm9RNWRCc0FtaThPX3ZTM0lNSkJ4T2NvcEZrblNoTFJNcGZsTUJtdkRwZ25meXhJdw?oc=5",
+          "source": "아주경제",
+          "domain": "정치·정책",
+          "published": 1798874694000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798897393816,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d",
           "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
@@ -222,21 +232,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607",
-          "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTDhGc0xGd1U2UXItS2hKUU81NnJBSFA3dkdzSVl2cmxSeGp5VGRydGo4dzM0MXlWWEFVTXZGb25xSDBkV2dHSmNFMU5aZUJIWkpTUHRXTUliczZk?oc=5",
-          "source": "파이낸셜뉴스",
-          "domain": "기업·주가",
-          "published": 1798750800000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798786410706,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-30",
@@ -244,14 +239,14 @@
       "refreshed_on": "2026-12-31",
       "facts": [
         {
+          "text": "[아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요하다",
+          "type": "보도 제목",
+          "source_id": "757b7a91cd3cc9c267400a5036d3e1e1696b2853d8b7016589b8321469eed098"
+        },
+        {
           "text": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
           "type": "보도 제목",
           "source_id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d"
-        },
-        {
-          "text": "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
-          "type": "보도 제목",
-          "source_id": "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39"
         }
       ],
       "why_sources": [
@@ -269,13 +264,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스는 러·우크라 새해 휴전에도 민간인이 사망했다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "sk-hynix-ai-investment",
@@ -310,6 +300,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1798833103030,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "98daf67a263c8a96efe2b4a4649a37f95337dc364164d50011e9ab0fffd33c5d",
+          "title": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TjlFUGFPYXJGY1RIbFc1QUF3eGRrdmZJVFoxMS0wOGVEa182VmpIX2VyUEVVS0VmQ1pvWWV0R25wZXVGS0VMQzRGc1RmNEl2N2xjUjlQcFBsUQ?oc=5",
+          "source": "한국경제",
+          "domain": "기업·주가",
+          "published": 1798793877000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798897393816,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -358,21 +363,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "0396b5d47a8ce73f2bdb94fb6229c878e31c994fd9558048092be808717e9815",
-          "title": "전력거래소, 삼전 반도체공장 친환경 전력 사용실적 인증한다",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00blJ0SG1CaGlVR3RKaDhCNXk3QXFpRzdIZ2pmX1R4OHJyeEl0akRtUzN4eGxYOTNUV0g3MHlRNGpRdndCTWE2dV95YXd4X09Jamc?oc=5",
-          "source": "매일경제",
-          "domain": "기업·주가",
-          "published": 1798744295000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798786410706,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-26",
@@ -385,9 +375,9 @@
           "source_id": "f02b08a12c17fc3c48fb3d502f770eab9a6bb14bbfbd839591b41c43e1f4f11f"
         },
         {
-          "text": "[신년사] 일진그룹 회장 \"AI 역량 강화·신사업 확장\"",
+          "text": "'AI 회의론' 일축한 K전력기기…빅테크 러브콜 지속",
           "type": "보도 제목",
-          "source_id": "ddd9b16f701daea1fdc15e6df1b3cc0d7a6a5691771f6b12582d5b815c53b58e"
+          "source_id": "98daf67a263c8a96efe2b4a4649a37f95337dc364164d50011e9ab0fffd33c5d"
         }
       ],
       "why_sources": [
@@ -405,13 +395,8 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "연합뉴스TV는 반도체와 금리가 새해 증시를 가른다고 보도했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "f02b08a12c17fc3c48fb3d502f770eab9a6bb14bbfbd839591b41c43e1f4f11f"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "semiconductor-export-rally",
@@ -543,8 +528,8 @@
       "scope": "domestic",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "이투데이는 새해 첫 시험대에 오른 코스피와 삼성전자 실적에 눈이 쏠린다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "이투데이는 새해 첫 시험대에 오른 코스피의 시선이 삼성전자 실적과 CES에 쏠린다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d"
       ]
@@ -678,13 +663,8 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "중앙일보는 정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "a8a1aceed1ff858923e1cbf94b13bc7b050df236175e6ef99506f28a38c90748"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "andy-kim-tariff",
@@ -808,13 +788,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "이데일리는 캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "russia-ukraine-ceasefire-clash",
@@ -946,8 +921,8 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "SBS는 러·우크라 새해 휴전 종료…상대방 수천차례 휴전 위반 주장이라고 보도했다.",
-      "model": "gemini-3.5-flash-lite",
+      "today_note": "SBS는 러·우크라 새해 휴전이 끝나고 양쪽이 수천차례 휴전 위반을 주장했다고 전했다.",
+      "model": "gemini-4-hydrogen",
       "analysis_source_ids": [
         "8aa9cbf9ff84f1d1dfedc42eb0475208e453f3eba3d7ee288b111e0a17f6d576"
       ]
@@ -1210,13 +1185,8 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "중앙일보는 정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은이라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "a8a1aceed1ff858923e1cbf94b13bc7b050df236175e6ef99506f28a38c90748"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     },
     {
       "id": "us-semiconductor-regulation-kospi",
@@ -1345,19 +1315,14 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "gemini",
-      "evidence_type": "current",
-      "today_note": "파이낸셜뉴스는 \"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'라고 전했다.",
-      "model": "gemini-3.5-flash-lite",
-      "analysis_source_ids": [
-        "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607"
-      ]
+      "analysis_kind": "editorial",
+      "evidence_type": "current"
     }
   ],
   "coverage": {
-    "from": "2026-12-26T06:42:45.000Z",
-    "to": "2027-01-02T03:54:28.000Z",
-    "news_count": 344,
+    "from": "2026-12-26T20:47:01.000Z",
+    "to": "2027-01-02T07:40:00.000Z",
+    "news_count": 349,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1402,11 +1367,33 @@
       "complete": true
     }
   ],
-  "accepted_topics": 9,
-  "model": "gemini-3.5-flash-lite",
+  "accepted_topics": 2,
+  "model": "gemini-4-hydrogen",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 9,
-    "failures": []
+    "returned_topics": 2,
+    "failures": [
+      {
+        "topics": [
+          "fed-rate-hike-pressure",
+          "us-cuba-airstrike-exchange-rate"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "consumer-sentiment-slump",
+          "andy-kim-tariff"
+        ],
+        "reason": "Unexpected end of JSON input"
+      },
+      {
+        "topics": [
+          "bok-rate-housing-impact",
+          "us-semiconductor-regulation-kospi"
+        ],
+        "reason": "timeout"
+      }
+    ]
   }
 }
