@@ -1,66 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T19:52:10.514Z",
- "model": "gemini-3.5-flash",
- "headline": "새해 증시가 하락하고 원/달러 환율이 내렸다.",
- "summary": "코스피 지수는 5,177.8로 내렸고 원/달러 환율은 1,326.8로 떨어졌다. 1월 증시에 마지막 고비가 올 수 있다는 전망이 나온다.",
+ "generated_at": "2027-01-02T06:12:02.591Z",
+ "model": "gemini-4-hydrogen",
+ "headline": "미국과 한국 주가는 내리고 유가와 구리 값은 크게 올랐다.",
+ "summary": "코스피는 전일 대비 -1.16%인 5,177.8이 되었고 구리는 +10.92%인 6.03이 됐다. 한편 증권가(주식을 사고파는 곳)에서는 새해 코스피 전망이 엇갈린다고 전했다.",
  "sources": [
   {
-   "title": "\"1월 증시, 마지막 고비 온다\"…내년 봄 유동성 반전 가능할까",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IVjlzUjFFRG9lLUJMWENUdllsaWx1dmZGblFITUN5cjdVN3BwOVRRZ3VFczF2Z21tbUxZZHBlcDVCQUFoYVRGSzEzZU1kMW9sQ2ZUYW1GQ2wyWm52MzY5b9IBeEFVX3lxTE85VEt5SlFEcXlhSFdWbEpCajFZRnpoQ3ZnYnBkWTRtVkJLZ3Z5Tmw5LW1GWmxzZmwyV2stTVdtY1BscXJNYnhpTzlPM09ZSjk4eTRsRzVuM3JrT3ZtbUhwUXZaVFJzeTBlN0JRNVRmV3JUY3BHWkgtZw?oc=5",
-   "source": "뉴시스",
-   "published": 1798815600000
+   "title": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVy1pOXZfVnFSTWotV0prVGRkUW1zS2NzcFp0bG9CbUM5WTZmMWlxSVRibUM2R25BYlJrMUcwclduRkpmVVNSNGhWOWh0S1dyX1gyUnotRXlJZGlzeTVwUHdFOWdiTFBnYmJESXpnR2dfMXNqeEHSAWZBVV95cUxQVmhkVFl1ZEtlekxaR2hqMTRwX1JtQldDdGZHWmxLVVNLWkltODFCTm9vX1h1SERmdEhjY2ZnV2ZxNUo0OFdyMS1vX1lRQTZOOWo2SjYzeGNLenJ6eHBKSl9NVFdhaVE?oc=5",
+   "source": "동아일보",
+   "published": 1798755993000
   }
  ],
  "questions": {
   "정치": [
    {
-    "q": "이형일 부총리가 말한 양극화(빈부 격차) 극복 정책은 무엇인가?",
-    "hint": "격차를 끊어내겠다는 정부 신년사가 나와 이야기를 나눈다.",
+    "q": "이재명 정부가 강조한 양극화(빈부 차이) 극복을 위해 무엇부터 해야 할까?",
+    "hint": "새해 신년사에서 양극화 해결을 강조했다는 보도가 나와 이야기거리가 된다.",
     "sources": [
      {
-      "title": "이형일 부총리 “양극화 극복 정조준…격차의 대물림 끊어낼 것”",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42RlNFRExka3A0RjRaLXFUejgxUnVFSWdRLWVCRXI1NU9iTUt6T05lTTB0YVd3YWRYcGRtT2padkZYckpxZGF2MW05QXlGQjh6YktRVE1qbXBfdEc2TmpXYnVYcGNwQVFsbjJ2QmhaVEdDcWs?oc=5",
-      "source": "이데일리",
-      "published": 1798704004000
+      "title": "[토요와이드] 李 \"양극화 극복\"…새해에도 曺 탄핵공방 여야 대치",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnZ3E0TjFYQWlBQl9jYXlKZUtQa0dlMWU0SEZtWW1fRElOeHItRmxSR2VfelY4d201OThXeTRyNkhwbUVMVUxtOEIzWlJJem1PeFJfamg0Um1GX3loZ3Y0d01QQThIWms?oc=5",
+      "source": "연합뉴스TV",
+      "published": 1798850340000
+     },
+     {
+      "title": "[뉴스와이드] 李신년사 '양극화 극복' 강조…지지율 만회 전략?",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMllrUVdpbkd5eGlyOVJQa1BsdmY2NWhhSXl3bVFlcC1Oc21vWWJ1VzltQTM1dEdMRzZZNG9oeDRVb3BzeHVkUTRENTU4aG41VUFUQXI3WFZLdWM3OC1RMtIBYEFVX3lxTE1GMllrUVdpbkd5eGlyOVJQa1BsdmY2NWhhSXl3bVFlcC1Oc21vWWJ1VzltQTM1dEdMRzZZNG9oeDRVb3BzeHVkUTRENTU4aG41VUFUQXI3WFZLdWM3OC1RMg?oc=5",
+      "source": "연합뉴스",
+      "published": 1798777297000
      }
     ]
    },
    {
-    "q": "유승민 전 의원은 왜 경제정책을 다시 검토해야 한다고 주장했을까?",
-    "hint": "정부의 안보와 경제 정책을 바꿔야 한다는 의견이 나왔다.",
+    "q": "경제정책(나라 살림 계획)을 그대로 밀고 나가는 것과 고치는 것 중 무엇이 나을까?",
+    "hint": "유승민이 현 정부의 경제정책을 처음부터 다시 생각해야 한다고 주장했다.",
     "sources": [
      {
       "title": "유승민 “이재명 정부, 경제정책 원점 재검토해야…안보도 위기”",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFFieDFBdnV6S05yYUNlTmpSemN4NnJyWFp5dnhMajFqRkN1SEFYX1JQcXB3YVNVdWRLamMyYTQ1Xy1SRHhlQ04ya1IzWTZjcG1kNTZWSTktUnlONzYwUE9kUUJaRjQyNUR6Qk5COHVMR1NhelhtZmk1Qlh2SVJrWg?oc=5",
       "source": "이데일리",
       "published": 1798792813000
+     },
+     {
+      "title": "유승민 “지난해 실패했는데…李정부, 경제정책 수정 생각 없다”",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03UFRGNFJIOTZsWVJXNUpGQXdIRDRpamt3U28yRUhwWkNzSll0aC1wbmdwc0t3aGJDLWJpd1dDcDRrVlRuWERQbWFBWWEyLUJG?oc=5",
+      "source": "문화일보",
+      "published": 1798857959000
      }
     ]
    }
   ],
   "주식": [
    {
-    "q": "엔비디아 주가가 떨어졌는데 월가는 왜 사라고 권할까?",
-    "hint": "자사주(자기 회사 주식) 구입 등으로 주가를 다시 올릴 거라 기대한다.",
+    "q": "엔비디아 주가가 44% 내렸는데 지금 사라는 말을 어떻게 받아들여야 할까?",
+    "hint": "월가(미국 금융 중심지)에서 엔비디아 목표가(기대 주가)를 223달러로 봤다는 보도가 나왔다.",
     "sources": [
      {
-      "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rm1QQjdSa1d4NjA2dVFRZjNXZ2gwcGVITTFDMjZ1REd3dGNaTDBZSzJLMzc3MHU0Vk9rVkZieFFMZDVwSGxsa1JoOEJwR2tYWUd1emxGR0JjVHfSAWBBVV95cUxQZjZ5b2VmdjR6Nm5QdW1TUDM5Yy1HSnJhOE90d1M1R2JHdjY0Ny13YjhwcGx6T3p4UXpyLWk5ZEdjd1BnaGN3RnlnWDVrTXRzVk5OUDdZWGhOVFRuLVMwY1g?oc=5",
-      "source": "연합뉴스",
-      "published": 1798767894000
+      "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX0lBazZqSUxqdE1rVExiSkc5MGFaRURiWjdmOTNCd3pPN1RKV3JUTm1lcVF4QVhhUllQVEpmZ1h4Wk1vblRyUjB2ejY2Zw?oc=5",
+      "source": "전자신문",
+      "published": 1798857600000
      }
     ]
    },
    {
-    "q": "삼성전자와 SK하이닉스의 중국 공장 장비 승인은 왜 늦어질까?",
-    "hint": "미국의 승인 절차가 해를 넘기게 되었다는 보도가 나왔다.",
+    "q": "코스피가 다시 오르려면 삼성전자 실적(장사 성적)이 왜 중요할까?",
+    "hint": "삼성전자 실적이 새해 코스피 반등(다시 오름)의 열쇠라는 분석이 나왔다.",
     "sources": [
      {
-      "title": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
-      "source": "조선비즈",
-      "published": 1798705200000
+      "title": "\"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTDhGc0xGd1U2UXItS2hKUU81NnJBSFA3dkdzSVl2cmxSeGp5VGRydGo4dzM0MXlWWEFVTXZGb25xSDBkV2dHSmNFMU5aZUJIWkpTUHRXTUliczZk?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": 1798750800000
+     },
+     {
+      "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",
+      "source": "이투데이",
+      "published": 1798837200000
      }
     ]
    }

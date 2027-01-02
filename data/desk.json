@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:56:48.913Z",
-  "evidence_signature": "13bs5ww",
+  "generated_at": "2027-01-02T06:27:12.180Z",
+  "evidence_signature": "u9riav",
   "mode": "mixed",
   "topics": [
     {
@@ -57,6 +57,21 @@
           "form": ""
         },
         {
+          "id": "74f21a1b9dd4753c6d770fbe9b2e66ed738e804e8eaca2563d34b89b38ad0431",
+          "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
+          "source": "동아일보",
+          "domain": "거시",
+          "published": 1798780560000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e",
           "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXT0NKdWNVb1NoOVpjQTV0cWJEU0o3RGxBYy14Z1dkbnJKaDYzbHdDUUMtTTRxNi04dFJHZnJuNmtrTVFEOHpQNlU3a0lXNmV1eVVLckZTQUtpb00?oc=5",
@@ -78,21 +93,6 @@
           "source": "연합인포맥스",
           "domain": "거시",
           "published": 1798738026000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "33ed228365567931f542127420729d7a403816f7dcab760c77921bfa4d20e619",
-          "title": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTjh3ZldkOTVVc0dmc3BZSUtjNFQxNjhJNnVCbi00a0h3S2tkOW9BSU1YUE5vVWJHSUR2aFc1WS1OWXNQYTlPSElkdmg4SEpfaUtwMUl6MnNoVGlJNGRZaWpBcEJ4dEJ0NW92Yzd3?oc=5",
-          "source": "KBS",
-          "domain": "거시",
-          "published": 1798710660000,
           "kind": "news",
           "ticker": "",
           "label": "",
@@ -132,8 +132,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 금리가 한두 차례 더 오를 수 있다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e"
+      ]
     },
     {
       "id": "us-cuba-airstrike-exchange-rate",
@@ -159,6 +164,21 @@
       "fact_ids": [],
       "sources": [
         {
+          "id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d",
+          "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",
+          "source": "이투데이",
+          "domain": "기업·주가",
+          "published": 1798837200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
           "id": "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39",
           "title": "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ld3dfTHBmUkNMaWFxZml1cW5jSzRsNlFXVzlrbXNLMFBlclFSMVRHRl8xb0JmY0g5N2c1b2ZWZnA5cnl1NGFMN2NqWlo2NHJwWnZ4OXZ6V2RkM211SVRoRNIBYEFVX3lxTE9ld3dfTHBmUkNMaWFxZml1cW5jSzRsNlFXVzlrbXNLMFBlclFSMVRHRl8xb0JmY0g5N2c1b2ZWZnA5cnl1NGFMN2NqWlo2NHJwWnZ4OXZ6V2RkM211SVRoRA?oc=5",
@@ -169,6 +189,21 @@
           "ticker": "",
           "label": "",
           "firstSeen": 1798833103030,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "74f21a1b9dd4753c6d770fbe9b2e66ed738e804e8eaca2563d34b89b38ad0431",
+          "title": "올해 원-달러 환율 1280원? 1500원?…엇갈린 시장 전망",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbEdad3J5VXhZRVNPcGtEQy1ZVHBKcUN5SGFLUUZDY2FfQVo3Y3FBRXE5M0xMTE0wRU5JdUhhQVNWRHFORVJtakxkUnc1U21rR1FfMHhFeU1mWV9OcHZ2MmZtS2h0VXlFUWR0YmV1RGFGZVp1SnfSAWZBVV95cUxOME1WYlVBMVBPcnJkSWs1T2xWQnVtcEFLdExiMGRIVGYxTXduSkppR3hodWxNaHUwSHhCMEhVQXhIUF81UmN0MjhzcElhYVFCUGhEZjNXV21BT3ROM3ppRnF4ekdzd1E?oc=5",
+          "source": "동아일보",
+          "domain": "거시",
+          "published": 1798780560000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
@@ -202,36 +237,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "d063e6ecbd906856a26766c1597530108a5db5086858231f9ab05a6c207aa14d",
-          "title": "달러-원 환율, 1,327.40원으로 야간거래 마감",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oc1gxZDd1XzNJMFlrdWxXOVVXSXBnVzlNVnNoYlFtTWZudG00cjdkWXAwenlYMWg2X19LMmQ0dVVLMWhEMDFxUTFwbU5IZ2ZVcmNEQVcxV0xQRkd5UnJMWGpfNlhMSGlwOUVEd0V3WkI?oc=5",
-          "source": "연합인포맥스",
-          "domain": "거시",
-          "published": 1798738026000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "33ed228365567931f542127420729d7a403816f7dcab760c77921bfa4d20e619",
-          "title": "2026년 마지막날 원·달러 환율 1,325.9원 마감",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTjh3ZldkOTVVc0dmc3BZSUtjNFQxNjhJNnVCbi00a0h3S2tkOW9BSU1YUE5vVWJHSUR2aFc1WS1OWXNQYTlPSElkdmg4SEpfaUtwMUl6MnNoVGlJNGRZaWpBcEJ4dEJ0NW92Yzd3?oc=5",
-          "source": "KBS",
-          "domain": "거시",
-          "published": 1798710660000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-30",
@@ -239,14 +244,14 @@
       "refreshed_on": "2026-12-31",
       "facts": [
         {
+          "text": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+          "type": "보도 제목",
+          "source_id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d"
+        },
+        {
           "text": "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
           "type": "보도 제목",
           "source_id": "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39"
-        },
-        {
-          "text": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
-          "type": "보도 제목",
-          "source_id": "e61915552c0338fa9a40218990cff5d81c4bb49f85ddb15082bb8d709414309e"
         }
       ],
       "why_sources": [
@@ -264,8 +269,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스는 러·우크라 새해 휴전에도 민간인이 사망했다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39"
+      ]
     },
     {
       "id": "sk-hynix-ai-investment",
@@ -395,8 +405,13 @@
         }
       ],
       "scope": "shared",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "연합뉴스TV는 반도체와 금리가 새해 증시를 가른다고 보도했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "f02b08a12c17fc3c48fb3d502f770eab9a6bb14bbfbd839591b41c43e1f4f11f"
+      ]
     },
     {
       "id": "semiconductor-export-rally",
@@ -420,6 +435,21 @@
       "term_plain": "한국 증시에 상장된 주들의 전체 움직임을 나타내는 대표적인 주가지수",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d",
+          "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",
+          "source": "이투데이",
+          "domain": "기업·주가",
+          "published": 1798837200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "f02b08a12c17fc3c48fb3d502f770eab9a6bb14bbfbd839591b41c43e1f4f11f",
           "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
@@ -479,21 +509,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c",
-          "title": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tWnR0YzYzeUhEMzRKLW4tUlFQYzRJN2tyc1VzRmFmaGlEWUg1WGxDZlp0SHZHMzdCRDY5SThCYVRJOFJydmlNN0JJaWluWTV6aGfSAVNBVV95cUxOc1k4NzRmWC1ZZ01YbjQ1azF0TFg2VnhtTXNnR2lEWU1BRWxqb1VJNFN4WXp2bzNWXzZ1czhtSDNDbkR6OXVKckoyQ1hQbEpUbDVPSQ?oc=5",
-          "source": "서울경제",
-          "domain": "정치·정책",
-          "published": 1798729265000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-22",
@@ -501,14 +516,14 @@
       "refreshed_on": "2027-01-02",
       "facts": [
         {
+          "text": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+          "type": "보도 제목",
+          "source_id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d"
+        },
+        {
           "text": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
           "type": "보도 제목",
           "source_id": "f02b08a12c17fc3c48fb3d502f770eab9a6bb14bbfbd839591b41c43e1f4f11f"
-        },
-        {
-          "text": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
-          "type": "보도 제목",
-          "source_id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06"
         }
       ],
       "why_sources": [
@@ -526,8 +541,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "이투데이는 새해 첫 시험대에 오른 코스피와 삼성전자 실적에 눈이 쏠린다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d"
+      ]
     },
     {
       "id": "consumer-sentiment-slump",
@@ -658,8 +678,13 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "중앙일보는 정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "a8a1aceed1ff858923e1cbf94b13bc7b050df236175e6ef99506f28a38c90748"
+      ]
     },
     {
       "id": "andy-kim-tariff",
@@ -783,8 +808,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "이데일리는 캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "d3dc73d2b393b1b56fc4c86ed98aa3e4ba6c9e5986be77efa2ff87109f2744e3"
+      ]
     },
     {
       "id": "russia-ukraine-ceasefire-clash",
@@ -808,6 +838,36 @@
       "term_plain": "전쟁 중인 나라들이 싸움을 잠시 멈추기로 약속하는 것이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "8aa9cbf9ff84f1d1dfedc42eb0475208e453f3eba3d7ee288b111e0a17f6d576",
+          "title": "러·우크라 새해 휴전 종료…상대방 수천차례 휴전 위반 주장",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVDd5aF9nS1BwT3ZXQk9jc1BlRjQyckJrM2I5cnJTc3BBVGFFSUZYYzJCbUdROWpEdmhLeVVlald2RVhqYnBLTW43VjhxVTlsZlA1YzVQdWdCYmJUZUZZVUhsUFBabkpJY29pM2hnaWNUcEJpaUVhLURvcmdtRXJkV3JEVWltRzA?oc=5",
+          "source": "SBS",
+          "domain": "정치·정책",
+          "published": 1798862068000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
+        {
+          "id": "de48d5825d5156fd8278ecce39a93dd3aba78637d6e0ec7e08880f4db57b6883",
+          "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFZzJYM0pZVTNrLUhpS0Q1ZGRvVV9Ia29TNmV0enVzLV9vTlltV0dVSmFXc2xMRTJDNXA0ejVsOVlhdlhWcHdxMzdOWGFrVUpyOGlreGotV1NYUQ?oc=5",
+          "source": "한국경제",
+          "domain": "정치·정책",
+          "published": 1798837202000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39",
           "title": "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
@@ -852,36 +912,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "adb4fb3aaca108725f0681e8e398e79a30bcc94c2ca19342dfe44ae8d5aa39f2",
-          "title": "트럼프·푸틴, 우크라 협상 재개키로…대규모 포로 교환도",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14SmR2ai04SlRKREFYbHZPTXk1NFpuMkxmYzZIY0pvQTc0bmJFa3BQZzA1WklEbmtVTDJGaHRDaFU4NElNdFJMVzBLWGNVQWxUcklJWWRRUmUwbmx3VUNmM21wcWYwZjg?oc=5",
-          "source": "연합뉴스TV",
-          "domain": "정치·정책",
-          "published": 1798686420000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
-        },
-        {
-          "id": "10900c6074596cbd8a82764f8765e95c3f1e3e2a9e5bfd45fdf4b59f9a35ac6e",
-          "title": "휴전 직전 대규모 공방…\"1월 평화협상 재개\"",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnUyYVNlNHFmTl9ldTZUSzZtRThuZjlNVnZWMWRjZ1FEQm81em53OC1aQjlseld6N0t2Wk1Yd3lVWUwzMURBU1VfUHkyOVFtQkNWVkFzQk4tSmZzWWt2dWlMSmc3eEpPVnRjMEdOdXJScGlHRlpWZ1NIbHk5VWhpektSZkZNcUMwaVNrMjJWMA?oc=5",
-          "source": "SBS",
-          "domain": "정치·정책",
-          "published": 1798665846000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798697982372,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-30",
@@ -889,14 +919,14 @@
       "refreshed_on": "2026-12-31",
       "facts": [
         {
-          "text": "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
+          "text": "러·우크라 새해 휴전 종료…상대방 수천차례 휴전 위반 주장",
           "type": "보도 제목",
-          "source_id": "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39"
+          "source_id": "8aa9cbf9ff84f1d1dfedc42eb0475208e453f3eba3d7ee288b111e0a17f6d576"
         },
         {
-          "text": "트럼프, 캐나다산 자동차 관세 인상...북미 무역 갈등 격화",
+          "text": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미현의 경제무기도감]",
           "type": "보도 제목",
-          "source_id": "ba8df6caefd274431ad76e7b139d59b89776439cdce530f5530f75c617cf5af0"
+          "source_id": "de48d5825d5156fd8278ecce39a93dd3aba78637d6e0ec7e08880f4db57b6883"
         }
       ],
       "why_sources": [
@@ -916,10 +946,10 @@
       "scope": "both",
       "analysis_kind": "gemini",
       "evidence_type": "current",
-      "today_note": "연합뉴스는 러·우크라 새해 휴전에도 민간인이 사망했으나 대규모 공습은 없었다고 전했다.",
-      "model": "gemini-4-hydrogen",
+      "today_note": "SBS는 러·우크라 새해 휴전 종료…상대방 수천차례 휴전 위반 주장이라고 보도했다.",
+      "model": "gemini-3.5-flash-lite",
       "analysis_source_ids": [
-        "4d2075c62e2dddf6b5de0373ec3f94c92693d522fd64ebc64213dd1521a42e39"
+        "8aa9cbf9ff84f1d1dfedc42eb0475208e453f3eba3d7ee288b111e0a17f6d576"
       ]
     },
     {
@@ -944,6 +974,21 @@
       "term_plain": "기업이 벌어들인 돈을 배당이나 자사주 매입으로 주주에게 돌려주는 것이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "83da4b312796f55feec26864773fd443cf375427ba9e204f8bae1b51b4cc6379",
+          "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX0lBazZqSUxqdE1rVExiSkc5MGFaRURiWjdmOTNCd3pPN1RKV3JUTm1lcVF4QVhhUllQVEpmZ1h4Wk1vblRyUjB2ejY2Zw?oc=5",
+          "source": "전자신문",
+          "domain": "기업·주가",
+          "published": 1798857600000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75",
           "title": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
@@ -1003,21 +1048,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "1271c2b675554fc6d6327230a954e34ad0dd2adcfdd6109bb5822c2d6e740feb",
-          "title": "AI 투자에 美 , 2%대 성장 유지",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByUS02UGNjMkFUNUxRdWZPNV9ZM2R3c2ZmRVFWaHVBdFhVWlhNNDZfWF9LNkNJWmIxUHJDOGdEeEVucXlrRm1nRXk0RXpPVFlIRGN6UEJvT2RxUQ?oc=5",
-          "source": "한국경제",
-          "domain": "기업·주가",
-          "published": 1798698315000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-27",
@@ -1025,14 +1055,14 @@
       "refreshed_on": "2026-12-29",
       "facts": [
         {
+          "text": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+          "type": "보도 제목",
+          "source_id": "83da4b312796f55feec26864773fd443cf375427ba9e204f8bae1b51b4cc6379"
+        },
+        {
           "text": "엔비디아가 투자한 스타클라우드, 우주에 데이터센터 위성 8만8000기 띄운다",
           "type": "보도 제목",
           "source_id": "463999d0ecddcdc07abfb4aaecee06a660ece95b4028d86826318848bff7cb75"
-        },
-        {
-          "text": "주가 44% 빠진 엔비디아에 무슨 배짱…월가가 찍은 목표가 '223달러'",
-          "type": "보도 제목",
-          "source_id": "e0ccdae0bf85d43efbbdd59056f731b2d107137f991d491fb8d36c849536ac11"
         }
       ],
       "why_sources": [
@@ -1180,8 +1210,13 @@
         }
       ],
       "scope": "both",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "중앙일보는 정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은이라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "a8a1aceed1ff858923e1cbf94b13bc7b050df236175e6ef99506f28a38c90748"
+      ]
     },
     {
       "id": "us-semiconductor-regulation-kospi",
@@ -1204,6 +1239,21 @@
       "term_plain": "주식을 갖고 있어도 배당금을 받을 권리가 사라지는 날이다.",
       "fact_ids": [],
       "sources": [
+        {
+          "id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d",
+          "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MzlhczNYbUNGVjF3eF9OWXR0Mko0TUlyNnVwcTZOSkpmZHBCRDBFYS11dVlsdzNaVlN4aGtKQW41VWd2QmI2VEI4YjI2OEMyNVRoWQ?oc=5",
+          "source": "이투데이",
+          "domain": "기업·주가",
+          "published": 1798837200000,
+          "kind": "news",
+          "ticker": "",
+          "label": "",
+          "firstSeen": 1798870284316,
+          "excerpt": "",
+          "content_basis": "title_only",
+          "form": ""
+        },
         {
           "id": "f02b08a12c17fc3c48fb3d502f770eab9a6bb14bbfbd839591b41c43e1f4f11f",
           "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
@@ -1263,21 +1313,6 @@
           "excerpt": "",
           "content_basis": "title_only",
           "form": ""
-        },
-        {
-          "id": "2fb07042153e442ab7a5449de5142777243beec2189eaf3c6498e16f95d6669c",
-          "title": "허진규 일진그룹 회장 “반도체 착시 직시하고 기초체력 냉정히 점검” [2027 신년사]",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tWnR0YzYzeUhEMzRKLW4tUlFQYzRJN2tyc1VzRmFmaGlEWUg1WGxDZlp0SHZHMzdCRDY5SThCYVRJOFJydmlNN0JJaWluWTV6aGfSAVNBVV95cUxOc1k4NzRmWC1ZZ01YbjQ1azF0TFg2VnhtTXNnR2lEWU1BRWxqb1VJNFN4WXp2bzNWXzZ1czhtSDNDbkR6OXVKckoyQ1hQbEpUbDVPSQ?oc=5",
-          "source": "서울경제",
-          "domain": "정치·정책",
-          "published": 1798729265000,
-          "kind": "news",
-          "ticker": "",
-          "label": "",
-          "firstSeen": 1798746610385,
-          "excerpt": "",
-          "content_basis": "title_only",
-          "form": ""
         }
       ],
       "added_on": "2026-12-30",
@@ -1285,14 +1320,14 @@
       "refreshed_on": "2027-01-02",
       "facts": [
         {
+          "text": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+          "type": "보도 제목",
+          "source_id": "a7e2619a0e74aa3b4604b9e1f68ab894a0d72605abd486687090df46ab3ad80d"
+        },
+        {
           "text": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
           "type": "보도 제목",
           "source_id": "f02b08a12c17fc3c48fb3d502f770eab9a6bb14bbfbd839591b41c43e1f4f11f"
-        },
-        {
-          "text": "“4천피 추락 가능” “반도체 실적 확인시 1만피”…증권가도 엇갈려",
-          "type": "보도 제목",
-          "source_id": "9e1ffd5861e440ab0e9dc6733a8cabbaeceafca0b9b9aa771c71cf7cfcd0dd06"
         }
       ],
       "why_sources": [
@@ -1310,14 +1345,19 @@
         }
       ],
       "scope": "domestic",
-      "analysis_kind": "editorial",
-      "evidence_type": "current"
+      "analysis_kind": "gemini",
+      "evidence_type": "current",
+      "today_note": "파이낸셜뉴스는 \"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자'라고 전했다.",
+      "model": "gemini-3.5-flash-lite",
+      "analysis_source_ids": [
+        "ea1e6713ced1ab7d2b0c3a6139578a0b257e69781d192eb2494923e532df9607"
+      ]
     }
   ],
   "coverage": {
-    "from": "2026-12-25T23:16:51.000Z",
-    "to": "2027-01-01T15:07:09.000Z",
-    "news_count": 337,
+    "from": "2026-12-26T06:42:45.000Z",
+    "to": "2027-01-02T03:54:28.000Z",
+    "news_count": 344,
     "filing_count": 0,
     "quote_count": 94,
     "window_days": 7
@@ -1362,40 +1402,11 @@
       "complete": true
     }
   ],
-  "accepted_topics": 1,
-  "model": "gemini-4-hydrogen",
+  "accepted_topics": 9,
+  "model": "gemini-3.5-flash-lite",
   "analysis_status": {
     "requested_topics": 10,
-    "returned_topics": 1,
-    "failures": [
-      {
-        "topics": [
-          "fed-rate-hike-pressure",
-          "us-cuba-airstrike-exchange-rate"
-        ],
-        "reason": "timeout"
-      },
-      {
-        "topics": [
-          "sk-hynix-ai-investment",
-          "semiconductor-export-rally"
-        ],
-        "reason": "timeout"
-      },
-      {
-        "topics": [
-          "consumer-sentiment-slump",
-          "andy-kim-tariff"
-        ],
-        "reason": "Unexpected end of JSON input"
-      },
-      {
-        "topics": [
-          "bok-rate-housing-impact",
-          "us-semiconductor-regulation-kospi"
-        ],
-        "reason": "timeout"
-      }
-    ]
+    "returned_topics": 9,
+    "failures": []
   }
 }
